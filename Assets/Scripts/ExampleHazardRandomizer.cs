@@ -5,12 +5,12 @@ using UnityEngine;
 
 public class ExampleHazardRandomizer : MonoBehaviour
 {
-    int randResult = 0;
+    int randResult;
     GameObject childObj; //stores the active child data
 
     [SerializeField] int objCount; //this would be used for creating more of the hazards - to cover a wider area without making more prefabs/etc.
 
-    void Start()
+    void Awake()
     {
         //random
         var limit = transform.childCount;
