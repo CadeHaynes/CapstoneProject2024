@@ -1,51 +1,42 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Xml.Schema;
 using UnityEngine;
 
 public class ExampleLayoutManager : MonoBehaviour
 {
     int randResult;
-    int limit;
-    Transform currentLayoutEnd;
+    int roomLimit;
     GameObject currentLayout;
-
-    [SerializeField] Transform player; //This will be used to track player's position to update levels based on where they are
 
     void Start()
     {
-        limit = transform.childCount;
-        
-        GenerateLayout(transform.position);
+        roomLimit = transform.childCount;
 
-        GenerateLayout(currentLayoutEnd.position);
-    }
-
-    void Update()
-    {
-        if (player.position.x >= currentLayout.transform.position.x)
+        for (int i = 0; i < roomLimit; i++)
         {
-            GenerateLayout(currentLayoutEnd.position);
+            var room = transform.GetChild(i).gameObject;
+
+            GenerateLayout(room);
         }
     }
 
-    void GenerateLayout(Vector3 pos)
+    void GenerateLayout(GameObject room)
     {
-        randResult = Random.Range(0, limit); //sets 'randResult' to random value between 0 and 'limit'.
+        var layouts = new List<GameObject>();
 
-        currentLayout = transform.GetChild(randResult).gameObject; //sets 'childObj' to the randomly selected child game object
-
-        if (!currentLayout.activeSelf)
+        for (int i = 0; i < room.transform.childCount; i++)
         {
-            currentLayout.transform.position = pos;
-            currentLayout.SetActive(true); //if the layout isn't active, sets it to active
-        }
-        else
-        {
-            var clonedLayout = Instantiate(currentLayout, pos, Quaternion.identity);
-            clonedLayout.SetActive(true);
-            currentLayout = clonedLayout;
+            if (room.transform.GetChild(i).tag == "Room Layout")
+            {
+                layouts.Add(room.transform.GetChild(i).gameObject);
+            }
         }
 
-        currentLayoutEnd = currentLayout.transform.GetChild(0).transform;
+        randResult = Random.Range(0, layouts.Count);
+
+        currentLayout = layouts[randResult]; //sets 'childObj' to the randomly selected child game object
+
+        currentLayout.SetActive(true); //if the layout isn't active, sets it to active
     }
 }
