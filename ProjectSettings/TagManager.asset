@@ -13,7 +13,7 @@ TagManager:
   - Enemy
   - Water
   - UI
-  - 
+  - BodyParts
   - 
   - 
   - 
@@ -42,4 +42,7 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 1823735075
     locked: 0
