@@ -21,6 +21,7 @@ namespace Cade.Testing
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot
         [SerializeField] float cooldown; //determines time between active/inactive
+        [SerializeField] int layer;
 
         void Start()
         {
@@ -37,7 +38,10 @@ namespace Cade.Testing
                 return;
             }
 
-            if (Vector2.Distance(Camera.main.ScreenToWorldPoint(Input.mousePosition), transform.position) <= range)
+            Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition); //This will need to be updated with new input manager when not used in an example
+            layer = 1 << 3;
+
+            if (Vector2.Distance(mousePos, transform.position) <= range && !Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layer))
             {
                 aimActive = true;
 
@@ -45,7 +49,7 @@ namespace Cade.Testing
                 {
                     Debug.Log("Aiming");
                     //tracks the mouse's position and increments shotTimer
-                    aimPos = Camera.main.ScreenToWorldPoint(Input.mousePosition); //This will need to be updated with new input manager when not used in an example
+                    aimPos = mousePos; 
 
                     shotTimer -= Time.deltaTime;
                 }
