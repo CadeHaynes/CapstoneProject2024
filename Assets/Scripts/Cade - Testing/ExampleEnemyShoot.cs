@@ -17,16 +17,19 @@ namespace Cade.Testing
         float cooldownTimer; //stores time between cooldown
         bool aimActive;
 
+        [SerializeField] GameObject player;
         [SerializeField] float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot
         [SerializeField] float cooldown; //determines time between active/inactive
-        [SerializeField] int layer;
+        [SerializeField] LayerMask layerMask;
 
         void Start()
         {
             shotTimer = fireRate;
             windTimer = windUp;
+            //layer = 1 << LayerMask.NameToLayer("Enemy") | LayerMask.NameToLayer("Player") | LayerMask.NameToLayer("BodyParts");
+            //Debug.Log(layer);
         }
 
         void Update()
@@ -38,10 +41,11 @@ namespace Cade.Testing
                 return;
             }
 
-            Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition); //This will need to be updated with new input manager when not used in an example
-            layer = 1 << 3;
+            Vector3 mousePos = player.transform.position;
+            //Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition); //This will need to be updated with new input manager when not used in an example
+            RaycastHit hit;
 
-            if (Vector2.Distance(mousePos, transform.position) <= range && !Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layer))
+            if (Vector2.Distance(mousePos, transform.position) <= range && !Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layerMask))
             {
                 aimActive = true;
 
@@ -75,6 +79,10 @@ namespace Cade.Testing
             {
                 shotTimer = fireRate; //Resets the shotTimer when mouse isn't in range
                 aimActive = false;
+                if (Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), out hit, range, ~layerMask))
+                {
+                    Debug.Log(hit.collider);
+                }
             }
         }
 
@@ -91,7 +99,11 @@ namespace Cade.Testing
             }
             else
             {
-                Gizmos.color = Color.clear;
+                Gizmos.color = Color.white;
+
+                Vector3 mousePos = player.transform.position;
+
+                Gizmos.DrawRay(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y));
             }
 
             Gizmos.DrawLine(transform.position, aimPos);
