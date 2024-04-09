@@ -2,67 +2,88 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using static InputReader;
 
-public class InputReader : MonoBehaviour
+namespace PlayerMovement
 {
-    #region External References
-    //External References
-    private PlayerInputs pi;
-    private InputAction aim;
-    private InputAction shoot;
-    #endregion
-
-    private void Awake()
+    public class InputReader : MonoBehaviour
     {
-        //Assign Component References
-        pi = new PlayerInputs();
-    }
+        /// <summary>
+        /// This class is responsible for reading the inputs from the mouse in relation to the player movement.
+        /// A struct will store this information
+        /// aim refers to the current mouse position
+        /// shoot refers to an attempt to fire the "grappling hook"
+        /// The struct will be a public variable named InputData
+        /// </summary>
 
-    private void OnEnable()
-    {
-        //Enable Input System
-        aim = pi.Player.Aim;
-        aim.Enable();
+        #region External References
+        //External References
+        private PlayerInputs _pi;
+        private InputAction _aim;
+        private InputAction _shoot;
+        #endregion
 
-        shoot = pi.Player.Shoot;
-        shoot.Enable();
-    }
+        public Inputs InputData;
 
-    private void OnDisable()
-    {
-        //Disbale Input System
-        aim.Disable();
-
-        shoot.Disable();
-    }
-
-    // Update is called once per frame
-    private void Update()
-    {
-        GetInputs();
-    }
-
-    public Inputs inputs;
-
-    private void GetInputs()
-    {
-        Vector2 mousePos = aim.ReadValue<Vector2>();
-        mousePos = Camera.main.ScreenToWorldPoint(mousePos);
-
-        inputs = new Inputs
+        private void Awake()
         {
-            aim = mousePos,
-            shootPressed = shoot.triggered,
-            shootHold = shoot.IsPressed()
-        };
-    }
+            //Assign Component References
+            _pi = new PlayerInputs();
+        }
 
-    //Struct to be used to store the player input in a convient place
-    public struct Inputs
-    {
-        public bool shootHold;
-        public bool shootPressed;
-        public Vector2 aim;
+        private void OnEnable()
+        {
+            //Stores input actions into variables
+            //Enables the input actions so they can be read
+            _aim = _pi.Player.Aim;
+            _aim.Enable();
+
+            _shoot = _pi.Player.Shoot;
+            _shoot.Enable();
+        }
+
+        private void OnDisable()
+        {
+            //Disbales the input system when not active
+            _aim.Disable();
+
+            _shoot.Disable();
+        }
+
+        private void Update()
+        {
+            //Reads the inputs on every frame
+            GetInputs();
+        }
+
+        private void GetInputs()
+        {
+            //Used to update the InputData variable with the current inputs of the player
+
+            //Records the current mouse position and converts it to world co-ordinates
+            Vector3 mousePos = _aim.ReadValue<Vector2>();
+            mousePos = Camera.main.ScreenToWorldPoint(mousePos);
+            mousePos.z = 0;
+
+            //Adds the input data to the struct
+            InputData = new Inputs
+            {
+                Aim = mousePos,
+                ShootPressed = _shoot.triggered,
+                ShootHold = _shoot.IsPressed()
+            };
+        }
+
+        //Struct to be used to store the player input in a convient place
+        public struct Inputs
+        {
+            //Whether the player holds the fire button
+            public bool ShootHold;
+
+            //The frame in which the player presses the fire button
+            public bool ShootPressed;
+
+            //The current mouse position
+            public Vector3 Aim;
+        }
     }
 }
