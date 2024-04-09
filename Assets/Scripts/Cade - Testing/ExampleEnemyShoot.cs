@@ -2,16 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 //using System.Numerics;
 using Unity.VisualScripting;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
-/*
-This is example Enemy Shooting code, where the enemy will aim at the mouse for a few seconds, lock the aimed position, then "fire" (just debug message for now)
-*/
-namespace Cade.Testing
+namespace Cade.Enemy
 {
     public class ExampleEnemyShoot : MonoBehaviour
     {
-        Vector2 aimPos; //stores the co-ordinate where the enemy is aiming
+        Vector3 aimPos; //stores the co-ordinate where the enemy is aiming
         float shotTimer; //stores time between shots
         float windTimer; //stores time between windup and shot
         float cooldownTimer; //stores time between cooldown
@@ -21,9 +19,11 @@ namespace Cade.Testing
         [SerializeField] float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot
+        [SerializeField] float bulletSpeed; //determines bullet speed
         [SerializeField] float cooldown; //determines time between active/inactive
         [SerializeField] LayerMask layerMaskIgnore; //determines layers to ignore for raycasting (currently just the enemy-exclusive layer)
         [SerializeField] LayerMask layerMaskTarget; //determines layers to target (currently just player & bodypart layers)
+        [SerializeField] GameObject bullet; //sets the projectile to be shot by the enemy
 
         void Start()
         {
@@ -88,6 +88,14 @@ namespace Cade.Testing
                 {
                     Debug.Log("Fire!");
 
+                    //Fires bullet gameobject at aimed position (Note: this is currently using exampleBullet which isnt a prefab, so setactive is required)
+                    GameObject bulletClone = Instantiate(bullet, transform.position, transform.rotation);
+                    bulletClone.SetActive(true);
+                    Rigidbody bulletRb = bulletClone.GetComponent<Rigidbody>();
+                    Vector3 vec = new Vector3(1,1,0);
+                    bulletRb.velocity = (aimPos - transform.position).normalized * bulletSpeed;
+
+
                     //Resets timers
                     shotTimer = fireRate;
                     windTimer = windUp;
@@ -103,7 +111,7 @@ namespace Cade.Testing
             }
         }
 
-        Vector2 AimDirection(Vector2 enemyPos, Vector2 targetPos)
+        Vector3 AimDirection(Vector3 enemyPos, Vector3 targetPos)
         {
             return enemyPos + (targetPos - enemyPos).normalized * range;
         }
@@ -116,11 +124,7 @@ namespace Cade.Testing
             }
             else
             {
-                Gizmos.color = Color.white;
-
-                Vector3 mousePos = player.transform.position;
-
-                Gizmos.DrawRay(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y));
+                Gizmos.color = Color.clear;
             }
 
             Gizmos.DrawLine(transform.position, aimPos);
