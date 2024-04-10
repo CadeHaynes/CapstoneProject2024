@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Cade.Testing
+namespace Cade.Enemy
 {
     public class DestroyOnCollision : MonoBehaviour
     {

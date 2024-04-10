@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace Cade.Enemy
 {
-    public class ExampleEnemyShoot : MonoBehaviour
+    public class EnemyShoot : MonoBehaviour
     {
         Vector3 aimPos; //stores the co-ordinate where the enemy is aiming
         float shotTimer; //stores time between shots
