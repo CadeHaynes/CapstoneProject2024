@@ -449,13 +449,29 @@ PrefabInstance:
       propertyPath: m_Name
       value: UI Ragdoll
       objectReference: {fileID: 0}
+    - target: {fileID: 1078149143900597569, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1078149143900597569, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4137882339664759440, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -135
+      objectReference: {fileID: 0}
+    - target: {fileID: 4137882339664759440, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 135
+      objectReference: {fileID: 0}
     - target: {fileID: 4246767117351907907, guid: 381469410b58b4721826534aac93a5ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4246767117351907907, guid: 381469410b58b4721826534aac93a5ee, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4246767117351907907, guid: 381469410b58b4721826534aac93a5ee, type: 3}
       propertyPath: m_LocalPosition.z
@@ -488,6 +504,50 @@ PrefabInstance:
     - target: {fileID: 4246767117351907907, guid: 381469410b58b4721826534aac93a5ee, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4482303472803936539, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4482303472803936539, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4901838920709605820, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4901838920709605820, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6946465544795644263, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6946465544795644263, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7990748869767861839, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -135
+      objectReference: {fileID: 0}
+    - target: {fileID: 7990748869767861839, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 135
+      objectReference: {fileID: 0}
+    - target: {fileID: 8158379174079027222, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -45
+      objectReference: {fileID: 0}
+    - target: {fileID: 9065582352755792583, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_LowerAngle
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 9065582352755792583, guid: 381469410b58b4721826534aac93a5ee, type: 3}
+      propertyPath: m_AngleLimits.m_UpperAngle
+      value: 45
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
