@@ -6,10 +6,10 @@ namespace UI
 {
 	public class BodySegmentLayer : MonoBehaviour
 	{
-		Dictionary<string, Sprite> _sprites;
-		string _visibleSprite;
-		Sprite[] _injuryStamps;
-		bool _canBeDestroyed = true;
+		private Dictionary<string, Sprite> _sprites;
+		private string _visibleSprite;
+		private Sprite[] _injuryStamps;
+		private bool _canBeDestroyed = true;
 
 		/*
 		 * Visually injure this layer at a given location with the specified
@@ -22,7 +22,7 @@ namespace UI
 		 * layer, the sprite will be updated (e.g. full skin will be broken, half
 		 * skin will be destroyed, etc.).
 		 */
-		bool AddInjury(string damageType, float damageSeverity, Vector2 injuryLocation)
+		public bool AddInjury(string damageType, float damageSeverity, Vector2 injuryLocation)
 		{
 			return false;
 		}
@@ -31,7 +31,7 @@ namespace UI
 		 * Changes which version of this layer is displayed (e.g. full, broken or
 		 * destroyed).
 		 */
-		bool SetSprite()
+		public bool SetSprite()
 		{
 			return false;
 		}

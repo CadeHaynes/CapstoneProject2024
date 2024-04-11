@@ -21,7 +21,7 @@ namespace UI
 		 *    Change the sprite for each layer. Would also remove any connected
 		 *    segment.
 		 */
-		void Injure(string damageType, float damageSeverity)
+		public void Injure(string damageType, float damageSeverity)
 		{
 			
 		}
@@ -30,7 +30,7 @@ namespace UI
 		 * Visually break this segment in half. Updates the sprite of all layers to
 		 * be broken in half and removes any connected segment.
 		 */
-		void _breakSegment()
+		private void _breakSegment()
 		{
 
 		}
@@ -39,7 +39,7 @@ namespace UI
 		 * Removes this segment completely. This function will also remove any
 		 * connected segment.
 		 */
-		void _removeSegment()
+		private void _removeSegment()
 		{
 
 		}
