@@ -10,7 +10,22 @@ namespace UI
 		 * An array of the names of all body segments as they are named in the unity hierarchy and
 		 * 	how they should be named in the dictionary _bodySegments.
 		 */
-		[SerializeField] private string[] _bodySegmentNames;
+		private static readonly string[] _bodySegmentNames = {
+			"Torso",
+			"Head",
+			"Right Upper Arm",
+			"Right Lower Arm",
+			"Right Hand",
+			"Left Upper Arm",
+			"Left Lower Arm",
+			"Left Hand",
+			"Right Upper Leg",
+			"Right Lower Leg",
+			"Right Foot",
+			"Left Upper Leg",
+			"Left Lower Leg",
+			"Left Foot"
+		};
 
 		/*
 		 * _testDamage variables can be set in the editor to test applying damage to the player.
@@ -31,6 +46,27 @@ namespace UI
 		public void Damage(string damageType, float damageSeverity, string segmentDamaged = "random")
 		{
 			Debug.Log("Player damaged with " + damageType + " damage type to the " + segmentDamaged + " segment with " + damageSeverity + " damage.");
+
+			if (!_bodySegments.ContainsKey(segmentDamaged))
+			{
+				if (segmentDamaged == "random")
+					segmentDamaged = _chooseRandomSegment();
+				else
+				{
+					Debug.LogError("Player was damaged with unknown segment: \"" + segmentDamaged + "\"!");
+					return;
+				}
+			}
+
+			_bodySegments[segmentDamaged].Injure(damageType, damageSeverity);
+		}
+
+		/*
+		 * Chooses a random body segment and returns the name of it.
+		 */
+		private string _chooseRandomSegment()
+		{
+			return _bodySegmentNames[Random.Range(0, _bodySegmentNames.Length)];
 		}
 
 		/*
@@ -58,6 +94,11 @@ namespace UI
 
 		/*
 		 * Fills the dictionary _bodySegments with all body segments (left lower leg, head, etc.).
+		 *
+		 * Creates a new Dictionary for _bodySegments. Then for each segment name in _bodySegmentNames,
+		 * 	sets _bodySegments[name] to transform.Find(name).gameObject.GetComponent<BodySegment>().
+		 * 	This is done in stages to check for null before accessing each member. Errors are logged
+		 * 	if null is found.
 		 */
 		private void _findBodySegments()
 		{
@@ -86,15 +127,13 @@ namespace UI
 
 		/*
 		 * Called on the first frame when the script is enabled.
+		 * 
+		 * Resets the _testDamage values and fills _bodySegments.
 		 */
 		void Start()
 		{
 			_resetTestDamageValues();
 			_findBodySegments();
-			foreach (KeyValuePair<string, BodySegment> segment in _bodySegments)
-			{
-				segment.Value.Injure("blunt", 4.3f);
-			}
 		}
 
 		/*
