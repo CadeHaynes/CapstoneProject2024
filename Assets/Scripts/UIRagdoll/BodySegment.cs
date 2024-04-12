@@ -58,6 +58,12 @@ namespace UI
 
 		/*
 		 * Fills _layers with the BodySegmentLayers.
+		 * 
+		 * Creates a new List for _layers. Then for each layer name in _layerNames, adds
+		 * 	transform.Find(name).gameObject.GetComponent<BodySegmentLayer>() to _layers. This
+		 * 	is done in stages to check for null before accessing each member. Errors are logged
+		 * 	if null is found. Layers are allowed to be missing. An error is logged if no layers
+		 * 	were found at all.
 		 */
 		private void _findLayers()
 		{
