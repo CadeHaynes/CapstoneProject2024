@@ -60,9 +60,8 @@ namespace PlayerMovement
             //Used to update the InputData variable with the current inputs of the player
 
             //Records the current mouse position and converts it to world co-ordinates
-            Vector3 mousePos = _aim.ReadValue<Vector2>();
+            Vector2 mousePos = _aim.ReadValue<Vector2>();
             mousePos = Camera.main.ScreenToWorldPoint(mousePos);
-            mousePos.z = 0;
 
             //Adds the input data to the struct
             InputData = new Inputs
@@ -83,7 +82,7 @@ namespace PlayerMovement
             public bool ShootPressed;
 
             //The current mouse position
-            public Vector3 Aim;
+            public Vector2 Aim;
         }
     }
 }
