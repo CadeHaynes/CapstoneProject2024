@@ -134,8 +134,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -10
-    m_UpperAngle: 10
+    m_LowerAngle: -5
+    m_UpperAngle: 5
 --- !u!114 &1656603458639019131
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -149,9 +149,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 6019034373442239938}
-  _displayLayers:
-  - {fileID: 398010320191050851}
-  - {fileID: 7509721113859339973}
 --- !u!1 &362551336886353554
 GameObject:
   m_ObjectHideFlags: 0
@@ -164,7 +161,7 @@ GameObject:
   - component: {fileID: 107356337880684054}
   - component: {fileID: 6301321729865564674}
   m_Layer: 0
-  m_Name: RightFootLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -263,7 +260,7 @@ GameObject:
   - component: {fileID: 7260517184337029467}
   - component: {fileID: 3611082625753053129}
   m_Layer: 0
-  m_Name: LeftUpperArmLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -379,7 +376,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 2, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4409785872478403067}
@@ -410,21 +407,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5afa75bceaf6245c79a849d4a7cce483, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _bodySegmentNames:
-  - Torso
-  - Head
-  - Right Upper Arm
-  - Right Lower Arm
-  - Right Hand
-  - Left Upper Arm
-  - Left Lower Arm
-  - Left Hand
-  - Right Upper Leg
-  - Right Lower Leg
-  - Right Foot
-  - Left Upper Leg
-  - Left Lower Leg
-  - Left Foot
   _testDamageType: 
   _testDamageSeverity: 0
   _testDamageSegment: 
@@ -472,7 +454,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 2}
+  m_ConnectedAnchor: {x: 0, y: 3}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!1 &484956622917803809
@@ -601,7 +583,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.25, y: -0.50000006}
+  m_ConnectedAnchor: {x: -1.75, y: -6}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -610,7 +592,7 @@ HingeJoint2D:
   m_UseLimits: 1
   m_AngleLimits:
     m_LowerAngle: -10
-    m_UpperAngle: 10
+    m_UpperAngle: 45
 --- !u!114 &6525020573938799645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -624,9 +606,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 1656603458639019131}
-  _displayLayers:
-  - {fileID: 5214519097224714285}
-  - {fileID: 5847714732880046498}
 --- !u!1 &764693240719220824
 GameObject:
   m_ObjectHideFlags: 0
@@ -753,7 +732,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.25, y: -0.50000006}
+  m_ConnectedAnchor: {x: 1.75, y: -6}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -761,7 +740,7 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -10
+    m_LowerAngle: -45
     m_UpperAngle: 10
 --- !u!114 &209707879373829079
 MonoBehaviour:
@@ -776,9 +755,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 8554633996104164155}
-  _displayLayers:
-  - {fileID: 2978065215968883506}
-  - {fileID: 5315966453413855157}
 --- !u!1 &922523721231734544
 GameObject:
   m_ObjectHideFlags: 0
@@ -913,8 +889,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -10
-    m_UpperAngle: 10
+    m_LowerAngle: -5
+    m_UpperAngle: 5
 --- !u!114 &8554633996104164155
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -928,9 +904,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 4414147564270520722}
-  _displayLayers:
-  - {fileID: 1164291532272540288}
-  - {fileID: 7097789389093267393}
 --- !u!1 &932286029476808762
 GameObject:
   m_ObjectHideFlags: 0
@@ -943,7 +916,7 @@ GameObject:
   - component: {fileID: 1979211684691201606}
   - component: {fileID: 5214519097224714285}
   m_Layer: 0
-  m_Name: LeftUpperLegLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1179,9 +1152,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers:
-  - {fileID: 4498939197480984360}
-  - {fileID: 6301321729865564674}
 --- !u!1 &1204799286001439302
 GameObject:
   m_ObjectHideFlags: 0
@@ -1194,7 +1164,7 @@ GameObject:
   - component: {fileID: 3847780893625803806}
   - component: {fileID: 5315966453413855157}
   m_Layer: 0
-  m_Name: RightUpperLegLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1379,7 +1349,7 @@ GameObject:
   - component: {fileID: 1767019409374989889}
   - component: {fileID: 1699488020580138275}
   m_Layer: 0
-  m_Name: RightHandLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1478,7 +1448,7 @@ GameObject:
   - component: {fileID: 8602229999856093679}
   - component: {fileID: 2303460319913406563}
   m_Layer: 0
-  m_Name: RightUpperArmLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1714,9 +1684,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers:
-  - {fileID: 4173650485600507836}
-  - {fileID: 5940724710096305477}
 --- !u!1 &2021799345257828428
 GameObject:
   m_ObjectHideFlags: 0
@@ -1843,7 +1810,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.5, y: 0.4166667}
+  m_ConnectedAnchor: {x: 3.4999504, y: 5}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1866,9 +1833,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 2238516138875355800}
-  _displayLayers:
-  - {fileID: 1266652520290966359}
-  - {fileID: 2303460319913406563}
 --- !u!1 &2075277687787870852
 GameObject:
   m_ObjectHideFlags: 0
@@ -1995,7 +1959,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.5, y: 0.4166667}
+  m_ConnectedAnchor: {x: -3.5, y: 5}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2018,9 +1982,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 6835831529365316153}
-  _displayLayers:
-  - {fileID: 1337757480714789785}
-  - {fileID: 3611082625753053129}
 --- !u!1 &2306403025082910940
 GameObject:
   m_ObjectHideFlags: 0
@@ -2032,7 +1993,7 @@ GameObject:
   - component: {fileID: 6228169802425672623}
   - component: {fileID: 2066280724860721985}
   m_Layer: 0
-  m_Name: HeadLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2079,7 +2040,7 @@ GameObject:
   - component: {fileID: 3134766780129387862}
   - component: {fileID: 1337757480714789785}
   m_Layer: 0
-  m_Name: LeftUpperArmLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2166,6 +2127,105 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60e6dc8839026435f95d3046f9b95805, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &2463638900231847317
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7204924344499579428}
+  - component: {fileID: 4446310013628661456}
+  - component: {fileID: 2714088232696796782}
+  m_Layer: 0
+  m_Name: LayerBone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7204924344499579428
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2463638900231847317}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 1}
+  m_LocalScale: {x: 5, y: 12, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4409785872478403067}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &4446310013628661456
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2463638900231847317}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 0.6117647, g: 0.19215688, b: 0.19215688, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &2714088232696796782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2463638900231847317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60e6dc8839026435f95d3046f9b95805, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2472190590008296622
 GameObject:
   m_ObjectHideFlags: 0
@@ -2199,8 +2259,8 @@ Transform:
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 6228169802425672623}
   - {fileID: 2476791874931619040}
+  - {fileID: 6228169802425672623}
   m_Father: {fileID: 4246767117351907907}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!58 &2507442299107643097
@@ -2282,7 +2342,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0.5}
+  m_ConnectedAnchor: {x: 0, y: 6}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2290,8 +2350,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -20
-    m_UpperAngle: 20
+    m_LowerAngle: -35
+    m_UpperAngle: 35
 --- !u!114 &3031761769058550763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2305,9 +2365,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers:
-  - {fileID: 5136570234219686813}
-  - {fileID: 2066280724860721985}
 --- !u!1 &2779811279826837637
 GameObject:
   m_ObjectHideFlags: 0
@@ -2320,7 +2377,7 @@ GameObject:
   - component: {fileID: 3780044425747039139}
   - component: {fileID: 6899611922748397568}
   m_Layer: 0
-  m_Name: RightLowerArmLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2419,7 +2476,7 @@ GameObject:
   - component: {fileID: 5295096092440527726}
   - component: {fileID: 3597543861797615228}
   m_Layer: 0
-  m_Name: LeftHandLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2518,7 +2575,7 @@ GameObject:
   - component: {fileID: 2038336427093299611}
   - component: {fileID: 6375284324531967398}
   m_Layer: 0
-  m_Name: LeftLowerArmLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2617,7 +2674,7 @@ GameObject:
   - component: {fileID: 4978944501781174526}
   - component: {fileID: 2978065215968883506}
   m_Layer: 0
-  m_Name: RightUpperLegLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2775,7 +2832,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -3.8131065, y: -0.13527632}
+  m_Offset: {x: -2.5585501, y: -0.07332361}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2785,7 +2842,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 7.57782, y: 2.014574}
+  m_Size: {x: 5.068707, y: 1.3950384}
   m_EdgeRadius: 0
 --- !u!50 &4000281234426582055
 Rigidbody2D:
@@ -2838,8 +2895,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -90
-    m_UpperAngle: 90
+    m_LowerAngle: -135
+    m_UpperAngle: 135
 --- !u!114 &6835831529365316153
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2853,9 +2910,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 7472998875726599947}
-  _displayLayers:
-  - {fileID: 6375284324531967398}
-  - {fileID: 657649196725018063}
 --- !u!1 &3937887547656542301
 GameObject:
   m_ObjectHideFlags: 0
@@ -2868,7 +2922,7 @@ GameObject:
   - component: {fileID: 5088436788247193778}
   - component: {fileID: 7097789389093267393}
   m_Layer: 0
-  m_Name: RightLowerLegLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2967,7 +3021,7 @@ GameObject:
   - component: {fileID: 4767275365116641664}
   - component: {fileID: 4173650485600507836}
   m_Layer: 0
-  m_Name: LeftFootLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3066,7 +3120,7 @@ GameObject:
   - component: {fileID: 7517921333116219877}
   - component: {fileID: 398010320191050851}
   m_Layer: 0
-  m_Name: LeftLowerLegLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3165,7 +3219,7 @@ GameObject:
   - component: {fileID: 7824643667119941807}
   - component: {fileID: 4498939197480984360}
   m_Layer: 0
-  m_Name: RightFootLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3264,7 +3318,7 @@ GameObject:
   - component: {fileID: 5872762797619186780}
   - component: {fileID: 6487202513701716061}
   m_Layer: 0
-  m_Name: RightLowerArmLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3485,8 +3539,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -90
-    m_UpperAngle: 90
+    m_LowerAngle: -135
+    m_UpperAngle: 135
 --- !u!114 &2238516138875355800
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3500,9 +3554,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 3357866410970285269}
-  _displayLayers:
-  - {fileID: 6899611922748397568}
-  - {fileID: 6487202513701716061}
 --- !u!1 &5812869535870380956
 GameObject:
   m_ObjectHideFlags: 0
@@ -3652,9 +3703,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers:
-  - {fileID: 1699488020580138275}
-  - {fileID: 1834689831459936268}
 --- !u!1 &5914115874788431209
 GameObject:
   m_ObjectHideFlags: 0
@@ -3667,7 +3715,7 @@ GameObject:
   - component: {fileID: 274123261275145386}
   - component: {fileID: 1834689831459936268}
   m_Layer: 0
-  m_Name: RightHandLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3766,7 +3814,7 @@ GameObject:
   - component: {fileID: 7330677311424180067}
   - component: {fileID: 5847714732880046498}
   m_Layer: 0
-  m_Name: LeftUpperLegLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3865,7 +3913,7 @@ GameObject:
   - component: {fileID: 6321193049914169}
   - component: {fileID: 5136570234219686813}
   m_Layer: 0
-  m_Name: HeadLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3964,7 +4012,7 @@ GameObject:
   - component: {fileID: 7704976457212249054}
   - component: {fileID: 657649196725018063}
   m_Layer: 0
-  m_Name: LeftLowerArmLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4063,7 +4111,7 @@ GameObject:
   - component: {fileID: 1237030304926802395}
   - component: {fileID: 5957478609833240533}
   m_Layer: 0
-  m_Name: LeftHandLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4236,7 +4284,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1 &7132635530099861008
+--- !u!1 &7123771967460553854
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4244,41 +4292,38 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 4409785872478403067}
-  - component: {fileID: 1392395341375087219}
-  - component: {fileID: 2679371909762641009}
-  - component: {fileID: 6023922114795697285}
-  - component: {fileID: 1342772604266079952}
-  - component: {fileID: 3293406677827859261}
+  - component: {fileID: 3145314770971029363}
+  - component: {fileID: 1808545064963605950}
+  - component: {fileID: 4671562085705409916}
   m_Layer: 0
-  m_Name: Torso
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &4409785872478403067
+--- !u!4 &3145314770971029363
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7132635530099861008}
+  m_GameObject: {fileID: 7123771967460553854}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 7, y: 12, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 4246767117351907907}
+  m_Father: {fileID: 4409785872478403067}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &1392395341375087219
+--- !u!212 &1808545064963605950
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7132635530099861008}
+  m_GameObject: {fileID: 7123771967460553854}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -4316,7 +4361,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.6132076, g: 0.19379672, b: 0.19379672, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -4326,6 +4371,55 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &4671562085705409916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7123771967460553854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60e6dc8839026435f95d3046f9b95805, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &7132635530099861008
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4409785872478403067}
+  - component: {fileID: 2679371909762641009}
+  - component: {fileID: 6023922114795697285}
+  - component: {fileID: 1342772604266079952}
+  - component: {fileID: 3293406677827859261}
+  m_Layer: 0
+  m_Name: Torso
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4409785872478403067
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7132635530099861008}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7204924344499579428}
+  - {fileID: 3145314770971029363}
+  m_Father: {fileID: 4246767117351907907}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &2679371909762641009
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4370,7 +4464,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 7, y: 12}
   m_EdgeRadius: 0
 --- !u!50 &6023922114795697285
 Rigidbody2D:
@@ -4438,7 +4532,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers: []
 --- !u!1 &7519625974039862431
 GameObject:
   m_ObjectHideFlags: 0
@@ -4451,7 +4544,7 @@ GameObject:
   - component: {fileID: 886001742781449814}
   - component: {fileID: 7509721113859339973}
   m_Layer: 0
-  m_Name: LeftLowerLegLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4550,7 +4643,7 @@ GameObject:
   - component: {fileID: 2475494652669342215}
   - component: {fileID: 1164291532272540288}
   m_Layer: 0
-  m_Name: RightLowerLegLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4786,9 +4879,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _connectedSegment: {fileID: 0}
-  _displayLayers:
-  - {fileID: 3597543861797615228}
-  - {fileID: 5957478609833240533}
 --- !u!1 &8295518554763984223
 GameObject:
   m_ObjectHideFlags: 0
@@ -4801,7 +4891,7 @@ GameObject:
   - component: {fileID: 5426824808694598874}
   - component: {fileID: 5940724710096305477}
   m_Layer: 0
-  m_Name: LeftFootLayerSkin
+  m_Name: LayerSkin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4900,7 +4990,7 @@ GameObject:
   - component: {fileID: 4945664785746535821}
   - component: {fileID: 1266652520290966359}
   m_Layer: 0
-  m_Name: RightUpperArmLayerBone
+  m_Name: LayerBone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -10,6 +10,7 @@ namespace UI
 		private string _visibleSprite;
 		private Sprite[] _injuryStamps;
 		private bool _canBeDestroyed = true;
+		private string _name;
 
 		/*
 		 * Visually injure this layer at a given location with the specified
@@ -24,7 +25,9 @@ namespace UI
 		 */
 		public bool AddInjury(string damageType, float damageSeverity, Vector2 injuryLocation)
 		{
-			return false;
+			Debug.Log("Layer \"" + _name + "\" injured with " + damageSeverity + " " + damageType +
+				" damage at location (" + injuryLocation.x + "," + injuryLocation.y + ").");
+			return true;
 		}
 
 		/*
@@ -34,6 +37,14 @@ namespace UI
 		public bool SetSprite()
 		{
 			return false;
+		}
+
+		/*
+		 * Called on the first frame when the script is enabled.
+		 */
+		public void Start()
+		{
+			_name = gameObject.name;
 		}
 	}
 }

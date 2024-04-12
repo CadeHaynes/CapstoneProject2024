@@ -138,7 +138,7 @@ namespace UI
 
 		/*
 		 * Called every frame.
-		 * Applies test damage if ready.
+		 * Applies test damage, if ready.
 		 */
 		void Update()
 		{

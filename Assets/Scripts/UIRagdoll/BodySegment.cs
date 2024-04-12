@@ -7,18 +7,28 @@ namespace UI
 	public class BodySegment : MonoBehaviour
 	{
 		/*
+		 * _layerNames contains the names of BodySegmentLayer objects to be found as children of this object.
+		 * It is in the order that the BodySegmentLayers should be put in _layers.
+		 */
+		private static readonly string[] _layerNames = {
+			"LayerBone",
+			"LayerFlesh",
+			"LayerSkin"
+		};
+
+		/*
 		 * _connectedSegment is a segment attached to this segment.
-		 * _displayLayers is an array of the layers of this segment (e.g. skin, flesh, bone). The
-		 * 	first element (0) is the inner layer (e.g. bone) and the last element (e.g. 2) is the
-		 * 	outer layer (e.g. skin).
 		 */
 		[SerializeField] private BodySegment _connectedSegment;
-		[SerializeField] private BodySegmentLayer[] _displayLayers;
 
 		/*
 		 * _name is the name of this body segment. It is equal to the GameObject's name.
+		 * _layers is an array of the layers of this segment (e.g. Skin, Flesh, Bone). The
+		 * 	first element (0) is the inner layer (e.g. Bone) and the last element (e.g. 2) is the
+		 * 	outer layer (e.g. Skin).
 		 */
 		private string _name;
+		private List<BodySegmentLayer> _layers;
 
 		/*
 		 * Add a visual injury to this limb with the specified type and severity.
@@ -34,7 +44,45 @@ namespace UI
 		 */
 		public void Injure(string damageType, float damageSeverity)
 		{
-			Debug.Log("Body segment \"" + _name + "\" was damaged with " + damageSeverity + " damage of \"" + damageType + "\" type.");
+			Debug.Log("Body segment \"" + _name + "\" took " + damageSeverity + " " + damageType + " damage.");
+
+			// Choose a location for the injury stamp
+			Vector2 injuryLocation = new Vector2(Random.value, Random.value);
+
+			bool layerInjured = false;
+			for (int i = _layers.Count - 1; i > 0 && !layerInjured; i--)
+			{
+				layerInjured = _layers[i].AddInjury(damageType, damageSeverity, injuryLocation);
+			}
+		}
+
+		/*
+		 * Fills _layers with the BodySegmentLayers.
+		 */
+		private void _findLayers()
+		{
+			_layers = new List<BodySegmentLayer>();
+			foreach (string name in _layerNames)
+			{
+				Transform layerTransform = transform.Find(name);
+				if (layerTransform != null)
+				{
+					GameObject layerObject = layerTransform.gameObject;
+					if (layerObject != null)
+					{
+						BodySegmentLayer layerBodySegmentLayer = layerObject.GetComponent<BodySegmentLayer>();
+						if (layerBodySegmentLayer != null)
+							_layers.Add(layerBodySegmentLayer);
+						else
+							Debug.LogError("Could not get BodySegmentLayer from GameObject for layer \"" + name + "\"!");
+					}
+					else
+						Debug.LogError("Could not get GameObject from Transform for layer \"" + name + "\"!");
+				}
+			}
+
+			if (_layers.Count == 0)
+				Debug.LogError("No layers found for body segment \"" + _name + "\"!");
 		}
 
 		/*
@@ -61,6 +109,7 @@ namespace UI
 		public void Start()
 		{
 			_name = gameObject.name;
+			_findLayers();
 		}
 	}
 }
