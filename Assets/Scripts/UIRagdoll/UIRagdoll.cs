@@ -29,13 +29,17 @@ namespace UI
 
 		/*
 		 * _testDamage variables can be set in the editor to test applying damage to the player.
-		 * _bodySegments is a dictionary of all segments (e.g. LeftLowerLeg, RightHand, Head, Torso, etc.).
 		 */
 		[SerializeField] private string _testDamageType;
 		[SerializeField] private float _testDamageSeverity;
 		[SerializeField] private string _testDamageSegment;
 		[SerializeField] private bool _testDamageReady;
+		[SerializeField] private GameObject[] _injuryStampsProjectile;
+		[SerializeField] private GameObject[] _injuryStampsSlash;
 
+		/*
+		 * _bodySegments is a dictionary of all segments (e.g. LeftLowerLeg, RightHand, Head, Torso, etc.).
+		 */
 		private Dictionary<string, BodySegment> _bodySegments;
 
 		/*
@@ -87,7 +91,7 @@ namespace UI
 		private void _resetTestDamageValues()
 		{
 			_testDamageReady = false;
-			_testDamageType = "blunt";
+			_testDamageType = "projectile";
 			_testDamageSeverity = 0.0f;
 			_testDamageSegment = "random";
 		}
@@ -113,7 +117,10 @@ namespace UI
 					{
 						BodySegment segmentBodySegment = segmentObject.GetComponent<BodySegment>();
 						if (segmentBodySegment != null)
+						{
 							_bodySegments[name] = segmentBodySegment;
+							segmentBodySegment.SetParentUIRagdoll(this);
+						}
 						else
 							Debug.LogError("Could not get BodySegment from GameObject for body segment \"" + name + "\"!");
 					}
@@ -126,11 +133,28 @@ namespace UI
 		}
 
 		/*
+		 * Get a random stamp prefab for a given damage type.
+		 */
+		public GameObject GetStampPrefab(string damageType)
+		{
+			switch (damageType)
+			{
+				case "projectile":
+					return _injuryStampsProjectile[Random.Range(0, _injuryStampsProjectile.Length)];
+				case "slash":
+					return _injuryStampsSlash[Random.Range(0, _injuryStampsSlash.Length)];
+				default:
+					Debug.LogError("Error trying to get stamp sprite for unknown damage type \"" + damageType + "\"!");
+					return null;
+			}
+		}
+
+		/*
 		 * Called on the first frame when the script is enabled.
 		 * 
 		 * Resets the _testDamage values and fills _bodySegments.
 		 */
-		void Start()
+		public void Start()
 		{
 			_resetTestDamageValues();
 			_findBodySegments();
@@ -140,7 +164,7 @@ namespace UI
 		 * Called every frame.
 		 * Applies test damage, if ready.
 		 */
-		void Update()
+		public void Update()
 		{
 			_checkTestDamage();
 		}

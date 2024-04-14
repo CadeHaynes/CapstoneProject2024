@@ -26,9 +26,11 @@ namespace UI
 		 * _layers is an array of the layers of this segment (e.g. Skin, Flesh, Bone). The
 		 * 	first element (0) is the inner layer (e.g. Bone) and the last element (e.g. 2) is the
 		 * 	outer layer (e.g. Skin).
+		 * _uiRagdoll is the parent ragdoll that this body segment is a part of.
 		 */
 		private string _name;
 		private List<BodySegmentLayer> _layers;
+		private UIRagdoll _uiRagdoll;
 
 		/*
 		 * Add a visual injury to this limb with the specified type and severity.
@@ -57,6 +59,18 @@ namespace UI
 		}
 
 		/*
+		 * Sets _uiRagdoll
+		 */
+		public void SetParentUIRagdoll(UIRagdoll parentUIRagdoll)
+		{
+			_uiRagdoll = parentUIRagdoll;
+			foreach (BodySegmentLayer layer in _layers)
+			{
+				layer.SetParents(this, _uiRagdoll);
+			}
+		}
+
+		/*
 		 * Fills _layers with the BodySegmentLayers.
 		 * 
 		 * Creates a new List for _layers. Then for each layer name in _layerNames, adds
@@ -78,7 +92,9 @@ namespace UI
 					{
 						BodySegmentLayer layerBodySegmentLayer = layerObject.GetComponent<BodySegmentLayer>();
 						if (layerBodySegmentLayer != null)
+						{
 							_layers.Add(layerBodySegmentLayer);
+						}
 						else
 							Debug.LogError("Could not get BodySegmentLayer from GameObject for layer \"" + name + "\"!");
 					}

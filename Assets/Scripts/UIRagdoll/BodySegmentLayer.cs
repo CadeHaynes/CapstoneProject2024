@@ -8,9 +8,10 @@ namespace UI
 	{
 		private Dictionary<string, Sprite> _sprites;
 		private string _visibleSprite;
-		private Sprite[] _injuryStamps;
-		private bool _canBeDestroyed = true;
+		//private bool _canBeDestroyed = true;
 		private string _name;
+		private BodySegment _bodySegment;
+		private UIRagdoll _uiRagdoll;
 
 		/*
 		 * Visually injure this layer at a given location with the specified
@@ -27,7 +28,31 @@ namespace UI
 		{
 			Debug.Log("Layer \"" + _name + "\" injured with " + damageSeverity + " " + damageType +
 				" damage at location (" + injuryLocation.x + "," + injuryLocation.y + ").");
+
+			GameObject stampPrefab = _uiRagdoll.GetStampPrefab(damageType);
+			GameObject stamp = Instantiate(stampPrefab);
+			if (stamp != null)
+			{
+				Vector3 newPosition = transform.position;
+				newPosition.x += injuryLocation.x;
+				newPosition.y += injuryLocation.y;
+				newPosition.z = -1;
+				stamp.transform.position = newPosition;
+				stamp.transform.rotation = transform.rotation;
+				stamp.transform.parent = transform;
+			}
+			else
+				Debug.LogError("Could not instantiate an injury stamp prefab of \"" + damageType + "\" type!");
 			return true;
+		}
+
+		/*
+		 * Sets _bodySegment and _uiRagdoll.
+		 */
+		public void SetParents(BodySegment parentBodySegment, UIRagdoll uiRagdoll)
+		{
+			_bodySegment = parentBodySegment;
+			_uiRagdoll = uiRagdoll;
 		}
 
 		/*
