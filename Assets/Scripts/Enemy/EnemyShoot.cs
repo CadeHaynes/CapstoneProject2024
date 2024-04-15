@@ -32,7 +32,7 @@ namespace Cade.Enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
         [Range(0, 360)]
-        [SerializeField] float spreadDegree; //value of spread in degrees
+        [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
         [SerializeField] float bulletSpeed; //determines bullet speed
         [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
 
@@ -46,6 +46,7 @@ namespace Cade.Enemy
         {
             aimActive = true;
 
+            //Disables Aim-Visualisation for Gizmos if firing
             if (isFiring)
             {
                 aimActive = false;
@@ -61,13 +62,13 @@ namespace Cade.Enemy
                 return;
             }
 
-            Vector3 mousePos = player.transform.position; //This is an outdated name, functionally, it is playerPos
+            Vector3 mousePos = player.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
             RaycastHit hit;
 
             //Aiming & Shooting Code
             if (shotTimer > 0 
                 && Vector3.Distance(mousePos, transform.position) <= range //This may be redundant due to raycast range
-                && Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), out hit, range, ~layerMaskIgnore))
+                && Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), out hit, range, ~layerMaskIgnore)) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
             {
                 //Checks if the raycast collided with an object of the target layers (this should only be the layers exclusive to the player and their body parts)
                 int colLayer = hit.collider.gameObject.layer;
@@ -127,7 +128,7 @@ namespace Cade.Enemy
             return enemyPos + (targetPos - enemyPos).normalized * range;
         }
 
-        void Fire() //Fires a group of bullets at once
+        public virtual void Fire() //Fires a group of bullets at once
         {
             float bulletDegree = spreadDegree / (spreadNo - 1);
                     
