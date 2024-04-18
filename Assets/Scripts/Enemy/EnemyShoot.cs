@@ -18,7 +18,7 @@ namespace Cade.Enemy
 
         [Header("Enemy Properties")]
         [SerializeField] protected GameObject player;
-        [SerializeField] float range; //determines how far the enemy can see + shoot
+        [SerializeField] protected float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
         [SerializeField] float cooldown; //determines time between active/inactive
