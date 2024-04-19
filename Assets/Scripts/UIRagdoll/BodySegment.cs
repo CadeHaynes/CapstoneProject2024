@@ -24,60 +24,60 @@ namespace UI
 		/*
 		 * _name is the name of this body segment. It is equal to the GameObject's name.
 		 * _layers is an array of the layers of this segment (e.g. Skin, Flesh, Bone). The
-		 * 	first element (0) is the inner layer (e.g. Bone) and the last element (e.g. 2) is the
-		 * 	outer layer (e.g. Skin).
+		 * first element (0) is the inner layer (e.g. Bone) and the last element (e.g. 2)
+		 * is the outer layer (e.g. Skin).
+		 * _layersExposed is a list of the layers which are available to be injured.
 		 * _uiRagdoll is the parent ragdoll that this body segment is a part of.
 		 */
 		private string _name;
 		private List<BodySegmentLayer> _layers;
+		private List<int> _layersExposed;
 		private UIRagdoll _uiRagdoll;
 
 		/*
-		 * Add a visual injury to this limb with the specified type and severity.
+		 * Add an injury to this limb with the specified type and severity.
 		 * This function will choose one of three options:
-		 * 	Choose a location on the limb to place an injury "stamp", then apply
-		 * 	it to a layer. Try to add the injury to each layer until successful.
-		 * 	If not, try again with the default location.
+		 * 	Choose a random exposed layer to apply an injury to.
+		 * 	
 		 * 	If severe enough, break the segment (i.e. broken leg in half). Change
 		 * 	the sprite for each layer. Would also remove any connected segment.
-		 * 	If severe enough, remove the segment (i.e. arm ripped clean off).
-		 * 	Change the sprite for each layer. Would also remove any connected
+		 * 	
+		 * 	If severe enough, remove the segment completely (i.e. arm ripped clean
+		 * 	off). Change the sprite for each layer. Would also remove any connected
 		 * 	segment.
+		 * Currently, only the first option is implemented.
 		 */
 		public void Injure(string damageType, float damageSeverity)
 		{
 			Debug.Log("Body segment \"" + _name + "\" took " + damageSeverity + " " + damageType + " damage.");
 
-			// Choose a location for the injury stamp
-			Vector2 injuryLocation = new Vector2(Random.value, Random.value);
-
-			bool layerInjured = false;
-			for (int i = _layers.Count - 1; i > 0 && !layerInjured; i--)
-			{
-				layerInjured = _layers[i].AddInjury(damageType, damageSeverity, injuryLocation);
-			}
+			int layerIndex = _layersExposed[Random.Range(0, _layersExposed.Count)];
+			_layers[layerIndex].AddInjury(damageType, damageSeverity);
 		}
 
 		/*
-		 * Sets _uiRagdoll
+		 * Sets _uiRagdoll and sets the parents (the UIRagdoll and this BodySegment)
+		 * to all layers.
 		 */
 		public void SetParentUIRagdoll(UIRagdoll parentUIRagdoll)
 		{
 			_uiRagdoll = parentUIRagdoll;
-			foreach (BodySegmentLayer layer in _layers)
-			{
-				layer.SetParents(this, _uiRagdoll);
-			}
+			
+			if (_uiRagdoll == null)
+				Debug.LogError("Null parent UIRagdoll given for BodySegment " + GetFullName());
+			else
+				foreach (BodySegmentLayer layer in _layers)
+					layer.SetParents(this, _uiRagdoll);
 		}
 
 		/*
 		 * Fills _layers with the BodySegmentLayers.
 		 * 
 		 * Creates a new List for _layers. Then for each layer name in _layerNames, adds
-		 * 	transform.Find(name).gameObject.GetComponent<BodySegmentLayer>() to _layers. This
-		 * 	is done in stages to check for null before accessing each member. Errors are logged
-		 * 	if null is found. Layers are allowed to be missing. An error is logged if no layers
-		 * 	were found at all.
+		 * 	transform.Find(name).gameObject.GetComponent<BodySegmentLayer>() to _layers.
+		 * 	This is done in stages to check for null before accessing each member. Errors
+		 * 	are logged if null is found. It is allowed for some layers to be missing.
+		 * 	An error is logged if no layers were found at all.
 		 */
 		private void _findLayers()
 		{
@@ -110,6 +110,8 @@ namespace UI
 		/*
 		 * Visually break this segment in half. Updates the sprite of all layers to
 		 * be broken in half and removes any connected segment.
+		 * 
+		 * This is not yet implemented.
 		 */
 		private void _breakSegment()
 		{
@@ -119,6 +121,8 @@ namespace UI
 		/*
 		 * Removes this segment completely. This function will also remove any
 		 * connected segment.
+		 * 
+		 * This is not yet implemented.
 		 */
 		private void _removeSegment()
 		{
@@ -126,12 +130,27 @@ namespace UI
 		}
 
 		/*
+		 * Returns the name of this body segment.
+		 */
+		public string GetFullName()
+		{
+			return "\"" + _name + "\"";
+		}
+
+		/*
 		 * Called on the first frame when the script is enabled.
+		 * 
+		 * Sets _name to the GameObject's name.
+		 * Finds all layers in the object hierarchy to fill _layers.
+		 * Sets the outermost layer to be the only exposed layer.
 		 */
 		public void Start()
 		{
 			_name = gameObject.name;
+			
 			_findLayers();
+			_layersExposed = new List<int>();
+			_layersExposed.Add(_layers.Count - 1);
 		}
 	}
 }

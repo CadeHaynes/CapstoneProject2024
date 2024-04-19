@@ -8,7 +8,7 @@ namespace UI
 	{
 		/*
 		 * An array of the names of all body segments as they are named in the unity hierarchy and
-		 * 	how they should be named in the dictionary _bodySegments.
+		 * how they should be named in the dictionary _bodySegments.
 		 */
 		private static readonly string[] _bodySegmentNames = {
 			"Torso",
@@ -28,7 +28,8 @@ namespace UI
 		};
 
 		/*
-		 * _testDamage variables can be set in the editor to test applying damage to the player.
+		 * _testDamage* variables can be set in the editor to test applying damage to the player.
+		 * _injuryStamps* variables are the possible injury stamp prefabs for each damage type.
 		 */
 		[SerializeField] private string _testDamageType;
 		[SerializeField] private float _testDamageSeverity;
@@ -43,9 +44,15 @@ namespace UI
 		private Dictionary<string, BodySegment> _bodySegments;
 
 		/*
-		 * Visually apply the damage of the specified type, severity and location to
-		 * the player. This function will update the appearance of the UI ragdoll
-		 * with injury "stamps" or breaking or removing limbs.
+		 * Visually apply the damage of the specified type, severity and body segment
+		 * to the player. This function will update the appearance of the UI ragdoll
+		 * with injury "stamps" or break or remove limbs.
+		 * 
+		 * Breaking or removing limbs is not yet implemented.
+		 * 
+		 * First checks if the given body segment exists. If it is "Random", chooses
+		 * a random segment. If it is invalid, gives an error. Then Injure() is called
+		 * on the segment.
 		 */
 		public void Damage(string damageType, float damageSeverity, string segmentDamaged = "random")
 		{
@@ -53,7 +60,7 @@ namespace UI
 
 			if (!_bodySegments.ContainsKey(segmentDamaged))
 			{
-				if (segmentDamaged == "random")
+				if (segmentDamaged == "Random")
 					segmentDamaged = _chooseRandomSegment();
 				else
 				{
@@ -74,7 +81,7 @@ namespace UI
 		}
 
 		/*
-		 * If ready, applies test damage based on _testDamage variables.
+		 * If the ready option is checked in the inspector, applies test damage based on _testDamage variables.
 		 */
 		private void _checkTestDamage()
 		{
@@ -93,16 +100,16 @@ namespace UI
 			_testDamageReady = false;
 			_testDamageType = "projectile";
 			_testDamageSeverity = 0.0f;
-			_testDamageSegment = "random";
+			_testDamageSegment = "Random";
 		}
 
 		/*
 		 * Fills the dictionary _bodySegments with all body segments (left lower leg, head, etc.).
 		 *
 		 * Creates a new Dictionary for _bodySegments. Then for each segment name in _bodySegmentNames,
-		 * 	sets _bodySegments[name] to transform.Find(name).gameObject.GetComponent<BodySegment>().
-		 * 	This is done in stages to check for null before accessing each member. Errors are logged
-		 * 	if null is found.
+		 * sets _bodySegments[name] to transform.Find(name).gameObject.GetComponent<BodySegment>().
+		 * This is done in stages to check for null before accessing each member. Errors are logged
+		 * if null is found.
 		 */
 		private void _findBodySegments()
 		{
@@ -152,7 +159,8 @@ namespace UI
 		/*
 		 * Called on the first frame when the script is enabled.
 		 * 
-		 * Resets the _testDamage values and fills _bodySegments.
+		 * Resets the _testDamage values to their default values.
+		 * Fills _bodySegments from objects in the hierarchy that match _bodySegmentNames.
 		 */
 		public void Start()
 		{
@@ -162,7 +170,8 @@ namespace UI
 
 		/*
 		 * Called every frame.
-		 * Applies test damage, if ready.
+		 * 
+		 * Applies test damage, if the ready option is checked in the inspector.
 		 */
 		public void Update()
 		{
