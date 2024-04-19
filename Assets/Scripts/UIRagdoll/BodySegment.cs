@@ -49,7 +49,14 @@ namespace UI
 		 */
 		public void Injure(string damageType, float damageSeverity)
 		{
-			Debug.Log("Body segment \"" + _name + "\" took " + damageSeverity + " " + damageType + " damage.");
+			if (_uiRagdoll == null)
+			{
+				Debug.LogError("Trying to injure BodySegment " + GetFullName() + " but _uiRagdoll is null!");
+				return;
+			}
+
+			if (_uiRagdoll.PrintInjuryInformation)
+				Debug.Log("Body segment \"" + _name + "\" took " + damageSeverity + " " + damageType + " damage.");
 
 			int layerIndex = _layersExposed[Random.Range(0, _layersExposed.Count)];
 			_layers[layerIndex].AddInjury(damageType, damageSeverity);

@@ -44,6 +44,11 @@ namespace UI
 		private Dictionary<string, BodySegment> _bodySegments;
 
 		/*
+		 * Set to true in the inspector to display information about damage taken in the console.
+		 */
+		public bool PrintInjuryInformation = false;
+
+		/*
 		 * Visually apply the damage of the specified type, severity and body segment
 		 * to the player. This function will update the appearance of the UI ragdoll
 		 * with injury "stamps" or break or remove limbs.
@@ -56,7 +61,8 @@ namespace UI
 		 */
 		public void Damage(string damageType, float damageSeverity, string segmentDamaged = "random")
 		{
-			Debug.Log("Player damaged with " + damageType + " damage type to the " + segmentDamaged + " segment with " + damageSeverity + " damage.");
+			if (PrintInjuryInformation)
+				Debug.Log("Player damaged with " + damageType + " damage type to the " + segmentDamaged + " segment with " + damageSeverity + " damage.");
 
 			if (!_bodySegments.ContainsKey(segmentDamaged))
 			{
@@ -88,7 +94,7 @@ namespace UI
 			if (_testDamageReady)
 			{
 				Damage(_testDamageType, _testDamageSeverity, _testDamageSegment);
-				_resetTestDamageValues();
+				_testDamageReady = false;
 			}
 		}
 
@@ -147,8 +153,18 @@ namespace UI
 			switch (damageType)
 			{
 				case "projectile":
+					if (_injuryStampsProjectile.Length < 1)
+					{
+						Debug.LogError("Trying to get projectile stamp prefab, but the array is empty!");
+						return null;
+					}
 					return _injuryStampsProjectile[Random.Range(0, _injuryStampsProjectile.Length)];
 				case "slash":
+					if (_injuryStampsSlash.Length < 1)
+					{
+						Debug.LogError("Trying to get slash stamp prefab, but the array is empty!");
+						return null;
+					}
 					return _injuryStampsSlash[Random.Range(0, _injuryStampsSlash.Length)];
 				default:
 					Debug.LogError("Error trying to get stamp sprite for unknown damage type \"" + damageType + "\"!");

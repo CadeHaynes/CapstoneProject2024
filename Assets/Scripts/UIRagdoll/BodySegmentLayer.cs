@@ -71,24 +71,31 @@ namespace UI
 		 */
 		public void AddInjury(string damageType, float damageSeverity)
 		{
-			Debug.Log("Layer \"" + _name + "\" injured with " + damageSeverity + " " + damageType);
-
 			if (_uiRagdoll == null)
-				Debug.LogError("Tried to AddInjury() but _uiRagdoll is null for BodySegmentLayer " + _getFullName());
-			else
 			{
-				GameObject stampPrefab = _uiRagdoll.GetStampPrefab(damageType);
-				GameObject stamp = Instantiate(stampPrefab);
-				if (stamp == null)
-					Debug.LogError("Could not instantiate an injury stamp prefab of \"" + damageType + "\" type for BodySegmentLayer " + _getFullName());
-				else
-				{
-					Vector2 location = _chooseStampLocation();
-					stamp.transform.position = new Vector3(location.x, location.y, -1);
-					stamp.transform.rotation = transform.rotation;
-					stamp.transform.parent = transform;
-				}
+				Debug.LogError("Tried to AddInjury() but _uiRagdoll is null for BodySegmentLayer " + _getFullName());
+				return;
 			}
+
+			if (_uiRagdoll.PrintInjuryInformation)
+				Debug.Log("Layer \"" + _name + "\" injured with " + damageSeverity + " " + damageType);
+			
+			GameObject stampPrefab = _uiRagdoll.GetStampPrefab(damageType);
+			if (stampPrefab == null) {
+				Debug.LogError("Could not get a stamp prefab of \"" + damageType + "\" type for BodySegmentLayer " + _getFullName());
+				return;
+			}
+			
+			GameObject stamp = Instantiate(stampPrefab);
+			if (stamp == null) {
+				Debug.LogError("Could not instantiate an injury stamp prefab of \"" + damageType + "\" type for BodySegmentLayer " + _getFullName());
+				return;
+			}
+			
+			Vector2 location = _chooseStampLocation();
+			stamp.transform.position = new Vector3(location.x, location.y, -1);
+			stamp.transform.rotation = transform.rotation;
+			stamp.transform.parent = transform;
 		}
 
 		/*

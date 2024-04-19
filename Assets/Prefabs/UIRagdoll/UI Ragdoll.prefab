@@ -507,7 +507,8 @@ MonoBehaviour:
   _testDamageReady: 0
   _injuryStampsProjectile:
   - {fileID: 5268699246878981459, guid: d09717d01b5854e12a2bae7d9d609e09, type: 3}
-  _injuryStampsSlash: []
+  _injuryStampsSlash:
+  - {fileID: 8648328974642202504, guid: 75e8b170a3a9249aeb2fd495114ac484, type: 3}
 --- !u!50 &5154931250999594993
 Rigidbody2D:
   serializedVersion: 4

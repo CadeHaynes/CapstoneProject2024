@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4104343745661923104}
   - component: {fileID: 5437947871740732999}
   m_Layer: 0
-  m_Name: InjuryStampBullet
+  m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
