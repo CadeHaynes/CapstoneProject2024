@@ -1,0 +1,201 @@
+using System.Collections;
+using System.Collections.Generic;
+//using System.Numerics;
+using Unity.VisualScripting;
+using UnityEditor.Experimental.GraphView;
+using UnityEngine;
+
+namespace Cade.Enemy
+{
+    public class EnemyShoot : MonoBehaviour
+    {
+        Vector3 aimPos; //stores the co-ordinate where the enemy is aiming
+        float shotTimer; //stores time between shots
+        float windTimer; //stores time between windup and shot
+        float cooldownTimer; //stores time between cooldown
+        bool aimActive; //Mainly used for Gizmo visualisation
+        bool isFiring; //controls whether main loop runs if the enemy is firing
+
+        [Header("Enemy Properties")]
+        [SerializeField] protected GameObject player;
+        [SerializeField] protected float range; //determines how far the enemy can see + shoot
+        [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
+        [SerializeField] float windUp; //determines how long the wind up is on each shot        
+        [SerializeField] float cooldown; //determines time between active/inactive
+
+        [Header("Layer Mask Properties - For Targeting")]
+        [SerializeField] LayerMask layerMaskIgnore; //determines layers to ignore for raycasting (currently just the enemy-exclusive layer)
+        [SerializeField] LayerMask layerMaskTarget; //determines layers to target (currently just player & bodypart layers)
+        
+        [Header("Projectile Properties")]
+        [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
+        [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
+        [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
+        [Range(0, 360)]
+        [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
+        [SerializeField] protected float bulletSpeed; //determines bullet speed
+        [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
+
+        void Start()
+        {
+            shotTimer = fireRate;
+            windTimer = windUp;
+        }
+
+        void Update()
+        {
+            aimActive = true;
+
+            //Disables Aim-Visualisation for Gizmos if firing
+            if (isFiring)
+            {
+                aimActive = false;
+                return;
+            }
+
+            //Increments cooldownTimer if it is set.
+            //Sets aimActive to false.
+            if (cooldownTimer > 0)
+            {
+                cooldownTimer -= Time.deltaTime;
+                aimActive = false;
+                return;
+            }
+
+            Vector3 mousePos = player.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
+            RaycastHit hit;
+
+            //Aiming & Shooting Code
+            if (shotTimer > 0 
+                && Vector3.Distance(mousePos, transform.position) <= range //This may be redundant due to raycast range
+                && Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), out hit, range, ~layerMaskIgnore)) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
+            {
+                //Checks if the raycast collided with an object of the target layers (this should only be the layers exclusive to the player and their body parts)
+                int colLayer = hit.collider.gameObject.layer;
+                if ((layerMaskTarget & (1 << colLayer)) != 0)
+                {
+                    Debug.Log("Aiming");
+
+                    //tracks the mouse's position and increments shotTimer
+                    aimPos = mousePos; 
+                    shotTimer -= Time.deltaTime;
+                }
+                else
+                {
+                    Debug.Log("Line of sight blocked by: " + hit.collider);
+
+                    //Resets shotTimer when line of sight is blocked
+                    shotTimer = fireRate;
+                    aimActive = false;
+
+                    //Exits if statement if line of sight is blocked
+                    return;
+                }                
+            }
+            else if (windTimer > 0
+                    && shotTimer <= 0)
+                {
+                    Debug.Log("Winding UP!");
+
+                    //sets aim direction to the position last aimed at and increments windTimer
+                    aimPos = AimDirection(transform.position, aimPos);
+                    windTimer -= Time.deltaTime;
+                }
+            else if (shotTimer <= 0
+                    && windTimer <= 0)
+                {
+                    Debug.Log("Fire!");
+
+                    StartCoroutine(FireAll());
+
+                    //Resets timers
+                    shotTimer = fireRate;
+                    windTimer = windUp;
+                    cooldownTimer = cooldown;
+                }
+            else
+            {
+                Debug.Log("Target is out of range!");
+
+                //Resets shotTimer when target is out of range
+                shotTimer = fireRate;
+                aimActive = false;
+            }
+        }
+
+        Vector3 AimDirection(Vector3 enemyPos, Vector3 targetPos)
+        {
+            return enemyPos + (targetPos - enemyPos).normalized * range;
+        }
+
+        public virtual void Fire() //Fires a group of bullets at once
+        {
+            float bulletDegree = spreadDegree / (spreadNo - 1);
+                    
+            for (int i = 0; i < spreadNo; i++)
+            {
+                float currentBulletDegree;
+
+                if (spreadNo <= 1 || randBulletSpread) //Uses randomness to determine 1-spread guns (a 1-spread gun with 0 degree will have no random spread). Uses fixed spread to determine 2+ spread guns
+                {
+                    currentBulletDegree = Random.Range(-spreadDegree / 2, spreadDegree / 2);
+                }
+                else
+                {
+                    currentBulletDegree = -spreadDegree / 2 + bulletDegree * i;
+                }
+
+                //Sets direction of the bullets
+                Quaternion rotation = Quaternion.LookRotation(aimPos - transform.position);
+                Vector3 bulletDirection = rotation * Quaternion.Euler(currentBulletDegree, 0, 0) * Vector3.forward;
+
+                //Fires bullet gameobject at aimed position (Note: this is currently using exampleBullet which isnt a prefab, so setactive is required)
+                GameObject bulletClone = Instantiate(bullet, transform.position, Quaternion.LookRotation(bulletDirection));
+                bulletClone.SetActive(true);
+                Rigidbody bulletRb = bulletClone.GetComponent<Rigidbody>();
+
+                //randomizes the bullet spread by 10% if randBulletSpread is enabled
+                float finalBulletSpeed;
+                if (randBulletSpread)
+                {
+                    finalBulletSpeed = Random.Range(bulletSpeed * 0.9f, bulletSpeed * 1.1f);
+                }
+                else
+                {
+                    finalBulletSpeed = bulletSpeed;
+                }
+
+                bulletRb.velocity = bulletDirection.normalized * finalBulletSpeed;
+            }
+        }
+
+        IEnumerator FireAll() //Calls Fire() for each wave of bullets shot
+        {
+            isFiring = true;
+
+            Fire();
+
+            for (int i = 1; i < bulletNo; i++)
+            {
+                yield return new WaitForSeconds(0.1f); //Set to a fixed variable at some point for easier adjustment between enemies
+                Fire();
+            }
+
+            isFiring = false;
+        }
+
+        void OnDrawGizmos()
+        {
+            if (aimActive)
+            {
+                Gizmos.color = Color.red;
+            }
+            else
+            {
+                Gizmos.color = Color.clear;
+            }
+
+            Gizmos.DrawLine(transform.position, aimPos);
+        }
+    }
+}

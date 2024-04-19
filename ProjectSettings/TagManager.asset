@@ -6,18 +6,19 @@ TagManager:
   tags:
   - Block
   - Room Layout
+  - Bullet
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Enemy
   - Water
   - UI
-  - 
-  - 
-  - 
+  - BodyParts
+  - Player
+  - Hookable
   - UIRagdoll
-  - 
+  - EnemyGrenade
   - 
   - 
   - 
@@ -42,4 +43,7 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 1823735075
     locked: 0
