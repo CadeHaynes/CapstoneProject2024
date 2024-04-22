@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0.85853136, y: -1.4142766, z: 10}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 4851329492068579898}
@@ -103,7 +103,6 @@ MonoBehaviour:
   _movementSpeed: 2
   _deadzone: 0.05
   _inputReader: {fileID: 0}
-  _forceIndicator: {fileID: 0}
 --- !u!50 &8565960449379931980
 Rigidbody2D:
   serializedVersion: 4

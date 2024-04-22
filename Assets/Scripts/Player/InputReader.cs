@@ -7,33 +7,41 @@ namespace PlayerMovement
 {
     public class InputReader : MonoBehaviour
     {
-        /// <summary>
-        /// This class is responsible for reading the inputs from the mouse in relation to the player movement.
-        /// A struct will store this information
-        /// aim refers to the current mouse position
-        /// shoot refers to an attempt to fire the "grappling hook"
-        /// The struct will be a public variable named InputData
-        /// </summary>
+        /*
+         * This class handles reading the player's inputs.
+         */
 
-        #region External References
-        //External References
+        /*
+         * _pi is a reference to the PlayerInputs script.
+         * _aim is a reference to the Aim action in the PlayerInputs script.
+         * _shoot is a reference to the Shoot action in the PlayerInputs script.
+         */
         private PlayerInputs _pi;
         private InputAction _aim;
         private InputAction _shoot;
-        #endregion
 
+        /*
+         * InputData is a public struct that holds all the current player input values.
+         * It is to be called by other classes to determine the player input data.
+         * It has the current mouse position and left click states.
+         */
         public Inputs InputData;
 
+        /*
+         * Called when the script is initalised
+         * Creates a new PlayerInputs script.
+         */
         private void Awake()
         {
-            //Assign Component References
             _pi = new PlayerInputs();
         }
 
+        /*
+         * Called when the script is activated.
+         * Initialises and activates all the input actions
+         */
         private void OnEnable()
         {
-            //Stores input actions into variables
-            //Enables the input actions so they can be read
             _aim = _pi.Player.Aim;
             _aim.Enable();
 
@@ -41,29 +49,37 @@ namespace PlayerMovement
             _shoot.Enable();
         }
 
+        /*
+        * Called when the script is deactivated.
+        * deactivates all the input actions
+        */
         private void OnDisable()
         {
-            //Disbales the input system when not active
             _aim.Disable();
 
             _shoot.Disable();
         }
 
+        /*
+         * Called every frame
+         * Updates the Inputs struct to the current player input data.
+         */
         private void Update()
         {
-            //Reads the inputs on every frame
             GetInputs();
         }
 
+        /*
+         * Called to update the player data struct
+         * 
+         * Converts the mouse position from psoition relative to the screen to be relative to the world co-ordinates.
+         * Applies these values to the struct.
+         */
         private void GetInputs()
         {
-            //Used to update the InputData variable with the current inputs of the player
-
-            //Records the current mouse position and converts it to world co-ordinates
             Vector2 mousePos = _aim.ReadValue<Vector2>();
             mousePos = Camera.main.ScreenToWorldPoint(mousePos);
 
-            //Adds the input data to the struct
             InputData = new Inputs
             {
                 Aim = mousePos,
@@ -72,16 +88,19 @@ namespace PlayerMovement
             };
         }
 
-        //Struct to be used to store the player input in a convient place
+        /*
+         * The struct that stores the input data
+         * 
+         * ShootHold refers to if the player holds the shoot button
+         * ShootPressed is active the frame in which the player presses the fire button
+         * Aim holds the current mouse position in world co-ordintares
+         */
         public struct Inputs
         {
-            //Whether the player holds the fire button
             public bool ShootHold;
 
-            //The frame in which the player presses the fire button
             public bool ShootPressed;
 
-            //The current mouse position
             public Vector2 Aim;
         }
     }
