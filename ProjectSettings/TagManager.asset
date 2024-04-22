@@ -17,8 +17,8 @@ TagManager:
   - BodyParts
   - Player
   - Hookable
-  - 
-  - 
+  - UIRagdoll
+  - EnemyGrenade
   - 
   - 
   - 

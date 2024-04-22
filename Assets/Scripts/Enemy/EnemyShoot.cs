@@ -17,8 +17,8 @@ namespace Cade.Enemy
         bool isFiring; //controls whether main loop runs if the enemy is firing
 
         [Header("Enemy Properties")]
-        [SerializeField] GameObject player;
-        [SerializeField] float range; //determines how far the enemy can see + shoot
+        [SerializeField] protected GameObject player;
+        [SerializeField] protected float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
         [SerializeField] float cooldown; //determines time between active/inactive
@@ -28,12 +28,12 @@ namespace Cade.Enemy
         [SerializeField] LayerMask layerMaskTarget; //determines layers to target (currently just player & bodypart layers)
         
         [Header("Projectile Properties")]
-        [SerializeField] GameObject bullet; //sets the projectile to be shot by the enemy
+        [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
         [Range(0, 360)]
         [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
-        [SerializeField] float bulletSpeed; //determines bullet speed
+        [SerializeField] protected float bulletSpeed; //determines bullet speed
         [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
 
         void Start()
