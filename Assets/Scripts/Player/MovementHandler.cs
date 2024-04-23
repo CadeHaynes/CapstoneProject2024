@@ -185,6 +185,7 @@ namespace PlayerMovement
             if (!_inputReader.InputData.ShootHold)
             {
                 _joint.enabled = false;
+                _attemptConnection = false;
             }
         }
 
@@ -267,7 +268,7 @@ namespace PlayerMovement
 
             if (_inputReader.InputData.ShootHold && _connected)
             {
-                _joint.distance += _maxClimbFallSpeed * verticalForceFraction;
+                _joint.distance -= _maxClimbFallSpeed * verticalForceFraction;
             }
         }
 
