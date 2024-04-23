@@ -59,10 +59,10 @@ namespace UI
 		 * a random segment. If it is invalid, gives an error. Then Injure() is called
 		 * on the segment.
 		 */
-		public void Damage(string damageType, float damageSeverity, string segmentDamaged = "random")
+		public void Damage(PlayerHealth.Damage damage, string segmentDamaged = "random")
 		{
 			if (PrintInjuryInformation)
-				Debug.Log("Player damaged with " + damageType + " damage type to the " + segmentDamaged + " segment with " + damageSeverity + " damage.");
+				Debug.Log("Player damaged with " + damage.Type + " damage type to the " + segmentDamaged + " segment with " + damage.Severity + " damage.");
 
 			if (!_bodySegments.ContainsKey(segmentDamaged))
 			{
@@ -75,7 +75,7 @@ namespace UI
 				}
 			}
 
-			_bodySegments[segmentDamaged].Injure(damageType, damageSeverity);
+			_bodySegments[segmentDamaged].Injure(damage);
 		}
 
 		/*
@@ -93,7 +93,7 @@ namespace UI
 		{
 			if (_testDamageReady)
 			{
-				Damage(_testDamageType, _testDamageSeverity, _testDamageSegment);
+				Damage(new PlayerHealth.Damage(_testDamageSeverity, _testDamageType), _testDamageSegment);
 				_testDamageReady = false;
 			}
 		}
