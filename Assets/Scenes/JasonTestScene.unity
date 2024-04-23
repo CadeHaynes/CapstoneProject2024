@@ -6595,10 +6595,34 @@ PrefabInstance:
       propertyPath: _inputReader
       value: 
       objectReference: {fileID: 1709927111}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3040166648257697110, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: orthographic size
       value: 21.296318
       objectReference: {fileID: 0}
+    - target: {fileID: 3841543500416587643, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 977b64978b727124da8662f290fc9ca8, type: 3}
     - target: {fileID: 4851329492068579898, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
