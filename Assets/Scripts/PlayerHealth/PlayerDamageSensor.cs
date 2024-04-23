@@ -5,16 +5,105 @@ using UnityEngine;
 namespace PlayerHealth {
 	public class PlayerDamageSensor : MonoBehaviour
 	{
-		// Start is called before the first frame update
-		void Start()
+		/*
+		 * _maxVelocities is the number of velocities stored at a time.
+		 * _rigidbody is the rigidbody for the player, used to retrieve the velocity.
+		 * _velocities contains the velocities of the last few (up to _maxVelocities) physics
+		 * steps. The highest value is chosen when there is a collision. The velocity values
+		 * are stored as squared values.
+		 */
+		private const int _maxVelocities = 10;
+		[SerializeField] private Rigidbody2D _rigidbody;
+		[SerializeField] private PlayerHealth _playerHealth;
+		private Queue<float> _velocities;
+
+		/*
+		 * Set to true in the inspector to display information about damage taken in the console.
+		 */
+		public bool PrintDamageInformation = false;
+
+		/*
+		 * Gets the highest velocity stored and returns it.
+		 * Also empties the queue until there is only one value left.
+		 * The value returned is the square rooted (i.e. correct) velocity.
+		 * 
+		 * First it checks that there is at least one velocity stored.
+		 * Then, in a loop, _velocities is dequeued until there is one left.
+		 * In the loop, if the value dequeued is more than max, max is set to that value.
+		 * Finally, max is square rooted and returned.
+		 */
+		private float _getMaxVelocity()
 		{
-			
+			if (_velocities.Count < 1)
+			{
+				Debug.LogError("Trying to get max velocity for PlayerDamageSensor but there are none logged!");
+				return -1.0f;
+			}
+
+			float max = 0.0f;
+			while (_velocities.Count > 1)
+			{
+				float next = _velocities.Dequeue();
+				if (next > max)
+					max = next;
+			}
+
+			return Mathf.Sqrt(max);
+		}
+		
+		/*
+		 * Called on the first frame when the script is enabled.
+		 * 
+		 * Checks that _rigidbody and _playerHealth has been set.
+		 * The _velocities queue is initialised.
+		 */
+		public void Start()
+		{
+			if (_rigidbody == null)
+				Debug.LogError("Rigidbody2D has not been set in PlayerDamageSensor!");
+			if (_playerHealth == null)
+				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
+
+			_velocities = new Queue<float>();
 		}
 
-		// Update is called once per frame
-		void Update()
+		/*
+		 * Called every physics step.
+		 * 
+		 * Adds the current (squared) velocity to the end of the _velocities queue.
+		 * If over the limit (_maxVelocities), remove the last value of the queue.
+		 */
+		public void FixedUpdate()
 		{
-			
+			_velocities.Enqueue(_rigidbody.velocity.sqrMagnitude);
+
+			if (_velocities.Count > _maxVelocities)
+				_velocities.Dequeue();
+		}
+
+		/*
+		 * Gets the 
+		 */
+		public void OnTriggerEnter2D(Collider2D collider)
+		{
+			float velocity = _getMaxVelocity();
+
+			Hazard hazard = collider.transform.GetComponent<Hazard>();
+			if (hazard == null)
+			{
+				Debug.LogError("Collided with object in hazard layer, but the collider does not contain the Hazard script!");
+				return;
+			}
+
+			Damage damage = hazard.GetDamage(velocity);
+
+			if (PrintDamageInformation)
+			{
+				Debug.Log("Collision with hazard at velocity: " + velocity);
+				Debug.Log("Collision did " + damage.Severity + " " + damage.Type + " damage.");
+			}
+
+			_playerHealth.Damage(damage);
 		}
 	}
 }

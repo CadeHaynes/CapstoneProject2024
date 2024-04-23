@@ -15,6 +15,17 @@ namespace PlayerHealth {
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 
 		/*
+		 * Called on the first frame when the script is enabled.
+		 * 
+		 * Checks that _uiRagdoll has been set.
+		 */
+		public void Start()
+		{
+			if (_uiRagdoll == null)
+				Debug.LogError("_uiRagdoll is null in PlayerHealth!");
+		}
+
+		/*
 		 * Applies the given damage (type and severity).
 		 * 
 		 * Subtracts the damage severiy from _health.
@@ -25,9 +36,12 @@ namespace PlayerHealth {
 			_health -= damage.Severity;
 
 			if (_uiRagdoll == null)
-				Debug.LogError("PlayerHealth tried to apply damage while _uiRagdoll is null!"); return;
+			{
+				Debug.LogError("PlayerHealth tried to apply damage while _uiRagdoll is null!");
+				return;
+			}
 			
-			//_uiRagdoll.Damage()
+			_uiRagdoll.Damage(damage);
 		}
 	}
 }
