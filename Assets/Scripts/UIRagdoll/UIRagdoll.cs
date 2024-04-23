@@ -7,8 +7,10 @@ namespace UI
 	public class UIRagdoll : MonoBehaviour
 	{
 		/*
-		 * An array of the names of all body segments as they are named in the unity hierarchy and
+		 * _bodySegmentNames includes the names of all body segments as they are named in the unity hierarchy and
 		 * how they should be named in the dictionary _bodySegments.
+		 * 
+		 * _randomInjurySegments includes the names of body segments allowed to be chosen randomly for injuries.
 		 */
 		private static readonly string[] _bodySegmentNames = {
 			"Torso",
@@ -25,6 +27,16 @@ namespace UI
 			"Left Upper Leg",
 			"Left Lower Leg",
 			"Left Foot"
+		};
+
+		private static readonly string[] _randomInjurySegments = {
+			"Torso",
+			"Right Upper Leg",
+			"Right Lower Leg",
+			"Left Upper Leg",
+			"Left Lower Leg",
+			"Right Upper Arm",
+			"Left Upper Arm"
 		};
 
 		/*
@@ -83,7 +95,7 @@ namespace UI
 		 */
 		private string _chooseRandomSegment()
 		{
-			return _bodySegmentNames[Random.Range(0, _bodySegmentNames.Length)];
+			return _randomInjurySegments[Random.Range(0, _randomInjurySegments.Length)];
 		}
 
 		/*
