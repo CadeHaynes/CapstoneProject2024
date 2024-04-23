@@ -134,7 +134,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.5625, y: 1.3125}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &2738504969592891239
 Rigidbody2D:
   serializedVersion: 4
@@ -495,7 +495,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.5, y: 1.125}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &9032542284925315345
 Rigidbody2D:
   serializedVersion: 4
@@ -965,7 +965,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.375, y: 1}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &784988371510548098
 Rigidbody2D:
   serializedVersion: 4
@@ -1239,7 +1239,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.5625, y: 1.3125}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &1021330399105837298
 Rigidbody2D:
   serializedVersion: 4
@@ -1428,7 +1428,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.5, y: 1.125}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &758389712893588264
 Rigidbody2D:
   serializedVersion: 4
@@ -1782,7 +1782,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.8125, y: 2.1875}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!1 &5565603444977243297
 GameObject:
   m_ObjectHideFlags: 0
@@ -1982,7 +1982,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.625, y: 0.75}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &3261743416450150549
 Rigidbody2D:
   serializedVersion: 4
@@ -2203,7 +2203,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.375, y: 1}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &950296649102835649
 Rigidbody2D:
   serializedVersion: 4
@@ -2425,7 +2425,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.3125, y: 0.875}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &1007614172989000727
 Rigidbody2D:
   serializedVersion: 4
@@ -2510,7 +2510,7 @@ Transform:
   m_GameObject: {fileID: 7994135289204645867}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.276063, y: 2.2923586, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2597,9 +2597,12 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   _maxReach: 100
-  _maxForceDistance: 2
+  _incrementRate: 250
+  _maxForceDistance: 7
   _maxAppliedForce: 500
-  _maxLaunchForce: 1500
+  _maxStrongForce: 2500
+  _maxWeakForce: 250
+  _maxClimbFallSpeed: 0.25
 --- !u!120 &3482384770097205794
 LineRenderer:
   serializedVersion: 2
@@ -2751,7 +2754,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.8125, y: 2.1875}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!1 &8298083750341698599
 GameObject:
   m_ObjectHideFlags: 0
@@ -2887,7 +2890,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 0.3125, y: 0.875}
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.03
 --- !u!50 &2674168272865581944
 Rigidbody2D:
   serializedVersion: 4
