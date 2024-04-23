@@ -7,8 +7,10 @@ namespace UI
 	public class UIRagdoll : MonoBehaviour
 	{
 		/*
-		 * An array of the names of all body segments as they are named in the unity hierarchy and
+		 * _bodySegmentNames includes the names of all body segments as they are named in the unity hierarchy and
 		 * how they should be named in the dictionary _bodySegments.
+		 * 
+		 * _randomInjurySegments includes the names of body segments allowed to be chosen randomly for injuries.
 		 */
 		private static readonly string[] _bodySegmentNames = {
 			"Torso",
@@ -25,6 +27,16 @@ namespace UI
 			"Left Upper Leg",
 			"Left Lower Leg",
 			"Left Foot"
+		};
+
+		private static readonly string[] _randomInjurySegments = {
+			"Torso",
+			"Right Upper Leg",
+			"Right Lower Leg",
+			"Left Upper Leg",
+			"Left Lower Leg",
+			"Right Upper Arm",
+			"Left Upper Arm"
 		};
 
 		/*
@@ -59,10 +71,10 @@ namespace UI
 		 * a random segment. If it is invalid, gives an error. Then Injure() is called
 		 * on the segment.
 		 */
-		public void Damage(string damageType, float damageSeverity, string segmentDamaged = "random")
+		public void Damage(PlayerHealth.Damage damage, string segmentDamaged = "Random")
 		{
 			if (PrintInjuryInformation)
-				Debug.Log("Player damaged with " + damageType + " damage type to the " + segmentDamaged + " segment with " + damageSeverity + " damage.");
+				Debug.Log("Player damaged with " + damage.Type + " damage type to the " + segmentDamaged + " segment with " + damage.Severity + " damage.");
 
 			if (!_bodySegments.ContainsKey(segmentDamaged))
 			{
@@ -75,7 +87,7 @@ namespace UI
 				}
 			}
 
-			_bodySegments[segmentDamaged].Injure(damageType, damageSeverity);
+			_bodySegments[segmentDamaged].Injure(damage);
 		}
 
 		/*
@@ -83,7 +95,7 @@ namespace UI
 		 */
 		private string _chooseRandomSegment()
 		{
-			return _bodySegmentNames[Random.Range(0, _bodySegmentNames.Length)];
+			return _randomInjurySegments[Random.Range(0, _randomInjurySegments.Length)];
 		}
 
 		/*
@@ -93,7 +105,7 @@ namespace UI
 		{
 			if (_testDamageReady)
 			{
-				Damage(_testDamageType, _testDamageSeverity, _testDamageSegment);
+				Damage(new PlayerHealth.Damage(_testDamageSeverity, _testDamageType), _testDamageSegment);
 				_testDamageReady = false;
 			}
 		}
