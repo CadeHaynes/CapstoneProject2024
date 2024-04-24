@@ -69,7 +69,7 @@ namespace UI
 		 * Then it is instantiated. If successful, a location is chosen and the
 		 * instance is moved to that location, with this layer as the parent.
 		 */
-		public void AddInjury(string damageType, float damageSeverity)
+		public void AddInjury(PlayerHealth.Damage damage)
 		{
 			if (_uiRagdoll == null)
 			{
@@ -78,17 +78,17 @@ namespace UI
 			}
 
 			if (_uiRagdoll.PrintInjuryInformation)
-				Debug.Log("Layer \"" + _name + "\" injured with " + damageSeverity + " " + damageType);
+				Debug.Log("Layer \"" + _name + "\" injured with " + damage.Severity + " " + damage.Type);
 			
-			GameObject stampPrefab = _uiRagdoll.GetStampPrefab(damageType);
+			GameObject stampPrefab = _uiRagdoll.GetStampPrefab(damage.Type);
 			if (stampPrefab == null) {
-				Debug.LogError("Could not get a stamp prefab of \"" + damageType + "\" type for BodySegmentLayer " + _getFullName());
+				Debug.LogError("Could not get a stamp prefab of \"" + damage.Type + "\" type for BodySegmentLayer " + _getFullName());
 				return;
 			}
 			
 			GameObject stamp = Instantiate(stampPrefab);
 			if (stamp == null) {
-				Debug.LogError("Could not instantiate an injury stamp prefab of \"" + damageType + "\" type for BodySegmentLayer " + _getFullName());
+				Debug.LogError("Could not instantiate an injury stamp prefab of \"" + damage.Type + "\" type for BodySegmentLayer " + _getFullName());
 				return;
 			}
 			
