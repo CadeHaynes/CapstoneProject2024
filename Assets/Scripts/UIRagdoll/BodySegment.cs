@@ -47,7 +47,7 @@ namespace UI
 		 * 	segment.
 		 * Currently, only the first option is implemented.
 		 */
-		public void Injure(string damageType, float damageSeverity)
+		public void Injure(PlayerHealth.Damage damage)
 		{
 			if (_uiRagdoll == null)
 			{
@@ -56,10 +56,10 @@ namespace UI
 			}
 
 			if (_uiRagdoll.PrintInjuryInformation)
-				Debug.Log("Body segment \"" + _name + "\" took " + damageSeverity + " " + damageType + " damage.");
+				Debug.Log("Body segment \"" + _name + "\" took " + damage.Severity + " " + damage.Type + " damage.");
 
 			int layerIndex = _layersExposed[Random.Range(0, _layersExposed.Count)];
-			_layers[layerIndex].AddInjury(damageType, damageSeverity);
+			_layers[layerIndex].AddInjury(damage);
 		}
 
 		/*
