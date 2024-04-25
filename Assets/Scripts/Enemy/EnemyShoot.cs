@@ -63,12 +63,12 @@ namespace Cade.Enemy
             }
 
             Vector3 mousePos = player.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
-            RaycastHit hit;
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layerMaskIgnore);
 
             //Aiming & Shooting Code
             if (shotTimer > 0 
                 && Vector3.Distance(mousePos, transform.position) <= range //This may be redundant due to raycast range
-                && Physics.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), out hit, range, ~layerMaskIgnore)) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
+                && hit) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
             {
                 //Checks if the raycast collided with an object of the target layers (this should only be the layers exclusive to the player and their body parts)
                 int colLayer = hit.collider.gameObject.layer;
@@ -146,13 +146,14 @@ namespace Cade.Enemy
                 }
 
                 //Sets direction of the bullets
-                Quaternion rotation = Quaternion.LookRotation(aimPos - transform.position);
-                Vector3 bulletDirection = rotation * Quaternion.Euler(currentBulletDegree, 0, 0) * Vector3.forward;
+                Quaternion rotation = Quaternion.LookRotation(aimPos - transform.position);     
+
+                Vector2 bulletDirection = rotation * Quaternion.Euler(currentBulletDegree, 0, 0) * Vector3.forward;
 
                 //Fires bullet gameobject at aimed position (Note: this is currently using exampleBullet which isnt a prefab, so setactive is required)
-                GameObject bulletClone = Instantiate(bullet, transform.position, Quaternion.LookRotation(bulletDirection));
+                GameObject bulletClone = Instantiate(bullet, transform.position, Quaternion.identity);
                 bulletClone.SetActive(true);
-                Rigidbody bulletRb = bulletClone.GetComponent<Rigidbody>();
+                Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
                 //randomizes the bullet spread by 10% if randBulletSpread is enabled
                 float finalBulletSpeed;

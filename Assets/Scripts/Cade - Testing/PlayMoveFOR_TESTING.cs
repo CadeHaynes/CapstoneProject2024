@@ -7,7 +7,7 @@ namespace Cade.Testing
 {
     public class PlayMoveFORTESTING : MonoBehaviour
     {
-        public Rigidbody rb;
+        public Rigidbody2D rb;
         public float speed = 5f;
         public InputAction playerControls;
 
