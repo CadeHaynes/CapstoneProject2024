@@ -2696,10 +2696,11 @@ MonoBehaviour:
   _hookableLayer:
     serializedVersion: 2
     m_Bits: 256
-  _maxReach: 100
+  _maxReach: 45
   _incrementRate: 250
-  _maxForceDistance: 7
-  _maxAppliedForce: 500
+  _climbDropCone: 30
+  _maxForceDistance: 6
+  _maxAppliedForce: 750
   _maxStrongForce: 2500
   _maxWeakForce: 250
   _maxClimbFallSpeed: 0.25
