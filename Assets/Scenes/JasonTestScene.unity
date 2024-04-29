@@ -5107,7 +5107,7 @@ CompositeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_GeometryType: 0
   m_GenerationType: 0
-  m_EdgeRadius: 0
+  m_EdgeRadius: 0.1
   m_ColliderPaths:
   - m_Collider: {fileID: 492112375}
     m_ColliderPaths:
@@ -6478,30 +6478,30 @@ Tilemap:
   m_TileMatrixArray:
   - m_RefCount: 0
     m_Data:
-      e00: 0
+      e00: 1.07e-42
       e01: 0
       e02: 1e-45
-      e03: -3.7500038
+      e03: -2.0329928e-19
       e10: 0
       e11: 0
       e12: 0
-      e13: 7.43e-43
-      e20: -6.8496515e-35
-      e21: -3.7500038
-      e22: -8.697987e+9
-      e23: 5.0108484e-29
-      e30: 4.5914e-41
-      e31: 7.43e-43
-      e32: 7.45e-43
-      e33: 7.44e-43
+      e13: 7.55e-43
+      e20: 3.9319292e+28
+      e21: -2.0329928e-19
+      e22: -1.1355887e-19
+      e23: 5.8154974e-19
+      e30: 4.5912e-41
+      e31: 7.55e-43
+      e32: 7.58e-43
+      e33: 7.57e-43
   m_TileColorArray:
   - m_RefCount: 0
-    m_Data: {r: 1.3795e-40, g: 1.3795e-40, b: 1.3795e-40, a: 1.3795e-40}
+    m_Data: {r: 4.8701e-41, g: 4.8701e-41, b: 4.8701e-41, a: 4.8701e-41}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: -4, z: 0}
-  m_Size: {x: 8, y: 8, z: 1}
+  m_Origin: {x: -8, y: -12, z: 0}
+  m_Size: {x: 17, y: 16, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -6595,10 +6595,34 @@ PrefabInstance:
       propertyPath: _inputReader
       value: 
       objectReference: {fileID: 1709927111}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760343890834647890, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3040166648257697110, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: orthographic size
-      value: 40
+      value: 21.296318
       objectReference: {fileID: 0}
+    - target: {fileID: 3841543500416587643, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 977b64978b727124da8662f290fc9ca8, type: 3}
     - target: {fileID: 4851329492068579898, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
