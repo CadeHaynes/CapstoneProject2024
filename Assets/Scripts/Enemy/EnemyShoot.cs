@@ -17,7 +17,7 @@ namespace Cade.Enemy
         bool isFiring; //controls whether main loop runs if the enemy is firing
 
         [Header("Enemy Properties")]
-        [SerializeField] protected GameObject player;
+        [SerializeField] protected GameObject target;
         [SerializeField] protected float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
@@ -30,6 +30,8 @@ namespace Cade.Enemy
         [Header("Projectile Properties")]
         [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
+
+        [Header("Bullet-Specific Properties")]
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
         [Range(0, 360)]
         [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
@@ -45,6 +47,11 @@ namespace Cade.Enemy
         void Update()
         {
             aimActive = true;
+
+            if (target == null)
+            {
+                return;
+            }
 
             //Disables Aim-Visualisation for Gizmos if firing
             if (isFiring)
@@ -62,7 +69,7 @@ namespace Cade.Enemy
                 return;
             }
 
-            Vector3 mousePos = player.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
+            Vector3 mousePos = target.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
             RaycastHit2D hit = Physics2D.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layerMaskIgnore);
 
             //Aiming & Shooting Code
@@ -152,7 +159,7 @@ namespace Cade.Enemy
 
                 //Fires bullet gameobject at aimed position (Note: this is currently using exampleBullet which isnt a prefab, so setactive is required)
                 GameObject bulletClone = Instantiate(bullet, transform.position, Quaternion.identity);
-                bulletClone.SetActive(true);
+                //bulletClone.SetActive(true);
                 Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
                 //randomizes the bullet spread by 10% if randBulletSpread is enabled
