@@ -13,7 +13,9 @@ GameObject:
   - component: {fileID: 1061065931831969839}
   - component: {fileID: 2060657399603944651}
   - component: {fileID: 8113424294722313764}
+  - component: {fileID: 6357135079262304652}
   - component: {fileID: 2150034561362147455}
+  - component: {fileID: 6385131840413508848}
   - component: {fileID: 8720013838416745688}
   m_Layer: 10
   m_Name: ExampleGrenade
@@ -21,7 +23,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &3749636479141747819
 Transform:
   m_ObjectHideFlags: 0
@@ -31,7 +33,7 @@ Transform:
   m_GameObject: {fileID: 1955918557242412867}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -9.5, y: 6.5, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -126,7 +128,7 @@ CircleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 6ed3da6a06c665b498257e1c4f7d5f1a, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -152,6 +154,22 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &6357135079262304652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955918557242412867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8e3f60f45506a740ae09730a42b261f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layerChangeTo: 3
+  _layerCheckingFor:
+    serializedVersion: 2
+    m_Bits: 192
 --- !u!114 &2150034561362147455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -166,6 +184,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _offset: 1
   _layerChangeTo: 3
+--- !u!114 &6385131840413508848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955918557242412867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c92e09c7858a4be42937bda2ea097045, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fuseTimer: 3
+  playerLayers:
+    serializedVersion: 2
+    m_Bits: 192
 --- !u!96 &8720013838416745688
 TrailRenderer:
   serializedVersion: 3

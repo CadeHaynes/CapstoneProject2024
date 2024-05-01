@@ -777,7 +777,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2285951897959165763, guid: e771104a8d930324fb01f561b5126fb0, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3808093539255822352, guid: e771104a8d930324fb01f561b5126fb0, type: 3}
       propertyPath: target
@@ -8709,6 +8709,10 @@ PrefabInstance:
       propertyPath: target
       value: 
       objectReference: {fileID: 701941516}
+    - target: {fileID: 4282615749864557606, guid: 170de4e6384dc3c4188f260e4ef71ea2, type: 3}
+      propertyPath: bulletNo
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8456853834520999119, guid: 170de4e6384dc3c4188f260e4ef71ea2, type: 3}
       propertyPath: m_Name
       value: ExampleEnemy_Grenade
