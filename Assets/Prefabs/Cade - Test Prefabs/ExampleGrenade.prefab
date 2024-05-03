@@ -200,6 +200,7 @@ MonoBehaviour:
   playerLayers:
     serializedVersion: 2
     m_Bits: 192
+  explosion: {fileID: 5267616494482762683, guid: a6a82fda12d8cec488521b54636d603e, type: 3}
 --- !u!96 &8720013838416745688
 TrailRenderer:
   serializedVersion: 3

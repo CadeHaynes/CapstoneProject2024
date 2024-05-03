@@ -6,6 +6,7 @@ public class GrenadeExplosion : MonoBehaviour
 {
     [SerializeField] float fuseTimer = 3;
     [SerializeField] LayerMask playerLayers;
+    [SerializeField] GameObject explosion;
     float timer;
 
     void Update()
@@ -30,6 +31,7 @@ public class GrenadeExplosion : MonoBehaviour
     {
         //explosion prefab would be instantiated here
         Debug.Log("Boom!");
+        Instantiate(explosion, transform.position, Quaternion.identity);
         Destroy(gameObject);
     }
 }
