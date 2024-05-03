@@ -10,7 +10,7 @@ namespace Cade.Enemy
         {
             Debug.Log("Zap!");
 
-            if (Vector3.Distance(player.transform.position, transform.position) <= range)
+            if (Vector3.Distance(target.transform.position, transform.position) <= range)
             {
                 //This is where you would call the methods/scripts which would damage the player/target
             }

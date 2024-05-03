@@ -19,7 +19,7 @@ namespace PlayerMovement
          * _aimIndicator is a reference to the game object that shows the player where the tentcle will be attached.
          */
         [SerializeField] private InputReader _inputReader;
-        [SerializeField] private GameObject _forceIndicator;
+        [SerializeField] private ForceIndicatorHandler _forceIndicator;
         [SerializeField] private GameObject _aimIndicator;
 
         [Header("Tentacle Attributes")]
@@ -31,6 +31,7 @@ namespace PlayerMovement
         [SerializeField] private LayerMask _hookableLayer;
         [SerializeField] private float _maxReach;
         [SerializeField] private float _incrementRate;
+        [SerializeField] private float _climbDropCone;
 
         [Header("Force Attributes")]
         /*
@@ -95,8 +96,9 @@ namespace PlayerMovement
             _lineRenderer = GetComponent<LineRenderer>();
             if (_forceIndicator == null)
             {
-                _forceIndicator = GameObject.Find("ForceIndicator");
+                _forceIndicator = GameObject.Find("ForceIndicator").GetComponent<ForceIndicatorHandler>();
             }
+            _forceIndicator.SetForceInformation(_maxForceDistance);
         }
 
         /*
@@ -112,8 +114,8 @@ namespace PlayerMovement
             AttemptHookConnection();
 
             HandleForceIndicatorState();
-            CalcualteAppliedForce();
-            GetForceIndicatorDirection();
+            GetAppliedForceFraction();
+            GetForceDirection();
             ApplyConstantHoriztonalForce();
             AttemptLaunch();
 
@@ -200,11 +202,11 @@ namespace PlayerMovement
             if (_inputReader.InputData.ShootPressed && _attemptConnection)
             {
                 _forceIndicator.transform.position = _inputReader.InputData.Aim;
-                _forceIndicator.SetActive(true);
+                _forceIndicator.gameObject.SetActive(true);
             }
             else if (!_inputReader.InputData.ShootHold)
             {
-                _forceIndicator.SetActive(false);
+                _forceIndicator.gameObject.SetActive(false);
             }
         }
 
@@ -214,10 +216,9 @@ namespace PlayerMovement
          * Calculates the percentage distance of the maximum allowed distance away from the force indicator.
          * It is clamped between the values 0 and 1.
          */
-        private void CalcualteAppliedForce()
+        private void GetAppliedForceFraction()
         {
-            _appliedForceFraction = Vector2.Distance(_forceIndicator.transform.position, _inputReader.InputData.Aim) / _maxForceDistance;
-            _appliedForceFraction = Mathf.Clamp(_appliedForceFraction, 0, 1);
+            _appliedForceFraction = _forceIndicator.CalculateAppliedForceFraction();
         }
 
         /*
@@ -226,11 +227,9 @@ namespace PlayerMovement
          * Calculates the direction of the mouse position from the centre of the force indicator. 
          * This will be used to apply constant forces for swining and launch forces on release.
          */
-        private void GetForceIndicatorDirection()
+        private void GetForceDirection()
         {
-            _appliedForceDirection = _forceIndicator.transform.position;
-            _appliedForceDirection -= _inputReader.InputData.Aim;
-            _appliedForceDirection.Normalize();
+            _appliedForceDirection = _forceIndicator.CalculateForceDirection();
         }
 
         /*
@@ -244,8 +243,7 @@ namespace PlayerMovement
          */
         private void ApplyConstantHoriztonalForce()
         {
-            float horizontalForceFraction = (_forceIndicator.transform.position.x - _inputReader.InputData.Aim.x) / _maxForceDistance;
-            horizontalForceFraction = Mathf.Clamp(horizontalForceFraction, 0, 1);
+            float horizontalForceFraction = _forceIndicator.CalculateHorizontalForceFraction();
 
             if (_inputReader.InputData.ShootHold && _connected)
             {
@@ -263,12 +261,18 @@ namespace PlayerMovement
          */
         private void HandleVerticalForce()
         {
-            float verticalForceFraction = (_forceIndicator.transform.position.y - _inputReader.InputData.Aim.y) / _maxForceDistance;
-            verticalForceFraction = Mathf.Clamp(verticalForceFraction, -1, 1);
+            float verticalForceFraction = _forceIndicator.CalculateVerticalForceFraction();
+
+            float angle = Vector2.Angle(_appliedForceDirection, _forceIndicator.transform.up);
+
+            if (angle < (180 - _climbDropCone/2) && angle > (_climbDropCone / 2))
+            {
+                verticalForceFraction = 0;
+            }
 
             if (_inputReader.InputData.ShootHold && _connected)
             {
-                _joint.distance -= _maxClimbFallSpeed * verticalForceFraction;
+                _joint.distance += _maxClimbFallSpeed * verticalForceFraction;
             }
         }
 
@@ -290,6 +294,11 @@ namespace PlayerMovement
                 Vector2 parallelComponent = (Vector2.Dot(_appliedForceDirection, connectedDirection)/Vector2.SqrMagnitude(connectedDirection))*connectedDirection;
 
                 Vector2 perpendicularComponent = _appliedForceDirection - parallelComponent;
+
+                if (Vector2.Angle(parallelComponent, connectedDirection) > 45)
+                {
+                    parallelComponent = Vector2.zero;
+                }
 
                 _rb.AddForce((parallelComponent * _maxStrongForce + perpendicularComponent * _maxWeakForce) * _appliedForceFraction, ForceMode2D.Impulse);
                 _connected = false;

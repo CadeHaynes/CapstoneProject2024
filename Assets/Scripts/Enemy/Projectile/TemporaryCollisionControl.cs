@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,12 +11,22 @@ namespace Cade.Enemy
         [SerializeField] int _layerChangeTo;
         Vector3 _targetPos;
         bool _boundChecked = false;
+        float timer = 0;
 
         void Update()
         {
             if (InBounds() && !_boundChecked)
             {
                 _boundChecked = true;
+                gameObject.layer = _layerChangeTo;
+            }
+
+            if (timer < 1)
+            {
+                timer += Time.deltaTime;
+            }
+            else if (gameObject.layer != _layerChangeTo)
+            {
                 gameObject.layer = _layerChangeTo;
             }
         }

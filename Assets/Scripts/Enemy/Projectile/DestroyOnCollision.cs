@@ -6,7 +6,7 @@ namespace Cade.Enemy
 {
     public class DestroyOnCollision : MonoBehaviour
     {
-        void OnCollisionEnter(Collision col)
+        void OnCollisionEnter2D(Collision2D col)
         {
             Destroy(gameObject);
         }

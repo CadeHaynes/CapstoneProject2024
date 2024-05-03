@@ -25,7 +25,6 @@ namespace Cade.Menu
         void Update()
         {
             _showMenu = _input.ReadValue<float>();
-            Debug.Log(_showMenu);
 
             if (_showMenu == 1 && !_menu.activeSelf)
             {
