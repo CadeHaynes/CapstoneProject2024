@@ -1,15 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace PlayerMovement
+namespace Tentacle
 {
-    /*
-     * This class handles the movement of the indicator object.
-     * The indicator object helps the player determine what forces they are/will be applying the ragdoll.
-     */
     public class ForceIndicatorHandler : MonoBehaviour
     {
         [Header("Indicator Attributes")]
@@ -44,6 +39,7 @@ namespace PlayerMovement
         private void Awake()
         {
             _rb = _eye.GetComponent<Rigidbody2D>();
+            transform.parent = Camera.main.gameObject.transform;
         }
 
         private void OnEnable()
@@ -67,13 +63,11 @@ namespace PlayerMovement
         {
             GetMovementDirection();
             ApplyVelocity();
-
         }
 
         private void FixedUpdate()
         {
             DragMouseBack();
-
         }
 
         public void SetForceInformation(float maxDistance)
@@ -83,9 +77,7 @@ namespace PlayerMovement
 
         private void GetMovementDirection()
         {
-            _moveDirection = -_eye.transform.position;
-            _moveDirection += _inputReader.InputData.Aim;
-            _moveDirection.Normalize();
+            _moveDirection = (_inputReader.InputData.Aim - (Vector2)_eye.transform.position).normalized;
         }
 
         /*
