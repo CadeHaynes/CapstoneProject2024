@@ -158,7 +158,7 @@ namespace Tentacle
 
             if (_inputReader.InputData.ShootHold && _connected)
             {
-                _constForce.force = new Vector2(_maxAppliedForce * horizontalForceFraction * Mathf.Sign(_appliedForceDirection.x), 0);
+                _constForce.force = new Vector2(_maxAppliedForce * horizontalForceFraction, 0);
             }
             else
             {

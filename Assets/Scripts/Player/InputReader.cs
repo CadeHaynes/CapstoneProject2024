@@ -20,6 +20,7 @@ namespace Tentacle
         private InputAction _aim;
         private InputAction _shoot;
         private InputAction _attack;
+        private InputAction _delta;
 
         /*
          * InputData is a public struct that holds all the current player input values.
@@ -51,6 +52,9 @@ namespace Tentacle
 
             _attack = _pi.Player.Attack;
             _attack.Enable();
+
+            _delta = _pi.Player.MouseDelta;
+            _delta.Enable();
         }
 
         /*
@@ -64,6 +68,8 @@ namespace Tentacle
             _shoot.Disable();
 
             _attack.Disable();
+
+            _delta.Disable();
         }
 
         /*
@@ -93,6 +99,7 @@ namespace Tentacle
                 ShootHold = _shoot.IsPressed(),
                 AttackPressed = _attack.triggered,
                 AttackHold = _attack.IsPressed(),
+                MouseDelta = _delta.ReadValue<Vector2>(),
             };
         }
 
@@ -114,6 +121,8 @@ namespace Tentacle
             public bool AttackPressed;
 
             public Vector2 Aim;
+
+            public Vector2 MouseDelta;
         }
     }
 }

@@ -645,6 +645,7 @@ GameObject:
   - component: {fileID: 7818241717259394691}
   - component: {fileID: 1149005311314031900}
   - component: {fileID: 2508477418504364791}
+  - component: {fileID: 7373505732573477285}
   m_Layer: 0
   m_Name: Eye
   m_TagString: Untagged
@@ -748,6 +749,26 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
+--- !u!232 &7373505732573477285
+DistanceJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786312819878401562}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 6966115382892681071}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: 0}
+  m_AutoConfigureDistance: 0
+  m_Distance: 6
+  m_MaxDistanceOnly: 1
 --- !u!1 &2038403477271691748
 GameObject:
   m_ObjectHideFlags: 0
@@ -1244,6 +1265,7 @@ GameObject:
   - component: {fileID: 4372562870181822952}
   - component: {fileID: 891823049490610055}
   - component: {fileID: 7832838673946629753}
+  - component: {fileID: 6966115382892681071}
   m_Layer: 0
   m_Name: ForceIndicator
   m_TagString: Untagged
@@ -1339,6 +1361,33 @@ MonoBehaviour:
   _eye: {fileID: 1786312819878401562}
   _mouseDragSpeed: 0
   _smoothnessFactor: 0
+--- !u!50 &6966115382892681071
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3780883950346590500}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 7
 --- !u!1 &4421056124261057687
 GameObject:
   m_ObjectHideFlags: 0
@@ -2926,6 +2975,8 @@ MonoBehaviour:
   _maxForceDistance: 5
   _maxStrongForce: 1000
   _maxWeakForce: 1000
+  _maxObjectMoveSpeed: 10
+  _incrementRate: 100
 --- !u!232 &22839479489404521
 DistanceJoint2D:
   m_ObjectHideFlags: 0
