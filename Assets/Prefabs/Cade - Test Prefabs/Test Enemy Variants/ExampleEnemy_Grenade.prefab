@@ -85,7 +85,7 @@ MonoBehaviour:
   cooldown: 1
   layerMaskIgnore:
     serializedVersion: 2
-    m_Bits: 1032
+    m_Bits: 3080
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
