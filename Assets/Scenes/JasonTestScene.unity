@@ -2048,8 +2048,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.4528294, y: -6.220535, z: -0.04150925}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2178,6 +2178,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3820857902247658717, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _maxWeakForce
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820857902247658717, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _maxStrongForce
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4372562870181822952, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4372562870181822952, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4372562870181822952, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7373505732573477285, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_AutoConfigureConnectedAnchor
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2218,9 +2242,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7832838673946629753, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _deadzone
+      value: 0.1
+      objectReference: {fileID: 0}
     - target: {fileID: 7867446468966789755, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _forceIndicator
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7867446468966789755, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _maxForceDistance
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
