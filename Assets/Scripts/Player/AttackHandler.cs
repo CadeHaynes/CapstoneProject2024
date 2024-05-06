@@ -19,6 +19,7 @@ namespace Tentacle
         private FixedJoint2D _joint;
 
         private GameObject _connectedObject;
+        private DistanceJoint2D _distanceJoint;
         private Rigidbody2D _rb;
 
         private float _appliedForcePercentage;
@@ -70,12 +71,12 @@ namespace Tentacle
             {
                 _connectedObject = _tentacleHandler.ConnectedObject;
                 _rb = _connectedObject.GetComponent<Rigidbody2D>();
+                _distanceJoint = _connectedObject.GetComponent<DistanceJoint2D>();
+                _distanceJoint.connectedAnchor = transform.position;
+                _distanceJoint.distance = Vector2.Distance(transform.position, _connectedObject.transform.position);
+                _distanceJoint.maxDistanceOnly = true;
+                _distanceJoint.enabled = true;
                 _grab = true;
-            }
-
-            if (!_inputReader.InputData.ShootHold)
-            {
-                _grab = false;
             }
         }
 
@@ -129,22 +130,11 @@ namespace Tentacle
          */
         private void AttemptLaunch()
         {
-            if (!_inputReader.InputData.ShootHold)
+            if (!_inputReader.InputData.ShootHold && _grab)
             {
-                Vector2 connectedDirection = -transform.position;
-                connectedDirection += _joint.connectedAnchor;
-                connectedDirection.Normalize();
-
-                Vector2 parallelComponent = (Vector2.Dot(_appliedForceDirection, connectedDirection) / Vector2.SqrMagnitude(connectedDirection)) * connectedDirection;
-
-                Vector2 perpendicularComponent = _appliedForceDirection - parallelComponent;
-
-                if (Vector2.Angle(parallelComponent, connectedDirection) > 45)
-                {
-                    parallelComponent = Vector2.zero;
-                }
-
-                _rb.AddForce((parallelComponent * _maxStrongForce + perpendicularComponent * _maxWeakForce) * _appliedForcePercentage, ForceMode2D.Impulse);
+                _rb.AddForce(_appliedForceDirection * _maxStrongForce * _appliedForcePercentage, ForceMode2D.Impulse);
+                _distanceJoint.enabled = false;
+                _grab = false;
             }
         }
     }
