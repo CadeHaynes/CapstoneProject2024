@@ -759,7 +759,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &341387421
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1053,7 +1053,7 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: 45
+    m_LowerAngle: -90
     m_UpperAngle: 135
 --- !u!50 &359844527
 Rigidbody2D:
@@ -3001,7 +3001,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &758050934
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3342,7 +3342,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &823759985
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3503,7 +3503,7 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: 45
+    m_LowerAngle: -90
     m_UpperAngle: 135
 --- !u!50 &830972709
 Rigidbody2D:
@@ -3720,7 +3720,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &862563494
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3909,7 +3909,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &907965093
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5009,7 +5009,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &1307555811
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5748,7 +5748,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &1771994247
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11425,7 +11425,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &2128269018
 BoxCollider2D:
   m_ObjectHideFlags: 0
