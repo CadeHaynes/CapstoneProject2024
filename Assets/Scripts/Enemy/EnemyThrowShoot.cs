@@ -16,26 +16,29 @@ namespace Cade.Enemy
             Debug.Log("Throwing frag!");
             
             GameObject bulletClone = Instantiate(bullet, transform);
-            bulletClone.SetActive(true);
-            Rigidbody bulletRb = bulletClone.GetComponent<Rigidbody>();
+            //bulletClone.SetActive(true);
+            Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
-            bulletRb.useGravity = true;
+            //bulletRb.useGravity = true;
             bulletRb.velocity = InitialVelocity();
             
-            bulletClone.GetComponent<TemporaryCollisionControl>().SetTarget(player.transform.position);
+            bulletClone.GetComponent<TemporaryCollisionControl>().SetTarget(target.transform.position);
         }
 
-        Vector3 InitialVelocity()
+        Vector2 InitialVelocity()
         {
-            float displaceY = player.transform.position.y - transform.position.y;
+            float displaceX = target.transform.position.x - transform.position.x;
+            float displaceY = target.transform.position.y - transform.position.y;
             float actualHeight = displaceY + height;
-            
-            Vector3 displaceXZ = new Vector3(player.transform.position.x - transform.position.x, 0, player.transform.position.z - transform.position.z);
 
-            Vector3 velocityY = Vector3.up * Mathf.Sqrt(-2 * Physics.gravity.y * actualHeight);
-            Vector3 velocityXZ = displaceXZ / (Mathf.Sqrt(-2 * actualHeight / Physics.gravity.y) + Mathf.Sqrt(2 * (displaceY - actualHeight) / Physics.gravity.y));
+            actualHeight = Mathf.Max(0, actualHeight);
 
-            return velocityXZ + velocityY * -Mathf.Sign(Physics.gravity.y);
+            Debug.Log(displaceY + " and " + actualHeight);
+
+            Vector2 velocityY = Vector2.up * Mathf.Sqrt(-2 * Physics.gravity.y * actualHeight);
+            Vector2 velocityX = new Vector2(displaceX, 0) / (Mathf.Sqrt(-2 * actualHeight / Physics.gravity.y) + Mathf.Sqrt(2 * (displaceY - actualHeight) / Physics.gravity.y));
+
+            return velocityX + velocityY * -Mathf.Sign(Physics.gravity.y);
         }
     }
 }
