@@ -11,18 +11,54 @@ namespace Tentacle {
 		private const float RANDOM_ANGLE_RANGE = 0.5f;
 
 		private TentacleRenderer[] _tentacles;
+		private Vector2[] _tentacleDirections;
 
 		public void Start()
 		{
-			DrawTentacles();
+			_createTentacles();
 		}
 
 		/*
-		 * Creates and draws tentacles in random direction to hold the player stationary in the air.
+		 * Extends the tentacle after the tentacle index passed.
+		 * 
+		 * If -1 is passed, tentacle 0 is extended.
 		 */
-		public void DrawTentacles()
+		public void ExtendNextTentacle(int tentacleFinished)
 		{
-			// Create the tentacles
+			int index = tentacleFinished + 1;
+			if (index >= NUMBER_OF_TENTACLES)
+				return;
+			
+			_tentacles[index].Extend(_tentacleDirections[index], ExtendNextTentacle, index);
+		}
+
+		/*
+		 * Makes the tentacles extend from itself and attach to the walls.
+		 *
+		 * The tentacles will continue to be seen until RetractTentacles() has been called.
+		 */
+		public void ExtendTentacles()
+		{
+			_tentacleDirections = _getDirections();
+			ExtendNextTentacle(-1);
+		}
+
+		/*
+		 * Makes the tentacles stop rendering.
+		 */
+		public void RetractTentacles()
+		{
+			for (int i = 0; i < NUMBER_OF_TENTACLES; i++)
+			{
+				_tentacles[i].Cease();
+			}
+		}
+
+		/*
+		 * Creates the tentacle gameObjects
+		 */
+		private void _createTentacles()
+		{
 			_tentacles = new TentacleRenderer[NUMBER_OF_TENTACLES];
 			for (int i = 0; i < NUMBER_OF_TENTACLES; i++)
 			{
@@ -33,17 +69,13 @@ namespace Tentacle {
 				if (_tentacles[i] == null)
 					Debug.LogError("Could not get script component of newly created tentacle for StationaryTentacles!");
 			}
-
-			// Get the directions
-			Vector2[] directions = _getDirections();
-			
-			// Draw the tentacles
-			for (int i = 0; i < NUMBER_OF_TENTACLES; i++)
-			{
-				_tentacles[i].DrawLine(directions[i]);
-			}
 		}
 
+		/*
+		 * Gets random directions roughly evenly spaced around each other.
+		 * 
+		 * The number of directions is NUMBER_OF_TENTACLES.
+		 */
 		private Vector2[] _getDirections()
 		{
 			Vector2[] points = new Vector2[NUMBER_OF_TENTACLES];

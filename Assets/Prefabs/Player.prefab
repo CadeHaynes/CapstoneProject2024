@@ -882,6 +882,51 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &2524534531417532667
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4416207396444099239}
+  - component: {fileID: 8897588231098279038}
+  m_Layer: 0
+  m_Name: StationaryTentacles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4416207396444099239
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2524534531417532667}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 997413961514251421}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8897588231098279038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2524534531417532667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976acbf3574fe46ebb29029d2365d73c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _tentaclePrefab: {fileID: 4232344531245686862, guid: 88a2c045d3241415a9ba6095039e765f, type: 3}
 --- !u!1 &2807604104087676719
 GameObject:
   m_ObjectHideFlags: 0
@@ -2842,6 +2887,7 @@ Transform:
   - {fileID: 2234911751918252423}
   - {fileID: 6084316618951438387}
   - {fileID: 5791187547351630482}
+  - {fileID: 4416207396444099239}
   m_Father: {fileID: 7720924342368005532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &5654043591660725970
@@ -2885,6 +2931,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _inputReader: {fileID: 6380236798489515189}
   _forceIndicator: {fileID: 7832838673946629753}
+  _stationaryTentacles: {fileID: 0}
   _maxReach: 100
 --- !u!114 &7867446468966789755
 MonoBehaviour:
