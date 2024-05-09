@@ -2821,6 +2821,51 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4132174128914945378, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
   m_PrefabInstance: {fileID: 7620912596781824080}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &678318296
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 678318299}
+  - component: {fileID: 678318298}
+  m_Layer: 0
+  m_Name: StationaryTentacles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &678318298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 678318296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976acbf3574fe46ebb29029d2365d73c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _tentaclePrefab: {fileID: 4232344531245686862, guid: 88a2c045d3241415a9ba6095039e765f, type: 3}
+--- !u!4 &678318299
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 678318296}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &766806279
 GameObject:
   m_ObjectHideFlags: 0
@@ -3535,6 +3580,10 @@ PrefabInstance:
       propertyPath: orthographic
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4132174128914945378, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4851329492068579898, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3600,6 +3649,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2038403477271691748, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _uiRagdoll
       value: 
@@ -3663,3 +3716,4 @@ SceneRoots:
   - {fileID: 1093550940683453168}
   - {fileID: 766806282}
   - {fileID: 1079204915}
+  - {fileID: 678318299}
