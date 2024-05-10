@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace PlayerMovement
+namespace Tentacle
 {
     public class InputReader : MonoBehaviour
     {
@@ -19,6 +19,8 @@ namespace PlayerMovement
         private PlayerInputs _pi;
         private InputAction _aim;
         private InputAction _shoot;
+        private InputAction _attack;
+        private InputAction _delta;
 
         /*
          * InputData is a public struct that holds all the current player input values.
@@ -47,6 +49,12 @@ namespace PlayerMovement
 
             _shoot = _pi.Player.Shoot;
             _shoot.Enable();
+
+            _attack = _pi.Player.Attack;
+            _attack.Enable();
+
+            _delta = _pi.Player.MouseDelta;
+            _delta.Enable();
         }
 
         /*
@@ -58,6 +66,10 @@ namespace PlayerMovement
             _aim.Disable();
 
             _shoot.Disable();
+
+            _attack.Disable();
+
+            _delta.Disable();
         }
 
         /*
@@ -84,7 +96,10 @@ namespace PlayerMovement
             {
                 Aim = mousePos,
                 ShootPressed = _shoot.triggered,
-                ShootHold = _shoot.IsPressed()
+                ShootHold = _shoot.IsPressed(),
+                AttackPressed = _attack.triggered,
+                AttackHold = _attack.IsPressed(),
+                MouseDelta = _delta.ReadValue<Vector2>(),
             };
         }
 
@@ -101,7 +116,13 @@ namespace PlayerMovement
 
             public bool ShootPressed;
 
+            public bool AttackHold;
+
+            public bool AttackPressed;
+
             public Vector2 Aim;
+
+            public Vector2 MouseDelta;
         }
     }
 }

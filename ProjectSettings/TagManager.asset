@@ -20,7 +20,7 @@ TagManager:
   - UIRagdoll
   - EnemyGrenade
   - Hazards
-  - 
+  - Interactable
   - 
   - 
   - 
@@ -46,4 +46,7 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 1823735075
+    locked: 0
+  - name: Indicator
+    uniqueID: 3289206901
     locked: 0

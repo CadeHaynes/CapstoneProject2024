@@ -1,15 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace PlayerMovement
+namespace Tentacle
 {
-    /*
-     * This class handles the movement of the indicator object.
-     * The indicator object helps the player determine what forces they are/will be applying the ragdoll.
-     */
     public class ForceIndicatorHandler : MonoBehaviour
     {
         [Header("Indicator Attributes")]
@@ -29,6 +24,7 @@ namespace PlayerMovement
          * _rb is an external reference to a rigidbody.
          */
         private Rigidbody2D _rb;
+        private DistanceJoint2D _distanceJoint;
 
         /*
          * _direction is a data variable that stores a 2D vector in the direction of the mouse's current position.
@@ -44,17 +40,25 @@ namespace PlayerMovement
         private void Awake()
         {
             _rb = _eye.GetComponent<Rigidbody2D>();
+            _distanceJoint = _eye.GetComponent<DistanceJoint2D>();
+            transform.parent = Camera.main.gameObject.transform;
+            transform.localScale = Vector3.one * _maxForceDistance/2.5f;
         }
 
         private void OnEnable()
         {
-            //Cursor.visible = false;
+            Cursor.visible = false;
+            Cursor.lockState = CursorLockMode.Locked;
             _eye.transform.localPosition = Vector3.zero;
+            _distanceJoint.connectedAnchor = Vector2.zero;
+            _distanceJoint.distance = _maxForceDistance;
+            _distanceJoint.maxDistanceOnly = true;
         }
 
         private void OnDisable()
         {
             Vector2 mouseEndPos = Camera.main.WorldToScreenPoint(transform.position);
+            Cursor.lockState = CursorLockMode.None;
             Mouse.current.WarpCursorPosition(mouseEndPos);
             Cursor.visible = true;
         }
@@ -67,13 +71,6 @@ namespace PlayerMovement
         {
             GetMovementDirection();
             ApplyVelocity();
-
-        }
-
-        private void FixedUpdate()
-        {
-            DragMouseBack();
-
         }
 
         public void SetForceInformation(float maxDistance)
@@ -83,9 +80,7 @@ namespace PlayerMovement
 
         private void GetMovementDirection()
         {
-            _moveDirection = -_eye.transform.position;
-            _moveDirection += _inputReader.InputData.Aim;
-            _moveDirection.Normalize();
+            _moveDirection = (_inputReader.InputData.MouseDelta).normalized;
         }
 
         /*
@@ -95,29 +90,14 @@ namespace PlayerMovement
          */
         private void ApplyVelocity()
         {
-            Vector3 velocity = Vector2.zero;
-            if (Vector2.Distance(transform.position, _inputReader.InputData.Aim) > _deadzone)
+            if (_inputReader.InputData.MouseDelta.magnitude > _deadzone)
             {
-                velocity = _moveDirection * _movementSpeed;
+                _rb.velocity = _moveDirection * _movementSpeed;
             }
             else
             {
-                velocity = Vector2.zero;
+                _rb.velocity = (transform.position - _eye.transform.position).normalized * _movementSpeed;
             }
-
-            if (Vector2.Angle(_moveDirection, _eye.transform.position - transform.position) < 90)
-            {
-                velocity *= 1 - Vector2.Distance(_eye.transform.position, transform.position) / _maxForceDistance;
-            }
-
-            velocity *= Mathf.Clamp(Vector2.Distance(_eye.transform.position, _inputReader.InputData.Aim), 0, 1);
-
-            _rb.velocity = velocity;
-        }
-
-        private void DragMouseBack()
-        {
-            //Use Mouse Delta of mouse posiiton 
         }
 
         public Vector2 CalculateForceDirection()
@@ -137,8 +117,8 @@ namespace PlayerMovement
         public float CalculateHorizontalForceFraction()
         {
             float horizontalForceFraction = (_eye.transform.position.x - transform.position.x) / _maxForceDistance;
-            horizontalForceFraction = Mathf.Clamp(horizontalForceFraction, 0, 1);
-            return horizontalForceFraction;
+            horizontalForceFraction = Mathf.Clamp(horizontalForceFraction, -1, 1);
+            return -horizontalForceFraction;
         }
 
         public float CalculateVerticalForceFraction()
