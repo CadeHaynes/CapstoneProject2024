@@ -177,7 +177,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -729,7 +729,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -1051,9 +1051,9 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
-    m_LowerAngle: 45
+    m_LowerAngle: -90
     m_UpperAngle: 135
 --- !u!50 &359844527
 Rigidbody2D:
@@ -2782,7 +2782,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -2971,7 +2971,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -3001,7 +3001,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &758050934
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3312,7 +3312,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -3342,7 +3342,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &823759985
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3501,9 +3501,9 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
-    m_LowerAngle: 45
+    m_LowerAngle: -90
     m_UpperAngle: 135
 --- !u!50 &830972709
 Rigidbody2D:
@@ -3690,7 +3690,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -3879,7 +3879,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -5167,7 +5167,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -5718,7 +5718,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -5748,7 +5748,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &1771994247
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11173,7 +11173,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -11395,7 +11395,7 @@ HingeJoint2D:
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 1
+  m_UseLimits: 0
   m_AngleLimits:
     m_LowerAngle: 45
     m_UpperAngle: 135
@@ -11535,6 +11535,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2141960659}
+  - component: {fileID: 2141960660}
   m_Layer: 3
   m_Name: Enemy_Unarmoured
   m_TagString: Untagged
@@ -11558,6 +11559,61 @@ Transform:
   - {fileID: 1307555809}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2141960660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141960658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c11fe121934e9404f9ea549236706505, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  muscles:
+  - bone: {fileID: 1307555810}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 2128269017}
+    restRotation: 0
+    force: 20
+  - bone: {fileID: 359844527}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 54925344}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 1333069071}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 830972709}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 736602300}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 1990675223}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 862563493}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 1771994246}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 341387420}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 907965092}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 758050933}
+    restRotation: 0
+    force: 150
+  - bone: {fileID: 823759984}
+    restRotation: 0
+    force: 150
 --- !u!1 &2145037054
 GameObject:
   m_ObjectHideFlags: 0

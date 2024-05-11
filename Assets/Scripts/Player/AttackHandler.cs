@@ -11,6 +11,8 @@ namespace Tentacle
         [SerializeField] private float _maxForceDistance;
         [SerializeField] private float _maxStrongForce;
         [SerializeField] private float _maxWeakForce;
+        [SerializeField] private float _maxObjectMoveSpeed;
+        [SerializeField] private float _incrementRate;
 
         private TentacleHandler _tentacleHandler;
         private InputReader _inputReader;
@@ -23,9 +25,12 @@ namespace Tentacle
 
         private float _appliedForcePercentage;
         private Vector2 _appliedForceDirection;
+        private float _gravScale;
+        private Vector2 _currentEndPoint;
 
         private bool _validObject;
         private bool _grab;
+        private bool _connected;
 
         private void Awake()
         {
@@ -59,6 +64,10 @@ namespace Tentacle
             GetAppliedForceFraction();
             GetForceDirection();
             AttemptLaunch();
+            ApplyVelocity();
+
+            HandleShootTime();
+            _tentacleHandler.DrawLine(transform.position, _currentEndPoint, _grab);
         }
         private void AimingAtValidObject()
         {
@@ -70,12 +79,8 @@ namespace Tentacle
             {
                 _connectedObject = _tentacleHandler.ConnectedObject;
                 _rb = _connectedObject.GetComponent<Rigidbody2D>();
+                _gravScale = _rb.gravityScale;
                 _grab = true;
-            }
-
-            if (!_inputReader.InputData.ShootHold)
-            {
-                _grab = false;
             }
         }
 
@@ -129,22 +134,42 @@ namespace Tentacle
          */
         private void AttemptLaunch()
         {
-            if (!_inputReader.InputData.ShootHold)
+            if (!_inputReader.InputData.ShootHold && _connected)
             {
-                Vector2 connectedDirection = -transform.position;
-                connectedDirection += _joint.connectedAnchor;
-                connectedDirection.Normalize();
+                _rb.gravityScale = _gravScale;
+                _rb.AddForce(_appliedForceDirection * _maxStrongForce * _appliedForcePercentage, ForceMode2D.Impulse);
+                _connected = false;
+                _grab = false;
+            }
+        }
 
-                Vector2 parallelComponent = (Vector2.Dot(_appliedForceDirection, connectedDirection) / Vector2.SqrMagnitude(connectedDirection)) * connectedDirection;
+        private void ApplyVelocity()
+        {
+            if (_connected)
+            {
+                _rb.gravityScale = 0;
+                _rb.velocity = -_maxObjectMoveSpeed * _appliedForceDirection * _appliedForcePercentage;
+            }
+        }
 
-                Vector2 perpendicularComponent = _appliedForceDirection - parallelComponent;
-
-                if (Vector2.Angle(parallelComponent, connectedDirection) > 45)
-                {
-                    parallelComponent = Vector2.zero;
-                }
-
-                _rb.AddForce((parallelComponent * _maxStrongForce + perpendicularComponent * _maxWeakForce) * _appliedForcePercentage, ForceMode2D.Impulse);
+        private void HandleShootTime()
+        {
+            if (!_grab)
+            {
+                return;
+            }
+            Debug.Log(_currentEndPoint);
+            if (_inputReader.InputData.ShootPressed)
+            {
+                _currentEndPoint = transform.position;
+            }
+            if (_inputReader.InputData.ShootHold && _grab)
+            {
+                _currentEndPoint = Vector2.MoveTowards(_currentEndPoint, _connectedObject.transform.position, Time.deltaTime * _incrementRate);
+            }
+            if (Vector2.Distance(_connectedObject.transform.position, _currentEndPoint) < 0.05 && _grab)
+            {
+                _connected = true;
             }
         }
     }

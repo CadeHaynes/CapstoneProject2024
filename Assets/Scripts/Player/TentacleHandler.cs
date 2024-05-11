@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using System.Drawing;
 using UnityEngine;
 
 namespace Tentacle
@@ -43,9 +42,7 @@ namespace Tentacle
 
         /*
          * State Variables
-         * _isAttacking is active when the player is holding right click and wants to perform an attacking action.
          */
-        private bool _isAttacking;
 
         //Getter for the _inputReader component.
         public InputReader InputReader
