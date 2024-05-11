@@ -19,7 +19,7 @@ namespace Tentacle {
 		}
 
 		/*
-		 * Extends the tentacle after the tentacle index passed.
+		 * Extends the tentacle after the tentacle index given.
 		 * 
 		 * If -1 is passed, tentacle 0 is extended.
 		 */
@@ -62,7 +62,7 @@ namespace Tentacle {
 			_tentacles = new TentacleRenderer[NUMBER_OF_TENTACLES];
 			for (int i = 0; i < NUMBER_OF_TENTACLES; i++)
 			{
-				GameObject newTentacle = Instantiate(_tentaclePrefab, transform, true);
+				GameObject newTentacle = Instantiate(_tentaclePrefab, transform);
 				
 				_tentacles[i] = newTentacle.GetComponent<TentacleRenderer>();
 				

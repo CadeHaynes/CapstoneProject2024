@@ -77,24 +77,29 @@ namespace Tentacle {
 		 * Begins the process of extending this tentacle in a direction.
 		 * 
 		 * callbackCompleted is called with the parameter callbackID when the extension is complete.
-		 * Returns true if a contact point is found or false if no contact point is found.
+		 * Returns true if a contact point is found or if it is already extended.
+		 * Returns false if no contact point is found.
 		 */
 		public bool Extend(Vector2 direction, TentacleCompleteCallback callbackCompleted, int callbackId)
 		{
-			_extend = true;
-			_moving = true;
-			_currentMaxLength = 0.0f;
-			_callbackCompleted = callbackCompleted;
-			_callbackId = callbackId;
-
-			RaycastHit2D raycastHit = new RaycastHit2D();
-			if (_findConnectionPoint(direction, ref raycastHit))
+			if (_extend == false)
 			{
-				_contactPoint = raycastHit.point;
-				return true;
-			}
+				_extend = true;
+				_moving = true;
+				_currentMaxLength = 0.0f;
+				_callbackCompleted = callbackCompleted;
+				_callbackId = callbackId;
 
-			return false;
+				RaycastHit2D raycastHit = new RaycastHit2D();
+				if (_findConnectionPoint(direction, ref raycastHit))
+				{
+					_contactPoint = raycastHit.point;
+					return true;
+				}
+
+				return false;
+			}
+			return true;
 		}
 
 		/*

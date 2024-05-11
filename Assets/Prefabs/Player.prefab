@@ -2980,7 +2980,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _inputReader: {fileID: 6380236798489515189}
   _forceIndicator: {fileID: 7832838673946629753}
-  _stationaryTentacles: {fileID: 0}
+  _stationaryTentacles: {fileID: 8897588231098279038}
   _maxReach: 100
 --- !u!114 &7867446468966789755
 MonoBehaviour:
