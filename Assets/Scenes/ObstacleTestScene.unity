@@ -2821,6 +2821,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4132174128914945378, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
   m_PrefabInstance: {fileID: 7620912596781824080}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &678318298 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8897588231098279038, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+  m_PrefabInstance: {fileID: 8900937407813380120}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976acbf3574fe46ebb29029d2365d73c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &766806279
 GameObject:
   m_ObjectHideFlags: 0
@@ -3535,6 +3546,10 @@ PrefabInstance:
       propertyPath: orthographic
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4132174128914945378, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4851329492068579898, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3600,10 +3615,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2038403477271691748, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _uiRagdoll
       value: 
       objectReference: {fileID: 1670545018}
+    - target: {fileID: 4887656692970770894, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _stationaryTentacles
+      value: 
+      objectReference: {fileID: 678318298}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.85853136

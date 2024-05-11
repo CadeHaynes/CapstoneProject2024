@@ -14,6 +14,7 @@ namespace Tentacle
          */
         [SerializeField] private InputReader _inputReader;
         [SerializeField] private ForceIndicatorHandler _forceIndicator;
+        [SerializeField] private StationaryTentacles _stationaryTentacles;
 
         [Header("Tentacle Stats")]
         /*
@@ -94,6 +95,7 @@ namespace Tentacle
             {
                 _attackHandler.enabled = true;
                 _movementHandler.enabled = false;
+                _stationaryTentacles.ExtendTentacles();
             }
             
 
@@ -101,6 +103,7 @@ namespace Tentacle
             {
                 _attackHandler.enabled = false;
                 _movementHandler.enabled = true;
+                _stationaryTentacles.RetractTentacles();
             }
         }
 
