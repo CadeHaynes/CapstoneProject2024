@@ -139,19 +139,22 @@ namespace Tentacle {
 		private void _updateLine()
 		{
 			Vector2 endPoint = _contactPoint;
+			Vector2 tentacleBase = new Vector2(transform.position.x, transform.position.y);
 
 			if (_moving)
 			{
-				endPoint = Vector2.ClampMagnitude(_contactPoint, _currentMaxLength);
+				Vector2 originalRelativeEndPoint = endPoint - tentacleBase;
+				Vector2 clampedRelativeEndPoint = Vector2.ClampMagnitude(originalRelativeEndPoint, _currentMaxLength);
+				endPoint = clampedRelativeEndPoint + tentacleBase;
 
-				if (endPoint.sqrMagnitude >= _contactPoint.sqrMagnitude)
+				if (clampedRelativeEndPoint.sqrMagnitude >= originalRelativeEndPoint.sqrMagnitude)
 				{
 					_moving = false;
 					_callbackCompleted(_callbackId);
 				}
 			}
 
-			Vector3[] positions = new Vector3[] {transform.position, endPoint};
+			Vector3[] positions = new Vector3[] {tentacleBase, endPoint};
 			
 			_lineRenderer.enabled = true;
 			_lineRenderer.SetPositions(positions);
