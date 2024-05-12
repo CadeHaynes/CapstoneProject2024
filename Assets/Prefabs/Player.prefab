@@ -319,8 +319,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40e136b18d2824a218afef1f9f4c7aae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _rigidbody: {fileID: 5654043591660725970}
   _playerHealth: {fileID: 3771484783084639457}
+  _hazardAttacher: {fileID: 7278926557106246044}
+  _rigidbody: {fileID: 5654043591660725970}
   PrintDamageInformation: 0
 --- !u!70 &4028141621226543818
 CapsuleCollider2D:
@@ -335,7 +336,7 @@ CapsuleCollider2D:
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 2056
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -817,6 +818,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _uiRagdoll: {fileID: 0}
+  _healthEffects: {fileID: 1375503868235743857}
 --- !u!1 &2195086242108260420
 GameObject:
   m_ObjectHideFlags: 0
@@ -1067,6 +1069,51 @@ Transform:
   - {fileID: 7576328129518800042}
   m_Father: {fileID: 997413961514251421}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3422283435794641674
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7299863474309548899}
+  - component: {fileID: 1375503868235743857}
+  m_Layer: 7
+  m_Name: HealthEffects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7299863474309548899
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3422283435794641674}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 997413961514251421}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1375503868235743857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3422283435794641674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dcea95afddd24fec99c37ecd34cbc6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bloodParticlesPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
 --- !u!1 &3482329797440403500
 GameObject:
   m_ObjectHideFlags: 0
@@ -2911,6 +2958,7 @@ GameObject:
   - component: {fileID: 3482384770097205794}
   - component: {fileID: 7182524629268409212}
   - component: {fileID: 757777508759803703}
+  - component: {fileID: 7278926557106246044}
   m_Layer: 7
   m_Name: Ragdoll
   m_TagString: Untagged
@@ -2937,6 +2985,7 @@ Transform:
   - {fileID: 6084316618951438387}
   - {fileID: 5791187547351630482}
   - {fileID: 4416207396444099239}
+  - {fileID: 7299863474309548899}
   m_Father: {fileID: 7720924342368005532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &5654043591660725970
@@ -3226,6 +3275,18 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: 0, y: 0}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &7278926557106246044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7994135289204645867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b5572ed2b1764babbdc5778803b3a75, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8298083750341698599
 GameObject:
   m_ObjectHideFlags: 0

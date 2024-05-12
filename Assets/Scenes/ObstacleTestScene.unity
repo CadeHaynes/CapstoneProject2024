@@ -2816,22 +2816,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!1 &586367794 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4132174128914945378, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
-  m_PrefabInstance: {fileID: 7620912596781824080}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &678318298 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8897588231098279038, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
-  m_PrefabInstance: {fileID: 8900937407813380120}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 976acbf3574fe46ebb29029d2365d73c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &766806279
 GameObject:
   m_ObjectHideFlags: 0
@@ -3268,6 +3252,7 @@ GameObject:
   - component: {fileID: 1079204914}
   - component: {fileID: 1079204913}
   - component: {fileID: 1079204916}
+  - component: {fileID: 1079204917}
   m_Layer: 11
   m_Name: HazardTest
   m_TagString: Untagged
@@ -3354,8 +3339,8 @@ Transform:
   m_GameObject: {fileID: 1079204912}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.42, y: -15.22, z: -1.257862}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 13.41, y: -13.85, z: -1.257862}
+  m_LocalScale: {x: 2.5302134, y: 2.5302134, z: 2.5302134}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3390,11 +3375,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
+  m_IsTrigger: 1
+  m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0077672303, y: -0.031069279}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3404,8 +3389,28 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.1333334, y: 2.1333334}
+  m_Size: {x: 1.9935217, y: 2.0711951}
   m_EdgeRadius: 0
+--- !u!250 &1079204917
+PointEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079204912}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceMagnitude: 0
+  m_ForceVariation: 0
+  m_DistanceScale: 1
+  m_ForceSource: 1
+  m_ForceTarget: 0
+  m_ForceMode: 0
+  m_Drag: 25
+  m_AngularDrag: 25
 --- !u!4 &1563550520 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 997413961514251421, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
@@ -3615,25 +3620,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 2038403477271691748, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _uiRagdoll
       value: 
       objectReference: {fileID: 1670545018}
-    - target: {fileID: 4887656692970770894, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
-      propertyPath: _stationaryTentacles
-      value: 
-      objectReference: {fileID: 678318298}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.85853136
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.4142766
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3667,10 +3664,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7867446468966789755, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
-      propertyPath: _forceIndicator
-      value: 
-      objectReference: {fileID: 586367794}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

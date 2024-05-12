@@ -2,7 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PlayerHealth {
+namespace PlayerHealth
+{
 	public class PlayerHealth : MonoBehaviour
 	{
 		/*
@@ -13,6 +14,15 @@ namespace PlayerHealth {
 		private const float MAX_HEALTH = 100.0f;
 		private float _health = MAX_HEALTH;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
+		[SerializeField] private PlayerHealthEffects _healthEffects;
+
+		public void Start()
+		{
+			if (_uiRagdoll == null)
+				Debug.LogError("UIRagdoll missing in PlayerHealth!");
+			if (_healthEffects == null)
+				Debug.LogError("PLayerHealthEffects missing in PlayerHealth!");
+		}
 
 		/*
 		 * Applies the given damage (type and severity).
@@ -26,6 +36,8 @@ namespace PlayerHealth {
 
 			if (_uiRagdoll != null)
 				_uiRagdoll.Damage(damage);
+
+			_healthEffects.SprayBlood();
 		}
 	}
 }

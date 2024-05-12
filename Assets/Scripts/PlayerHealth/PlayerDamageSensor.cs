@@ -2,19 +2,23 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PlayerHealth {
+namespace PlayerHealth
+{
 	public class PlayerDamageSensor : MonoBehaviour
 	{
 		/*
 		 * _maxVelocities is the number of velocities stored at a time.
-		 * _rigidbody is the rigidbody for the player, used to retrieve the velocity.
+		 * _playerHealth
+		 * _movementHandler controls the player movement. It's used here to enable/disable
+		 * gravity and to get the velocity.
 		 * _velocities contains the velocities of the last few (up to _maxVelocities) physics
 		 * steps. The highest value is chosen when there is a collision. The velocity values
 		 * are stored as squared values.
 		 */
 		private const int _maxVelocities = 10;
-		[SerializeField] private Rigidbody2D _rigidbody;
 		[SerializeField] private PlayerHealth _playerHealth;
+		[SerializeField] private PlayerHazardAttacher _hazardAttacher;
+		[SerializeField] private Rigidbody2D _rigidbody;
 		private Queue<float> _velocities;
 
 		/*
@@ -54,15 +58,17 @@ namespace PlayerHealth {
 		/*
 		 * Called on the first frame when the script is enabled.
 		 * 
-		 * Checks that _rigidbody and _playerHealth has been set.
+		 * Checks that _playerHealth, _hazardAttacher and _rigidbody has been set.
 		 * The _velocities queue is initialised.
 		 */
 		public void Start()
 		{
-			if (_rigidbody == null)
-				Debug.LogError("Rigidbody2D has not been set in PlayerDamageSensor!");
 			if (_playerHealth == null)
 				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
+			if (_hazardAttacher == null)
+				Debug.LogError("PlayerHazardAttacher has not been set in PlayerDamageSensor!");
+			if (_rigidbody == null)
+				Debug.LogError("Rigidbody2D has not been set in PlayerDamageSensor!");
 
 			_velocities = new Queue<float>();
 		}
@@ -86,6 +92,8 @@ namespace PlayerHealth {
 		 */
 		public void OnTriggerEnter2D(Collider2D collider)
 		{
+			_hazardAttacher.Attach();
+
 			float velocity = _getMaxVelocity();
 
 			Hazard hazard = collider.transform.GetComponent<Hazard>();
@@ -104,6 +112,14 @@ namespace PlayerHealth {
 			}
 
 			_playerHealth.Damage(damage);
+		}
+
+		/*
+		 *
+		 */
+		public void OnTriggerExit2D(Collider2D collider)
+		{
+			_hazardAttacher.Detach();
 		}
 	}
 }
