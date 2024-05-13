@@ -3438,6 +3438,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ce2bbf5c5b268f448b80c567511fab1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1744513363 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2780787797881490700, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
+  m_PrefabInstance: {fileID: 1093550940683453168}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d8c25acd7b0d483cb69a0f8d5af8082, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1093550940683453168
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3620,6 +3631,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
+      propertyPath: _healthBar
+      value: 
+      objectReference: {fileID: 1744513363}
     - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _uiRagdoll
       value: 

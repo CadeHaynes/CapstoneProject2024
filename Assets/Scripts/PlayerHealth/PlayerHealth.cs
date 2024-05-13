@@ -9,19 +9,22 @@ namespace PlayerHealth
 		/*
 		 * MAX_HEALTH is the starting health.
 		 * _health is a simple health pool.
-		 * _uiRagdoll is tracked in order to visually apply injuries.
+		 * _uiRagdoll is tracked in order to visually apply injuries. _uiRagdoll is not required.
+		 * _healthBar is the temporary health bar displayed in the UI.
 		 */
 		private const float MAX_HEALTH = 100.0f;
 		private float _health = MAX_HEALTH;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 		[SerializeField] private PlayerHealthEffects _healthEffects;
+		[SerializeField] private HealthBar _healthBar;
 
 		public void Start()
 		{
-			if (_uiRagdoll == null)
-				Debug.LogError("UIRagdoll missing in PlayerHealth!");
 			if (_healthEffects == null)
 				Debug.LogError("PLayerHealthEffects missing in PlayerHealth!");
+
+			if (_healthBar != null)
+				_healthBar.UpdateHealthDisplay(_health);
 		}
 
 		/*
@@ -36,6 +39,9 @@ namespace PlayerHealth
 
 			if (_uiRagdoll != null)
 				_uiRagdoll.Damage(damage);
+
+			if (_healthBar != null)
+				_healthBar.UpdateHealthDisplay(_health);
 
 			_healthEffects.SprayBlood();
 		}
