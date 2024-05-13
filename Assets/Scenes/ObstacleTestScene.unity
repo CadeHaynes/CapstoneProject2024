@@ -363,17 +363,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 997413961514251421, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
   m_PrefabInstance: {fileID: 8900937407813380120}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1670545018 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8769370964841973312, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
-  m_PrefabInstance: {fileID: 1093550940683453168}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5afa75bceaf6245c79a849d4a7cce483, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1709927111 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6380236798489515189, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
@@ -14870,7 +14859,7 @@ PrefabInstance:
     - target: {fileID: 3771484783084639457, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _uiRagdoll
       value: 
-      objectReference: {fileID: 1670545018}
+      objectReference: {fileID: 0}
     - target: {fileID: 7720924342368005532, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
