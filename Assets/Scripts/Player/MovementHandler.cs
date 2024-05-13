@@ -79,7 +79,7 @@ namespace Tentacle
          */
         private void FixedUpdate()
         {
-            //HandleVerticalForce();
+            HandleVerticalForce();
         }
 
         private void AimingAtValidSurface()
@@ -171,22 +171,22 @@ namespace Tentacle
          * This method handles when the player drags the mouse up and down from the reticle
          * The player will lengthen or shorten the tentacle
          */
-        //private void HandleVerticalForce()
-        //{
-        //    float verticalForceFraction = _forceIndicator.CalculateVerticalForceFraction();
+        private void HandleVerticalForce()
+        {
+            float verticalForceFraction = _forceIndicator.CalculateVerticalForceFraction();
 
-        //    float angle = Vector2.Angle(_appliedForceDirection, _forceIndicator.transform.up);
+            float angle = Vector2.Angle(_appliedForceDirection, _forceIndicator.transform.up);
 
-        //    if (angle < (180 - _climbDropCone / 2) && angle > (_climbDropCone / 2))
-        //    {
-        //        verticalForceFraction = 0;
-        //    }
+            if (angle > _climbDropCone/2 && angle < (180 - _climbDropCone/2))
+            {
+                verticalForceFraction = 0;
+            }
 
-        //    if (_inputReader.InputData.ShootHold && _connected)
-        //    {
-        //        _joint.distance += _maxClimbFallSpeed * verticalForceFraction;
-        //    }
-        //}
+            if (_inputReader.InputData.ShootHold && _connected)
+            {
+                _joint.distance += _maxClimbFallSpeed * verticalForceFraction;
+            }
+        }
 
         /*
          * This method adds an impulse force when the player releases the shoot input.
