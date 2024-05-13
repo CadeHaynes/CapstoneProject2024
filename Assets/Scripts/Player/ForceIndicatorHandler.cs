@@ -17,8 +17,7 @@ namespace Tentacle
         [SerializeField] private float _deadzone;
         [SerializeField] private InputReader _inputReader;
         [SerializeField] private GameObject _eye;
-        [SerializeField] private float _mouseDragSpeed;
-        [SerializeField] private float _smoothnessFactor;
+        [SerializeField] private float _rateOfChange;
 
         /*
          * _rb is an external reference to a rigidbody.
@@ -92,11 +91,11 @@ namespace Tentacle
         {
             if (_inputReader.InputData.MouseDelta.magnitude > _deadzone)
             {
-                _rb.velocity = _moveDirection * _movementSpeed;
+                _rb.velocity = Vector2.Lerp(_rb.velocity, _moveDirection * _movementSpeed, _rateOfChange * Time.deltaTime);
             }
             else
             {
-                _rb.velocity = (transform.position - _eye.transform.position).normalized * _movementSpeed;
+                _rb.velocity = Vector2.Lerp(_rb.velocity,(transform.position - _eye.transform.position).normalized * _movementSpeed, 0.5f * Time.deltaTime);
             }
         }
 
