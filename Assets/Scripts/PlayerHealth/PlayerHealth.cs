@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace PlayerHealth
 {
@@ -36,6 +37,9 @@ namespace PlayerHealth
 		public void Damage(Damage damage)
 		{
 			_health -= damage.Severity;
+			
+			if (_health <= 0.0f)
+				SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
 			if (_uiRagdoll != null)
 				_uiRagdoll.Damage(damage);
