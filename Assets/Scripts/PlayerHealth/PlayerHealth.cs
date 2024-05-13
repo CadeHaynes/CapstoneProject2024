@@ -1,18 +1,32 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-namespace PlayerHealth {
+namespace PlayerHealth
+{
 	public class PlayerHealth : MonoBehaviour
 	{
 		/*
 		 * MAX_HEALTH is the starting health.
 		 * _health is a simple health pool.
-		 * _uiRagdoll is tracked in order to visually apply injuries.
+		 * _uiRagdoll is tracked in order to visually apply injuries. _uiRagdoll is not required.
+		 * _healthBar is the temporary health bar displayed in the UI.
 		 */
 		private const float MAX_HEALTH = 100.0f;
 		private float _health = MAX_HEALTH;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
+		[SerializeField] private PlayerHealthEffects _healthEffects;
+		[SerializeField] private HealthBar _healthBar;
+
+		public void Start()
+		{
+			if (_healthEffects == null)
+				Debug.LogError("PLayerHealthEffects missing in PlayerHealth!");
+
+			if (_healthBar != null)
+				_healthBar.UpdateHealthDisplay(_health);
+		}
 
 		/*
 		 * Applies the given damage (type and severity).
@@ -23,9 +37,17 @@ namespace PlayerHealth {
 		public void Damage(Damage damage)
 		{
 			_health -= damage.Severity;
+			
+			if (_health <= 0.0f)
+				SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
 			if (_uiRagdoll != null)
 				_uiRagdoll.Damage(damage);
+
+			if (_healthBar != null)
+				_healthBar.UpdateHealthDisplay(_health);
+
+			_healthEffects.SprayBlood();
 		}
 	}
 }

@@ -47,6 +47,9 @@ TagManager:
   - name: Player
     uniqueID: 1823735075
     locked: 0
+  - name: Particles
+    uniqueID: 3711601543
+    locked: 0
   - name: Indicator
     uniqueID: 3289206901
     locked: 0

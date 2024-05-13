@@ -155,7 +155,8 @@ namespace Tentacle {
 				if (clampedRelativeEndPoint.sqrMagnitude >= originalRelativeEndPoint.sqrMagnitude)
 				{
 					_moving = false;
-					_callbackCompleted(_callbackId);
+					if (_callbackCompleted != null)
+						_callbackCompleted(_callbackId);
 				}
 			}
 

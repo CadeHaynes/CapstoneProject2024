@@ -151,7 +151,7 @@ namespace UI
 		 * Finds all layers in the object hierarchy to fill _layers.
 		 * Sets the outermost layer to be the only exposed layer.
 		 */
-		public void Start()
+		public void Awake()
 		{
 			_name = gameObject.name;
 			
