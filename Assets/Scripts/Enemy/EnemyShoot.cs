@@ -18,6 +18,7 @@ namespace Cade.Enemy
 
         [Header("Enemy Properties")]
         [SerializeField] protected GameObject target;
+        [SerializeField] protected EnemyRagdollBalance balancer; //reference to the enemyragdollbalance class on ragdoll enemies
         [SerializeField] protected float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
@@ -83,9 +84,28 @@ namespace Cade.Enemy
                 {
                     Debug.Log("Aiming");
 
-                    //tracks the mouse's position and increments shotTimer
-                    aimPos = mousePos; 
+                    //tracks the target's position and increments shotTimer
+                    aimPos = mousePos;
                     shotTimer -= Time.deltaTime;
+                    
+                    //adjusts ragdoll arm rotation based on aimpos
+                    float angle = Vector3.Angle(aimPos, transform.position) + 10;
+                    if (aimPos.x < transform.position.x)
+                    {
+                        angle += 160;
+                    }
+                    
+                    if (aimPos.y > transform.position.y && aimPos.x > transform.position.x)
+                    {
+                        angle += 90;
+                        
+                        if (aimPos.x > transform.position.x)
+                        {
+                            angle += 10;
+                        }
+                    }
+
+                    balancer._testFrontArmRotation = angle;
                 }
                 else
                 {

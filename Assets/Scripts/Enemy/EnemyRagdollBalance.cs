@@ -22,7 +22,7 @@ namespace Cade.Enemy
         public float _testBackArmRotation;
         public float _testFrontLegRotation;
         public float _testBackLegRotation;
-        public float _testForce = 150f;
+        public float _testForce = 200f;
         public bool alive = true;
 
         void Start()
