@@ -296,7 +296,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 2116581203, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -848,7 +848,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: -239530808, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1170,7 +1170,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 2053940135, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1558,7 +1558,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: 714710588, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2901,7 +2901,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -2
   m_Sprite: {fileID: 2116581203, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3620,7 +3620,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -2
   m_Sprite: {fileID: 2053940135, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3809,7 +3809,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 1025117161, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -5286,7 +5286,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: -2141053301, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -5837,7 +5837,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: -165094193, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -11292,7 +11292,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -2
   m_Sprite: {fileID: -2141053301, guid: 0a4f6ccb54e125740b3a563456d1c6de, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -11575,45 +11575,67 @@ MonoBehaviour:
   - bone: {fileID: 1307555810}
     restRotation: 0
     force: 150
+    limbGroup: 1
   - bone: {fileID: 2128269017}
     restRotation: 0
-    force: 20
+    force: 50
+    limbGroup: 0
   - bone: {fileID: 359844527}
     restRotation: 0
     force: 150
+    limbGroup: 2
   - bone: {fileID: 54925344}
     restRotation: 0
     force: 150
+    limbGroup: 2
   - bone: {fileID: 1333069071}
     restRotation: 0
     force: 150
+    limbGroup: 2
   - bone: {fileID: 830972709}
     restRotation: 0
     force: 150
+    limbGroup: 3
   - bone: {fileID: 736602300}
     restRotation: 0
     force: 150
+    limbGroup: 3
   - bone: {fileID: 1990675223}
     restRotation: 0
     force: 150
+    limbGroup: 3
   - bone: {fileID: 862563493}
     restRotation: 0
     force: 150
+    limbGroup: 4
   - bone: {fileID: 1771994246}
     restRotation: 0
     force: 150
+    limbGroup: 4
   - bone: {fileID: 341387420}
     restRotation: 0
     force: 150
+    limbGroup: 4
   - bone: {fileID: 907965092}
     restRotation: 0
     force: 150
+    limbGroup: 5
   - bone: {fileID: 758050933}
     restRotation: 0
     force: 150
+    limbGroup: 5
   - bone: {fileID: 823759984}
     restRotation: 0
     force: 150
+    limbGroup: 5
+  _testHeadRotation: 0
+  _testBodyRotation: 0
+  _testFrontArmRotation: 0
+  _testBackArmRotation: 0
+  _testFrontLegRotation: 0
+  _testBackLegRotation: 0
+  _testForce: 150
+  alive: 1
 --- !u!1 &2145037054
 GameObject:
   m_ObjectHideFlags: 0
