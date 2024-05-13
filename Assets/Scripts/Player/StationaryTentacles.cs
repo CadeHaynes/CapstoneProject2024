@@ -29,7 +29,9 @@ namespace Tentacle {
 			if (index >= NUMBER_OF_TENTACLES)
 				return;
 			
-			_tentacles[index].Extend(_tentacleDirections[index], ExtendNextTentacle, index);
+			//_tentacles[index].Extend(_tentacleDirections[index], ExtendNextTentacle, index);
+			_tentacles[index].Extend(_tentacleDirections[index], null, 0);
+			ExtendNextTentacle(index);
 		}
 
 		/*
