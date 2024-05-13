@@ -2180,11 +2180,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3820857902247658717, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _maxWeakForce
-      value: 0
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3820857902247658717, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: _maxStrongForce
-      value: 0
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 4372562870181822952, guid: 4e6c5304341458847a05cc7df65e85e1, type: 3}
       propertyPath: m_LocalScale.x

@@ -1401,11 +1401,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _movementSpeed: 10
-  _deadzone: 0.05
+  _deadzone: 0.1
   _inputReader: {fileID: 6380236798489515189}
   _eye: {fileID: 1786312819878401562}
-  _mouseDragSpeed: 0
-  _smoothnessFactor: 0
+  _rateOfChange: 5
 --- !u!50 &6966115382892681071
 Rigidbody2D:
   serializedVersion: 4
