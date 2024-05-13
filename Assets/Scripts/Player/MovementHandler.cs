@@ -94,6 +94,7 @@ namespace Tentacle
                 _joint.connectedAnchor = _tentacleHandler.ConnectionPoint;
                 _joint.maxDistanceOnly = true;
                 _joint.enabled = true;
+                _connected = false;
             }
 
             if (!_inputReader.InputData.ShootHold)
@@ -176,7 +177,7 @@ namespace Tentacle
 
             float angle = Vector2.Angle(_appliedForceDirection, _forceIndicator.transform.up);
 
-            if (angle < (180 - _climbDropCone / 2) && angle > (_climbDropCone / 2))
+            if (angle > _climbDropCone/2 && angle < (180 - _climbDropCone/2))
             {
                 verticalForceFraction = 0;
             }
@@ -224,15 +225,19 @@ namespace Tentacle
             if (_inputReader.InputData.ShootPressed)
             {
                 _currentEndPoint = transform.position;
-                _joint.distance = 100000;
+                _joint.distance = 10000;
             }
             if (_inputReader.InputData.ShootHold && _joint.enabled)
             {
                 _currentEndPoint = Vector2.MoveTowards(_currentEndPoint, _joint.connectedAnchor, Time.deltaTime * _incrementRate);
             }
-            if (Vector2.Distance(_joint.connectedAnchor, _currentEndPoint) < 0.05 && _joint.distance > 10000)
+            if (Vector2.Distance(_joint.connectedAnchor, _currentEndPoint) < 0.05 && !_connected && _inputReader.InputData.ShootHold)
             {
-                _joint.distance = Vector2.Distance(transform.position, _tentacleHandler.ConnectionPoint);
+                Debug.Log(transform.position);
+                Debug.Log(_joint.connectedAnchor);
+                Debug.Log(Vector2.Distance(transform.position, _joint.connectedAnchor));
+
+                _joint.distance = Vector2.Distance(transform.position, _joint.connectedAnchor);
                 _connected = true;
             }
         }

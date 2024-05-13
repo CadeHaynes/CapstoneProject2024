@@ -53,6 +53,9 @@ namespace Tentacle
         {
             _joint.enabled = false;
             _forceIndicator.gameObject.SetActive(false);
+            _rb.gravityScale = _gravScale;
+            _grab = false;
+            _connected = false;
         }
 
         private void Update()
@@ -134,10 +137,10 @@ namespace Tentacle
          */
         private void AttemptLaunch()
         {
-            if (!_inputReader.InputData.ShootHold && _connected)
+            if (!_inputReader.InputData.ShootHold && _grab)
             {
                 _rb.gravityScale = _gravScale;
-                _rb.AddForce(_appliedForceDirection * _maxStrongForce * _appliedForcePercentage, ForceMode2D.Impulse);
+                _rb.AddForce(-1 * _appliedForceDirection * _maxStrongForce * _appliedForcePercentage, ForceMode2D.Impulse);
                 _connected = false;
                 _grab = false;
             }
@@ -158,7 +161,6 @@ namespace Tentacle
             {
                 return;
             }
-            Debug.Log(_currentEndPoint);
             if (_inputReader.InputData.ShootPressed)
             {
                 _currentEndPoint = transform.position;

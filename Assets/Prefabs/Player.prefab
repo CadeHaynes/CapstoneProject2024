@@ -3048,7 +3048,7 @@ MonoBehaviour:
   _incrementRate: 100
   _maxForceDistance: 6
   _maxAppliedForce: 1000
-  _maxStrongForce: 1000
+  _maxStrongForce: 2000
   _maxWeakForce: 1000
   _climbDropCone: 30
   _maxClimbFallSpeed: 0.25
@@ -3068,8 +3068,8 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4096
   _maxForceDistance: 5
-  _maxStrongForce: 100
-  _maxWeakForce: 100
+  _maxStrongForce: 50
+  _maxWeakForce: 50
   _maxObjectMoveSpeed: 10
   _incrementRate: 100
 --- !u!232 &22839479489404521
