@@ -385,6 +385,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 849140705926816142, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 849140705926816142, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 849140705926816142, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 851583778169328039, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
       propertyPath: m_Pivot.x
       value: 0

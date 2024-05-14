@@ -1454,7 +1454,7 @@ MonoBehaviour:
   _eye: {fileID: 1786312819878401562}
   _rateOfChange: 5
   _timeSinceLastMove: 0
-  _timeTillMoveBack: 0.05
+  _timeTillMoveBack: 0
 --- !u!50 &6966115382892681071
 Rigidbody2D:
   serializedVersion: 4
