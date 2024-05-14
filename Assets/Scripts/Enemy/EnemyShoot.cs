@@ -89,10 +89,12 @@ namespace Cade.Enemy
                     shotTimer -= Time.deltaTime;
                     
                     //adjusts ragdoll arm rotation based on aimpos
-                    float angle = Vector3.Angle(aimPos, transform.position) + 10;
+                    /*
+                    float angle = Vector3.Angle(aimPos, transform.position);
                     if (aimPos.x < transform.position.x)
                     {
-                        angle += 160;
+                        angle += 270;
+                        Debug.Log("x < x");
                     }
                     
                     if (aimPos.y > transform.position.y && aimPos.x > transform.position.x)
@@ -106,6 +108,7 @@ namespace Cade.Enemy
                     }
 
                     balancer._testFrontArmRotation = angle;
+                    */
                 }
                 else
                 {
