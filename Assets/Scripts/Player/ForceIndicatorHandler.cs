@@ -89,8 +89,8 @@ namespace Tentacle
          */
         private void ApplyVelocity()
         {
-            Debug.Log(_inputReader.InputData.MouseDelta);
-            if (_inputReader.InputData.MouseDelta.magnitude > _deadzone)
+            Debug.Log(_moveDirection.magnitude);
+            if (_moveDirection.magnitude > _deadzone)
             {
                 _rb.velocity = Vector2.Lerp(_rb.velocity, _moveDirection * _movementSpeed, _rateOfChange * Time.deltaTime);
             }
