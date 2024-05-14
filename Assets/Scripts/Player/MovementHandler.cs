@@ -233,10 +233,6 @@ namespace Tentacle
             }
             if (Vector2.Distance(_joint.connectedAnchor, _currentEndPoint) < 0.05 && !_connected && _inputReader.InputData.ShootHold)
             {
-                Debug.Log(transform.position);
-                Debug.Log(_joint.connectedAnchor);
-                Debug.Log(Vector2.Distance(transform.position, _joint.connectedAnchor));
-
                 _joint.distance = Vector2.Distance(transform.position, _joint.connectedAnchor);
                 _connected = true;
             }
