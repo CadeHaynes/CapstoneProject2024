@@ -819,6 +819,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _uiRagdoll: {fileID: 0}
   _healthEffects: {fileID: 1375503868235743857}
+  _healthBar: {fileID: 0}
 --- !u!1 &2195086242108260420
 GameObject:
   m_ObjectHideFlags: 0
@@ -1452,6 +1453,8 @@ MonoBehaviour:
   _inputReader: {fileID: 6380236798489515189}
   _eye: {fileID: 1786312819878401562}
   _rateOfChange: 5
+  _timeSinceLastMove: 0
+  _timeTillMoveBack: 0.05
 --- !u!50 &6966115382892681071
 Rigidbody2D:
   serializedVersion: 4

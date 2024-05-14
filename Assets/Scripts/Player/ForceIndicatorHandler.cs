@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,6 +19,8 @@ namespace Tentacle
         [SerializeField] private InputReader _inputReader;
         [SerializeField] private GameObject _eye;
         [SerializeField] private float _rateOfChange;
+        [SerializeField] private float _timeSinceLastMove;
+        [SerializeField] private float _timeTillMoveBack;
 
         /*
          * _rb is an external reference to a rigidbody.
@@ -30,6 +33,7 @@ namespace Tentacle
          */
         private Vector2 _moveDirection;
         private float _maxForceDistance;
+        private float _time;
 
         /*
          * This method is called when the script is initialised.
@@ -52,6 +56,8 @@ namespace Tentacle
             _distanceJoint.connectedAnchor = Vector2.zero;
             _distanceJoint.distance = _maxForceDistance;
             _distanceJoint.maxDistanceOnly = true;
+            _time = 0;
+            _timeSinceLastMove = 0;
         }
 
         private void OnDisable()
@@ -89,12 +95,13 @@ namespace Tentacle
          */
         private void ApplyVelocity()
         {
-            Debug.Log(_moveDirection.magnitude);
+            _time += Time.deltaTime;
             if (_moveDirection.magnitude > _deadzone)
             {
                 _rb.velocity = Vector2.Lerp(_rb.velocity, _moveDirection * _movementSpeed, _rateOfChange * Time.deltaTime);
+                _timeSinceLastMove = _time;
             }
-            else if(CalculateAppliedForceFraction() > _deadzone)
+            else if(CalculateAppliedForceFraction() > _deadzone && _time - _timeSinceLastMove > _timeTillMoveBack)
             {
                 _rb.velocity = Vector2.Lerp(_rb.velocity,(transform.position - _eye.transform.position).normalized * _movementSpeed, 0.5f * Time.deltaTime);
             }
