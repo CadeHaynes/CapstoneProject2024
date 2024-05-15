@@ -1448,13 +1448,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 563d6b3d0b395b54ca85a052da4b81da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _movementSpeed: 10
+  _movementSpeed: 20
   _deadzone: 0.1
   _inputReader: {fileID: 6380236798489515189}
   _eye: {fileID: 1786312819878401562}
   _rateOfChange: 5
-  _timeSinceLastMove: 0
-  _timeTillMoveBack: 0
 --- !u!50 &6966115382892681071
 Rigidbody2D:
   serializedVersion: 4
