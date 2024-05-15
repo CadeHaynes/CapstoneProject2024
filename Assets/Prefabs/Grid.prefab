@@ -656,7 +656,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _damageType: slash
   _velocityMultiplier: 0.25
-  _minimumDamage: 5
+  _minimumDamage: 3
   _velocityThreshold: 0
 --- !u!250 &7282209159074353210
 PointEffector2D:
