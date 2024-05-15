@@ -22,7 +22,7 @@ namespace Cade.Enemy
         public float _testBackArmRotation;
         public float _testFrontLegRotation;
         public float _testBackLegRotation;
-        public float _testForce = 200f;
+        //public float _testForce = 200f;
         public bool alive = true;
 
         void Start()
@@ -37,32 +37,32 @@ namespace Cade.Enemy
                 //for testing
                 if (muscle.limbGroup == Muscle.Category.Head)
                 {
-                    muscle.restRotation = _testHeadRotation;
+                    muscle.SetRotation(_testHeadRotation);
                 }
                 if (muscle.limbGroup == Muscle.Category.Body)
                 {
-                    muscle.restRotation = _testBodyRotation;
+                    muscle.SetRotation(_testBodyRotation);
                 }
                 if (muscle.limbGroup == Muscle.Category.FrontArm)
                 {
-                    muscle.restRotation = _testFrontArmRotation;
+                    muscle.SetRotation(_testFrontArmRotation);
                 }
                 if (muscle.limbGroup == Muscle.Category.BackArm)
                 {
-                    muscle.restRotation = _testBackArmRotation;
+                    muscle.SetRotation(_testBackArmRotation);
                 }
                 if (muscle.limbGroup == Muscle.Category.FrontLeg)
                 {
-                    muscle.restRotation = _testFrontLegRotation;
+                    muscle.SetRotation(_testFrontLegRotation);
                 }
                 if (muscle.limbGroup == Muscle.Category.BackLeg)
                 {
-                    muscle.restRotation = _testBackLegRotation;
+                    muscle.SetRotation(_testBackLegRotation);
                 }
 
                 if (alive)
                 {
-                    muscle.force = _testForce;
+                    //muscle.force = _testForce;
 
                     muscle.Activate();
                 }
@@ -75,6 +75,7 @@ namespace Cade.Enemy
     {
         public Rigidbody2D bone;
         public float restRotation;
+        float currentRotation;
         public float force;
         public Category limbGroup;
 
@@ -90,7 +91,12 @@ namespace Cade.Enemy
         
         public void Activate()
         {
-            bone.MoveRotation(Mathf.LerpAngle(bone.rotation, restRotation, force * Time.deltaTime));
+            bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, force * Time.deltaTime));
+        }
+
+        public void SetRotation(float newRotation)
+        {
+            currentRotation = restRotation + newRotation;
         }
     }
 }

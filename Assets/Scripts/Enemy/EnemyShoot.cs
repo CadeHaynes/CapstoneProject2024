@@ -89,26 +89,8 @@ namespace Cade.Enemy
                     shotTimer -= Time.deltaTime;
                     
                     //adjusts ragdoll arm rotation based on aimpos
-                    /*
-                    float angle = Vector3.Angle(aimPos, transform.position);
-                    if (aimPos.x < transform.position.x)
-                    {
-                        angle += 270;
-                        Debug.Log("x < x");
-                    }
-                    
-                    if (aimPos.y > transform.position.y && aimPos.x > transform.position.x)
-                    {
-                        angle += 90;
-                        
-                        if (aimPos.x > transform.position.x)
-                        {
-                            angle += 10;
-                        }
-                    }
-
-                    balancer._testFrontArmRotation = angle;
-                    */
+                    AdjustRagdoll
+        (transform.position, aimPos);
                 }
                 else
                 {
@@ -117,6 +99,9 @@ namespace Cade.Enemy
                     //Resets shotTimer when line of sight is blocked
                     shotTimer = fireRate;
                     aimActive = false;
+
+                    AdjustRagdoll
+        (0);
 
                     //Exits if statement if line of sight is blocked
                     return;
@@ -150,6 +135,9 @@ namespace Cade.Enemy
                 //Resets shotTimer when target is out of range
                 shotTimer = fireRate;
                 aimActive = false;
+
+                AdjustRagdoll
+    (0);
             }
         }
 
@@ -213,6 +201,46 @@ namespace Cade.Enemy
             }
 
             isFiring = false;
+        }
+
+        void AdjustRagdoll(float angle)
+        {
+            balancer._testFrontArmRotation = angle;
+        }
+
+        void AdjustRagdoll(Vector3 selfPos, Vector3 targetPos)
+        {
+            Vector3 direction = targetPos - selfPos;
+
+            //float angle = Vector3.Angle(direction.normalized, transform.forward);
+
+            float angle = Vector3.Angle(direction, targetPos) - 90;
+
+            if (selfPos.y < targetPos.y)
+            {
+                if (angle > 0)
+                {
+                    angle += 90;
+                }
+                if (angle < 0)
+                {
+                    angle -= 45;
+                }
+            }
+            
+            Debug.Log(transform.parent.localScale);
+
+            if (targetPos.x > selfPos.x && transform.localScale.x != 1f)
+            {
+                transform.localScale = new Vector3(1, 1, 1);
+            }
+
+            if (targetPos.x < selfPos.x && transform.localScale.x != -1f)
+            {
+                transform.localScale = new Vector3(-1, 1, 1);
+            }
+
+            balancer._testFrontArmRotation = angle;
         }
 
         void OnDrawGizmos()

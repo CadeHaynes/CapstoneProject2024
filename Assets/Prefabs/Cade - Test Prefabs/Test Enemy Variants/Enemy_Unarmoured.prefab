@@ -931,7 +931,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749994}
+  m_ConnectedAnchor: {x: 0, y: -0.49750018}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -970,7 +970,7 @@ Transform:
   m_GameObject: {fileID: 3095837216129005685}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.4583334, z: 0}
+  m_LocalPosition: {x: 0, y: 0.8083335, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1120,7 +1120,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 1.0833333}
+  m_ConnectedAnchor: {x: 0, y: 0.4333334}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1159,7 +1159,7 @@ Transform:
   m_GameObject: {fileID: 4720951584205071683}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.75, z: 0}
+  m_LocalPosition: {x: 0, y: -2.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1309,7 +1309,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.1000001}
+  m_ConnectedAnchor: {x: 0, y: -1.75}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1348,7 +1348,7 @@ Transform:
   m_GameObject: {fileID: 5008148150762407301}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.469, z: 0}
+  m_LocalPosition: {x: 0, y: -0.18100011, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1498,7 +1498,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.77900004}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1537,7 +1537,7 @@ Transform:
   m_GameObject: {fileID: 5129409426463534073}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.75, z: 0}
+  m_LocalPosition: {x: 0, y: -2.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1687,7 +1687,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.1000001}
+  m_ConnectedAnchor: {x: 0, y: -1.75}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2182,7 +2182,7 @@ MonoBehaviour:
   _testBackArmRotation: 0
   _testFrontLegRotation: 0
   _testBackLegRotation: 0
-  _testForce: 500
+  _testForce: 300
   alive: 1
 --- !u!1 &8046978058069723245
 GameObject:
@@ -2213,7 +2213,7 @@ Transform:
   m_GameObject: {fileID: 8046978058069723245}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.65, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2315,7 +2315,7 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0.8}
     oldSize: {x: 0.8125, y: 2.1875}
     newSize: {x: 0.13, y: 0.35}
     adaptiveTilingThreshold: 0.5
@@ -2560,7 +2560,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749994}
+  m_ConnectedAnchor: {x: 0, y: -0.49750018}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2599,7 +2599,7 @@ Transform:
   m_GameObject: {fileID: 8750597585174610343}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.469, z: 0}
+  m_LocalPosition: {x: 0, y: -0.18100011, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2749,7 +2749,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.77900004}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
