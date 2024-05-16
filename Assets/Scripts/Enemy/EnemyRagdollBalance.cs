@@ -24,6 +24,7 @@ namespace Cade.Enemy
         public float _testBackLegRotation;
         //public float _testForce = 200f;
         public bool alive = true;
+        public bool flipped;
 
         void Start()
         {
@@ -37,27 +38,27 @@ namespace Cade.Enemy
                 //for testing
                 if (muscle.limbGroup == Muscle.Category.Head)
                 {
-                    muscle.SetRotation(_testHeadRotation);
+                    muscle.SetRotation(_testHeadRotation, flipped);
                 }
                 if (muscle.limbGroup == Muscle.Category.Body)
                 {
-                    muscle.SetRotation(_testBodyRotation);
+                    muscle.SetRotation(_testBodyRotation, flipped);
                 }
                 if (muscle.limbGroup == Muscle.Category.FrontArm)
                 {
-                    muscle.SetRotation(_testFrontArmRotation);
+                    muscle.SetRotation(_testFrontArmRotation, flipped);
                 }
                 if (muscle.limbGroup == Muscle.Category.BackArm)
                 {
-                    muscle.SetRotation(_testBackArmRotation);
+                    muscle.SetRotation(_testBackArmRotation, flipped);
                 }
                 if (muscle.limbGroup == Muscle.Category.FrontLeg)
                 {
-                    muscle.SetRotation(_testFrontLegRotation);
+                    muscle.SetRotation(_testFrontLegRotation, flipped);
                 }
                 if (muscle.limbGroup == Muscle.Category.BackLeg)
                 {
-                    muscle.SetRotation(_testBackLegRotation);
+                    muscle.SetRotation(_testBackLegRotation, flipped);
                 }
 
                 if (alive)
@@ -94,9 +95,16 @@ namespace Cade.Enemy
             bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, force * Time.deltaTime));
         }
 
-        public void SetRotation(float newRotation)
+        public void SetRotation(float newRotation, bool flip)
         {
-            currentRotation = restRotation + newRotation;
+            if (flip)
+            {
+                currentRotation = -restRotation + newRotation;
+            }
+            else
+            {
+                currentRotation = restRotation + newRotation;
+            }
         }
     }
 }

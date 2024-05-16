@@ -23,6 +23,7 @@ namespace Cade.Enemy
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
         [SerializeField] float cooldown; //determines time between active/inactive
+        [SerializeField] GameObject laser; //allows for activation/deactivation of laser
 
         [Header("Layer Mask Properties - For Targeting")]
         [SerializeField] LayerMask layerMaskIgnore; //determines layers to ignore for raycasting (currently just the enemy-exclusive layer)
@@ -31,6 +32,7 @@ namespace Cade.Enemy
         [Header("Projectile Properties")]
         [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
+        [SerializeField] Transform barrelPos; //where the bullets come out from
 
         [Header("Bullet-Specific Properties")]
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
@@ -89,8 +91,8 @@ namespace Cade.Enemy
                     shotTimer -= Time.deltaTime;
                     
                     //adjusts ragdoll arm rotation based on aimpos
-                    AdjustRagdoll
-        (transform.position, aimPos);
+                    AdjustRagdoll(transform.position, aimPos);
+                    laser.SetActive(true);
                 }
                 else
                 {
@@ -100,8 +102,8 @@ namespace Cade.Enemy
                     shotTimer = fireRate;
                     aimActive = false;
 
-                    AdjustRagdoll
-        (0);
+                    AdjustRagdoll(0);
+                    laser.SetActive(false);
 
                     //Exits if statement if line of sight is blocked
                     return;
@@ -136,8 +138,8 @@ namespace Cade.Enemy
                 shotTimer = fireRate;
                 aimActive = false;
 
-                AdjustRagdoll
-    (0);
+                AdjustRagdoll(0);
+                laser.SetActive(false);
             }
         }
 
@@ -169,7 +171,7 @@ namespace Cade.Enemy
                 Vector2 bulletDirection = rotation * Quaternion.Euler(currentBulletDegree, 0, 0) * Vector3.forward;
 
                 //Fires bullet gameobject at aimed position (Note: this is currently using exampleBullet which isnt a prefab, so setactive is required)
-                GameObject bulletClone = Instantiate(bullet, transform.position, Quaternion.identity);
+                GameObject bulletClone = Instantiate(bullet, barrelPos.position, Quaternion.identity);
                 //bulletClone.SetActive(true);
                 Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
@@ -205,42 +207,40 @@ namespace Cade.Enemy
 
         void AdjustRagdoll(float angle)
         {
-            balancer._testFrontArmRotation = angle;
+            balancer._testFrontArmRotation = angle + transform.rotation.z;
+            balancer._testBackArmRotation = angle + transform.rotation.z;
         }
 
         void AdjustRagdoll(Vector3 selfPos, Vector3 targetPos)
         {
             Vector3 direction = targetPos - selfPos;
+            float angle;
 
-            //float angle = Vector3.Angle(direction.normalized, transform.forward);
-
-            float angle = Vector3.Angle(direction, targetPos) - 90;
-
-            if (selfPos.y < targetPos.y)
+            if (targetPos.x < selfPos.x) //if target is to left of self
             {
-                if (angle > 0)
-                {
-                    angle += 90;
-                }
-                if (angle < 0)
-                {
-                    angle -= 45;
-                }
+                angle = -Vector3.Angle(direction, -transform.up);
+            }
+            else //if target is to right of self
+            {
+                angle = Vector3.Angle(direction, -transform.up);
             }
             
-            Debug.Log(transform.parent.localScale);
+            //Debug.Log(transform.parent.localScale);
 
             if (targetPos.x > selfPos.x && transform.localScale.x != 1f)
             {
                 transform.localScale = new Vector3(1, 1, 1);
+                balancer.flipped = false;
             }
 
             if (targetPos.x < selfPos.x && transform.localScale.x != -1f)
             {
                 transform.localScale = new Vector3(-1, 1, 1);
+                balancer.flipped = true;
             }
 
-            balancer._testFrontArmRotation = angle;
+            balancer._testFrontArmRotation = angle + transform.rotation.z;
+            balancer._testBackArmRotation = angle + transform.rotation.z;
         }
 
         void OnDrawGizmos()
