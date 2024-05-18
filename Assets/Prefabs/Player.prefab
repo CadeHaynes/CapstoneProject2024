@@ -285,7 +285,7 @@ GameObject:
   - component: {fileID: 5791187547351630482}
   - component: {fileID: 4237714287078454465}
   - component: {fileID: 4028141621226543818}
-  m_Layer: 11
+  m_Layer: 7
   m_Name: PlayerDamageSensor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -336,10 +336,10 @@ CapsuleCollider2D:
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
-    m_Bits: 2056
+    m_Bits: 2048
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 6143
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2

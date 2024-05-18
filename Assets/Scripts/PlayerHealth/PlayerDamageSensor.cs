@@ -87,31 +87,49 @@ namespace PlayerHealth
 				_velocities.Dequeue();
 		}
 
+		private Hazard _getHazard(Collider2D collider)
+		{
+			Hazard hazard = collider.transform.GetComponent<Hazard>();
+			
+			if (hazard == null)
+			{
+				Debug.LogError("Collided with object in hazard layer, but the collider does not contain the Hazard script!");
+				return null;
+			}
+
+			return hazard;
+		}
+
+		private void _damage(Hazard hazard)
+		{
+			float velocity = _getMaxVelocity();
+			Damage damage = hazard.GetDamage(velocity);
+
+			if (damage.Severity > 0.0f)
+			{
+				_playerHealth.Damage(damage);
+
+				if (PrintDamageInformation)
+				{
+					Debug.Log("Collision with hazard at velocity: " + velocity);
+					Debug.Log("Collision did " + damage.Severity + " " + damage.Type + " damage.");
+				}
+			}
+		}
+
 		/*
 		 * Gets the 
 		 */
 		public void OnTriggerEnter2D(Collider2D collider)
 		{
-			_hazardAttacher.Attach();
-
-			float velocity = _getMaxVelocity();
-
-			Hazard hazard = collider.transform.GetComponent<Hazard>();
+			Hazard hazard = _getHazard(collider);
 			if (hazard == null)
-			{
-				Debug.LogError("Collided with object in hazard layer, but the collider does not contain the Hazard script!");
 				return;
-			}
 
-			Damage damage = hazard.GetDamage(velocity);
+			if (hazard.IsSharp())
+				_hazardAttacher.Attach();
 
-			if (PrintDamageInformation)
-			{
-				Debug.Log("Collision with hazard at velocity: " + velocity);
-				Debug.Log("Collision did " + damage.Severity + " " + damage.Type + " damage.");
-			}
-
-			_playerHealth.Damage(damage);
+			_damage(hazard);
 		}
 
 		/*
@@ -120,6 +138,19 @@ namespace PlayerHealth
 		public void OnTriggerExit2D(Collider2D collider)
 		{
 			_hazardAttacher.Detach();
+		}
+
+		/*
+		 *
+		 */
+		public void OnTriggerStay2D(Collider2D collider)
+		{
+			Hazard hazard = _getHazard(collider);
+			if (hazard == null)
+				return;
+
+			if (hazard.IsContinuous())
+				_damage(hazard);
 		}
 	}
 }

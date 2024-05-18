@@ -387,7 +387,7 @@ GameObject:
   - component: {fileID: 4167567033012287297}
   - component: {fileID: 8093576149829950493}
   - component: {fileID: 7282209159074353210}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Hazards
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -654,6 +654,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2bfbed93fe854028873622033fa4644, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _isContinuous: 0
+  _isSharp: 1
   _damageType: slash
   _velocityMultiplier: 0.25
   _minimumDamage: 3

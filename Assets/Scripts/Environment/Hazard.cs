@@ -18,10 +18,15 @@ namespace PlayerHealth
 
 	public class Hazard : MonoBehaviour
 	{
-		[SerializeField] private string _damageType;
+		[SerializeField] private bool _isContinuous = false;
+		[SerializeField] private bool _isSharp = false;
+		[SerializeField] private string _damageType = "projectile";
 		[SerializeField] private float _velocityMultiplier;
 		[SerializeField] private float _minimumDamage;
 		[SerializeField] private float _velocityThreshold;
+
+		private readonly float DAMAGE_MIN_WAIT_TIME = 0.01f;
+		private float _lastDamage = 0.0f;
 
 		/*
 		 * Returns the damage of colliding with this hazard at the given velocity.
@@ -35,11 +40,30 @@ namespace PlayerHealth
 			float severity = 0.0f;
 
 			if (velocity > _velocityThreshold)
-			{
 				severity = velocity * _velocityMultiplier + _minimumDamage;
+
+			if (_isContinuous)
+			{
+				float soonestDamageTime = _lastDamage + DAMAGE_MIN_WAIT_TIME;
+				
+				if (soonestDamageTime > Time.time)
+					severity = 0.0f;
 			}
 
+			if (severity > 0.0f)
+				_lastDamage = Time.time;
+
 			return new Damage(severity, _damageType);
+		}
+
+		public bool IsSharp()
+		{
+			return _isSharp;
+		}
+
+		public bool IsContinuous()
+		{
+			return _isContinuous;
 		}
 	}
 }
