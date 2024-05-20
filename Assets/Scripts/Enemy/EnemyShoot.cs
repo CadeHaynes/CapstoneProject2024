@@ -23,7 +23,7 @@ namespace Cade.Enemy
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
         [SerializeField] float cooldown; //determines time between active/inactive
-        [SerializeField] GameObject laser; //allows for activation/deactivation of laser
+        [SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
 
         [Header("Layer Mask Properties - For Targeting")]
         [SerializeField] LayerMask layerMaskIgnore; //determines layers to ignore for raycasting (currently just the enemy-exclusive layer)
@@ -99,7 +99,7 @@ namespace Cade.Enemy
                     
                     //adjusts ragdoll arm rotation based on aimpos
                     AdjustRagdoll(transform.position, aimPos);
-                    laser.SetActive(true);
+                    laserPointer.TurnOn();
                 }
                 else
                 {
@@ -110,7 +110,7 @@ namespace Cade.Enemy
                     aimActive = false;
 
                     AdjustRagdoll(0);
-                    laser.SetActive(false);
+                    laserPointer.TurnOff();
 
                     //Exits if statement if line of sight is blocked
                     return;
@@ -146,7 +146,7 @@ namespace Cade.Enemy
                 aimActive = false;
 
                 AdjustRagdoll(0);
-                laser.SetActive(false);
+                laserPointer.TurnOff();
             }
         }
 
@@ -261,7 +261,7 @@ namespace Cade.Enemy
                 Gizmos.color = Color.clear;
             }
 
-            Gizmos.DrawLine(transform.position, aimPos);
+            //Gizmos.DrawLine(transform.position, aimPos);
         }
     }
 }

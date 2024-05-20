@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
 
-namespace PlayerHealth
+namespace Environment
 {
 	[CustomEditor(typeof(LaserTurret))]
 	public class LaserTurretEditor : Editor
