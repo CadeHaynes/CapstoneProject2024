@@ -5,14 +5,17 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/CadeMainMenuScene.unity
     guid: 70beef90bd9eb86469bf1bd953812268
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/CadesAltTestingScene.unity
     guid: e82b4421515461a41a51345590a376f3
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/1Mini.unity
     guid: 121ce6a2c6a5aa74281caae03ffc2d91
+  - enabled: 1
+    path: Assets/Scenes/Chamber1.unity
+    guid: dd125579adaace54588215847056a949
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
