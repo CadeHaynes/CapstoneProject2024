@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -31,6 +32,9 @@ namespace Tentacle
          */
         private Vector2 _moveDirection;
         private float _maxForceDistance;
+        private float _time;
+        private float _timeLastInput;
+        private float _currentRetractionSpeed;
 
         /*
          * This method is called when the script is initialised.
@@ -42,7 +46,7 @@ namespace Tentacle
             _rb = _eye.GetComponent<Rigidbody2D>();
             _distanceJoint = _eye.GetComponent<DistanceJoint2D>();
             transform.parent = Camera.main.gameObject.transform;
-            transform.localScale = Vector3.one * _maxForceDistance/2.5f;
+            _time = 0;
         }
 
         private void OnEnable()
@@ -53,6 +57,7 @@ namespace Tentacle
             _distanceJoint.connectedAnchor = Vector2.zero;
             _distanceJoint.distance = _maxForceDistance;
             _distanceJoint.maxDistanceOnly = true;
+            _time = 0;
         }
 
         private void OnDisable()
@@ -69,6 +74,7 @@ namespace Tentacle
          */
         private void Update()
         {
+            _time += Time.deltaTime;
             GetMovementDirection();
             ApplyVelocity();
         }
@@ -76,6 +82,8 @@ namespace Tentacle
         public void SetForceInformation(float maxDistance)
         {
             _maxForceDistance = maxDistance;
+            transform.localScale = Vector3.one * _maxForceDistance / 2.5f;
+
         }
 
         private void GetMovementDirection()
@@ -90,17 +98,21 @@ namespace Tentacle
          */
         private void ApplyVelocity()
         {
-            if (_moveDirection.magnitude > _deadzone)
+            if (_moveDirection.magnitude > 0)
             {
                 _rb.velocity = Vector2.Lerp(_rb.velocity, _moveDirection * _movementSpeed, _rateOfChange * Time.deltaTime);
+                _timeLastInput = _time;
+                _currentRetractionSpeed = 0;
             }
-            else if(CalculateAppliedForceFraction() > _deadzone)
+            else if(CalculateAppliedForceFraction() > _deadzone && (_time - _timeLastInput) > 0.05f)
             {
-                _rb.velocity = Vector2.Lerp(_rb.velocity,(transform.position - _eye.transform.position).normalized * _movementSpeed, 0.5f * Time.deltaTime);
+                _currentRetractionSpeed = Mathf.Lerp(_currentRetractionSpeed, _movementSpeed, 0.5f * Time.deltaTime);
+                _rb.velocity = (transform.position - _eye.transform.position).normalized * _currentRetractionSpeed;
             }
-            else
+            else if ((_time - _timeLastInput) > 0.05f)
             {
                 _rb.velocity = Vector2.zero;
+                _eye.transform.localPosition = Vector2.zero;
             }
         }
 

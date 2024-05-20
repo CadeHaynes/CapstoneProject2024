@@ -36,11 +36,13 @@ namespace Tentacle
         {
             _tentacleHandler = GetComponent<TentacleHandler>();
             _inputReader = _tentacleHandler.InputReader;
-            _forceIndicator = _tentacleHandler.ForceIndicator;
 
             _joint = GetComponent<FixedJoint2D>();
+        }
 
-            _forceIndicator.SetForceInformation(_maxForceDistance);
+        private void Start()
+        {
+            _forceIndicator = _tentacleHandler.ForceIndicator;
         }
 
         private void OnEnable()
@@ -52,7 +54,10 @@ namespace Tentacle
         private void OnDisable()
         {
             _joint.enabled = false;
-            _forceIndicator.gameObject.SetActive(false);
+            if (_forceIndicator)
+            {
+                _forceIndicator.gameObject.SetActive(false);
+            }
             _rb.gravityScale = _gravScale;
             _grab = false;
             _connected = false;

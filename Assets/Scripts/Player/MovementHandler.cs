@@ -39,11 +39,15 @@ namespace Tentacle
         {
             _tentacleHandler = GetComponent<TentacleHandler>();
             _inputReader = _tentacleHandler.InputReader;
-            _forceIndicator = _tentacleHandler.ForceIndicator;
 
             _rb = GetComponent<Rigidbody2D>();
             _joint = GetComponent<DistanceJoint2D>();
             _constForce = GetComponent<ConstantForce2D>();
+        }
+
+        private void Start()
+        {
+            _forceIndicator = _tentacleHandler.ForceIndicator;
 
             _forceIndicator.SetForceInformation(_maxForceDistance);
         }
@@ -53,7 +57,10 @@ namespace Tentacle
             _tentacleHandler.DrawLine(Vector2.zero, Vector2.zero, false);
             _joint.enabled = false;
             _constForce.force = Vector2.zero;
-            _forceIndicator.gameObject.SetActive(false);
+            if (_forceIndicator)
+            {
+                _forceIndicator.gameObject.SetActive(false);
+            }
         }
 
         private void Update()
