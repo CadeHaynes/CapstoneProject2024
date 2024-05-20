@@ -10,7 +10,7 @@ namespace Cade.Enemy
 
         public override void Fire() //Instead of firing bullets, will damage the player (damaging functionality to be implemented)
         {
-            Debug.Log("Zap!");
+            if (logMessages) Debug.Log("Zap!");
             renderGizmos = false;
 
             if (Vector3.Distance(target.transform.position, transform.position) <= range)

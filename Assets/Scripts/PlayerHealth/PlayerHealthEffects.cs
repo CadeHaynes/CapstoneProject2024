@@ -12,5 +12,10 @@ namespace PlayerHealth
 		{
 			Instantiate(_bloodParticlesPrefab, transform);
 		}
+
+		public void Zoom()
+		{
+
+		}
 	}
 }

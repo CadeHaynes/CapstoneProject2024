@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class GrenadeExplosion : MonoBehaviour
 {
+    [SerializeField] private bool logMessages = false;
     [SerializeField] float fuseTimer = 3;
     [SerializeField] LayerMask playerLayers;
     [SerializeField] GameObject explosion;
@@ -30,7 +31,7 @@ public class GrenadeExplosion : MonoBehaviour
     void Explode()
     {
         //explosion prefab would be instantiated here
-        Debug.Log("Boom!");
+        if (logMessages) Debug.Log("Boom!");
         Instantiate(explosion, transform.position, Quaternion.identity);
         Destroy(gameObject);
     }

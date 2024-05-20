@@ -16,7 +16,8 @@ namespace Cade.Enemy
         bool isFiring; //controls whether main loop runs if the enemy is firing
 
         [Header("Enemy Properties")]
-        [SerializeField] protected GameObject target;
+        protected GameObject target;
+        [SerializeField] protected bool logMessages = false;
         [SerializeField] protected EnemyRagdollBalance balancer; //reference to the enemyragdollbalance class on ragdoll enemies
         [SerializeField] protected float range; //determines how far the enemy can see + shoot
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
@@ -44,6 +45,13 @@ namespace Cade.Enemy
         {
             shotTimer = fireRate;
             windTimer = windUp;
+            target = GameObject.Find("Player/Ragdoll");
+            if (target == null)
+            {
+                Debug.LogError("EnemyShoot could not find Player/Ragdoll!");
+                return;
+            }
+
         }
 
         void Update()
@@ -83,7 +91,7 @@ namespace Cade.Enemy
                 int colLayer = hit.collider.gameObject.layer;
                 if ((layerMaskTarget & (1 << colLayer)) != 0)
                 {
-                    Debug.Log("Aiming");
+                    if (logMessages) Debug.Log("Aiming");
 
                     //tracks the target's position and increments shotTimer
                     aimPos = mousePos;
@@ -95,7 +103,7 @@ namespace Cade.Enemy
                 }
                 else
                 {
-                    Debug.Log("Line of sight blocked by: " + hit.collider);
+                    if (logMessages) Debug.Log("Line of sight blocked by: " + hit.collider);
 
                     //Resets shotTimer when line of sight is blocked
                     shotTimer = fireRate;
@@ -111,7 +119,7 @@ namespace Cade.Enemy
             else if (windTimer > 0
                     && shotTimer <= 0)
                 {
-                    Debug.Log("Winding UP!");
+                    if (logMessages) Debug.Log("Winding UP!");
 
                     //sets aim direction to the position last aimed at and increments windTimer
                     aimPos = AimDirection(transform.position, aimPos);
@@ -120,7 +128,7 @@ namespace Cade.Enemy
             else if (shotTimer <= 0
                     && windTimer <= 0)
                 {
-                    Debug.Log("Fire!");
+                    if (logMessages) Debug.Log("Fire!");
 
                     StartCoroutine(FireAll());
 
@@ -131,7 +139,7 @@ namespace Cade.Enemy
                 }
             else
             {
-                Debug.Log("Target is out of range!");
+                if (logMessages) Debug.Log("Target is out of range!");
 
                 //Resets shotTimer when target is out of range
                 shotTimer = fireRate;

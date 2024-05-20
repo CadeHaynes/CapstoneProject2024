@@ -256,7 +256,7 @@ TrailRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.25804487
+        value: 0.075118035
         inSlope: -0.5121561
         outSlope: -0.5121561
         tangentMode: 0
@@ -266,11 +266,11 @@ TrailRenderer:
       - serializedVersion: 3
         time: 0.4972229
         value: 0
-        inSlope: -0.54318047
-        outSlope: -0.54318047
+        inSlope: 0.04848518
+        outSlope: 0.04848518
         tangentMode: 0
         weightedMode: 0
-        inWeight: 0.98888856
+        inWeight: 0.50585496
         outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
@@ -402,6 +402,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2bfbed93fe854028873622033fa4644, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _isContinuous: 0
+  _isSharp: 0
   _damageType: projectile
   _velocityMultiplier: 0
   _minimumDamage: 1

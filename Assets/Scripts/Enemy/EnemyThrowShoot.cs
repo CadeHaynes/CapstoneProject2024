@@ -13,7 +13,7 @@ namespace Cade.Enemy
 
         public override void Fire()
         {
-            Debug.Log("Throwing frag!");
+            if (logMessages) Debug.Log("Throwing frag!");
             
             GameObject bulletClone = Instantiate(bullet, transform);
             //bulletClone.SetActive(true);
@@ -33,7 +33,7 @@ namespace Cade.Enemy
 
             actualHeight = Mathf.Max(0, actualHeight);
 
-            Debug.Log(displaceY + " and " + actualHeight);
+            if (logMessages) Debug.Log(displaceY + " and " + actualHeight);
 
             Vector2 velocityY = Vector2.up * Mathf.Sqrt(-2 * Physics.gravity.y * actualHeight);
             Vector2 velocityX = new Vector2(displaceX, 0) / (Mathf.Sqrt(-2 * actualHeight / Physics.gravity.y) + Mathf.Sqrt(2 * (displaceY - actualHeight) / Physics.gravity.y));
