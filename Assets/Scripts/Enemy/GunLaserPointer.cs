@@ -22,12 +22,12 @@ namespace Environment
 
 		public void TurnOn()
 		{
-			_on = true;
+			_startLaser();
 		}
 
 		public void TurnOff()
 		{
-			_on = false;
+			_stopLaser();
 		}
 	}
 }
