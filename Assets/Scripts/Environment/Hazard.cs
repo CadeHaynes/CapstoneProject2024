@@ -20,6 +20,7 @@ namespace PlayerHealth
 	{
 		[SerializeField] private bool _isContinuous = false;
 		[SerializeField] private bool _isSharp = false;
+		[SerializeField] private bool _isDisposable = false;
 		[SerializeField] private string _damageType = "projectile";
 		[SerializeField] private float _velocityMultiplier;
 		[SerializeField] private float _minimumDamage;
@@ -64,6 +65,11 @@ namespace PlayerHealth
 		public bool IsContinuous()
 		{
 			return _isContinuous;
+		}
+
+		public bool IsDisposable()
+		{
+			return _isDisposable;
 		}
 	}
 }

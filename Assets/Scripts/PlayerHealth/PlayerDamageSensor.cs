@@ -130,6 +130,9 @@ namespace PlayerHealth
 				_hazardAttacher.Attach();
 
 			_damage(hazard);
+
+			if (hazard.IsDisposable())
+				Destroy(hazard.gameObject);
 		}
 
 		/*
@@ -137,7 +140,12 @@ namespace PlayerHealth
 		 */
 		public void OnTriggerExit2D(Collider2D collider)
 		{
-			_hazardAttacher.Detach();
+			Hazard hazard = _getHazard(collider);
+			if (hazard == null)
+				return;
+
+			if (hazard.IsSharp())
+				_hazardAttacher.Detach();
 		}
 
 		/*
