@@ -179,13 +179,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 208ffc826dd386f43b5d5add03f92368, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  target: {fileID: 0}
+  logMessages: 0
   balancer: {fileID: 5756413663817003168}
   range: 20
   fireRate: 1
   windUp: 1
   cooldown: 1
-  laser: {fileID: 3099602011556180165}
+  laserPointer: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
@@ -346,7 +346,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -377,7 +377,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.54999995}
+  m_ConnectedAnchor: {x: 0.06239891, y: -0.54999995}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -534,7 +534,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -548,7 +548,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!233 &4816041161583540806
 HingeJoint2D:
   m_ObjectHideFlags: 0
@@ -565,7 +565,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.54999995}
+  m_ConnectedAnchor: {x: 0.06239891, y: -0.54999995}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1534,7 +1534,7 @@ Transform:
   m_GameObject: {fileID: 3779879853074283988}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.8083335, z: 0}
+  m_LocalPosition: {x: 0, y: 0.475, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1632,7 +1632,7 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0.05}
     oldSize: {x: 0.625, y: 0.75}
     newSize: {x: 0.1, y: 0.12}
     adaptiveTilingThreshold: 0.5
@@ -1684,7 +1684,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 0.4333334}
+  m_ConnectedAnchor: {x: 0, y: 0.099999905}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2307,8 +2307,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   muscles:
   - bone: {fileID: 310534556318003843}
-    restRotation: 0
-    force: 150
+    restRotation: -5
+    force: 300
     limbGroup: 1
   - bone: {fileID: 5334058062455007756}
     restRotation: 0
@@ -2339,11 +2339,11 @@ MonoBehaviour:
     force: 300
     limbGroup: 3
   - bone: {fileID: 7346963037951894018}
-    restRotation: 0
+    restRotation: -15
     force: 150
     limbGroup: 4
   - bone: {fileID: 3559997579913972472}
-    restRotation: 0
+    restRotation: -25
     force: 150
     limbGroup: 4
   - bone: {fileID: 3380316709435656038}
@@ -2351,7 +2351,7 @@ MonoBehaviour:
     force: 150
     limbGroup: 4
   - bone: {fileID: 918954688753817448}
-    restRotation: 0
+    restRotation: 15
     force: 150
     limbGroup: 5
   - bone: {fileID: 8817790819771208099}
@@ -3084,7 +3084,7 @@ Transform:
   m_GameObject: {fileID: 8901268185904516407}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.22, z: 0}
+  m_LocalPosition: {x: 0, y: 0.55, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3233,7 +3233,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0.21999979}
+  m_ConnectedAnchor: {x: 0, y: 0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
