@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 namespace Cade.Enemy
@@ -35,7 +36,6 @@ namespace Cade.Enemy
         {
             foreach (Muscle muscle in muscles)
             {
-                //for testing
                 if (muscle.limbGroup == Muscle.Category.Head)
                 {
                     muscle.SetRotation(_testHeadRotation, flipped);
@@ -92,7 +92,24 @@ namespace Cade.Enemy
         
         public void Activate()
         {
-            bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, force * Time.deltaTime));
+            float finalForce = force;
+
+            if (limbGroup == Category.FrontArm || limbGroup == Category.BackArm)
+            {
+                float angleDifference = Mathf.Abs(bone.rotation - currentRotation);
+                //float lerpFactor = Mathf.Clamp01(1f - (angleDifference / 180f));
+                //float finalForce = Mathf.Lerp(0, force, lerpFactor);
+    
+                float exponentialFactor = Mathf.Pow(2, -angleDifference);
+                finalForce = force * exponentialFactor;
+
+                if (finalForce <= force/2)
+                {
+                    finalForce = force/2;
+                }
+            }           
+
+            bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, finalForce * Time.deltaTime));
         }
 
         public void SetRotation(float newRotation, bool flip)

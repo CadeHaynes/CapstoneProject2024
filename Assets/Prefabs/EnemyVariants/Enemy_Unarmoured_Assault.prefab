@@ -368,7 +368,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -903,10 +903,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1210,7 +1210,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1398,7 +1398,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1556,10 +1556,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1832,10 +1832,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2020,10 +2020,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2209,10 +2209,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2292,6 +2292,7 @@ GameObject:
   - component: {fileID: 4070755925178142991}
   - component: {fileID: 6040904296306150192}
   - component: {fileID: 3403132892451549726}
+  - component: {fileID: 6619368882251352206}
   m_Layer: 0
   m_Name: weapon_laser
   m_TagString: Untagged
@@ -2474,6 +2475,18 @@ LineRenderer:
   m_UseWorldSpace: 0
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!114 &6619368882251352206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7539452379360561102}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8083537648424571788
 GameObject:
   m_ObjectHideFlags: 0
@@ -2653,7 +2666,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2715,7 +2728,7 @@ MonoBehaviour:
     limbGroup: 1
   - bone: {fileID: 4853133129834802756}
     restRotation: 0
-    force: 50
+    force: 150
     limbGroup: 0
   - bone: {fileID: 3171057120313828499}
     restRotation: 310
@@ -2952,13 +2965,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 208ffc826dd386f43b5d5add03f92368, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  logMessages: 0
+  logMessages: 1
   balancer: {fileID: 751422481638689417}
   range: 20
   fireRate: 1
   windUp: 1
   cooldown: 1
-  laserPointer: {fileID: 0}
+  laserPointer: {fileID: 6619368882251352206}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
@@ -3120,10 +3133,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
