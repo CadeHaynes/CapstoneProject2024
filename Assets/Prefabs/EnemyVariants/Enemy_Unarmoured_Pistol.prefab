@@ -2276,7 +2276,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3506527955675451462
 Transform:
   m_ObjectHideFlags: 0
@@ -2340,27 +2340,27 @@ MonoBehaviour:
     limbGroup: 3
   - bone: {fileID: 7346963037951894018}
     restRotation: -15
-    force: 150
+    force: 300
     limbGroup: 4
   - bone: {fileID: 3559997579913972472}
     restRotation: -25
-    force: 150
+    force: 300
     limbGroup: 4
   - bone: {fileID: 3380316709435656038}
     restRotation: 0
-    force: 150
+    force: 300
     limbGroup: 4
   - bone: {fileID: 918954688753817448}
     restRotation: 15
-    force: 150
+    force: 300
     limbGroup: 5
   - bone: {fileID: 8817790819771208099}
     restRotation: 0
-    force: 150
+    force: 300
     limbGroup: 5
   - bone: {fileID: 2871236535932760206}
     restRotation: 0
-    force: 150
+    force: 300
     limbGroup: 5
   _testHeadRotation: 0
   _testBodyRotation: 0

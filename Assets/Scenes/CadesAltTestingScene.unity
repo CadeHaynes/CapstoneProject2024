@@ -8557,18 +8557,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 47299122335588528, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.475
-      objectReference: {fileID: 0}
-    - target: {fileID: 2871236535932760206, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: m_Mass
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 3380316709435656038, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: m_Mass
-      value: 10
-      objectReference: {fileID: 0}
     - target: {fileID: 3506527955675451462, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.56
@@ -8609,55 +8597,72 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4485733723476544152, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.55
-      objectReference: {fileID: 0}
     - target: {fileID: 5065425284852352937, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
       propertyPath: m_Name
       value: Enemy_Unarmoured_Pistol
       objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[0].force
-      value: 300
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[1].force
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[0].restRotation
-      value: -5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[8].restRotation
-      value: -15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[9].restRotation
-      value: -25
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[10].restRotation
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[11].restRotation
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: muscles.Array.data[12].restRotation
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8834732898585805683, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: target
-      value: 
-      objectReference: {fileID: 153786099}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
+--- !u!1001 &1708615325115073583
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -16.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2381460744200878431, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2648874155274426131, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
+      propertyPath: m_Name
+      value: Enemy_Unarmoured_Shotgun
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4978e43a61ff89d4f8d25c2c8a01da3f, type: 3}
 --- !u!1001 &6594627998468734318
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8666,46 +8671,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[0].force
-      value: 300
+    - target: {fileID: 1337344476870644878, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[8].force
-      value: 300
+    - target: {fileID: 1337344476870644878, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[9].force
-      value: 300
+    - target: {fileID: 2196475718499266164, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[10].force
-      value: 300
+    - target: {fileID: 2196475718499266164, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[11].force
-      value: 300
+    - target: {fileID: 3171057120313828499, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[12].force
-      value: 300
+    - target: {fileID: 3171057120313828499, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[13].force
-      value: 300
+    - target: {fileID: 4999180001623063809, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[2].restRotation
-      value: 310
+    - target: {fileID: 4999180001623063809, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 751422481638689417, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: muscles.Array.data[3].restRotation
-      value: 40
+    - target: {fileID: 5646446713732951086, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 3583204065254046037, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
-      propertyPath: target
-      value: 
-      objectReference: {fileID: 153786099}
+    - target: {fileID: 5646446713732951086, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 6176016793657762008, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.75
@@ -8753,6 +8758,14 @@ PrefabInstance:
     - target: {fileID: 8301885668155821477, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9181923873514830462, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9181923873514830462, guid: 73dba93074f1e144eae97ab0a811bf17, type: 3}
+      propertyPath: m_GravityScale
+      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8922,3 +8935,4 @@ SceneRoots:
   - {fileID: 954391012}
   - {fileID: 1124074131820590478}
   - {fileID: 6594627998468734318}
+  - {fileID: 1708615325115073583}
