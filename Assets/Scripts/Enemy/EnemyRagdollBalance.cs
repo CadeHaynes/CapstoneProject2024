@@ -94,7 +94,7 @@ namespace Cade.Enemy
         {
             float finalForce = force;
 
-            if (limbGroup == Category.FrontArm || limbGroup == Category.BackArm)
+            if (limbGroup == Category.FrontArm)
             {
                 float angleDifference = Mathf.Abs(bone.rotation - currentRotation);
                 //float lerpFactor = Mathf.Clamp01(1f - (angleDifference / 180f));
