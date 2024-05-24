@@ -32,7 +32,7 @@ namespace Cade.Enemy
         [Header("Projectile Properties")]
         [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
-        [SerializeField] Transform barrelPos; //where the bullets come out from
+        [SerializeField] protected Transform barrelPos; //where the bullets come out from
 
         [Header("Bullet-Specific Properties")]
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)

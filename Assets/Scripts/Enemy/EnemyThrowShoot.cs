@@ -15,7 +15,7 @@ namespace Cade.Enemy
         {
             if (logMessages) Debug.Log("Throwing frag!");
             
-            GameObject bulletClone = Instantiate(bullet, transform);
+            GameObject bulletClone = Instantiate(bullet, barrelPos.position, Quaternion.identity);
             //bulletClone.SetActive(true);
             Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
