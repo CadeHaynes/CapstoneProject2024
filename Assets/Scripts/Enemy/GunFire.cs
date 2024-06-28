@@ -14,6 +14,7 @@ namespace Cade.Enemy
         [SerializeField] protected Transform barrelPos; //where the bullets come out from
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
+        private float autoShootTimer;
 
         [Header("Bullet-Specific Properties")]
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
@@ -21,6 +22,7 @@ namespace Cade.Enemy
         [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
         [SerializeField] protected float bulletSpeed; //determines bullet speed
         [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
+        private Vector2 previousBulletDirection;
 
         public float FireRate
         {
@@ -48,12 +50,7 @@ namespace Cade.Enemy
 
         void Start()
         {
-            
-        }
-
-        void Update()
-        {
-            
+            autoShootTimer = fireRate;
         }
 
         public virtual void Fire(Vector3 aimPos)
@@ -74,12 +71,14 @@ namespace Cade.Enemy
                     }
 
                     //Sets direction of the bullets
-                    Quaternion rotation = Quaternion.LookRotation(aimPos - transform.position);     
+                    Quaternion rotation = Quaternion.Euler(0,0,currentBulletDegree) * barrelPos.rotation;     
 
-                    Vector2 bulletDirection = rotation * Quaternion.Euler(currentBulletDegree, 0, 0) * Vector3.forward;
+                    Vector2 bulletDirection = rotation * Vector2.down;
+
+                    //if (previousBulletDirection != Vector2.zero) bulletDirection = previousBulletDirection;
 
                     //Fires bullet gameobject at aimed position
-                    GameObject bulletClone = Instantiate(bullet, barrelPos.position, Quaternion.identity);
+                    GameObject bulletClone = Instantiate(bullet, barrelPos.position, barrelPos.rotation);
                     //bulletClone.SetActive(true);
                     Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
@@ -94,23 +93,40 @@ namespace Cade.Enemy
                         finalBulletSpeed = bulletSpeed;
                     }
 
-                    bulletRb.velocity = bulletDirection.normalized * finalBulletSpeed;
+                    bulletRb.velocity = bulletDirection * finalBulletSpeed;
                 }
         }
 
         public IEnumerator FireAll(Vector3 aimPos) //Calls Fire() for each wave of bullets shot
+        {
+            isFiring = true;
+            previousBulletDirection = Vector2.zero;
+
+            Fire(aimPos);
+
+            for (int i = 1; i < bulletNo; i++)
             {
-                isFiring = true;
-
+                yield return new WaitForSeconds(0.1f); //Set to a fixed variable at some point for easier adjustment between enemies
                 Fire(aimPos);
-
-                for (int i = 1; i < bulletNo; i++)
-                {
-                    yield return new WaitForSeconds(0.1f); //Set to a fixed variable at some point for easier adjustment between enemies
-                    Fire(aimPos);
-                }
-
-                isFiring = false;
             }
+
+            isFiring = false;
+        }
+
+        public void AutoFire(Vector3 aimPos)
+        {
+            if (autoShootTimer > 0)
+            {
+                if (!isFiring)
+                {
+                    autoShootTimer -= Time.deltaTime;
+                }
+            }
+            else
+            {
+                StartCoroutine(FireAll(aimPos));
+                autoShootTimer = fireRate;
+            }
+        }
     }
 }

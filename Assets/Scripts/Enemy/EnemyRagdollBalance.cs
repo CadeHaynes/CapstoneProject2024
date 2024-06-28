@@ -5,17 +5,15 @@ using UnityEngine;
 
 namespace Cade.Enemy
 {
-    /*
-    TO DO:
-    - Make certain limbs accessible and modifiable by outside scripts
-        (so the enemyShoot script would rotate arms + head to point at aimed position)
-    - Stop balancing when enemy is killed/stunned/whatever
-        (will just when a bool is set to true for testing)
-    */
     public class EnemyRagdollBalance : MonoBehaviour
     {
         public Muscle[] muscles;
+
+        [Header("Item Drop Variables")]
+        [SerializeField] GameObject drop;
+        [SerializeField] GameObject heldByRagdoll;
         
+        [Header("Limb Rotation Variables - Testing Only")]
         //testing only
         public float _testHeadRotation;
         public float _testBodyRotation;
@@ -66,6 +64,14 @@ namespace Cade.Enemy
                     //muscle.force = _testForce;
 
                     muscle.Activate();
+                }
+                else
+                {
+                    if (drop && heldByRagdoll && heldByRagdoll.activeSelf)
+                    {
+                        heldByRagdoll.SetActive(false);
+                        /*GameObject inGameDrop = */Instantiate(drop, heldByRagdoll.transform.position, heldByRagdoll.transform.rotation);
+                    }
                 }
             }
         }

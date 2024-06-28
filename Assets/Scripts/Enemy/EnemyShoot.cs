@@ -62,97 +62,100 @@ namespace Cade.Enemy
 
         void Update()
         {
-            aimActive = true;
-
-            if (target == null)
+            if (gun && gun.activeSelf)
             {
-                return;
-            }
+                aimActive = true;
 
-            //Disables Aim-Visualisation for Gizmos if firing
-            if (fire.IsFiring)
-            {
-                aimActive = false;
-                return;
-            }
-
-            //Increments cooldownTimer if it is set.
-            //Sets aimActive to false.
-            if (cooldownTimer > 0)
-            {
-                cooldownTimer -= Time.deltaTime;
-                aimActive = false;
-                return;
-            }
-
-            Vector3 mousePos = target.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layerMaskIgnore);
-
-            //Aiming & Shooting Code
-            if (shotTimer > 0 
-                && Vector3.Distance(mousePos, transform.position) <= range //This may be redundant due to raycast range
-                && hit) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
-            {
-                //Checks if the raycast collided with an object of the target layers (this should only be the layers exclusive to the player and their body parts)
-                int colLayer = hit.collider.gameObject.layer;
-                if ((layerMaskTarget & (1 << colLayer)) != 0)
+                if (target == null)
                 {
-                    if (logMessages) Debug.Log("Aiming");
-
-                    //tracks the target's position and increments shotTimer
-                    aimPos = mousePos;
-                    shotTimer -= Time.deltaTime;
-                    
-                    //adjusts ragdoll arm rotation based on aimpos
-                    AdjustRagdoll(transform.position, aimPos);
-                    fire.LaserPointer.TurnOn();
+                    return;
                 }
+
+                //Disables Aim-Visualisation for Gizmos if firing
+                if (fire.IsFiring)
+                {
+                    aimActive = false;
+                    return;
+                }
+
+                //Increments cooldownTimer if it is set.
+                //Sets aimActive to false.
+                if (cooldownTimer > 0)
+                {
+                    cooldownTimer -= Time.deltaTime;
+                    aimActive = false;
+                    return;
+                }
+
+                Vector3 mousePos = target.transform.position; //This is an outdated name, functionally, mousePos is the Target's Position
+                RaycastHit2D hit = Physics2D.Raycast(transform.position, new Vector2(mousePos.x - transform.position.x, mousePos.y - transform.position.y), range, ~layerMaskIgnore);
+
+                //Aiming & Shooting Code
+                if (shotTimer > 0 
+                    && Vector3.Distance(mousePos, transform.position) <= range //This may be redundant due to raycast range
+                    && hit) //Effectively, this checks if the enemy has line of sight on the target and is ready to shoot
+                {
+                    //Checks if the raycast collided with an object of the target layers (this should only be the layers exclusive to the player and their body parts)
+                    int colLayer = hit.collider.gameObject.layer;
+                    if ((layerMaskTarget & (1 << colLayer)) != 0)
+                    {
+                        if (logMessages) Debug.Log("Aiming");
+
+                        //tracks the target's position and increments shotTimer
+                        aimPos = mousePos;
+                        shotTimer -= Time.deltaTime;
+                        
+                        //adjusts ragdoll arm rotation based on aimpos
+                        AdjustRagdoll(transform.position, aimPos);
+                        fire.LaserPointer.TurnOn();
+                    }
+                    else
+                    {
+                        if (logMessages) Debug.Log("Line of sight blocked by: " + hit.collider);
+
+                        //Resets shotTimer when line of sight is blocked
+                        shotTimer = fire.FireRate;
+                        aimActive = false;
+
+                        AdjustRagdoll(0);
+                        fire.LaserPointer.TurnOff();
+
+                        //Exits if statement if line of sight is blocked
+                        return;
+                    }                
+                }
+                else if (windTimer > 0
+                        && shotTimer <= 0)
+                    {
+                        if (logMessages) Debug.Log("Winding UP!");
+
+                        //sets aim direction to the position last aimed at and increments windTimer
+                        aimPos = AimDirection(transform.position, aimPos);
+                        windTimer -= Time.deltaTime;
+                    }
+                else if (shotTimer <= 0
+                        && windTimer <= 0)
+                    {
+                        if (logMessages) Debug.Log("Fire!");
+
+                        StartCoroutine(fire.FireAll(aimPos));
+
+                        //Resets timers
+                        shotTimer = fire.FireRate;
+                        windTimer = windUp;
+                        cooldownTimer = cooldown;
+                    }
                 else
                 {
-                    if (logMessages) Debug.Log("Line of sight blocked by: " + hit.collider);
+                    if (logMessages) Debug.Log("Target is out of range!");
 
-                    //Resets shotTimer when line of sight is blocked
+                    //Resets shotTimer when target is out of range
                     shotTimer = fire.FireRate;
                     aimActive = false;
 
                     AdjustRagdoll(0);
                     fire.LaserPointer.TurnOff();
-
-                    //Exits if statement if line of sight is blocked
-                    return;
-                }                
-            }
-            else if (windTimer > 0
-                    && shotTimer <= 0)
-                {
-                    if (logMessages) Debug.Log("Winding UP!");
-
-                    //sets aim direction to the position last aimed at and increments windTimer
-                    aimPos = AimDirection(transform.position, aimPos);
-                    windTimer -= Time.deltaTime;
                 }
-            else if (shotTimer <= 0
-                    && windTimer <= 0)
-                {
-                    if (logMessages) Debug.Log("Fire!");
-
-                    StartCoroutine(fire.FireAll(aimPos));
-
-                    //Resets timers
-                    shotTimer = fire.FireRate;
-                    windTimer = windUp;
-                    cooldownTimer = cooldown;
-                }
-            else
-            {
-                if (logMessages) Debug.Log("Target is out of range!");
-
-                //Resets shotTimer when target is out of range
-                shotTimer = fire.FireRate;
-                aimActive = false;
-
-                AdjustRagdoll(0);
-                fire.LaserPointer.TurnOff();
             }
         }
 

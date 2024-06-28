@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Cade.Enemy;
 using UnityEngine;
 
 namespace Tentacle
@@ -76,6 +77,8 @@ namespace Tentacle
 
             HandleShootTime();
             _tentacleHandler.DrawLine(transform.position, _currentEndPoint, _grab);
+
+            ManageHeldGun();
         }
         private void AimingAtValidObject()
         {
@@ -177,6 +180,25 @@ namespace Tentacle
             if (Vector2.Distance(_connectedObject.transform.position, _currentEndPoint) < 0.05 && _grab)
             {
                 _connected = true;
+            }
+        }
+
+        //ManageHeldGun simply rotates a held gun away from the player, and then calls a timed "fire" method
+        private void ManageHeldGun()
+        {
+            if (!_grab)
+            {
+                return;
+            }
+
+            var gunCheck = _connectedObject.GetComponent<GunFire>();
+
+            if (gunCheck)
+            {
+                Vector2 pos = transform.position;
+                Vector2 dir = _currentEndPoint - pos;
+                _connectedObject.transform.rotation = Quaternion.FromToRotation(Vector3.down, dir);
+                gunCheck.AutoFire(pos); //As long as the player cannot pick up and fire grenades, the actual value of the parameter here doesn't matter
             }
         }
     }
