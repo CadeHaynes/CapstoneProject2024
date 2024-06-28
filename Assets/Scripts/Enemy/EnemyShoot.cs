@@ -13,23 +13,25 @@ namespace Cade.Enemy
         float windTimer; //stores time between windup and shot
         float cooldownTimer; //stores time between cooldown
         bool aimActive; //Mainly used for Gizmo visualisation
-        bool isFiring; //controls whether main loop runs if the enemy is firing
+        //bool isFiring; //controls whether main loop runs if the enemy is firing
 
         [Header("Enemy Properties")]
         protected GameObject target;
         [SerializeField] protected bool logMessages = false;
         [SerializeField] protected EnemyRagdollBalance balancer; //reference to the enemyragdollbalance class on ragdoll enemies
         [SerializeField] protected float range; //determines how far the enemy can see + shoot
-        [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
+        //[SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] float windUp; //determines how long the wind up is on each shot        
         [SerializeField] float cooldown; //determines time between active/inactive
-        [SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
+        //[SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
+        [SerializeField] GameObject gun;
+        GunFire fire;
 
         [Header("Layer Mask Properties - For Targeting")]
         [SerializeField] LayerMask layerMaskIgnore; //determines layers to ignore for raycasting (currently just the enemy-exclusive layer)
         [SerializeField] LayerMask layerMaskTarget; //determines layers to target (currently just player & bodypart layers)
         
-        [Header("Projectile Properties")]
+        /*[Header("Projectile Properties")]
         [SerializeField] protected GameObject bullet; //sets the projectile to be shot by the enemy
         [SerializeField] int bulletNo; //number of bullets shot (successively, not at the same time)
         [SerializeField] protected Transform barrelPos; //where the bullets come out from
@@ -39,11 +41,15 @@ namespace Cade.Enemy
         [Range(0, 360)]
         [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
         [SerializeField] protected float bulletSpeed; //determines bullet speed
-        [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
+        [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used*/
 
         void Start()
         {
-            shotTimer = fireRate;
+            if (gun.GetComponent<GunFire>())
+            {
+                fire = gun.GetComponent<GunFire>();
+                shotTimer = fire.FireRate;
+            }
             windTimer = windUp;
             target = GameObject.Find("Player/Ragdoll");
             if (target == null)
@@ -64,7 +70,7 @@ namespace Cade.Enemy
             }
 
             //Disables Aim-Visualisation for Gizmos if firing
-            if (isFiring)
+            if (fire.IsFiring)
             {
                 aimActive = false;
                 return;
@@ -99,18 +105,18 @@ namespace Cade.Enemy
                     
                     //adjusts ragdoll arm rotation based on aimpos
                     AdjustRagdoll(transform.position, aimPos);
-                    laserPointer.TurnOn();
+                    fire.LaserPointer.TurnOn();
                 }
                 else
                 {
                     if (logMessages) Debug.Log("Line of sight blocked by: " + hit.collider);
 
                     //Resets shotTimer when line of sight is blocked
-                    shotTimer = fireRate;
+                    shotTimer = fire.FireRate;
                     aimActive = false;
 
                     AdjustRagdoll(0);
-                    laserPointer.TurnOff();
+                    fire.LaserPointer.TurnOff();
 
                     //Exits if statement if line of sight is blocked
                     return;
@@ -130,10 +136,10 @@ namespace Cade.Enemy
                 {
                     if (logMessages) Debug.Log("Fire!");
 
-                    StartCoroutine(FireAll());
+                    StartCoroutine(fire.FireAll(aimPos));
 
                     //Resets timers
-                    shotTimer = fireRate;
+                    shotTimer = fire.FireRate;
                     windTimer = windUp;
                     cooldownTimer = cooldown;
                 }
@@ -142,11 +148,11 @@ namespace Cade.Enemy
                 if (logMessages) Debug.Log("Target is out of range!");
 
                 //Resets shotTimer when target is out of range
-                shotTimer = fireRate;
+                shotTimer = fire.FireRate;
                 aimActive = false;
 
                 AdjustRagdoll(0);
-                laserPointer.TurnOff();
+                fire.LaserPointer.TurnOff();
             }
         }
 
@@ -155,7 +161,7 @@ namespace Cade.Enemy
             return enemyPos + (targetPos - enemyPos).normalized * range;
         }
 
-        public virtual void Fire() //Fires a group of bullets at once
+        /*public virtual void Fire() //Fires a group of bullets at once
         {
             float bulletDegree = spreadDegree / (spreadNo - 1);
                     
@@ -195,9 +201,9 @@ namespace Cade.Enemy
 
                 bulletRb.velocity = bulletDirection.normalized * finalBulletSpeed;
             }
-        }
+        }*/
 
-        IEnumerator FireAll() //Calls Fire() for each wave of bullets shot
+        /*IEnumerator FireAll() //Calls Fire() for each wave of bullets shot
         {
             isFiring = true;
 
@@ -210,7 +216,7 @@ namespace Cade.Enemy
             }
 
             isFiring = false;
-        }
+        }*/
 
         void AdjustRagdoll(float angle)
         {

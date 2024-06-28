@@ -10,7 +10,7 @@ namespace Cade.Enemy
         [Header("Grenade-Specific Properties")]
         [SerializeField] float height = 2;
 
-        public override void Fire()
+        /*public override void Fire()
         {
             if (logMessages) Debug.Log("Throwing frag!");
             
@@ -22,7 +22,7 @@ namespace Cade.Enemy
             bulletRb.velocity = InitialVelocity();
             
             bulletClone.GetComponent<TemporaryCollisionControl>().SetTarget(target.transform.position);
-        }
+        }*/
 
         Vector2 InitialVelocity()
         {

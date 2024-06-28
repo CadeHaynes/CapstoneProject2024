@@ -368,7 +368,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -903,10 +903,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -954,6 +954,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3328720031702789155}
   - component: {fileID: 2597602555577102943}
+  - component: {fileID: 6919862667374537006}
   m_Layer: 0
   m_Name: weapon_assault
   m_TagString: Untagged
@@ -1032,6 +1033,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &6919862667374537006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1717759246201159410}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d26d07a2ec5e4c468969b3822b45d0f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bullet: {fileID: 3851529463915834737, guid: ac96b1a253fde464ca0b5c9368637158, type: 3}
+  bulletNo: 3
+  barrelPos: {fileID: 1345998832451904083}
+  fireRate: 1
+  laserPointer: {fileID: 6619368882251352206}
+  spreadNo: 1
+  spreadDegree: 30
+  bulletSpeed: 50
+  randBulletSpread: 1
 --- !u!1 &2515597852602603154
 GameObject:
   m_ObjectHideFlags: 0
@@ -1210,7 +1232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1398,7 +1420,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1556,10 +1578,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1832,10 +1854,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2020,10 +2042,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2209,10 +2231,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2679,7 +2701,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2981,23 +3003,15 @@ MonoBehaviour:
   logMessages: 1
   balancer: {fileID: 751422481638689417}
   range: 20
-  fireRate: 1
   windUp: 1
   cooldown: 1
-  laserPointer: {fileID: 6619368882251352206}
+  gun: {fileID: 1717759246201159410}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
-  bullet: {fileID: 3851529463915834737, guid: ac96b1a253fde464ca0b5c9368637158, type: 3}
-  bulletNo: 3
-  barrelPos: {fileID: 1345998832451904083}
-  spreadNo: 1
-  spreadDegree: 15
-  bulletSpeed: 50
-  randBulletSpread: 1
 --- !u!1 &8754942947077362980
 GameObject:
   m_ObjectHideFlags: 0
@@ -3146,10 +3160,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.0001
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 0.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2

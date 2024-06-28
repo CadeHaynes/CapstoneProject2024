@@ -182,23 +182,15 @@ MonoBehaviour:
   logMessages: 0
   balancer: {fileID: 5756413663817003168}
   range: 20
-  fireRate: 1
   windUp: 1
   cooldown: 1
-  laserPointer: {fileID: 447187990200967160}
+  gun: {fileID: 2969497864659750843}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
-  bullet: {fileID: 3851529463915834737, guid: ac96b1a253fde464ca0b5c9368637158, type: 3}
-  bulletNo: 1
-  barrelPos: {fileID: 7568427474031343066}
-  spreadNo: 1
-  spreadDegree: 15
-  bulletSpeed: 50
-  randBulletSpread: 1
 --- !u!1 &731262561653328706
 GameObject:
   m_ObjectHideFlags: 0
@@ -963,6 +955,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1284088811392377727}
   - component: {fileID: 8115190009381934446}
+  - component: {fileID: 6331677764911734461}
   m_Layer: 0
   m_Name: weapon_pistol
   m_TagString: Untagged
@@ -1041,6 +1034,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &6331677764911734461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2969497864659750843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d26d07a2ec5e4c468969b3822b45d0f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bullet: {fileID: 3851529463915834737, guid: ac96b1a253fde464ca0b5c9368637158, type: 3}
+  bulletNo: 1
+  barrelPos: {fileID: 7568427474031343066}
+  fireRate: 1
+  laserPointer: {fileID: 447187990200967160}
+  spreadNo: 1
+  spreadDegree: 30
+  bulletSpeed: 50
+  randBulletSpread: 1
 --- !u!1 &3067616255756577814
 GameObject:
   m_ObjectHideFlags: 0

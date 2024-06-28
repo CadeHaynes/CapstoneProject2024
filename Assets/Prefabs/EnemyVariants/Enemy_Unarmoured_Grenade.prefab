@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8482179185534269399}
   - component: {fileID: 4738017493969830609}
   - component: {fileID: 8319932074698634638}
+  - component: {fileID: 5490141912410292584}
   m_Layer: 3
   m_Name: Enemy_Body
   m_TagString: Untagged
@@ -174,7 +175,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 990457248872627842}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 83ab52d8a4ea6aa468957ece20a515d4, type: 3}
   m_Name: 
@@ -182,24 +183,40 @@ MonoBehaviour:
   logMessages: 0
   balancer: {fileID: 4101756455857046623}
   range: 20
-  fireRate: 1
   windUp: 1
   cooldown: 1
-  laserPointer: {fileID: 4589670698875705441}
+  gun: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
-  bullet: {fileID: 4200264392520303665, guid: f8bb078dc41c25841953c025b1df1f62, type: 3}
-  bulletNo: 1
-  barrelPos: {fileID: 2053370730715930109}
-  spreadNo: 0
-  spreadDegree: 0
-  bulletSpeed: 0
-  randBulletSpread: 0
   height: 2
+--- !u!114 &5490141912410292584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 990457248872627842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 208ffc826dd386f43b5d5add03f92368, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  logMessages: 0
+  balancer: {fileID: 4101756455857046623}
+  range: 20
+  windUp: 1
+  cooldown: 1
+  gun: {fileID: 6512969959717210092}
+  layerMaskIgnore:
+    serializedVersion: 2
+    m_Bits: 3080
+  layerMaskTarget:
+    serializedVersion: 2
+    m_Bits: 192
 --- !u!1 &2911408201389673772
 GameObject:
   m_ObjectHideFlags: 0
@@ -799,7 +816,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2053370730715930109}
-  - {fileID: 4281676484353166353}
   m_Father: {fileID: 8244395423506045189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &245107502581905915
@@ -1531,6 +1547,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2053370730715930109}
+  - component: {fileID: 6053952857301425369}
   m_Layer: 0
   m_Name: bulletPosition
   m_TagString: Untagged
@@ -1553,6 +1570,29 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1905955894162869996}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6053952857301425369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6512969959717210092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f758657206297ba448d2c3b88cdfd49c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bullet: {fileID: 4200264392520303665, guid: f8bb078dc41c25841953c025b1df1f62, type: 3}
+  bulletNo: 1
+  barrelPos: {fileID: 2053370730715930109}
+  fireRate: 1
+  laserPointer: {fileID: 4589670698875705441}
+  spreadNo: 0
+  spreadDegree: 0
+  bulletSpeed: 0
+  randBulletSpread: 0
+  height: 2
+  balancer: {fileID: 4101756455857046623}
 --- !u!1 &6964706522504980911
 GameObject:
   m_ObjectHideFlags: 0
@@ -1774,7 +1814,8 @@ Transform:
   m_LocalPosition: {x: 0, y: -0.625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 4281676484353166353}
   m_Father: {fileID: 1247205004439671228}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5383604235807022021
@@ -2929,15 +2970,15 @@ MonoBehaviour:
     force: 150
     limbGroup: 0
   - bone: {fileID: 5806359508166591497}
-    restRotation: -310
+    restRotation: 225
     force: 300
     limbGroup: 2
   - bone: {fileID: 4571757599415239845}
-    restRotation: -40
+    restRotation: 135
     force: 300
     limbGroup: 2
   - bone: {fileID: 2414868440605852007}
-    restRotation: 0
+    restRotation: 135
     force: 300
     limbGroup: 2
   - bone: {fileID: 6305156244503733491}
@@ -3013,11 +3054,11 @@ Transform:
   m_GameObject: {fileID: 9082341320252839582}
   serializedVersion: 2
   m_LocalRotation: {x: 1, y: -0, z: -0, w: 0}
-  m_LocalPosition: {x: 0.6420002, y: 1.8450003, z: 0.068257794}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1905955894162869996}
+  m_Father: {fileID: 3805735326038831351}
   m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
 --- !u!212 &7785238810382541642
 SpriteRenderer:

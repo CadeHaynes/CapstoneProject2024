@@ -8,7 +8,7 @@ namespace Cade.Enemy
     {
         bool renderGizmos = false; //for testing (raycasts a hit)
 
-        public override void Fire() //Instead of firing bullets, will damage the player (damaging functionality to be implemented)
+        /*public override void Fire() //Instead of firing bullets, will damage the player (damaging functionality to be implemented)
         {
             if (logMessages) Debug.Log("Zap!");
             renderGizmos = false;
@@ -18,7 +18,7 @@ namespace Cade.Enemy
                 //This is where you would call the methods/scripts which would damage the player/target
                 renderGizmos = true;
             }
-        }
+        }*/
 
         void OnDrawGizmos()
         {
