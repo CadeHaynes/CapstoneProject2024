@@ -15,6 +15,7 @@ namespace Cade.Enemy
         [SerializeField] float fireRate; //determines how long between each shot (lower = faster)
         [SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
         private float autoShootTimer;
+        private bool isPlayer = false;
 
         [Header("Bullet-Specific Properties")]
         [SerializeField] int spreadNo; //number of bullets shot (same time, not successively)
@@ -22,7 +23,7 @@ namespace Cade.Enemy
         [SerializeField] float spreadDegree; //value of spread in degrees - limited between 0-360
         [SerializeField] protected float bulletSpeed; //determines bullet speed
         [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
-        private Vector2 previousBulletDirection;
+        //private Vector2 previousBulletDirection;
 
         public float FireRate
         {
@@ -82,6 +83,8 @@ namespace Cade.Enemy
                     //bulletClone.SetActive(true);
                     Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
+                    if (isPlayer) bullet.layer = LayerMask.NameToLayer("PlayerProjectile");
+
                     //randomizes the bullet spread by 10% if randBulletSpread is enabled
                     float finalBulletSpeed;
                     if (randBulletSpread)
@@ -100,7 +103,7 @@ namespace Cade.Enemy
         public IEnumerator FireAll(Vector3 aimPos) //Calls Fire() for each wave of bullets shot
         {
             isFiring = true;
-            previousBulletDirection = Vector2.zero;
+            //previousBulletDirection = Vector2.zero;
 
             Fire(aimPos);
 
@@ -124,6 +127,7 @@ namespace Cade.Enemy
             }
             else
             {
+                isPlayer = true;
                 StartCoroutine(FireAll(aimPos));
                 autoShootTimer = fireRate;
             }

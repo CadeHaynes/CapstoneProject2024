@@ -837,11 +837,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e771104a8d930324fb01f561b5126fb0, type: 3}
---- !u!1 &478728080 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2969497864659750843, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-  m_PrefabInstance: {fileID: 1124074131820590478}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &522348323
 GameObject:
   m_ObjectHideFlags: 0
@@ -8442,7 +8437,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3506527955675451462, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -19.56
+      value: -15.35
       objectReference: {fileID: 0}
     - target: {fileID: 3506527955675451462, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
       propertyPath: m_LocalPosition.y
@@ -8484,18 +8479,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy_Unarmoured_Pistol
       objectReference: {fileID: 0}
-    - target: {fileID: 5065425284852352937, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: drop
-      value: 
-      objectReference: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
-    - target: {fileID: 5756413663817003168, guid: 37c4fcc376f9b6e4f8342703bd0ac1e9, type: 3}
-      propertyPath: heldByRagdoll
-      value: 
-      objectReference: {fileID: 478728080}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8634,14 +8617,6 @@ PrefabInstance:
     - target: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
       propertyPath: m_Name
       value: weapon_heavy
-      objectReference: {fileID: 0}
-    - target: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3931708784529965802, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 8192
       objectReference: {fileID: 0}
     - target: {fileID: 9066703127284799761, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8931,14 +8906,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: weapon_assault
       objectReference: {fileID: 0}
-    - target: {fileID: 4621318444890816328, guid: 03b28273035ada7468e1761c8762412c, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7547001033511495600, guid: 03b28273035ada7468e1761c8762412c, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 8192
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9086,17 +9053,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1078694176855870479, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 8192
-      objectReference: {fileID: 0}
     - target: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
       propertyPath: m_Name
       value: weapon_shotgun
-      objectReference: {fileID: 0}
-    - target: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5198571518273350331, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
       propertyPath: m_LocalPosition.x

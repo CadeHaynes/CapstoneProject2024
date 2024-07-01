@@ -22,12 +22,14 @@ namespace Cade.Enemy
         public float _testFrontLegRotation;
         public float _testBackLegRotation;
         //public float _testForce = 200f;
+
+        [Header("Other Variables - Testing Only")]
         public bool alive = true;
-        public bool flipped;
+        [HideInInspector] public bool flipped;
 
         void Start()
         {
-            
+
         }
 
         void Update()
@@ -70,7 +72,7 @@ namespace Cade.Enemy
                     if (drop && heldByRagdoll && heldByRagdoll.activeSelf)
                     {
                         heldByRagdoll.SetActive(false);
-                        /*GameObject inGameDrop = */Instantiate(drop, heldByRagdoll.transform.position, heldByRagdoll.transform.rotation);
+                        Instantiate(drop, heldByRagdoll.transform.position, heldByRagdoll.transform.rotation);
                     }
                 }
             }
