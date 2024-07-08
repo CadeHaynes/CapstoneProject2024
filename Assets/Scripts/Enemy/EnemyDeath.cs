@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using PlayerHealth;
 
 namespace Cade.Enemy
 {
@@ -13,12 +14,20 @@ namespace Cade.Enemy
         [Header("Reference Variables")]
         [SerializeField] EnemyRagdollBalance balancer;
         [SerializeField] Rigidbody2D rb;
+        [SerializeField] EnemyDamageSensor enemyDamageSensor;
+        [SerializeField] EnemyHealthEffects enemyHealthEffects;
         private Collider2D[] limbColliders;
+
+        [Header("Damage Variables")]
+        [SerializeField] float minSeverity;
+        [SerializeField] float minSpeed;
 
         void Start()
         {
             rb = gameObject.GetComponent<Rigidbody2D>();
             balancer = gameObject.GetComponentInParent<EnemyRagdollBalance>();
+            enemyDamageSensor = gameObject.GetComponent<EnemyDamageSensor>();
+            enemyHealthEffects = gameObject.GetComponent<EnemyHealthEffects>();
 
             //Debug - check if rb & balancer are correctly stored
             if (logMessages)
@@ -43,31 +52,74 @@ namespace Cade.Enemy
             
         }
 
+        void DamageEnemy(Damage damage)
+        {
+            if (logMessages) Debug.Log(damage.Severity);
+
+            if (damage.Severity >= minSeverity)
+            {
+                balancer.alive = false;
+            }
+        }
+
         void OnCollisionEnter2D(Collision2D col)
         {
             //Debug - prints the collided gameobject
             if (logMessages) Debug.Log(col.gameObject);
 
-            if (rb && balancer)
-            {
-                if ((col.gameObject.layer == LayerMask.NameToLayer("Player") || col.gameObject.layer == LayerMask.NameToLayer("PlayerProjectile")) && balancer.alive)
-                {
-                    balancer.alive = false;
-                }
-            }
+            CollisionDamage(col);
         }
 
         public void OnLimbCollision(Collision2D col, GameObject limb) //Note - currently the limb parameter isn't used, though could be useful later/for debugging
         {
             //Debug - prints the collided gameobject
-            if (logMessages) Debug.Log(col.gameObject);
-
-            if (rb && balancer)
+            if (logMessages)
             {
-                if ((col.gameObject.layer == LayerMask.NameToLayer("Player") || col.gameObject.layer == LayerMask.NameToLayer("PlayerProjectile")) && balancer.alive)
+                Debug.Log(col.gameObject);
+            }
+
+            CollisionDamage(col);
+        }
+
+        void CollisionDamage(Collision2D col)
+        {
+            var hazard = col.gameObject.GetComponent<Hazard>();
+
+            if (rb && balancer && enemyDamageSensor && enemyHealthEffects)
+            {
+                /*
+                *   Player collision & damage determination
+                */
+                if ((col.gameObject.layer == LayerMask.NameToLayer("Player") || col.gameObject.layer == LayerMask.NameToLayer("Interactable")) && balancer.alive)
                 {
-                    balancer.alive = false;
+                    var colRb = col.gameObject.GetComponent<Rigidbody2D>();
+
+                    if (colRb)
+                    {
+                        if (logMessages)
+                        {
+                            Debug.Log(col.gameObject + " speed: " + colRb.velocity.magnitude);
+                        }
+
+                        if (colRb.velocity.magnitude >= minSpeed && !enemyDamageSensor.CheckColliderInMemory(col.collider))
+                        {
+                            balancer.alive = false;
+                            enemyHealthEffects.SprayBlood();
+                            enemyDamageSensor.SetColliderMemory(col.collider);
+                        }
+                    } 
                 }
+                /*
+                *   Hazard collision & damage determination
+                */
+                else if (hazard)
+                {
+
+                }
+            }
+            else if (logMessages)
+            {
+                Debug.Log("rb: " + rb + "\nbalancer: " + balancer + "\nenemyDamageSensor: " + enemyDamageSensor + "\nenemyHealthEffects: " + enemyHealthEffects);
             }
         }
     }

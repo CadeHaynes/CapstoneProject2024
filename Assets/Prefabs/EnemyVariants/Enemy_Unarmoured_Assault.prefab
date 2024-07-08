@@ -161,7 +161,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &4318985290412509961
 HingeJoint2D:
@@ -179,7 +179,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 0.099999905}
+  m_ConnectedAnchor: {x: 0, y: 0.099999964}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -350,7 +350,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!233 &8464471975589005042
 HingeJoint2D:
@@ -368,7 +368,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -539,7 +539,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &8545542977793264240
 HingeJoint2D:
@@ -557,7 +557,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -727,7 +727,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &7292262707507270664
 HingeJoint2D:
@@ -745,7 +745,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0.5500002}
+  m_ConnectedAnchor: {x: 0, y: 0.5500001}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -916,7 +916,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &2864986702536736708
 HingeJoint2D:
@@ -934,7 +934,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749994}
+  m_ConnectedAnchor: {x: 0, y: -0.4975}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1214,7 +1214,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!233 &2446264930414376088
 HingeJoint2D:
@@ -1232,7 +1232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062400013, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1402,7 +1402,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!233 &3873304867197172633
 HingeJoint2D:
@@ -1420,7 +1420,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399864, y: -0.5500002}
+  m_ConnectedAnchor: {x: 0.062400013, y: -0.5500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1591,7 +1591,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &5753175610027865958
 HingeJoint2D:
@@ -1609,7 +1609,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749994}
+  m_ConnectedAnchor: {x: 0, y: -0.4975}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1867,7 +1867,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &1187821893849710333
 HingeJoint2D:
@@ -1885,7 +1885,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12899971}
+  m_ConnectedAnchor: {x: 0, y: 0.12899989}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2055,7 +2055,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &5712125430301913661
 HingeJoint2D:
@@ -2244,7 +2244,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &2164797269113172841
 HingeJoint2D:
@@ -2262,7 +2262,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12899971}
+  m_ConnectedAnchor: {x: 0, y: 0.12899989}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2683,7 +2683,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!233 &1799626706660903604
 HingeJoint2D:
@@ -2701,7 +2701,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.06000042, y: -0.64750004}
+  m_ConnectedAnchor: {x: 0.06, y: -0.64750004}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2737,7 +2737,7 @@ Transform:
   m_GameObject: {fileID: 8301885668155821477}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -21.42, y: 4.3, z: -0.068257794}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2813,6 +2813,8 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  drop: {fileID: 4621318444890816328, guid: 03b28273035ada7468e1761c8762412c, type: 3}
+  heldByRagdoll: {fileID: 1717759246201159410}
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
@@ -2834,6 +2836,9 @@ GameObject:
   - component: {fileID: 7142260065348111723}
   - component: {fileID: 5400718173937453434}
   - component: {fileID: 3583204065254046037}
+  - component: {fileID: 5805465304159616845}
+  - component: {fileID: 7761927010362382052}
+  - component: {fileID: 639297230827227312}
   m_Layer: 3
   m_Name: Enemy_Body
   m_TagString: Untagged
@@ -2986,7 +2991,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!114 &3583204065254046037
 MonoBehaviour:
@@ -3012,6 +3017,51 @@ MonoBehaviour:
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
+--- !u!114 &5805465304159616845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8640644309680248253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4af37cb1aca878f428e5a48cd3c32346, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+--- !u!114 &7761927010362382052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8640644309680248253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10f3e66a509fc0d49a8ad5b7c6856887, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  immuneTimer: 1
+--- !u!114 &639297230827227312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8640644309680248253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e344f24b36610eb4b87f32f52b4933e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  logMessages: 0
+  balancer: {fileID: 751422481638689417}
+  rb: {fileID: 5400718173937453434}
+  enemyDamageSensor: {fileID: 7761927010362382052}
+  enemyHealthEffects: {fileID: 5805465304159616845}
+  minSeverity: 20
+  minSpeed: 20
 --- !u!1 &8754942947077362980
 GameObject:
   m_ObjectHideFlags: 0
@@ -3173,7 +3223,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &9072013246663983327
 HingeJoint2D:
@@ -3362,7 +3412,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!233 &6018804203828481675
 HingeJoint2D:
@@ -3380,7 +3430,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
