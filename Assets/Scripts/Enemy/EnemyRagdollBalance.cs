@@ -26,10 +26,15 @@ namespace Cade.Enemy
         [Header("Other Variables - Testing Only")]
         public bool alive = true;
         [HideInInspector] public bool flipped;
+        [SerializeField] EnemyGunAssign gunAssign;
 
         void Start()
         {
-
+            if (gunAssign)
+            {
+                gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+            }
         }
 
         void Update()

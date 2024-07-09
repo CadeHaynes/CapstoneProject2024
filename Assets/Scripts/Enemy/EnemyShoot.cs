@@ -45,7 +45,7 @@ namespace Cade.Enemy
 
         void Start()
         {
-            if (gun.GetComponent<GunFire>())
+            if (gun && gun.GetComponent<GunFire>())
             {
                 fire = gun.GetComponent<GunFire>();
                 shotTimer = fire.FireRate;
@@ -62,6 +62,16 @@ namespace Cade.Enemy
 
         void Update()
         {
+            if (!gun && transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").childCount != 0 )
+            {
+                if (transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).GetComponent<GunFire>())
+                {
+                    gun = transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+                    fire = gun.GetComponent<GunFire>();
+                    shotTimer = fire.FireRate;
+                }
+            }
+
             if (gun && gun.activeSelf)
             {
                 aimActive = true;

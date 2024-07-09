@@ -778,8 +778,8 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
-  drop: {fileID: 0}
-  heldByRagdoll: {fileID: 0}
+  drop: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
+  heldByRagdoll: {fileID: 33458205309747923}
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
