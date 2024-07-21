@@ -15,9 +15,37 @@ MonoBehaviour:
   gunAndPos:
   - gun: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
     position: {x: 0.09, y: -0.125, z: 0.068257794}
+    rotations:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
   - gun: {fileID: 4621318444890816328, guid: 03b28273035ada7468e1761c8762412c, type: 3}
     position: {x: 0.157, y: -0.437, z: 0.068257794}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0
   - gun: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
     position: {x: 0.187, y: -0.53, z: 0}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0
   - gun: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
     position: {x: 0.188, y: -0.22, z: 0}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0

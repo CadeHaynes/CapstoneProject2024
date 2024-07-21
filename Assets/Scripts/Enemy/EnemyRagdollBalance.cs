@@ -28,6 +28,7 @@ namespace Cade.Enemy
         [HideInInspector] public bool flipped;
         [SerializeField] EnemyGunAssign gunAssign;
         [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
+        int index = 0;
 
         void Start()
         {
@@ -41,6 +42,19 @@ namespace Cade.Enemy
                 if (!drop && gun)
                 {
                     drop = gun;
+                }
+
+                foreach (Muscle muscle in muscles)
+                {
+                    //int index = 0;
+
+                    if (muscle.limbGroup == Muscle.Category.FrontArm || muscle.limbGroup == Muscle.Category.BackArm)
+                    {
+                        muscle.UpdateArmRotation(gunAssign.gunList.FindRotationsInList(gun.name)[index]);
+
+                        index += 1;
+                        //print(index);
+                    }
                 }
             }
         }
@@ -73,6 +87,7 @@ namespace Cade.Enemy
                 {
                     muscle.SetRotation(_testBackLegRotation, flipped);
                 }
+                //muscle.SetRotation(0, flipped);
 
                 if (alive)
                 {
@@ -143,6 +158,11 @@ namespace Cade.Enemy
             {
                 currentRotation = restRotation + newRotation;
             }
+        }
+
+        public void UpdateArmRotation(float rotation)
+        {
+            restRotation = rotation;
         }
     }
 }

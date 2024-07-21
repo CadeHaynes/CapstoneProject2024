@@ -11,6 +11,7 @@ namespace Cade.Enemy
     {
         public GameObject gun;
         public Vector3 position;
+        public List<float> rotations;
     }
 
     [Serializable]
@@ -24,7 +25,7 @@ namespace Cade.Enemy
 
     public class EnemyGunAssign : MonoBehaviour
     {
-        [SerializeField] EnemyGunAssignList gunList;
+        public EnemyGunAssignList gunList;
 
         //this version of EquipGun is old, and MAY be irrelevant now, but would need to check over enemy prefabs.
         public void EquipGun(GameObject gun, Transform hand)

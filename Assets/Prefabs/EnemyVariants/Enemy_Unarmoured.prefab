@@ -178,7 +178,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000305}
+  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000186}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -367,7 +367,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.6474991}
+  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -555,7 +555,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_ConnectedAnchor: {x: 0, y: -0.44499993}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -743,7 +743,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000305}
+  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000186}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -763,8 +763,9 @@ GameObject:
   m_Component:
   - component: {fileID: 5853137588491952118}
   - component: {fileID: 4341529536776981604}
+  - component: {fileID: 1959858934228390106}
   m_Layer: 3
-  m_Name: Enemy_Unarmoured_Test
+  m_Name: Enemy_Unarmoured
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -778,7 +779,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3080802848762483049}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -31.786972, y: -85.90417, z: -0.07132642}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -855,7 +856,7 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
-  drop: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
+  drop: {fileID: 0}
   heldByRagdoll: {fileID: 0}
   _testHeadRotation: 0
   _testBodyRotation: 0
@@ -865,7 +866,21 @@ MonoBehaviour:
   _testBackLegRotation: 0
   alive: 1
   flipped: 0
-  gunAssign: {fileID: 0}
+  gunAssign: {fileID: 1959858934228390106}
+  gunChoice: 0
+--- !u!114 &1959858934228390106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3080802848762483049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04154b29cf08fd94d83a322baf47689f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gunList: {fileID: 11400000, guid: 35978588f13eb734b988e660cd0946f1, type: 2}
 --- !u!1 &3182468428569149868
 GameObject:
   m_ObjectHideFlags: 0
@@ -1234,7 +1249,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749756}
+  m_ConnectedAnchor: {x: 0, y: -0.49749994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1423,7 +1438,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999466, y: -0.6474991}
+  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1612,7 +1627,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500015}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1800,7 +1815,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_ConnectedAnchor: {x: 0, y: -0.44499993}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2177,7 +2192,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.1289978}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2366,7 +2381,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.1289978}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2555,7 +2570,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749756}
+  m_ConnectedAnchor: {x: 0, y: -0.49749994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2744,7 +2759,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500015}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

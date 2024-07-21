@@ -53,5 +53,18 @@ namespace Cade.Enemy
 
             return Vector3.zero;
         }
+
+        public List<float> FindRotationsInList(string str)
+        {
+            for (int i = 0; i < gunAndPos.Count; i++)
+            {
+                if (gunAndPos[i].gun.name == str)
+                {
+                    return gunAndPos[i].rotations;
+                }
+            }
+
+            return null;
+        }
     }
 }
