@@ -427649,6 +427649,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy_Unarmoured_Test
       objectReference: {fileID: 0}
+    - target: {fileID: 3080802848762483049, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3552412768057638107, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: 0.12900019
@@ -427662,9 +427666,17 @@ PrefabInstance:
       value: -0.6474988
       objectReference: {fileID: 0}
     - target: {fileID: 4341529536776981604, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
+      propertyPath: drop
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4341529536776981604, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: gunAssign
       value: 
       objectReference: {fileID: 6076912911815107188}
+    - target: {fileID: 4341529536776981604, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
+      propertyPath: gunChoice
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4629895421541238453, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -1.7500015
@@ -427885,9 +427897,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04154b29cf08fd94d83a322baf47689f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  gunAndPos:
-  - gun: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
-    position: {x: 0.09, y: -0.125, z: 0}
+  gunList: {fileID: 11400000, guid: 35978588f13eb734b988e660cd0946f1, type: 2}
 --- !u!1001 &6905279374231003929
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -27,13 +27,21 @@ namespace Cade.Enemy
         public bool alive = true;
         [HideInInspector] public bool flipped;
         [SerializeField] EnemyGunAssign gunAssign;
+        [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
 
         void Start()
         {
             if (gunAssign)
             {
-                gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                //gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+                var gun = gunAssign.GunObject(gunChoice);
+
+                if (!drop && gun)
+                {
+                    drop = gun;
+                }
             }
         }
 
