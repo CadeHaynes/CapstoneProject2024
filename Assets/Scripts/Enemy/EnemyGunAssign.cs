@@ -44,7 +44,7 @@ namespace Cade.Enemy
 
             if (gunObj && hand && gunList.FindGunInList(gunObj.name))
             {
-                print("this is being called");
+                //print("this is being called");
                 var gunClone = Instantiate(gunObj, hand);
                 gunClone.gameObject.GetComponent<Rigidbody2D>().simulated = false;
                 gunClone.transform.localPosition = gunList.FindPosInList(gunObj.name);

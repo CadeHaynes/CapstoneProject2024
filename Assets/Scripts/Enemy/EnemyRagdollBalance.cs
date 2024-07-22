@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -25,6 +26,7 @@ namespace Cade.Enemy
 
         [Header("Other Variables - Testing Only")]
         public bool alive = true;
+        bool initialAlive = true;
         [HideInInspector] public bool flipped;
         [SerializeField] EnemyGunAssign gunAssign;
         [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
@@ -37,6 +39,7 @@ namespace Cade.Enemy
                 //gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+                transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
                 var gun = gunAssign.GunObject(gunChoice);
 
                 if (!drop && gun)
@@ -102,6 +105,35 @@ namespace Cade.Enemy
                         heldByRagdoll.SetActive(false);
                         Instantiate(drop, heldByRagdoll.transform.position, heldByRagdoll.transform.rotation);
                     }
+
+                    if (initialAlive)
+                    {
+                        //print(muscle.bone + ", " + muscle.bone.mass);
+
+                        if (muscle.limbGroup == Muscle.Category.Body)
+                        {
+                            muscle.bone.gameObject.layer = LayerMask.NameToLayer("Interactable");
+                        }
+                        else if (muscle.bone.mass != 1)
+                        {
+                            //print("this is being called - mass thingy");
+                            muscle.bone.mass = 1;
+                            muscle.bone.gravityScale = 4;
+                        }
+                        else
+                        {
+                            Collider2D col = muscle.bone.GetComponent<BoxCollider2D>();
+
+                            Physics2D.IgnoreCollision(col, muscles[0].bone.GetComponent<BoxCollider2D>());
+                        }
+
+                        muscle.bone.mass /= muscles.Length;
+
+                        if (muscle == muscles[muscles.Length - 1])
+                        {
+                            initialAlive = false;
+                        }
+                    }                    
                 }
             }
         }
