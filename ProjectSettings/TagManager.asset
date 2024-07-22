@@ -7,6 +7,12 @@ TagManager:
   - Block
   - Room Layout
   - Bullet
+  - ground
+  - Obstacle
+  - BombPickup
+  - Enemy
+  - ExplosionFX
+  - HealthBar
   layers:
   - Default
   - TransparentFX
@@ -23,7 +29,7 @@ TagManager:
   - Interactable
   - Projectile
   - PlayerProjectile
-  - 
+  - Breakable
   - 
   - 
   - 
