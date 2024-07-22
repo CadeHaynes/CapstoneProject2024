@@ -81,6 +81,13 @@ namespace Cade.Enemy
             CollisionDamage(col);
         }
 
+        /*
+        public void OnLimbStay(Collision2D col, GameObject limb) //Note - same limb situation as above
+        {
+            if 
+        }
+        */
+
         void CollisionDamage(Collision2D col)
         {
             var hazard = col.gameObject.GetComponent<Hazard>();

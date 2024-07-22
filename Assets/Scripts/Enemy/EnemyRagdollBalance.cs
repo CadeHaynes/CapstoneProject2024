@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -25,15 +26,41 @@ namespace Cade.Enemy
 
         [Header("Other Variables - Testing Only")]
         public bool alive = true;
+        bool initialAlive = true;
         [HideInInspector] public bool flipped;
         [SerializeField] EnemyGunAssign gunAssign;
+        [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
+        int index = 0;
 
         void Start()
         {
             if (gunAssign)
             {
-                gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                //gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+                heldByRagdoll.GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
+                //heldByRagdoll.GetComponent<Rigidbody2D>().mass = 0.5f;
+                //heldByRagdoll.GetComponent<Rigidbody2D>().gravityScale = 0.5f;
+                var gun = gunAssign.GunObject(gunChoice);
+
+                if (!drop && gun)
+                {
+                    drop = gun;
+                }
+
+                foreach (Muscle muscle in muscles)
+                {
+                    //int index = 0;
+
+                    if (muscle.limbGroup == Muscle.Category.FrontArm || muscle.limbGroup == Muscle.Category.BackArm)
+                    {
+                        muscle.UpdateArmRotation(gunAssign.gunList.FindRotationsInList(gun.name)[index]);
+
+                        index += 1;
+                        //print(index);
+                    }
+                }
             }
         }
 
@@ -65,6 +92,7 @@ namespace Cade.Enemy
                 {
                     muscle.SetRotation(_testBackLegRotation, flipped);
                 }
+                //muscle.SetRotation(0, flipped);
 
                 if (alive)
                 {
@@ -79,6 +107,36 @@ namespace Cade.Enemy
                         heldByRagdoll.SetActive(false);
                         Instantiate(drop, heldByRagdoll.transform.position, heldByRagdoll.transform.rotation);
                     }
+
+                    if (initialAlive)
+                    {
+                        //print(muscle.bone + ", " + muscle.bone.mass);
+
+                        if (muscle.limbGroup == Muscle.Category.Body)
+                        {
+                            muscle.bone.gameObject.layer = LayerMask.NameToLayer("Interactable");
+                        }
+                        else
+                        {
+                            Collider2D col = muscle.bone.GetComponent<BoxCollider2D>();
+
+                            Physics2D.IgnoreCollision(col, muscles[0].bone.GetComponent<BoxCollider2D>());
+                        }
+
+                        if (muscle.bone.freezeRotation)
+                        {
+                            muscle.bone.freezeRotation = false;
+                        }
+
+                        muscle.bone.mass = 1;
+
+                        //muscle.bone.mass /= muscles.Length;
+
+                        if (muscle == muscles[muscles.Length - 1])
+                        {
+                            initialAlive = false;
+                        }
+                    }                    
                 }
             }
         }
@@ -135,6 +193,11 @@ namespace Cade.Enemy
             {
                 currentRotation = restRotation + newRotation;
             }
+        }
+
+        public void UpdateArmRotation(float rotation)
+        {
+            restRotation = rotation;
         }
     }
 }

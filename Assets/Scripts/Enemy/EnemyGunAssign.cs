@@ -11,34 +11,49 @@ namespace Cade.Enemy
     {
         public GameObject gun;
         public Vector3 position;
+        public List<float> rotations;
+    }
+
+    [Serializable]
+    public enum GunChoice
+    {
+        Pistol,
+        Assault,
+        Heavy,
+        Shotgun
     }
 
     public class EnemyGunAssign : MonoBehaviour
     {
-        public List<GunPosPair> gunAndPos;
-        Dictionary<GameObject, Vector3> guns = new Dictionary<GameObject, Vector3>();
+        public EnemyGunAssignList gunList;
 
-        void Start()
-        {
-            foreach (GunPosPair pair in gunAndPos)
-            {
-                guns[pair.gun] = pair.position;
-            }
-        }
-
-        void Update()
-        {
-            
-        }
-
+        //this version of EquipGun is old, and MAY be irrelevant now, but would need to check over enemy prefabs.
         public void EquipGun(GameObject gun, Transform hand)
         {
-            if (gun && hand && guns.ContainsKey(gun))
+            if (gun && hand && gunList.FindGunInList(gun.name))
             {
                 var gunClone = Instantiate(gun, hand);
                 gunClone.gameObject.GetComponent<Rigidbody2D>().simulated = false;
-                gunClone.transform.localPosition = guns[gun];
+                gunClone.transform.localPosition = gunList.FindPosInList(gun.name);
             }
+        }
+
+        public void EquipGun(GunChoice gun, Transform hand)
+        {
+            GameObject gunObj = gunList.GunObject(gun);
+
+            if (gunObj && hand && gunList.FindGunInList(gunObj.name))
+            {
+                //print("this is being called");
+                var gunClone = Instantiate(gunObj, hand);
+                gunClone.gameObject.GetComponent<Rigidbody2D>().simulated = false;
+                gunClone.transform.localPosition = gunList.FindPosInList(gunObj.name);
+            }
+        }
+
+        public GameObject GunObject(GunChoice gun)
+        {
+            return gunList.GunObject(gun);
         }
     }
 }

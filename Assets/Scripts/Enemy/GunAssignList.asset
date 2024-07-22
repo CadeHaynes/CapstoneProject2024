@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 724d7c538b8a58f47943632119a89ee0, type: 3}
+  m_Name: GunAssignList
+  m_EditorClassIdentifier: 
+  gunAndPos:
+  - gun: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
+    position: {x: 0.09, y: -0.125, z: 0.068257794}
+    rotations:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - gun: {fileID: 4621318444890816328, guid: 03b28273035ada7468e1761c8762412c, type: 3}
+    position: {x: 0.157, y: -0.437, z: 0.068257794}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0
+  - gun: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
+    position: {x: 0.187, y: -0.53, z: 0}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0
+  - gun: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
+    position: {x: 0.188, y: -0.22, z: 0}
+    rotations:
+    - 310
+    - 40
+    - 0
+    - 0
+    - 0
+    - 0
