@@ -39,7 +39,9 @@ namespace Cade.Enemy
                 //gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
                 heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
-                transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
+                heldByRagdoll.GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
+                //heldByRagdoll.GetComponent<Rigidbody2D>().mass = 0.5f;
+                //heldByRagdoll.GetComponent<Rigidbody2D>().gravityScale = 0.5f;
                 var gun = gunAssign.GunObject(gunChoice);
 
                 if (!drop && gun)
@@ -114,12 +116,6 @@ namespace Cade.Enemy
                         {
                             muscle.bone.gameObject.layer = LayerMask.NameToLayer("Interactable");
                         }
-                        else if (muscle.bone.mass != 1)
-                        {
-                            //print("this is being called - mass thingy");
-                            muscle.bone.mass = 1;
-                            muscle.bone.gravityScale = 4;
-                        }
                         else
                         {
                             Collider2D col = muscle.bone.GetComponent<BoxCollider2D>();
@@ -127,7 +123,14 @@ namespace Cade.Enemy
                             Physics2D.IgnoreCollision(col, muscles[0].bone.GetComponent<BoxCollider2D>());
                         }
 
-                        muscle.bone.mass /= muscles.Length;
+                        if (muscle.bone.freezeRotation)
+                        {
+                            muscle.bone.freezeRotation = false;
+                        }
+
+                        muscle.bone.mass = 1;
+
+                        //muscle.bone.mass /= muscles.Length;
 
                         if (muscle == muscles[muscles.Length - 1])
                         {
