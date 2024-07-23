@@ -856,6 +856,8 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  gunAssign: {fileID: 1959858934228390106}
+  gunChoice: 0
   drop: {fileID: 0}
   heldByRagdoll: {fileID: 0}
   _testHeadRotation: 0
@@ -866,8 +868,6 @@ MonoBehaviour:
   _testBackLegRotation: 0
   alive: 1
   flipped: 0
-  gunAssign: {fileID: 1959858934228390106}
-  gunChoice: 0
 --- !u!114 &1959858934228390106
 MonoBehaviour:
   m_ObjectHideFlags: 0
