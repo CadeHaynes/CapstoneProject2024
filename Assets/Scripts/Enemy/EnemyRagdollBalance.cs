@@ -10,26 +10,28 @@ namespace Cade.Enemy
     {
         public Muscle[] muscles;
 
-        [Header("Item Drop Variables")]
+        [Header("Manual Gun Assignment Variables")]
+        [SerializeField] EnemyGunAssign gunAssign;
+        [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
+
+        [Header("Item Drop Variables - Not needed if using Manual Gun Assignment")]
         [SerializeField] GameObject drop;
         [SerializeField] GameObject heldByRagdoll;
         
-        [Header("Limb Rotation Variables - Testing Only")]
+        //[Header("Limb Rotation Variables - Testing Only")]
         //testing only
-        public float _testHeadRotation;
-        public float _testBodyRotation;
-        public float _testFrontArmRotation;
-        public float _testBackArmRotation;
-        public float _testFrontLegRotation;
-        public float _testBackLegRotation;
+        [HideInInspector] public float _testHeadRotation;
+        [HideInInspector] public float _testBodyRotation;
+        [HideInInspector] public float _testFrontArmRotation;
+        [HideInInspector] public float _testBackArmRotation;
+        [HideInInspector] public float _testFrontLegRotation;
+        [HideInInspector] public float _testBackLegRotation;
         //public float _testForce = 200f;
 
         [Header("Other Variables - Testing Only")]
         public bool alive = true;
         bool initialAlive = true;
         [HideInInspector] public bool flipped;
-        [SerializeField] EnemyGunAssign gunAssign;
-        [SerializeField] GunChoice gunChoice = GunChoice.Pistol;
         int index = 0;
 
         void Start()
