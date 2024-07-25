@@ -764,6 +764,7 @@ GameObject:
   - component: {fileID: 5853137588491952118}
   - component: {fileID: 4341529536776981604}
   - component: {fileID: 1959858934228390106}
+  - component: {fileID: 3160982208841739697}
   m_Layer: 3
   m_Name: Enemy_Unarmoured
   m_TagString: Untagged
@@ -860,6 +861,8 @@ MonoBehaviour:
   gunChoice: 0
   drop: {fileID: 0}
   heldByRagdoll: {fileID: 0}
+  enemyScore: {fileID: 3160982208841739697}
+  killScore: 10
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
@@ -881,6 +884,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gunList: {fileID: 11400000, guid: 35978588f13eb734b988e660cd0946f1, type: 2}
+--- !u!114 &3160982208841739697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3080802848762483049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a6d8405bf3dcfc4785e072d303a84a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreTracker: {fileID: 0}
 --- !u!1 &3182468428569149868
 GameObject:
   m_ObjectHideFlags: 0
@@ -2732,7 +2748,7 @@ GameObject:
   - component: {fileID: 6270586908659933834}
   m_Layer: 3
   m_Name: Enemy_Body
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2925,7 +2941,7 @@ MonoBehaviour:
   rb: {fileID: 5412398695532755930}
   enemyDamageSensor: {fileID: 6270586908659933834}
   enemyHealthEffects: {fileID: 1393590018007467794}
-  minSeverity: 20
+  maxSeverity: 20
   minSpeed: 20
 --- !u!114 &1393590018007467794
 MonoBehaviour:

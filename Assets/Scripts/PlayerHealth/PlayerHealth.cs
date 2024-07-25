@@ -18,6 +18,7 @@ namespace PlayerHealth
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 		[SerializeField] private PlayerHealthEffects _healthEffects;
 		[SerializeField] private HealthBar _healthBar;
+		[SerializeField] private PlayerScore _playerScore;
 
 		public void Start()
 		{
@@ -46,6 +47,9 @@ namespace PlayerHealth
 
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
+
+			if (_playerScore)
+				_playerScore.AddScore(Mathf.FloorToInt(damage.Severity));
 
 			_healthEffects.SprayBlood();
 		}

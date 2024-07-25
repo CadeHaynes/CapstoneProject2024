@@ -17,6 +17,10 @@ namespace Cade.Enemy
         [Header("Item Drop Variables - Not needed if using Manual Gun Assignment")]
         [SerializeField] GameObject drop;
         [SerializeField] GameObject heldByRagdoll;
+
+        [Header("Score Variables")]
+        [SerializeField] EnemyScore enemyScore;
+        [SerializeField] int killScore;
         
         //[Header("Limb Rotation Variables - Testing Only")]
         //testing only
@@ -136,6 +140,11 @@ namespace Cade.Enemy
 
                         if (muscle == muscles[muscles.Length - 1])
                         {
+                            if (enemyScore)
+                            {
+                                enemyScore.AddScore(killScore);
+                            }
+
                             initialAlive = false;
                         }
                     }                    

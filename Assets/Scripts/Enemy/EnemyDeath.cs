@@ -19,7 +19,7 @@ namespace Cade.Enemy
         private Collider2D[] limbColliders;
 
         [Header("Damage Variables")]
-        [SerializeField] float minSeverity;
+        [SerializeField] float maxSeverity;
         [SerializeField] float minSpeed;
 
         void Start()
@@ -52,6 +52,7 @@ namespace Cade.Enemy
             
         }
 
+        /*
         void DamageEnemy(Damage damage)
         {
             if (logMessages) Debug.Log(damage.Severity);
@@ -61,6 +62,7 @@ namespace Cade.Enemy
                 balancer.alive = false;
             }
         }
+        */
 
         void OnCollisionEnter2D(Collision2D col)
         {
@@ -81,26 +83,19 @@ namespace Cade.Enemy
             CollisionDamage(col);
         }
 
-        /*
-        public void OnLimbStay(Collision2D col, GameObject limb) //Note - same limb situation as above
-        {
-            if 
-        }
-        */
-
         void CollisionDamage(Collision2D col)
         {
-            var hazard = col.gameObject.GetComponent<Hazard>();
+            var hazard = col.gameObject.GetComponentInChildren<Hazard>();
 
             if (rb && balancer && enemyDamageSensor && enemyHealthEffects)
             {
+                var colRb = col.gameObject.GetComponent<Rigidbody2D>();
+
                 /*
                 *   Player collision & damage determination
                 */
                 if ((col.gameObject.layer == LayerMask.NameToLayer("Player") || col.gameObject.layer == LayerMask.NameToLayer("Interactable")) && balancer.alive)
                 {
-                    var colRb = col.gameObject.GetComponent<Rigidbody2D>();
-
                     if (colRb)
                     {
                         if (logMessages)
@@ -112,7 +107,7 @@ namespace Cade.Enemy
                         {
                             balancer.alive = false;
                             enemyHealthEffects.SprayBlood();
-                            enemyDamageSensor.SetColliderMemory(col.collider);
+                            enemyDamageSensor.SetColliderMemory(col.collider); //this actually isnt relevant right now, but would make it so that the enemy can't be hurt multiple times quickly by the same collider
                         }
                     } 
                 }
@@ -121,7 +116,19 @@ namespace Cade.Enemy
                 */
                 else if (hazard)
                 {
+                    if (colRb && balancer.alive)
+                    {
+                        if (logMessages)
+                            Debug.Log(hazard.GetDamage(colRb.velocity.magnitude).Severity);
 
+                        enemyDamageSensor.AddHazards(hazard.GetDamage(colRb.velocity.magnitude).Severity);
+                        enemyHealthEffects.SprayBlood();
+
+                        if (enemyDamageSensor.HazardDamage >= maxSeverity)
+                        {
+                            balancer.alive = false;
+                        }
+                    }
                 }
             }
             else if (logMessages)
