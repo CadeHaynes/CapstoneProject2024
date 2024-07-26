@@ -112,7 +112,7 @@ public class Explodable : MonoBehaviour
                 p.GetComponent<Renderer>().sortingLayerName = sortingLayerName;
                 p.GetComponent<Renderer>().sortingOrder = orderInLayer;
                 p.GetComponent<Rigidbody2D>().collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-                p.GetComponent<Rigidbody2D>().gravityScale = gameObject.GetComponent<Rigidbody2D>().gravityScale;
+                p.GetComponent<Rigidbody2D>().gravityScale = 4;
                 if (!autoMass)
                 {
                     p.GetComponent<Rigidbody2D>().mass = fragmentMass;

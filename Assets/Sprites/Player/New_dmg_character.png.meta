@@ -97,15 +97,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New_dmg_character_0
+      name: Hat
       rect:
         serializedVersion: 2
         x: 0
-        y: 144
+        y: 143
         width: 32
-        height: 47
-      alignment: 9
-      pivot: {x: 0.3669632, y: 0.8972983}
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -118,15 +118,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_1
+      name: Head
       rect:
         serializedVersion: 2
         x: 32
         y: 143
         width: 32
         height: 48
-      alignment: 9
-      pivot: {x: 0.16803491, y: 0.8786475}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -139,7 +139,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_2
+      name: UpperLeg
       rect:
         serializedVersion: 2
         x: 64
@@ -160,7 +160,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_3
+      name: UpperArm
       rect:
         serializedVersion: 2
         x: 96
@@ -181,7 +181,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_4
+      name: DirtyLowerArm
       rect:
         serializedVersion: 2
         x: 128
@@ -202,7 +202,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_5
+      name: BloodyHead
       rect:
         serializedVersion: 2
         x: 160
@@ -223,7 +223,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_6
+      name: BloodyUpperArm
       rect:
         serializedVersion: 2
         x: 192
@@ -244,7 +244,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_7
+      name: BloodyUpperLeg
       rect:
         serializedVersion: 2
         x: 224
@@ -265,7 +265,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_8
+      name: DamagedHead
       rect:
         serializedVersion: 2
         x: 256
@@ -286,28 +286,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_9
-      rect:
-        serializedVersion: 2
-        x: 288
-        y: 143
-        width: 32
-        height: 48
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: dc17848ad79390942bada17b1142e22f
-      internalID: -31763025
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New_dmg_character_10
+      name: DamagedUpperLeg
       rect:
         serializedVersion: 2
         x: 320
@@ -328,7 +307,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_11
+      name: DamagedUpperArm
       rect:
         serializedVersion: 2
         x: 352
@@ -349,13 +328,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_12
+      name: Tentacle
       rect:
         serializedVersion: 2
         x: 0
         y: 95
         width: 32
-        height: 49
+        height: 48
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -370,7 +349,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_13
+      name: Body
       rect:
         serializedVersion: 2
         x: 32
@@ -391,7 +370,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_14
+      name: LowerLeg
       rect:
         serializedVersion: 2
         x: 64
@@ -412,7 +391,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_15
+      name: LowerArm
       rect:
         serializedVersion: 2
         x: 96
@@ -433,7 +412,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_16
+      name: DirtyBody
       rect:
         serializedVersion: 2
         x: 128
@@ -454,7 +433,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_17
+      name: BloodyBody
       rect:
         serializedVersion: 2
         x: 160
@@ -475,7 +454,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_18
+      name: BloodyLowerArm
       rect:
         serializedVersion: 2
         x: 192
@@ -496,7 +475,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_19
+      name: BloodyLowerLeg
       rect:
         serializedVersion: 2
         x: 224
@@ -517,7 +496,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_20
+      name: DamagedBody
       rect:
         serializedVersion: 2
         x: 256
@@ -538,7 +517,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_21
+      name: DamagedLowerArm
       rect:
         serializedVersion: 2
         x: 288
@@ -559,7 +538,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_22
+      name: DamagedLowerLeg
       rect:
         serializedVersion: 2
         x: 320
@@ -580,7 +559,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_23
+      name: Backpack
       rect:
         serializedVersion: 2
         x: 0
@@ -601,7 +580,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_24
+      name: Foot
       rect:
         serializedVersion: 2
         x: 64
@@ -622,7 +601,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_25
+      name: Hand
       rect:
         serializedVersion: 2
         x: 96
@@ -643,7 +622,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_26
+      name: DirtyUpperArm
       rect:
         serializedVersion: 2
         x: 128
@@ -664,7 +643,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_27
+      name: BloodyHand
       rect:
         serializedVersion: 2
         x: 192
@@ -685,7 +664,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_28
+      name: BloodyFoot
       rect:
         serializedVersion: 2
         x: 224
@@ -706,7 +685,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_29
+      name: DamagedHand
       rect:
         serializedVersion: 2
         x: 288
@@ -727,7 +706,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_30
+      name: DamageFoot
       rect:
         serializedVersion: 2
         x: 320
@@ -758,37 +737,37 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      New_dmg_character_0: 1823914712
-      New_dmg_character_1: -1196621720
-      New_dmg_character_10: 2088985857
-      New_dmg_character_11: 1422648265
-      New_dmg_character_12: 1754734170
-      New_dmg_character_13: -1662980411
-      New_dmg_character_14: 296029708
-      New_dmg_character_15: -1102949128
-      New_dmg_character_16: 343477723
-      New_dmg_character_17: 159546882
-      New_dmg_character_18: 1963470255
-      New_dmg_character_19: 256997141
-      New_dmg_character_2: 2076392816
-      New_dmg_character_20: 355614421
-      New_dmg_character_21: 1652014654
-      New_dmg_character_22: -1662268284
-      New_dmg_character_23: -693176213
-      New_dmg_character_24: -234194109
-      New_dmg_character_25: 1535572485
-      New_dmg_character_26: 516846379
-      New_dmg_character_27: 482636700
-      New_dmg_character_28: 1808922500
-      New_dmg_character_29: -868317347
-      New_dmg_character_3: -823215005
-      New_dmg_character_30: -1118689327
-      New_dmg_character_4: -1488143237
-      New_dmg_character_5: 718383909
-      New_dmg_character_6: -2060705114
-      New_dmg_character_7: -2099231629
-      New_dmg_character_8: -1055031740
+      Backpack: -693176213
+      BloodyBody: 159546882
+      BloodyFoot: 1808922500
+      BloodyHand: 482636700
+      BloodyHead: 718383909
+      BloodyLowerArm: 1963470255
+      BloodyLowerLeg: 256997141
+      BloodyUpperArm: -2060705114
+      BloodyUpperLeg: -2099231629
+      Body: -1662980411
+      DamageFoot: -1118689327
+      DamagedBody: 355614421
+      DamagedHand: -868317347
+      DamagedHead: -1055031740
+      DamagedLowerArm: 1652014654
+      DamagedLowerLeg: -1662268284
+      DamagedUpperArm: 1422648265
+      DamagedUpperLeg: 2088985857
+      DirtyBody: 343477723
+      DirtyLowerArm: -1488143237
+      DirtyUpperArm: 516846379
+      Foot: -234194109
+      Hand: 1535572485
+      Hat: 1823914712
+      Head: -1196621720
+      LowerArm: -1102949128
+      LowerLeg: 296029708
       New_dmg_character_9: -31763025
+      Tentacle: 1754734170
+      UpperArm: -823215005
+      UpperLeg: 2076392816
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
