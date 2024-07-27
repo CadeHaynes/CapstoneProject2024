@@ -14,7 +14,7 @@ namespace PlayerHealth
 		 * _healthBar is the temporary health bar displayed in the UI.
 		 */
 		private const float MAX_HEALTH = 1000.0f;
-		private const float HEALTH_INJURY_STEP = 50.0f;
+		private const float HEALTH_INJURY_STEP = 25.0f;
 		private float _health = MAX_HEALTH;
 		private float _lastInjuryHealthValue = MAX_HEALTH;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
@@ -55,11 +55,14 @@ namespace PlayerHealth
 				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
 				{
 					_bodyInjuries.Injure();
+					_healthEffects.SprayInjuryBlood();
 					_lastInjuryHealthValue = _health;
 				}
 			}
 
 			_healthEffects.SprayBlood();
+			if (_health / MAX_HEALTH < 0.7f)
+				_healthEffects.SetBloodTrickle((MAX_HEALTH - _health) / MAX_HEALTH);
 		}
 	}
 }
