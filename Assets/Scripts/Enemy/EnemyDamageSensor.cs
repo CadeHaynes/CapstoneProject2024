@@ -11,6 +11,15 @@ namespace Cade.Enemy
 
         private Dictionary<Collider2D, float> damageMemory = new Dictionary<Collider2D, float>();
         private List<Collider2D> memoryIndex = new List<Collider2D>();
+        private float hazardDamage = 0;
+
+        public float HazardDamage
+        {
+            get
+            {
+                return hazardDamage;
+            }
+        }
 
         // Start is called before the first frame update
         void Start()
@@ -56,6 +65,11 @@ namespace Cade.Enemy
             }
 
             return false;
+        }
+
+        public void AddHazards(float damage)
+        {
+            hazardDamage += damage;
         }
     }
 }

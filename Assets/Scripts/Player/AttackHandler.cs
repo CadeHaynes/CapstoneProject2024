@@ -72,6 +72,12 @@ namespace Tentacle
             HandleForceIndicatorState();
             GetAppliedForceFraction();
             GetForceDirection();
+
+            if (_connectedObject.tag == "Enemy")
+            {
+                _appliedForcePercentage *= 2;
+            }
+
             AttemptLaunch();
             ApplyVelocity();
 

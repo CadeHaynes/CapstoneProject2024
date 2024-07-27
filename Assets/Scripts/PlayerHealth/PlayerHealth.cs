@@ -21,6 +21,7 @@ namespace PlayerHealth
 		[SerializeField] private PlayerHealthEffects _healthEffects;
 		[SerializeField] private HealthBar _healthBar;
 		[SerializeField] private BodyInjuries.BodyInjuries _bodyInjuries;
+		[SerializeField] private PlayerScore _playerScore;
 
 		public void Start()
 		{
@@ -59,6 +60,8 @@ namespace PlayerHealth
 					_lastInjuryHealthValue = _health;
 				}
 			}
+			if (_playerScore)
+				_playerScore.AddScore(Mathf.FloorToInt(damage.Severity));
 
 			_healthEffects.SprayBlood();
 			if (_health / MAX_HEALTH < 0.7f)
