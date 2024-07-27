@@ -146,7 +146,7 @@ GameObject:
   - component: {fileID: 6125703315159516871}
   - component: {fileID: 5249766523487163053}
   m_Layer: 6
-  m_Name: FootSprite
+  m_Name: BackFootSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -237,6 +237,8 @@ MonoBehaviour:
   - {fileID: -234194109, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1808922500, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -1118689327, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &1400694415664500977
 GameObject:
   m_ObjectHideFlags: 0
@@ -470,7 +472,7 @@ GameObject:
   - component: {fileID: 8425543644225219147}
   - component: {fileID: 4473543037597267223}
   m_Layer: 6
-  m_Name: HandSprite
+  m_Name: FrontHandSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -561,6 +563,8 @@ MonoBehaviour:
   - {fileID: 1535572485, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 482636700, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -868317347, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &1786312819878401562
 GameObject:
   m_ObjectHideFlags: 0
@@ -706,6 +710,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7720924342368005532}
   - component: {fileID: 3771484783084639457}
+  - component: {fileID: 5533626306433564273}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -746,6 +751,35 @@ MonoBehaviour:
   _uiRagdoll: {fileID: 0}
   _healthEffects: {fileID: 1375503868235743857}
   _healthBar: {fileID: 0}
+  _bodyInjuries: {fileID: 5533626306433564273}
+--- !u!114 &5533626306433564273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2038403477271691748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e93806da33b2489790f6fa9ecb2bb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bodySprites:
+  - {fileID: 481732118423939706}
+  - {fileID: 3257629204233822354}
+  - {fileID: 5585386105211257520}
+  - {fileID: 7271603703092509382}
+  - {fileID: 5249766523487163053}
+  - {fileID: 8277249243204099501}
+  - {fileID: 299464700530353157}
+  - {fileID: 6533688359326497616}
+  - {fileID: 8395852186223444817}
+  - {fileID: 2638673171542558509}
+  - {fileID: 5015544004813380206}
+  - {fileID: 7111692632329191910}
+  - {fileID: 6077855952505841423}
+  - {fileID: 4473543037597267223}
+  _injureButton: 0
 --- !u!1 &2195086242108260420
 GameObject:
   m_ObjectHideFlags: 0
@@ -772,7 +806,7 @@ Transform:
   m_GameObject: {fileID: 2195086242108260420}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.04, y: 0.4375, z: 0}
+  m_LocalPosition: {x: -0.4375, y: 0.406, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1008,7 +1042,7 @@ GameObject:
   - component: {fileID: 4168984792171004447}
   - component: {fileID: 6533688359326497616}
   m_Layer: 6
-  m_Name: FootSprite
+  m_Name: FrontFootSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1099,6 +1133,8 @@ MonoBehaviour:
   - {fileID: -234194109, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1808922500, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -1118689327, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &3422283435794641674
 GameObject:
   m_ObjectHideFlags: 0
@@ -1467,7 +1503,7 @@ GameObject:
   - component: {fileID: 7933138088358402983}
   - component: {fileID: 5015544004813380206}
   m_Layer: 6
-  m_Name: HandSprite
+  m_Name: BackHandSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1558,6 +1594,8 @@ MonoBehaviour:
   - {fileID: 1535572485, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 482636700, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -868317347, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &4429274091678060610
 GameObject:
   m_ObjectHideFlags: 0
@@ -1704,7 +1742,7 @@ GameObject:
   - component: {fileID: 3868331362805154707}
   - component: {fileID: 5585386105211257520}
   m_Layer: 6
-  m_Name: UpperLegSprite
+  m_Name: BackUpperLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1795,6 +1833,9 @@ MonoBehaviour:
   - {fileID: 2076392816, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -2099231629, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 2088985857, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 7271603703092509382}
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &4737635547000896017
 GameObject:
   m_ObjectHideFlags: 0
@@ -1807,7 +1848,7 @@ GameObject:
   - component: {fileID: 479410663240386370}
   - component: {fileID: 299464700530353157}
   m_Layer: 6
-  m_Name: LowerLegSprite
+  m_Name: FrontLowerLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1898,6 +1939,9 @@ MonoBehaviour:
   - {fileID: 296029708, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 256997141, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -1662268284, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 6533688359326497616}
+  _bodyPartParent: {fileID: 1658245960745523890}
 --- !u!1 &4919433932423983642
 GameObject:
   m_ObjectHideFlags: 0
@@ -2128,7 +2172,7 @@ GameObject:
   - component: {fileID: 6050220492081957045}
   - component: {fileID: 8395852186223444817}
   m_Layer: 6
-  m_Name: UpperArmSprite
+  m_Name: BackUpperArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2219,6 +2263,9 @@ MonoBehaviour:
   - {fileID: -823215005, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -2060705114, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1422648265, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 2638673171542558509}
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &5064831859796103117
 GameObject:
   m_ObjectHideFlags: 0
@@ -2486,6 +2533,8 @@ MonoBehaviour:
   - {fileID: -1662980411, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 159546882, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 355614421, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &5448463366816099522
 GameObject:
   m_ObjectHideFlags: 0
@@ -2498,7 +2547,7 @@ GameObject:
   - component: {fileID: 1054972304380458650}
   - component: {fileID: 7271603703092509382}
   m_Layer: 6
-  m_Name: LowerLegSprite
+  m_Name: BackLowerLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2589,6 +2638,9 @@ MonoBehaviour:
   - {fileID: 296029708, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 256997141, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -1662268284, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 5249766523487163053}
+  _bodyPartParent: {fileID: 4919433932423983642}
 --- !u!1 &5565603444977243297
 GameObject:
   m_ObjectHideFlags: 0
@@ -2935,7 +2987,7 @@ GameObject:
   - component: {fileID: 4081755029833197550}
   - component: {fileID: 7111692632329191910}
   m_Layer: 6
-  m_Name: UpperArmSprite
+  m_Name: FrontUpperArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3026,6 +3078,9 @@ MonoBehaviour:
   - {fileID: -823215005, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -2060705114, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1422648265, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 6077855952505841423}
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &6232145893706665423
 GameObject:
   m_ObjectHideFlags: 0
@@ -3071,7 +3126,7 @@ GameObject:
   - component: {fileID: 900335070268465954}
   - component: {fileID: 2638673171542558509}
   m_Layer: 6
-  m_Name: LowerArmSprite
+  m_Name: BackLowerArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3162,6 +3217,9 @@ MonoBehaviour:
   - {fileID: -1102949128, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1963470255, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1652014654, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 5015544004813380206}
+  _bodyPartParent: {fileID: 6421095307949411150}
 --- !u!1 &6421095307949411150
 GameObject:
   m_ObjectHideFlags: 0
@@ -3309,7 +3367,7 @@ GameObject:
   - component: {fileID: 8345254694221769767}
   - component: {fileID: 8277249243204099501}
   m_Layer: 6
-  m_Name: UpperLegSprite
+  m_Name: FrontUpperLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3400,6 +3458,9 @@ MonoBehaviour:
   - {fileID: 2076392816, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -2099231629, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 2088985857, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 299464700530353157}
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &7945034028859184821
 GameObject:
   m_ObjectHideFlags: 0
@@ -3412,7 +3473,7 @@ GameObject:
   - component: {fileID: 706506665111667939}
   - component: {fileID: 6077855952505841423}
   m_Layer: 6
-  m_Name: LowerArmSprite
+  m_Name: FrontLowerArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3503,6 +3564,9 @@ MonoBehaviour:
   - {fileID: -1102949128, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1963470255, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 1652014654, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites:
+  - {fileID: 4473543037597267223}
+  _bodyPartParent: {fileID: 8298083750341698599}
 --- !u!1 &7994135289204645867
 GameObject:
   m_ObjectHideFlags: 0
@@ -4012,7 +4076,7 @@ Transform:
   m_GameObject: {fileID: 8733648044866146164}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.024, y: 0.011, z: 0}
+  m_LocalPosition: {x: 0.688, y: -1.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4089,6 +4153,8 @@ MonoBehaviour:
   - {fileID: -1196621720, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: 718383909, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   - {fileID: -1055031740, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  _connectedSprites: []
+  _bodyPartParent: {fileID: 0}
 --- !u!1 &8813110287634775478
 GameObject:
   m_ObjectHideFlags: 0
