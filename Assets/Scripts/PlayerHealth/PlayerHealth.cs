@@ -13,11 +13,14 @@ namespace PlayerHealth
 		 * _uiRagdoll is tracked in order to visually apply injuries. _uiRagdoll is not required.
 		 * _healthBar is the temporary health bar displayed in the UI.
 		 */
-		private const float MAX_HEALTH = 100.0f;
+		private const float MAX_HEALTH = 1000.0f;
+		private const float HEALTH_INJURY_STEP = 25.0f;
 		private float _health = MAX_HEALTH;
+		private float _lastInjuryHealthValue = MAX_HEALTH;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 		[SerializeField] private PlayerHealthEffects _healthEffects;
 		[SerializeField] private HealthBar _healthBar;
+		[SerializeField] private BodyInjuries.BodyInjuries _bodyInjuries;
 		[SerializeField] private PlayerScore _playerScore;
 
 		public void Start()
@@ -48,10 +51,21 @@ namespace PlayerHealth
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
 
+			if (_bodyInjuries != null)
+			{
+				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
+				{
+					_bodyInjuries.Injure();
+					_healthEffects.SprayInjuryBlood();
+					_lastInjuryHealthValue = _health;
+				}
+			}
 			if (_playerScore)
 				_playerScore.AddScore(Mathf.FloorToInt(damage.Severity));
 
 			_healthEffects.SprayBlood();
+			if (_health / MAX_HEALTH < 0.7f)
+				_healthEffects.SetBloodTrickle((MAX_HEALTH - _health) / MAX_HEALTH);
 		}
 	}
 }

@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Hat
+      name: Hat_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 143
+        y: 144
         width: 32
-        height: 48
+        height: 47
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,7 +118,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Head
+      name: Head_0
       rect:
         serializedVersion: 2
         x: 32
@@ -139,7 +139,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UpperLeg
+      name: UpperLeg_0
       rect:
         serializedVersion: 2
         x: 64
@@ -160,7 +160,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UpperArm
+      name: UpperArm_0
       rect:
         serializedVersion: 2
         x: 96
@@ -181,7 +181,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DirtyLowerArm
+      name: LowerArm_0.5
       rect:
         serializedVersion: 2
         x: 128
@@ -202,7 +202,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyHead
+      name: Head_1
       rect:
         serializedVersion: 2
         x: 160
@@ -223,7 +223,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyUpperArm
+      name: UpperArm_1
       rect:
         serializedVersion: 2
         x: 192
@@ -244,7 +244,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyUpperLeg
+      name: UpperLeg_1
       rect:
         serializedVersion: 2
         x: 224
@@ -265,7 +265,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedHead
+      name: Head_2
       rect:
         serializedVersion: 2
         x: 256
@@ -286,7 +286,28 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedUpperLeg
+      name: UpperArmLong_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 143
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc17848ad79390942bada17b1142e22f
+      internalID: -31763025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpperLeg_2
       rect:
         serializedVersion: 2
         x: 320
@@ -307,7 +328,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedUpperArm
+      name: UpperArm_2
       rect:
         serializedVersion: 2
         x: 352
@@ -328,13 +349,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tentacle
+      name: Tablet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 95
         width: 32
-        height: 48
+        height: 49
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -349,7 +370,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Body
+      name: Torso_0
       rect:
         serializedVersion: 2
         x: 32
@@ -370,7 +391,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: LowerLeg
+      name: LowerLeg_0
       rect:
         serializedVersion: 2
         x: 64
@@ -391,7 +412,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: LowerArm
+      name: LowerArm_0
       rect:
         serializedVersion: 2
         x: 96
@@ -412,7 +433,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DirtyBody
+      name: Torso_0.5
       rect:
         serializedVersion: 2
         x: 128
@@ -433,7 +454,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyBody
+      name: Torso_1
       rect:
         serializedVersion: 2
         x: 160
@@ -454,7 +475,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyLowerArm
+      name: LowerArm_1
       rect:
         serializedVersion: 2
         x: 192
@@ -475,7 +496,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyLowerLeg
+      name: LowerLeg_1
       rect:
         serializedVersion: 2
         x: 224
@@ -496,7 +517,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedBody
+      name: Torso_2
       rect:
         serializedVersion: 2
         x: 256
@@ -517,7 +538,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedLowerArm
+      name: LowerArm_2
       rect:
         serializedVersion: 2
         x: 288
@@ -538,7 +559,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedLowerLeg
+      name: LowerLeg_2
       rect:
         serializedVersion: 2
         x: 320
@@ -559,7 +580,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Backpack
+      name: Backpack_0
       rect:
         serializedVersion: 2
         x: 0
@@ -580,7 +601,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Foot
+      name: Foot_0
       rect:
         serializedVersion: 2
         x: 64
@@ -601,7 +622,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hand
+      name: Hand_0
       rect:
         serializedVersion: 2
         x: 96
@@ -622,7 +643,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DirtyUpperArm
+      name: UpperArm_0.5
       rect:
         serializedVersion: 2
         x: 128
@@ -643,7 +664,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyHand
+      name: Hand_1
       rect:
         serializedVersion: 2
         x: 192
@@ -664,7 +685,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BloodyFoot
+      name: Foot_1
       rect:
         serializedVersion: 2
         x: 224
@@ -685,7 +706,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamagedHand
+      name: Hand_2
       rect:
         serializedVersion: 2
         x: 288
@@ -706,7 +727,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DamageFoot
+      name: Foot_2
       rect:
         serializedVersion: 2
         x: 320
@@ -737,37 +758,37 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Backpack: -693176213
-      BloodyBody: 159546882
-      BloodyFoot: 1808922500
-      BloodyHand: 482636700
-      BloodyHead: 718383909
-      BloodyLowerArm: 1963470255
-      BloodyLowerLeg: 256997141
-      BloodyUpperArm: -2060705114
-      BloodyUpperLeg: -2099231629
-      Body: -1662980411
-      DamageFoot: -1118689327
-      DamagedBody: 355614421
-      DamagedHand: -868317347
-      DamagedHead: -1055031740
-      DamagedLowerArm: 1652014654
-      DamagedLowerLeg: -1662268284
-      DamagedUpperArm: 1422648265
-      DamagedUpperLeg: 2088985857
-      DirtyBody: 343477723
-      DirtyLowerArm: -1488143237
-      DirtyUpperArm: 516846379
-      Foot: -234194109
-      Hand: 1535572485
-      Hat: 1823914712
-      Head: -1196621720
-      LowerArm: -1102949128
-      LowerLeg: 296029708
-      New_dmg_character_9: -31763025
-      Tentacle: 1754734170
-      UpperArm: -823215005
-      UpperLeg: 2076392816
+      Backpack_0: -693176213
+      Foot_0: -234194109
+      Foot_1: 1808922500
+      Foot_2: -1118689327
+      Hand_0: 1535572485
+      Hand_1: 482636700
+      Hand_2: -868317347
+      Hat_0: 1823914712
+      Head_0: -1196621720
+      Head_1: 718383909
+      Head_2: -1055031740
+      LowerArm_0: -1102949128
+      LowerArm_0.5: 516846379
+      LowerArm_1: 1963470255
+      LowerArm_2: 1652014654
+      LowerLeg_0: 296029708
+      LowerLeg_1: 256997141
+      LowerLeg_2: -1662268284
+      Tablet_0: 1754734170
+      Torso_0: -1662980411
+      Torso_0.5: 343477723
+      Torso_1: 159546882
+      Torso_2: 355614421
+      UpperArmLong_2: -31763025
+      UpperArm_0: -823215005
+      UpperArm_0.5: 516846379
+      UpperArm_1: -2060705114
+      UpperArm_2: 1422648265
+      UpperLeg_0: 2076392816
+      UpperLeg_1: -2099231629
+      UpperLeg_2: 2088985857
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
