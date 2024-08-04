@@ -127,7 +127,7 @@ namespace PlayerHealth
 				return;
 
 			if (hazard.IsSharp())
-				_hazardAttacher.Attach();
+				_hazardAttacher.Attach(collider.ClosestPoint(_rigidbody.transform.position));
 
 			_damage(hazard);
 

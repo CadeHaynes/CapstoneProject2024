@@ -7,6 +7,7 @@ namespace PlayerHealth
 	public class PlayerHazardAttacher : MonoBehaviour
 	{
 		private FixedJoint2D _joint;
+		//private SliderJoint2D _joint;
 		private Rigidbody2D _rigidbody;
 		private Rigidbody2D[] _rigidbodies;
 
@@ -18,6 +19,12 @@ namespace PlayerHealth
 				Debug.LogError("Could not find FixedJoint2D in PlayerHazardAttacher!");
 				return;
 			}
+			/*_joint = GetComponent<SliderJoint2D>();
+			if (_joint == null)
+			{
+				Debug.LogError("Could not find SliderJoint2D in PlayerHazardAttacher!");
+				return;
+			}*/
 			_joint.enabled = false;
 
 			_rigidbody = GetComponent<Rigidbody2D>();
@@ -35,9 +42,10 @@ namespace PlayerHealth
 			}
 		}
 
-		public void Attach()
+		public void Attach(Vector2 pos)
 		{
 			_joint.enabled = true;
+			_joint.connectedAnchor = pos;
 		}
 
 		public void Detach()
