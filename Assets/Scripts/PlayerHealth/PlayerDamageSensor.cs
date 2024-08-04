@@ -107,7 +107,7 @@ namespace PlayerHealth
 
 			if (damage.Severity > 0.0f)
 			{
-				_playerHealth.Damage(damage);
+				_playerHealth.Damage(damage, hazard.IsContinuous());
 
 				if (PrintDamageInformation)
 				{
@@ -143,9 +143,6 @@ namespace PlayerHealth
 			Hazard hazard = _getHazard(collider);
 			if (hazard == null)
 				return;
-
-			if (hazard.IsSharp())
-				_hazardAttacher.Detach();
 		}
 
 		/*
@@ -159,6 +156,9 @@ namespace PlayerHealth
 
 			if (hazard.IsContinuous())
 				_damage(hazard);
+
+			//if (hazard.IsSharp())
+				//_hazardAttacher.Attach();
 		}
 	}
 }

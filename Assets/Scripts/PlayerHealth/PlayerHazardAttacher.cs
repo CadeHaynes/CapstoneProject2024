@@ -6,37 +6,43 @@ namespace PlayerHealth
 {
 	public class PlayerHazardAttacher : MonoBehaviour
 	{
+		private FixedJoint2D _joint;
+		private Rigidbody2D _rigidbody;
 		private Rigidbody2D[] _rigidbodies;
-		private float _defaultGravity;
 
 		public void Awake()
 		{
+			_joint = GetComponent<FixedJoint2D>();
+			if (_joint == null)
+			{
+				Debug.LogError("Could not find FixedJoint2D in PlayerHazardAttacher!");
+				return;
+			}
+			_joint.enabled = false;
+
+			_rigidbody = GetComponent<Rigidbody2D>();
+			if (_rigidbody == null)
+			{
+				Debug.LogError("Could not find Rigidbody2D in PlayerHazardAttacher!");
+				return;
+			}
+
 			_rigidbodies = GetComponentsInChildren<Rigidbody2D>();
 			if (_rigidbodies.Length <= 0)
 			{
 				Debug.LogError("No Rigidbody2D's found in PlayerHazardAttacher!");
 				return;
 			}
-			
-			_defaultGravity = _rigidbodies[0].gravityScale;
 		}
 
 		public void Attach()
 		{
-			_setGravity(0.0f);
+			_joint.enabled = true;
 		}
 
 		public void Detach()
 		{
-			_setGravity(_defaultGravity);
-		}
-
-		private void _setGravity(float newGravity)
-		{
-			foreach (Rigidbody2D body in _rigidbodies)
-			{
-				body.gravityScale = newGravity;
-			}
+			_joint.enabled = false;
 		}
 	}
 }

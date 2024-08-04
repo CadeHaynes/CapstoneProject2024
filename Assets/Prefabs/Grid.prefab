@@ -597,7 +597,7 @@ GameObject:
   - component: {fileID: 4422880740473099762}
   - component: {fileID: 4167567033012287297}
   - component: {fileID: 8093576149829950493}
-  - component: {fileID: 7282209159074353210}
+  - component: {fileID: 4072267228377923438}
   m_Layer: 11
   m_Name: Hazards
   m_TagString: Untagged
@@ -872,7 +872,7 @@ MonoBehaviour:
   _velocityMultiplier: 0.25
   _minimumDamage: 3
   _velocityThreshold: 0
---- !u!250 &7282209159074353210
+--- !u!250 &4072267228377923438
 PointEffector2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -884,11 +884,11 @@ PointEffector2D:
   m_ColliderMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_ForceMagnitude: 0
+  m_ForceMagnitude: 10
   m_ForceVariation: 0
   m_DistanceScale: 1
-  m_ForceSource: 1
+  m_ForceSource: 0
   m_ForceTarget: 0
   m_ForceMode: 0
-  m_Drag: 30
-  m_AngularDrag: 30
+  m_Drag: 20
+  m_AngularDrag: 0

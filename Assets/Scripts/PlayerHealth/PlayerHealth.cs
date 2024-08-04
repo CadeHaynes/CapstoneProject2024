@@ -38,7 +38,7 @@ namespace PlayerHealth
 		 * Subtracts the damage severiy from _health.
 		 * Sends damage to the UIRagdoll to display the injuries (if available).
 		 */
-		public void Damage(Damage damage)
+		public void Damage(Damage damage, bool continuous)
 		{
 			_health -= damage.Severity;
 			
