@@ -10,9 +10,13 @@ namespace Score
     public class ScoreTracker : MonoBehaviour
     {
         [Header("Generic Variables")]
-        [SerializeField] int score;
-        [SerializeField] int scoreLoss;
+        [SerializeField] float score;
+        [SerializeField] float scoreLoss;
         [SerializeField] float timeIncrement;
+        [SerializeField] float increaseIncrement;
+
+        private float displayScore;
+        private float currentIncreaseIncrement;
 
         [Header("HUD Variables")]
         private Text text;
@@ -25,7 +29,7 @@ namespace Score
         private float killstreakTimer;
 
 
-        public int Score
+        public float Score
         {
             get
             {
@@ -41,11 +45,7 @@ namespace Score
         void Awake()
         {
             text = GetComponent<Text>();
-
-            if (text)
-            {
-                text.text = "Score: " + score;
-            }
+            displayScore = score;            
         }
 
         void Update()
@@ -67,32 +67,58 @@ namespace Score
                     killstreakTimer = 0;
                 }
             }
-        }
 
-        public void UpdateScore(int newScore)
-        {
-            score += newScore;
-            
+            if (displayScore != score)
+            {
+                UpdateDisplayScore();
+            }
+
+            //Displays the current value of displayScore
             if (text)
             {
-                text.text = "Score: " + score;
+                text.text = "Score: " + (int)displayScore;
             }
         }
 
-        public void UpdateScoreEnemy(int newScore)
+        public void UpdateScore(float newScore)
         {
-            int killstreakScore = newScore;
+            score += newScore;
+        }
+
+        public void UpdateScoreEnemy(float newScore)
+        {
+            float killstreakScore = newScore;
 
             if (killstreakTimer != 0)
             {
-                killstreakScore = Mathf.RoundToInt(killstreakScore * killstreakMultiplier);
+                killstreakScore *= killstreakMultiplier;
             }
 
             score += killstreakScore;
+        }
 
-            if (text)
+        void UpdateDisplayScore()
+        {
+            float value = score - displayScore;
+            float increment = value/increaseIncrement;
+            increment *= Time.deltaTime;
+            
+            /*
+            if (increment <= 1 && increment > 0)
             {
-                text.text = "Score: " + score;
+                increment = 1;
+            }
+            else if (increment < 0 && increment >= -1)
+            {
+                increment = -1;
+            }
+            */
+
+            displayScore += increment;
+
+            if ((displayScore > score && increment > 0) || (displayScore < score && increment < 0))
+            {
+                displayScore = score;
             }
         }
     }
