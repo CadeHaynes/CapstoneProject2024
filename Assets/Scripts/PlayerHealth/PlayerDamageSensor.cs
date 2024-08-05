@@ -143,6 +143,9 @@ namespace PlayerHealth
 			Hazard hazard = _getHazard(collider);
 			if (hazard == null)
 				return;
+
+			if (hazard.IsSharp())
+				_damage(hazard);
 		}
 
 		/*
