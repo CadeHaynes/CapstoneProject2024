@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-namespace Tentacle
+namespace Player
 {
     public class HookController : MonoBehaviour
     {
@@ -21,7 +21,10 @@ namespace Tentacle
         [SerializeField] private float _extensionRetractionSpeed;
         [SerializeField] private float _extensionRetractionZone;
 
+        [SerializeField] private float _crosshairDistance;
+
         [SerializeField] private Transform _connectionPoint;
+        [SerializeField] private Transform _crosshair;
 
         [SerializeField] private ForceCalculator _forceCalculator;
         [SerializeField] private HookDrawer _hookDrawer;
@@ -49,13 +52,14 @@ namespace Tentacle
         private void Update()
         {
             GetAimDirection();
+            UpdateCursorPosition();
 
             if (_inputReader.InputData.ShootPressed)
             {
                 AimedAtValidSurface();
             }
 
-            if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHold)
+            if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
             {
                 DeactivateHook();
             }
@@ -94,9 +98,20 @@ namespace Tentacle
          */
         private void GetAimDirection()
         {
-            Vector2 mousePos = _inputReader.InputData.Aim;
+            _aimDirection = _inputReader.InputData.Aim.normalized;
+        }
 
-            _aimDirection = (mousePos - (Vector2)transform.position).normalized;
+        private void UpdateCursorPosition()
+        {
+            if (_awaitingConnection)
+            {
+                _crosshair.gameObject.SetActive(false);
+            }
+            else if (!_connected)
+            {
+                _crosshair.gameObject.SetActive(true);
+            }
+            _crosshair.position = (Vector2)transform.position + _aimDirection * _crosshairDistance;
         }
 
         /*
@@ -155,7 +170,7 @@ namespace Tentacle
 
         private void UpdateSwingForce()
         {
-            if (_inputReader.InputData.ShootHold && _connected)
+            if (_inputReader.InputData.ShootHeld && _connected)
             {
                 _appliedForce += new Vector2(_maximumForce * -_forceCalculator.AppliedHorizontalForceScaler, 0);
             }
@@ -172,7 +187,7 @@ namespace Tentacle
                 verticalForceScaler = 0;
             }
 
-            if (_inputReader.InputData.ShootHold && _connected)
+            if (_inputReader.InputData.ShootHeld && _connected)
             {
                 if (angle < _extensionRetractionZone / 2)
                 {
@@ -190,7 +205,7 @@ namespace Tentacle
 
         private void Release()
         {
-            if (_connected && !_inputReader.InputData.ShootHold)
+            if (_connected && !_inputReader.InputData.ShootHeld)
             {
                 Vector2 directionToConnection = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
 

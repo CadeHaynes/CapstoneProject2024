@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Tentacle
+namespace Player
 {
     public class MovementHandler : MonoBehaviour
     {
@@ -104,7 +104,7 @@ namespace Tentacle
                 _connected = false;
             }
 
-            if (!_inputReader.InputData.ShootHold)
+            if (!_inputReader.InputData.ShootHeld)
             {
                 _joint.enabled = false;
             }
@@ -123,7 +123,7 @@ namespace Tentacle
                 _forceIndicator.transform.position = _inputReader.InputData.Aim;
                 _forceIndicator.gameObject.SetActive(true);
             }
-            else if (!_inputReader.InputData.ShootHold)
+            else if (!_inputReader.InputData.ShootHeld)
             {
                 _forceIndicator.gameObject.SetActive(false);
             }
@@ -164,7 +164,7 @@ namespace Tentacle
         {
             float horizontalForceFraction = _forceIndicator.CalculateHorizontalForceFraction();
 
-            if (_inputReader.InputData.ShootHold && _connected)
+            if (_inputReader.InputData.ShootHeld && _connected)
             {
                 _constForce.force = new Vector2(_maxAppliedForce * horizontalForceFraction, 0);
             }
@@ -189,7 +189,7 @@ namespace Tentacle
                 verticalForceFraction = 0;
             }
 
-            if (_inputReader.InputData.ShootHold && _connected)
+            if (_inputReader.InputData.ShootHeld && _connected)
             {
                 _joint.distance += _maxClimbFallSpeed * verticalForceFraction;
             }
@@ -204,7 +204,7 @@ namespace Tentacle
          */
         private void AttemptLaunch()
         {
-            if (_connected && !_inputReader.InputData.ShootHold)
+            if (_connected && !_inputReader.InputData.ShootHeld)
             {
                 Vector2 connectedDirection = -transform.position;
                 connectedDirection += _joint.connectedAnchor;
@@ -234,11 +234,11 @@ namespace Tentacle
                 _currentEndPoint = transform.position;
                 _joint.distance = 10000;
             }
-            if (_inputReader.InputData.ShootHold && _joint.enabled)
+            if (_inputReader.InputData.ShootHeld && _joint.enabled)
             {
                 _currentEndPoint = Vector2.MoveTowards(_currentEndPoint, _joint.connectedAnchor, Time.deltaTime * _incrementRate);
             }
-            if (Vector2.Distance(_joint.connectedAnchor, _currentEndPoint) < 0.05 && !_connected && _inputReader.InputData.ShootHold)
+            if (Vector2.Distance(_joint.connectedAnchor, _currentEndPoint) < 0.05 && !_connected && _inputReader.InputData.ShootHeld)
             {
                 _joint.distance = Vector2.Distance(transform.position, _joint.connectedAnchor);
                 _connected = true;

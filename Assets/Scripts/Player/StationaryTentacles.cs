@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Tentacle {
+namespace Player {
 	public class StationaryTentacles : MonoBehaviour
 	{
 		public GameObject _tentaclePrefab;
