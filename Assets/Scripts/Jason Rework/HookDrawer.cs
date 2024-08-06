@@ -47,7 +47,7 @@ public class HookDrawer : MonoBehaviour
 
     public void ToggleRenderer(bool val)
     {
-        Debug.Log(_lineRenderer);
+        //Debug.Log(_lineRenderer);
         _lineRenderer.enabled = val;
         ResetRenderer();
     }

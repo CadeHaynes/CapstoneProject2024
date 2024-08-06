@@ -2620,6 +2620,7 @@ GameObject:
   - component: {fileID: 7746431533936710938}
   - component: {fileID: 1089019310655686089}
   - component: {fileID: 8452891823155750756}
+  - component: {fileID: 7177127856550283461}
   m_Layer: 0
   m_Name: Ragdoll
   m_TagString: Player
@@ -2858,6 +2859,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b5572ed2b1764babbdc5778803b3a75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!255 &7177127856550283461
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 2
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 29.9, y: -32.6}
+  m_DampingRatio: 0
+  m_Frequency: 0
 --- !u!1 &7150599594925539831
 GameObject:
   m_ObjectHideFlags: 0
