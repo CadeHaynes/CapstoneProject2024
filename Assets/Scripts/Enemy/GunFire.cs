@@ -84,6 +84,7 @@ namespace Cade.Enemy
                     Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
 
                     if (isPlayer) bullet.layer = LayerMask.NameToLayer("PlayerProjectile");
+                    else bullet.layer = LayerMask.NameToLayer("Enemy");
 
                     //randomizes the bullet spread by 10% if randBulletSpread is enabled
                     float finalBulletSpeed;

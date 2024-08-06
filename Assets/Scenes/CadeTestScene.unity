@@ -2590,11 +2590,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!4 &144418173 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8742525023581462444, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-  m_PrefabInstance: {fileID: 1384263850}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &172162666 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5853137588491952118, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
@@ -2604,6 +2599,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 5763097480450016006, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
   m_PrefabInstance: {fileID: 6905279374231003929}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &186549870 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3642269513442844877, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+  m_PrefabInstance: {fileID: 1384263850}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &194358160
 PrefabInstance:
@@ -3178,17 +3178,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &263878890 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1887953007730066802, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
-  m_PrefabInstance: {fileID: 1873845525}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 19ec8a2733cbded4ebb921398cc5b73c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &289189067
 GameObject:
   m_ObjectHideFlags: 0
@@ -418898,13 +418887,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy_Unarmoured
       objectReference: {fileID: 0}
-    - target: {fileID: 3160982208841739697, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: scoreTracker
-      value: 
-      objectReference: {fileID: 263878890}
-    - target: {fileID: 4341529536776981604, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: killScore
-      value: 5000
+    - target: {fileID: 4173174632429471422, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
+      propertyPath: m_Mass
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5853137588491952118, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -424199,10 +424184,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 7034399527730803821, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      propertyPath: m_Layer
-      value: 7
-      objectReference: {fileID: 0}
     - target: {fileID: 7150599594925539831, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
       propertyPath: m_Name
       value: Player
@@ -427943,7 +427924,7 @@ PrefabInstance:
     - target: {fileID: 6880136149369592031, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: target
       value: 
-      objectReference: {fileID: 144418173}
+      objectReference: {fileID: 186549870}
     - target: {fileID: 8268030526518073756, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
       propertyPath: m_Name
       value: Main Camera

@@ -338,7 +338,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 1}
+  m_ConnectedAnchor: {x: -0.0625, y: 1.0000002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1008,7 +1008,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 0.875}
+  m_ConnectedAnchor: {x: -0.0625, y: 0.87500024}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2592,7 +2592,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 1.125}
+  m_ConnectedAnchor: {x: 0, y: 1.1250002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2621,7 +2621,7 @@ GameObject:
   - component: {fileID: 1089019310655686089}
   - component: {fileID: 8452891823155750756}
   - component: {fileID: 7177127856550283461}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Ragdoll
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -2875,7 +2875,7 @@ FixedJoint2D:
   m_BreakAction: 2
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 29.9, y: -32.6}
+  m_ConnectedAnchor: {x: -5.27, y: 3.34}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!1 &7150599594925539831
