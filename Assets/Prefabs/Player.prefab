@@ -882,7 +882,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _incrementRate: 100
 --- !u!1 &2467719937973279666
 GameObject:
   m_ObjectHideFlags: 0
@@ -1505,7 +1504,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _incrementRate: 100
 --- !u!1 &3588399305408587342
 GameObject:
   m_ObjectHideFlags: 0
@@ -2697,14 +2695,15 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3642269513442844877}
-  - component: {fileID: 3805875620876814301}
-  - component: {fileID: 1463367871012638623}
   - component: {fileID: 8249668024175514790}
-  - component: {fileID: 2028337803113561872}
-  - component: {fileID: 2942473181851870748}
-  - component: {fileID: 8195973212468543470}
-  - component: {fileID: 7746431533936710938}
+  - component: {fileID: 1463367871012638623}
   - component: {fileID: 1089019310655686089}
+  - component: {fileID: 4016023113479370564}
+  - component: {fileID: 3805875620876814301}
+  - component: {fileID: 8195973212468543470}
+  - component: {fileID: 2942473181851870748}
+  - component: {fileID: 2028337803113561872}
+  - component: {fileID: 7746431533936710938}
   - component: {fileID: 8452891823155750756}
   m_Layer: 0
   m_Name: Ragdoll
@@ -2738,6 +2737,57 @@ Transform:
   - {fileID: 3578050743348207413}
   m_Father: {fileID: 8742525023581462444}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8249668024175514790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce2bbf5c5b268f448b80c567511fab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1463367871012638623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d93729e975101bf46ab2352c85b1c14a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1089019310655686089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 539d1283141ae084392af2ef311f15c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4016023113479370564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad1ddfaf2572a314eaae46002a7bfe7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crosshairDistance: 10
+  _minimumInputThreshold: 0.5
+  _crosshair: {fileID: 6990047939275717099}
 --- !u!50 &3805875620876814301
 Rigidbody2D:
   serializedVersion: 4
@@ -2765,75 +2815,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!114 &1463367871012638623
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d93729e975101bf46ab2352c85b1c14a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _validConnectionLayers:
-    serializedVersion: 2
-    m_Bits: 256
-  _maximumDistance: 100
-  _maximumForce: 100
-  _parallelLaunchForce: 250
-  _perpendicularLaunchForce: 100
-  _extensionRetractionSpeed: 10
-  _extensionRetractionZone: 30
-  _crosshairDistance: 10
-  _connectionPoint: {fileID: 5134385599841541825}
-  _crosshair: {fileID: 6990047939275717099}
-  _forceCalculator: {fileID: 4407618836899493704}
-  _hookDrawer: {fileID: 7119623353122715992}
---- !u!114 &8249668024175514790
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9ce2bbf5c5b268f448b80c567511fab1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!232 &2028337803113561872
-DistanceJoint2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_EnableCollision: 0
-  m_ConnectedRigidBody: {fileID: 0}
-  m_BreakForce: Infinity
-  m_BreakTorque: Infinity
-  m_BreakAction: 3
-  m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0.625, y: 0.25}
-  m_ConnectedAnchor: {x: 0.625, y: 0.25}
-  m_AutoConfigureDistance: 0
-  m_Distance: 0.005
-  m_MaxDistanceOnly: 1
---- !u!247 &2942473181851870748
-ConstantForce2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  m_Force: {x: 0, y: 0}
-  m_RelativeForce: {x: 0, y: 0}
-  m_Torque: 0
 --- !u!61 &8195973212468543470
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2880,6 +2861,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.875, y: 2.25}
   m_EdgeRadius: 0
+--- !u!247 &2942473181851870748
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
+--- !u!232 &2028337803113561872
+DistanceJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 0
+  m_Anchor: {x: 0.625, y: 0.25}
+  m_ConnectedAnchor: {x: 0.625, y: 0.25}
+  m_AutoConfigureDistance: 0
+  m_Distance: 0.005
+  m_MaxDistanceOnly: 1
 --- !u!231 &7746431533936710938
 SpringJoint2D:
   m_ObjectHideFlags: 0
@@ -2901,39 +2913,6 @@ SpringJoint2D:
   m_Distance: 0.005
   m_DampingRatio: 0
   m_Frequency: 1
---- !u!114 &1089019310655686089
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 539d1283141ae084392af2ef311f15c3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _maxFreq: 5
-  _minFreq: 2
-  _freqRateOfChange: 10
-  _maxObjectMoveSpeed: 10
-  _maximumThrowForce: 50
-  _validConnectionLayers:
-    serializedVersion: 2
-    m_Bits: 4096
-  _stabiliserLayers:
-    serializedVersion: 2
-    m_Bits: 256
-  _maximumDistance: 100
-  _connectionPoint: {fileID: 5134385599841541825}
-  _forceCalculator: {fileID: 4407618836899493704}
-  _hookDrawer: {fileID: 7119623353122715992}
-  _stabilisers:
-  - {fileID: 3992981490724746209}
-  - {fileID: 5315015958254672079}
-  - {fileID: 1689004130367038252}
-  - {fileID: 4791480486893292995}
-  _stabiliserConnections: []
 --- !u!114 &8452891823155750756
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2955,6 +2934,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8742525023581462444}
+  - component: {fileID: 3590013396852012618}
   - component: {fileID: 7310948132373153975}
   - component: {fileID: 386929801191423394}
   m_Layer: 0
@@ -2984,6 +2964,18 @@ Transform:
   - {fileID: 6990047939275717099}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3590013396852012618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7150599594925539831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &7310948132373153975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3766,7 +3758,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _incrementRate: 100
 --- !u!1 &8047931356321950513
 GameObject:
   m_ObjectHideFlags: 0
@@ -3867,11 +3858,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 690769ea74fa69a4ea1ed527784a4852, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _maximumForceDistance: 2.5
-  _cursorSpeed: 20
-  _cursorRB: {fileID: 3356473119236663412}
-  _inputReader: {fileID: 8249668024175514790}
-  _rateOfChange: 5
 --- !u!1 &8071859417939491355
 GameObject:
   m_ObjectHideFlags: 0
@@ -4023,7 +4009,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _incrementRate: 100
 --- !u!1 &8597773690146967337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4656,4 +4641,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _incrementRate: 100

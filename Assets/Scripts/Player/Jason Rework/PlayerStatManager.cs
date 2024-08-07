@@ -4,15 +4,7 @@ using UnityEngine;
 
 public class PlayerStatManager : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    [Header("Crosshair Settings")]
+    [SerializeField] private float _crosshairDistance;
+    [SerializeField] private float _minimumThreshold;
 }
