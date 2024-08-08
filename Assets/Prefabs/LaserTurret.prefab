@@ -79,12 +79,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 401569980, guid: 5a030b487af891c419d967023bf6bc10, type: 3}
+  m_Sprite: {fileID: 1856864541, guid: 65eccd4c3ff7f1f4b871a8bcb512799d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.1875, y: 0.3125}
+  m_Size: {x: 2.1333334, y: 4.266667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -135,8 +135,8 @@ LineRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Positions:
-  - {x: 61.97447, y: -4.8270407, z: 0}
-  - {x: 61.97447, y: -4.8270407, z: 0}
+  - {x: 223.63478, y: -16.691437, z: 0.003068625}
+  - {x: 4.066578, y: -16.691467, z: 0.003068625}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 2
@@ -208,7 +208,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d10a40bc58444ae58f770e9c8d5d0e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _on: 1
 --- !u!68 &6929287445906398051
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -247,7 +246,7 @@ EdgeCollider2D:
   m_EdgeRadius: 0
   m_Points:
   - {x: 0, y: 2}
-  - {x: 0.0000013113022, y: 1.999999}
+  - {x: -3.637979e-12, y: 221.56818}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -266,6 +265,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _isContinuous: 1
   _isSharp: 0
+  _isDisposable: 0
   _damageType: projectile
   _velocityMultiplier: 0
   _minimumDamage: 1
