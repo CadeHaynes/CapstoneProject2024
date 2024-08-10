@@ -10,19 +10,25 @@ namespace Environment {
 		private Vector2 _startPoint;
 		protected string _name = "Laser";
 		protected bool _on = true;
-
-		protected void _setParameters(string name, Vector2 startPoint, LayerMask layersToHit)
-		{
-			_name = name;
-			_startPoint = startPoint;
-			_layersToHit = layersToHit;
-		}
+		public float MAX_LASER_LENGTH = 200.0f;
 
 		public void Awake()
 		{
 			_lineRenderer = GetComponent<LineRenderer>();
 			if (_lineRenderer == null)
 				Debug.LogError("LineRenderer missing in " + _name + "!");
+		}
+
+		public bool IsOn()
+		{
+			return _on;
+		}
+
+		protected void _setParameters(string name, Vector2 startPoint, LayerMask layersToHit)
+		{
+			_name = name;
+			_startPoint = startPoint;
+			_layersToHit = layersToHit;
 		}
 
 		/*
@@ -35,7 +41,14 @@ namespace Environment {
 			
 			RaycastHit2D hit = Physics2D.Raycast(origin, direction, Mathf.Infinity, _layersToHit);
 
-			return transform.InverseTransformPoint(hit.point);
+			Vector2 endPoint = transform.InverseTransformPoint(hit.point);
+			Vector2 laserVector = endPoint - _getLaserStartPoint();
+			if (laserVector.sqrMagnitude > MAX_LASER_LENGTH * MAX_LASER_LENGTH)
+			{
+				endPoint = _getLaserStartPoint() + laserVector.normalized * MAX_LASER_LENGTH;
+			}
+
+			return endPoint;
 		}
 
 		protected Vector2 _getLaserStartPoint()
@@ -55,13 +68,22 @@ namespace Environment {
 			_lineRenderer.enabled = false;
 		}
 
-		protected void _updateLaserLine()
+		public bool UpdateLaserLine()
 		{
 			Vector2 startPoint = _getLaserStartPoint();
 			Vector2 endPoint = _getLaserEndPoint();
 			
 			Vector3[] linePositions = new Vector3[] {transform.TransformPoint(startPoint), transform.TransformPoint(endPoint)};
-			_lineRenderer.SetPositions(linePositions);
+
+			Vector3[] previousPositions = new Vector3[_lineRenderer.positionCount];
+			_lineRenderer.GetPositions(previousPositions);
+			if (linePositions[0] != previousPositions[0] || linePositions[1] != previousPositions[1])
+			{
+				_lineRenderer.SetPositions(linePositions);
+				return true;
+			}
+
+			return false;
 		}
 	}
 }

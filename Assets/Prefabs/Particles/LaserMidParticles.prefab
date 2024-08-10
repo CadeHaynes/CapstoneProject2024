@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 282936853563150869}
   - component: {fileID: 5674896468271996430}
   m_Layer: 0
-  m_Name: LaserParticles
+  m_Name: LaserMidParticles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

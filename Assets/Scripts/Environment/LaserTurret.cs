@@ -5,7 +5,12 @@ using UnityEngine;
 namespace Environment {
 	public class LaserTurret : Laser
 	{
+		[SerializeField] private GameObject _endParticles;
+		[SerializeField] private GameObject _midParticles;
+		[SerializeField] private float MID_PARTICLE_STRIDE;
 		private EdgeCollider2D _edgeCollider;
+		private List<GameObject> _midParticleObjects;
+		private GameObject _endParticleObject = null;
 
 		public new void Awake()
 		{
@@ -17,12 +22,23 @@ namespace Environment {
 				Debug.LogError("EdgeCollider2D missing in " + _name + "!");
 		}
 
+		public void Start()
+		{
+			_midParticleObjects = new List<GameObject>();
+			UpdateLaserLine();
+			_updateLaserCollider();
+			_updateLaserParticles();
+		}
+
 		public void Update()
 		{
 			if (_on)
 			{
-				_updateLaserLine();
-				_updateLaserCollider();
+				if (UpdateLaserLine())
+				{
+					_updateLaserCollider();
+					_updateLaserParticles();
+				}
 			}
 		}
 
@@ -33,6 +49,56 @@ namespace Environment {
 
 			List<Vector2> colliderPoints = new List<Vector2>() {startPoint, endPoint};
 			_edgeCollider.SetPoints(colliderPoints);
+		}
+
+		private void _updateLaserParticles()
+		{
+			Transform particleParent = transform.Find("Particles");
+			/*Transform[] children = new Transform[particleParent.childCount];
+			for (int i = 0; i < particleParent.childCount; i++)
+			{
+				children[i] = particleParent.GetChild(i);
+			}
+			for (int i = 0; i < particleParent.childCount; i++)
+			{
+				Destroy(children[i].gameObject);
+			}*/
+
+			Vector2 startPoint = _getLaserStartPoint();
+			Vector2 endPoint = _getLaserEndPoint();
+			Vector2 particleStride = (endPoint - startPoint).normalized * MID_PARTICLE_STRIDE;
+
+			int strideCount = (int)((endPoint - startPoint).magnitude / MID_PARTICLE_STRIDE);
+			for (int i = 0; i < strideCount; i++)
+			{
+				Vector3 point = particleParent.TransformPoint(startPoint + particleStride * i);
+				if (_midParticleObjects.Count <= i)
+				{
+					_midParticleObjects.Add(Instantiate(_midParticles, point, particleParent.rotation, particleParent));
+				}
+				else
+				{
+					_midParticleObjects[i].SetActive(true);
+					_midParticleObjects[i].transform.position = point;
+				}
+				//Instantiate(_midParticles, particleParent.TransformPoint(point), particleParent.rotation, particleParent);
+			}
+			if (strideCount < _midParticleObjects.Count)
+			{
+				for (int i = strideCount; i < _midParticleObjects.Count; i++)
+				{
+					_midParticleObjects[i].SetActive(false);
+				}
+			}
+
+			if (_endParticleObject == null)
+			{
+				_endParticleObject = Instantiate(_endParticles, particleParent.TransformPoint(endPoint), particleParent.rotation, particleParent);
+			}
+			else
+			{
+				_endParticleObject.transform.position = particleParent.TransformPoint(endPoint);
+			}
 		}
 	}
 }

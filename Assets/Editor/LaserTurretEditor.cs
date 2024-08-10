@@ -18,7 +18,10 @@ namespace Environment
 
 		public void OnSceneGUI()
 		{
-			_laserTurret.Update();
+			if (_laserTurret.IsOn())
+			{
+				_laserTurret.UpdateLaserLine();
+			}
 		}
 	}
 }

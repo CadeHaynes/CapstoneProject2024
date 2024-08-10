@@ -16,7 +16,7 @@ namespace Environment
 		{
 			if (_on)
 			{
-				_updateLaserLine();
+				UpdateLaserLine();
 			}
 		}
 
