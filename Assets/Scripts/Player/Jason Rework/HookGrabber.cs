@@ -105,6 +105,7 @@ namespace Player
                 {
                     _drawer.DrawHook(transform.position, _connectionPoint.position);
                     ApplyMovementForce();
+                    ManageHeldGun();
                 }
             }
         }

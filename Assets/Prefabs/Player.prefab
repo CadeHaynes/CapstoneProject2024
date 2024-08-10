@@ -883,6 +883,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _incrementRate: 100
+  _resolution: 0
+  _curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2467719937973279666
 GameObject:
   m_ObjectHideFlags: 0
@@ -1506,6 +1513,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _incrementRate: 100
+  _resolution: 0
+  _curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &3588399305408587342
 GameObject:
   m_ObjectHideFlags: 0
@@ -3854,6 +3868,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _incrementRate: 100
+  _resolution: 0
+  _curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &8047931356321950513
 GameObject:
   m_ObjectHideFlags: 0
@@ -4107,6 +4128,49 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _incrementRate: 100
+  _resolution: 40
+  _curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.2494272
+      value: 0.4992203
+      inSlope: 0.015302469
+      outSlope: 0.015302469
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7515257
+      value: -0.4911472
+      inSlope: 0.00026454002
+      outSlope: 0.00026454002
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.5102899
+    - serializedVersion: 3
+      time: 1
+      value: 0.000102996826
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &8597773690146967337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4740,3 +4804,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _incrementRate: 100
+  _resolution: 0
+  _curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
