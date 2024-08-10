@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem.Interactions;
 
 namespace Cade.Enemy
 {
@@ -178,18 +179,22 @@ namespace Cade.Enemy
 
             if (limbGroup == Category.FrontArm || limbGroup == Category.BackArm)
             {
-                float angleDifference = Mathf.Abs(bone.rotation - currentRotation);
-                //float lerpFactor = Mathf.Clamp01(1f - (angleDifference / 180f));
-                //float finalForce = Mathf.Lerp(0, force, lerpFactor);
+                float angleDifference = Mathf.Abs(Mathf.DeltaAngle(bone.rotation, currentRotation));
+                float lerpFactor = angleDifference >= 180 ? 1f: Mathf.Clamp01(angleDifference / 180f);
+                finalForce = force * lerpFactor;
     
-                float exponentialFactor = Mathf.Pow(2, -angleDifference);
-                finalForce = force * exponentialFactor;
+                //float exponentialFactor = Mathf.Pow(2, -angleDifference);
+                //finalForce = force * exponentialFactor;
+
+                Debug.Log(force + ", " + finalForce);
 
                 if (finalForce <= force/2)
                 {
-                    finalForce = force/2;
+                    //finalForce = force/2;
                 }
             }           
+
+            Debug.Log(force + ", " + finalForce);
 
             bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, finalForce * Time.deltaTime));
         }

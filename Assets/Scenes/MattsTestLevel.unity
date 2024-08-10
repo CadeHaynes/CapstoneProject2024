@@ -1263569,6 +1263569,14 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1005760395
       objectReference: {fileID: 0}
+    - target: {fileID: 2817402451104315958, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 0.875
+      objectReference: {fileID: 0}
+    - target: {fileID: 3468659049224086163, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963567437821779113, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
       propertyPath: m_SortingLayer
       value: 3
@@ -1263581,9 +1263589,21 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1005760395
       objectReference: {fileID: 0}
+    - target: {fileID: 5562208117841134816, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 1.125
+      objectReference: {fileID: 0}
     - target: {fileID: 7150599594925539831, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -55.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 99.9
       objectReference: {fileID: 0}
     - target: {fileID: 8742525023581462444, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
       propertyPath: m_LocalPosition.x

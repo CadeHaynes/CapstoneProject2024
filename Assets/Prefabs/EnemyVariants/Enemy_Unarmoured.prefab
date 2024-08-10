@@ -862,7 +862,7 @@ MonoBehaviour:
   drop: {fileID: 0}
   heldByRagdoll: {fileID: 0}
   enemyScore: {fileID: 3160982208841739697}
-  killScore: 10
+  killScore: 5000
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
@@ -2914,7 +2914,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   logMessages: 0
   balancer: {fileID: 4341529536776981604}
-  range: 20
+  range: 50
   windUp: 1
   cooldown: 1
   gun: {fileID: 0}
