@@ -93,7 +93,7 @@ namespace Environment {
 
 			if (_endParticleObject == null)
 			{
-				_endParticleObject = Instantiate(_endParticles, particleParent.TransformPoint(endPoint), particleParent.rotation, particleParent);
+				_endParticleObject = Instantiate(_endParticles, particleParent.TransformPoint(endPoint), particleParent.rotation * Quaternion.Euler(0.0f, 0.0f, 180.0f), particleParent);
 			}
 			else
 			{
