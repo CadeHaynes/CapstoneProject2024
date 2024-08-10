@@ -882,6 +882,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _incrementRate: 100
 --- !u!1 &2467719937973279666
 GameObject:
   m_ObjectHideFlags: 0
@@ -1504,6 +1505,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _incrementRate: 100
 --- !u!1 &3588399305408587342
 GameObject:
   m_ObjectHideFlags: 0
@@ -2705,6 +2707,9 @@ GameObject:
   - component: {fileID: 2028337803113561872}
   - component: {fileID: 7746431533936710938}
   - component: {fileID: 8452891823155750756}
+  - component: {fileID: 3889112261755695308}
+  - component: {fileID: 7623456909885526816}
+  - component: {fileID: 3508790362863692903}
   m_Layer: 0
   m_Name: Ragdoll
   m_TagString: Player
@@ -2761,6 +2766,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d93729e975101bf46ab2352c85b1c14a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _validConnectionLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  _detectableLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  _connectionPoint: {fileID: 5134385599841541825}
+  _drawer: {fileID: 7119623353122715992}
+  _maximumDistance: 100
+  _maximumSwingForce: 10
+  _extensionRetractionZone: 30
+  _extensionRetractionSpeed: 10
+  _perpendicularLaunchForce: 40
+  _parallelLaunchForce: 40
 --- !u!114 &1089019310655686089
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2773,6 +2792,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 539d1283141ae084392af2ef311f15c3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _validObjectLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  _detectableLayers:
+    serializedVersion: 2
+    m_Bits: 4360
+  _stabilisierLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  _connectionPoint: {fileID: 5134385599841541825}
+  _drawer: {fileID: 7119623353122715992}
+  _stabilisers:
+  - {fileID: 3992981490724746209}
+  - {fileID: 5315015958254672079}
+  - {fileID: 1689004130367038252}
+  - {fileID: 4791480486893292995}
+  _maximumDistance: 100
+  _minimumFrequency: 2
+  _maximumFrequency: 5
+  _frequencyRateOfChange: 10
+  _maximumMoveForce: 0
+  _maximumLaunchForce: 0
+  _checksPerSegment: 5
 --- !u!114 &4016023113479370564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2879,7 +2921,7 @@ DistanceJoint2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   m_EnableCollision: 0
   m_ConnectedRigidBody: {fileID: 0}
@@ -2899,7 +2941,7 @@ SpringJoint2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   m_EnableCollision: 0
   m_ConnectedRigidBody: {fileID: 0}
@@ -2925,6 +2967,57 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b5572ed2b1764babbdc5778803b3a75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &3889112261755695308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crosshairDistance: 0
+  _minimumThreshold: 0
+--- !u!114 &7623456909885526816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5915716d70a304f49a3aabcb4d6f98b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _debugging: 0
+--- !u!114 &3508790362863692903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7034399527730803821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 690769ea74fa69a4ea1ed527784a4852, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ragdollRigidbodies:
+  - {fileID: 3805875620876814301}
+  - {fileID: 8117864074127103881}
+  - {fileID: 8530745592056285626}
+  - {fileID: 9011722776557619986}
+  - {fileID: 1435651877279758696}
+  - {fileID: 3793279952198430976}
+  - {fileID: 7093045339818603924}
+  - {fileID: 7281310177393961055}
+  - {fileID: 5374118648403146448}
+  - {fileID: 7009054508305428969}
+  - {fileID: 4917141242048694874}
 --- !u!1 &7150599594925539831
 GameObject:
   m_ObjectHideFlags: 0
@@ -2959,9 +3052,9 @@ Transform:
   m_Children:
   - {fileID: 3642269513442844877}
   - {fileID: 5134385599841541825}
-  - {fileID: 702994197814085392}
   - {fileID: 6315629444276666276}
   - {fileID: 6990047939275717099}
+  - {fileID: 702994197814085392}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &3590013396852012618
@@ -2976,6 +3069,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _crosshairDistance: 0
+  _minimumThreshold: 0
 --- !u!114 &7310948132373153975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3758,6 +3853,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _incrementRate: 100
 --- !u!1 &8047931356321950513
 GameObject:
   m_ObjectHideFlags: 0
@@ -3775,7 +3871,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &702994197814085392
 Transform:
   m_ObjectHideFlags: 0
@@ -3858,6 +3954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 690769ea74fa69a4ea1ed527784a4852, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _ragdollRigidbodies: []
 --- !u!1 &8071859417939491355
 GameObject:
   m_ObjectHideFlags: 0
@@ -4009,6 +4106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _incrementRate: 100
 --- !u!1 &8597773690146967337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4641,3 +4739,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _incrementRate: 100

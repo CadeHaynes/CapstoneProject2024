@@ -14,27 +14,34 @@ namespace Player
     {
         /*
          * These are to be used in the PlayerStat class
+         * _crosshairDistance is the distance between the player ragdoll and the crosshair
+         * _minimumInputThreshold is the minimum amount of input required to trigger an update
          */
         [SerializeField] private float _crosshairDistance;
         [SerializeField] private float _minimumInputThreshold;
 
+        /*
+         * _crosshair is a reference to the crosshair object
+         * _inputReader is a reference to the InputReader script
+         * _aim stores the last aim direction
+         */
         [SerializeField] private Transform _crosshair;
         
         private InputReader _inputReader;
+
+        private SpriteRenderer _spriteRenderer;
 
         private Vector2 _aim;
 
         private void Awake()
         {
             _inputReader = GetComponent<InputReader>();
+            _spriteRenderer = _crosshair.gameObject.GetComponent<SpriteRenderer>();
         }
 
         private void Update()
         {
-            if (_inputReader.InputData.Aim.magnitude > 0.05f)
-            {
-                UpdateAim();
-            }
+            UpdateAim();
 
             SetPosition();
         }
@@ -44,7 +51,7 @@ namespace Player
          */
         public void SetVisibility(bool val)
         {
-            _crosshair.gameObject.SetActive(val);
+            _spriteRenderer.enabled = val;
         }
 
         /*

@@ -7,110 +7,61 @@ namespace Player
 {
     public class ForceCalculator : MonoBehaviour
     {
-        [SerializeField] private float _maximumForceDistance;
+        [SerializeField] Rigidbody2D[] _ragdollRigidbodies;
 
-        [SerializeField] private float _cursorSpeed;
+        private InputReader _inputReader;
+        private CrosshairController _crosshairController;
 
-        [SerializeField] private Rigidbody2D _cursorRB;
-
-        [SerializeField] private InputReader _inputReader;
-
-        [SerializeField] private float _rateOfChange;
-
-        private DistanceJoint2D _distanceJoint;
-
-        private Vector2 _direction;
-        private Vector2 _directionToCenter;
-
-        private float _retractionSpeed;
-        private bool _slowDown;
-
-        private Vector2 _appliedForceDirection;
         private float _appliedForceScaler;
-        private float _appliedHorizontalForceScaler;
-        private float _appliedVerticalForceScaler;
+        private float _horizontalForceScaler;
+        private float _verticalForceScaler;
+
+        private float _playerMass;
 
         private void Awake()
         {
-            transform.SetParent(Camera.main.transform);
-            transform.localScale = Vector3.one * _maximumForceDistance + new Vector3(2, 2, 2);
-            _distanceJoint = _cursorRB.gameObject.GetComponent<DistanceJoint2D>();
-            _distanceJoint.distance = _maximumForceDistance;
-        }
-
-        private void OnEnable()
-        {
-            transform.position = _inputReader.InputData.Aim;
-            _cursorRB.transform.localPosition = Vector3.zero;
-            _distanceJoint.connectedAnchor = transform.position;
-            Cursor.visible = false;
-            Cursor.lockState = CursorLockMode.Locked;
-        }
-
-        private void OnDisable()
-        {
-            Vector2 mouseEndPos = Camera.main.WorldToScreenPoint(transform.position);
-            Cursor.lockState = CursorLockMode.None;
-            Mouse.current.WarpCursorPosition(mouseEndPos);
-            Cursor.visible = true;
+            _inputReader = GetComponent<InputReader>();
+            _crosshairController = GetComponent<CrosshairController>();
+            _playerMass = CalculatePlayerMass();
         }
 
         private void Update()
         {
-            GetDirection();
-            SetCursorLocation();
-
-            CalculateForces();
-
-            _distanceJoint.connectedAnchor = transform.position;
+            _appliedForceScaler = CalculateAppliedForceScaler();
+            _horizontalForceScaler = CalculateHorizontalScaler();
+            _verticalForceScaler = CalculateVerticalScaler();
         }
 
-        private void GetDirection()
+        private float CalculateAppliedForceScaler()
         {
-            _direction = _inputReader.InputData.Force;
-            _directionToCenter = (Vector2.zero - (Vector2)_cursorRB.transform.localPosition);
+            return Mathf.Clamp(_inputReader.InputData.Aim.magnitude, 0, 1);
         }
 
-        private void SetCursorLocation()
+        private float CalculateHorizontalScaler()
         {
-            _cursorRB.transform.position = _direction * _maximumForceDistance;
+            return Mathf.Clamp(_inputReader.InputData.Aim.x, -1, 1);
         }
 
-        private Vector2 CalculateForceDirection()
+        private float CalculateVerticalScaler()
         {
-            Vector2 direction = (transform.position - _cursorRB.transform.position).normalized;
-            return direction;
+            return Mathf.Clamp(_inputReader.InputData.Aim.y, -1, 1);
         }
 
-        private float CalculateAppliedForceScale()
+        private float CalculatePlayerMass()
         {
-            float distance = Vector2.Distance(transform.position, _cursorRB.transform.position) / _maximumForceDistance;
-            return Mathf.Clamp(distance, 0, 1);
+            float mass = 0;
+
+            foreach (Rigidbody2D rb in _ragdollRigidbodies)
+            {
+                mass += rb.mass;
+            }
+
+            return mass;
         }
 
-        private float CalculateHorizontalForceScale()
-        {
-            float horizontalFraction = (_cursorRB.transform.position.x - transform.position.x) / _maximumForceDistance;
-            return Mathf.Clamp(horizontalFraction, -1, 1);
-        }
-
-        private float CalculateVerticalForceScale()
-        {
-            float verticalForceFraction = (_cursorRB.transform.position.y - transform.position.y) / _maximumForceDistance;
-            return Mathf.Clamp(verticalForceFraction, -1, 1);
-        }
-
-        private void CalculateForces()
-        {
-            _appliedForceDirection = CalculateForceDirection();
-            _appliedForceScaler = CalculateAppliedForceScale();
-            _appliedHorizontalForceScaler = CalculateHorizontalForceScale();
-            _appliedVerticalForceScaler = CalculateVerticalForceScale();
-        }
-
-        public Vector2 AppliedForceDirection { get { return _appliedForceDirection; } }
         public float AppliedForceScaler { get { return _appliedForceScaler; } }
-        public float AppliedHorizontalForceScaler { get { return _appliedHorizontalForceScaler; } }
-        public float AppliedVerticalForceScaler { get { return _appliedVerticalForceScaler; } }
+        public float HorizontalForceSclaer { get { return _horizontalForceScaler; } }
+        public float VerticalForceScaler { get { return _verticalForceScaler; } }
+        public float PlayerMass { get { return _playerMass; } }
     }
 }

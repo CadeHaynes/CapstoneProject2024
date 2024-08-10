@@ -7,64 +7,51 @@ namespace Player
 {
     public class HookGrabber : MonoBehaviour
     {
-        [SerializeField] private float _maxFreq;
-        [SerializeField] private float _minFreq;
-        [SerializeField] private float _freqRateOfChange;
-        [SerializeField] private float _maxObjectMoveSpeed;
-        [SerializeField] private float _maximumThrowForce;
-
-        [SerializeField] private LayerMask _validConnectionLayers;
-        [SerializeField] private LayerMask _stabiliserLayers;
-
-        [SerializeField] private float _maximumDistance;
+        [SerializeField] private LayerMask _validObjectLayers;
+        [SerializeField] private LayerMask _detectableLayers;
+        [SerializeField] private LayerMask _stabilisierLayers;
 
         [SerializeField] private Transform _connectionPoint;
 
-        [SerializeField] private ForceCalculator _forceCalculator;
-        [SerializeField] private HookDrawer _hookDrawer;
-
+        [SerializeField] private HookDrawer _drawer;
         [SerializeField] private HookDrawer[] _stabilisers;
-        [SerializeField] private List<Vector2> _stabiliserConnections;
 
-        private SpringJoint2D _springJoint;
+        [SerializeField] private float _maximumDistance;
+        [SerializeField] private float _minimumFrequency;
+        [SerializeField] private float _maximumFrequency;
+        [SerializeField] private float _frequencyRateOfChange;
+        [SerializeField] private float _maximumMoveForce;
+        [SerializeField] private float _maximumLaunchForce;
+        [SerializeField] private float _checksPerSegment;
+
         private InputReader _inputReader;
+        private StateManager _playerState;
+        private CrosshairController _crosshairController;
+        private ForceCalculator _forceCalculator;
+
+        private Rigidbody2D _rb;
+        private SpringJoint2D _springJoint;
+
         private Rigidbody2D _connectedRB;
-
-        private bool _attacking;
-        private bool _connected;
-        private bool _awaitingConnection;
-
-        private Vector2 _aimDirection;
-        private float _gravityScaleOfObject;
+        private Vector2 _appliedForce;
+        private List<Vector2> _stabiliserConnectionPoints;
 
         private void Awake()
         {
-            _springJoint = GetComponent<SpringJoint2D>();
             _inputReader = GetComponent<InputReader>();
+            _playerState = GetComponent<StateManager>();
+            _crosshairController = GetComponent<CrosshairController>();
+            _forceCalculator = GetComponent<ForceCalculator>();
+
+            _rb = GetComponent<Rigidbody2D>();
+            _springJoint = GetComponent<SpringJoint2D>();
+
+            _stabiliserConnectionPoints = new List<Vector2>();
         }
 
         private void Start()
         {
             ToggleJoint(false);
-        }
-
-        private void ToggleJoint(bool val)
-        {
-            _springJoint.enabled = val;
-            _springJoint.connectedAnchor = transform.position;
-            _springJoint.frequency = _minFreq;
-
-            if (_attacking != val)
-            {
-                DeactivateHook();
-            }
-
-            _attacking = val;
-
-            foreach (HookDrawer draw in _stabilisers)
-            {
-                draw.ToggleRenderer(val);
-            }
         }
 
         private void Update()
@@ -74,95 +61,90 @@ namespace Player
                 ToggleJoint(true);
                 FindStabiliserConnections();
             }
+
             if (!_inputReader.InputData.LockPressed && !_inputReader.InputData.LockHeld)
             {
                 ToggleJoint(false);
             }
-            if (_springJoint.enabled && _springJoint.frequency < _maxFreq)
+
+            if (_springJoint.enabled && _springJoint.frequency < _maximumFrequency)
             {
                 UpdateSpringJointFrequency();
             }
 
-            if (_attacking)
+            if (_playerState.Locked)
             {
-                GetAimDirection();
-                ShootStabilisers();
-
-                if (_inputReader.InputData.ShootPressed)
-                {
-                    AimedAtValidSurface();
-                }
-
-                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld && _connected)
-                {
-                    DeactivateHook();
-                }
-
-                if (_awaitingConnection)
-                {
-                    _connected = _hookDrawer.FireHook(_connectionPoint.position);
-
-                    if (_connected)
-                    {
-                        _awaitingConnection = false;
-                    }
-                }
-
-                if (_connected)
-                {
-                    _hookDrawer.DrawHook(transform.position, _connectionPoint.position);
-                    ApplyVelocity();
-                    ManageHeldGun();
-                }
+                FireStabilisers();
             }
+        }
+
+        private void ToggleJoint(bool val)
+        {
+            _springJoint.enabled = val;
+            _springJoint.connectedAnchor = transform.position;
+            _springJoint.frequency = _minimumFrequency;
+
+            foreach (HookDrawer draw in _stabilisers)
+            {
+                draw.ToggleRenderer(val);
+            }
+
+            _playerState.Locked = val;
         }
 
         private void UpdateSpringJointFrequency()
         {
-            _springJoint.frequency += Time.deltaTime * _freqRateOfChange;
+            _springJoint.frequency += Time.deltaTime * _frequencyRateOfChange;
 
-            if (_springJoint.frequency > _maxFreq)
+            if (_springJoint.frequency > _maximumFrequency)
             {
-                _springJoint.frequency = _maxFreq;
+                _springJoint.frequency = _maximumFrequency;
             }
         }
 
         private void FindStabiliserConnections()
         {
-            float maxAngle = 90;
-            _stabiliserConnections.Clear();
+            _stabiliserConnectionPoints.Clear();
 
-            foreach (HookDrawer tent in _stabilisers)
+            float searchAngle = 360 / _stabilisers.Length;
+
+            float checkAngle = searchAngle / _checksPerSegment;
+
+            for (int i = 0; i < _stabilisers.Length; i++)
             {
-                float angle = Random.Range(maxAngle - 90, maxAngle);
-                Vector2 dir = new Vector2(Mathf.Cos(angle * Mathf.Deg2Rad), Mathf.Sin(angle * Mathf.Deg2Rad));
+                float minDist = float.MaxValue;
+                Vector2 closestPoint = Vector2.zero;
 
-                RaycastHit2D hit = Physics2D.Raycast(transform.position, dir, _maximumDistance, _stabiliserLayers);
-
-                if (hit.collider != null)
+                for (int j = 0; j < _checksPerSegment; j++)
                 {
-                    _stabiliserConnections.Add(hit.point);
+                    float angle = searchAngle * i + checkAngle * j;
+                    Vector2 direction = new Vector2(Mathf.Cos(angle * Mathf.Deg2Rad), Mathf.Sin(angle * Mathf.Deg2Rad));
+
+                    RaycastHit2D hit = Physics2D.Raycast(transform.position, direction, _maximumDistance, _stabilisierLayers);
+
+                    if (hit.collider != null)
+                    {
+                        if (hit.distance < minDist)
+                        {
+                            minDist = hit.distance;
+                            closestPoint = hit.point;
+                        }
+                    }
                 }
 
-                maxAngle += 90;
+                _stabiliserConnectionPoints.Add(closestPoint);
             }
         }
 
-        private void ShootStabilisers()
+        private void FireStabilisers()
         {
             int index = 0;
+
             foreach (HookDrawer draw in _stabilisers)
             {
-                draw.FireHook(_stabiliserConnections[index]);
+                draw.FireHook(_stabiliserConnectionPoints[index]);
                 index++;
             }
-        }
-
-        private void GetAimDirection()
-        {
-            Vector2 mousePos = _inputReader.InputData.Aim;
-
-            _aimDirection = (mousePos - (Vector2)transform.position).normalized;
         }
 
         private void UpdateConnectionPoint(Vector2 position)
@@ -170,44 +152,44 @@ namespace Player
             _connectionPoint.position = position;
         }
 
-        private void AimedAtValidSurface()
+        private void DetectSurface()
         {
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, _aimDirection, _maximumDistance, _validConnectionLayers);
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, _crosshairController.AimDirection, _maximumDistance, _detectableLayers);
 
-            if (hit.collider != null)
+            if (hit.collider != null && UnityExtensions.IsInLayerMask(_validObjectLayers, hit.collider.gameObject.layer))
             {
                 UpdateConnectionPoint(hit.point);
                 _connectionPoint.parent = hit.collider.transform;
                 _connectedRB = hit.collider.gameObject.GetComponent<Rigidbody2D>();
-                _gravityScaleOfObject = _connectedRB.gravityScale;
-                _connectedRB.gravityScale = 0;
-                _awaitingConnection = true;
-                _hookDrawer.ToggleRenderer(true);
-                _forceCalculator.gameObject.SetActive(true);
+                _playerState.AwaitingConnection = true;
+                _playerState.Grabbing = true;
+                _drawer.ToggleRenderer(true);
             }
         }
 
         private void DeactivateHook()
         {
-            _forceCalculator.gameObject.SetActive(false);
-            _hookDrawer.ToggleRenderer(false);
             if (_connectedRB != null)
             {
-                _connectedRB.gravityScale = _gravityScaleOfObject;
                 LaunchObject();
             }
-            _connected = false;
-            _awaitingConnection = false;
+
+            _playerState.Grabbing = false;
+
+            _playerState.Connected = false;
+            _playerState.AwaitingConnection = false;
+
+            _drawer.ToggleRenderer(false);
         }
 
-        private void ApplyVelocity()
+        private void ApplyMovementForce()
         {
-            _connectedRB.velocity = -_maxObjectMoveSpeed * _forceCalculator.AppliedForceDirection * _forceCalculator.AppliedForceScaler;
+
         }
 
         private void LaunchObject()
         {
-            _connectedRB.AddForce(-1 * _forceCalculator.AppliedForceDirection * _maximumThrowForce * _forceCalculator.AppliedForceScaler, ForceMode2D.Impulse);
+
         }
 
         private void ManageHeldGun()

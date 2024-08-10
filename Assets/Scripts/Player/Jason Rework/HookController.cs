@@ -1,49 +1,44 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
+using System.Linq;
 using UnityEngine;
 
 namespace Player
 {
     public class HookController : MonoBehaviour
     {
-        /*
-         * This class will control the grappling hook mechanic.
-         * 
-         */
-
         [SerializeField] private LayerMask _validConnectionLayers;
-
-        [SerializeField] private float _maximumDistance;
-        [SerializeField] private float _maximumForce;
-        [SerializeField] private float _parallelLaunchForce;
-        [SerializeField] private float _perpendicularLaunchForce;
-        [SerializeField] private float _extensionRetractionSpeed;
-        [SerializeField] private float _extensionRetractionZone;
-
-        [SerializeField] private float _crosshairDistance;
+        [SerializeField] private LayerMask _detectableLayers;
 
         [SerializeField] private Transform _connectionPoint;
-        [SerializeField] private Transform _crosshair;
 
-        [SerializeField] private ForceCalculator _forceCalculator;
-        [SerializeField] private HookDrawer _hookDrawer;
+        [SerializeField] private HookDrawer _drawer;
+
+        [SerializeField] private float _maximumDistance;
+        [SerializeField] private float _maximumSwingForce;
+        [SerializeField] private float _extensionRetractionZone;
+        [SerializeField] private float _extensionRetractionSpeed;
+        [SerializeField] private float _perpendicularLaunchForce;
+        [SerializeField] private float _parallelLaunchForce;
 
         private InputReader _inputReader;
+        private StateManager _playerState;
+        private CrosshairController _crosshairController;
+        private ForceCalculator _forceCalculator;
 
         private Rigidbody2D _rb;
         private DistanceJoint2D _distanceJoint;
         private ConstantForce2D _constantForce;
 
-        private bool _connected;
-        private bool _awaitingConnection;
-
-        private Vector2 _aimDirection;
         private Vector2 _appliedForce;
 
         private void Awake()
         {
             _inputReader = GetComponent<InputReader>();
+            _playerState = GetComponent<StateManager>();
+            _crosshairController = GetComponent<CrosshairController>();
+            _forceCalculator = GetComponent<ForceCalculator>();
+
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
             _constantForce = GetComponent<ConstantForce2D>();
@@ -51,100 +46,51 @@ namespace Player
 
         private void Update()
         {
-            GetAimDirection();
-            UpdateCursorPosition();
+            if (_playerState.Grabbing)
+            {
+                return;
+            }
 
             if (_inputReader.InputData.ShootPressed)
             {
-                AimedAtValidSurface();
+                DetectSurface();
             }
 
-            if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
+            if (_playerState.Swinging)
             {
-                DeactivateHook();
-            }
-
-            if (_awaitingConnection)
-            {
-                _connected = _hookDrawer.FireHook(_connectionPoint.position);
-
-                if (_connected)
+                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
                 {
-                    ActivateHook();
-                    _awaitingConnection = false;
+                    DeactivateHook();
                 }
-            }
 
-            _appliedForce = Vector2.zero;
+                if (_playerState.AwaitingConnection)
+                {
+                    _playerState.Connected = _drawer.FireHook(_connectionPoint.position);
 
-            if (_connected)
-            {
-                _hookDrawer.DrawHook(transform.position, _connectionPoint.position);
-                UpdateAnchor();
-                UpdateSwingForce();
-                UpdateDistanceJoint();
-            }
+                    if (_playerState.Connected)
+                    {
+                        ActivateHook();
+                        _playerState.AwaitingConnection = false;
+                    }
+                }
 
-            _constantForce.force = _appliedForce;
-        }
+                _appliedForce = Vector2.zero;
 
-        private void OnDisable()
-        {
-            DeactivateHook();
-        }
+                if (_playerState.Connected)
+                {
+                    _drawer.DrawHook(transform.position, _connectionPoint.position);
+                    UpdateAnchor();
+                    UpdateSwingForce();
+                    UpdateLength();
+                }
 
-        /*
-         * This method takes the mouse position from the user inputs and calculates the aim direction vector from the current position.
-         */
-        private void GetAimDirection()
-        {
-            _aimDirection = _inputReader.InputData.Aim.normalized;
-        }
-
-        private void UpdateCursorPosition()
-        {
-            if (_awaitingConnection)
-            {
-                _crosshair.gameObject.SetActive(false);
-            }
-            else if (!_connected)
-            {
-                _crosshair.gameObject.SetActive(true);
-            }
-            _crosshair.position = (Vector2)transform.position + _aimDirection * _crosshairDistance;
-        }
-
-        /*
-         * This method updates the position of the connection point.
-         */
-        private void UpdateConnectionPoint(Vector2 position)
-        { 
-            _connectionPoint.position = position;
-        }
-
-        /*
-         * This method determines whether or not the player has aimed at a valid object.
-         * If they have it will move the connection point to the position on the hit object.
-         */
-        private void AimedAtValidSurface()
-        {
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, _aimDirection, _maximumDistance, _validConnectionLayers);
-
-            if (hit.collider != null)
-            {
-                UpdateConnectionPoint(hit.point);
-                _connectionPoint.parent = hit.collider.transform;
-                _awaitingConnection = true;
-                _hookDrawer.ToggleRenderer(true);
-                _forceCalculator.gameObject.SetActive(true);
+                _constantForce.force = _appliedForce;
             }
         }
 
-        /*
-         * Called to set the distance join to active and update the distance.
-         */
         private void ActivateHook()
         {
+            UpdateAnchor();
             _distanceJoint.distance = Vector2.Distance(transform.position, _connectionPoint.position);
             _distanceJoint.enabled = true;
         }
@@ -152,73 +98,91 @@ namespace Player
         private void DeactivateHook()
         {
             Release();
-            _distanceJoint.enabled = false;
-            _forceCalculator.gameObject.SetActive(false);
-            _hookDrawer.ToggleRenderer(false);
 
-            _connected = false;
-            _awaitingConnection = false;
+            _playerState.Swinging = false;
+
+            _playerState.Connected = false;
+            _playerState.AwaitingConnection = false;
+
+            _distanceJoint.enabled = false;
+            _drawer.ToggleRenderer(false);
         }
-        
-        /*
-         * This method is called to move the connected anchor to the new connection point position.
-         */
+
+        private void UpdateConnectionPoint(Vector2 position)
+        {
+            _connectionPoint.position = position;
+        }
+
+        private void DetectSurface()
+        {
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, _crosshairController.AimDirection, _maximumDistance, _detectableLayers);
+
+            if (hit.collider != null && UnityExtensions.IsInLayerMask(_validConnectionLayers, hit.collider.gameObject.layer))
+            {
+                UpdateConnectionPoint(hit.point);
+                _connectionPoint.parent = hit.collider.transform;
+                _playerState.Swinging = true;
+                _playerState.AwaitingConnection = true;
+                _drawer.ToggleRenderer(true);
+            }
+        }
+
         private void UpdateAnchor()
         {
-            _distanceJoint.connectedAnchor = _connectionPoint.position;
+            _distanceJoint.connectedAnchor = _connectionPoint.transform.position;
         }
 
         private void UpdateSwingForce()
         {
-            if (_inputReader.InputData.ShootHeld && _connected)
-            {
-                _appliedForce += new Vector2(_maximumForce * -_forceCalculator.AppliedHorizontalForceScaler, 0);
-            }
+            _appliedForce.x += _forceCalculator.HorizontalForceSclaer * _maximumSwingForce * _forceCalculator.PlayerMass;
         }
 
-        private void UpdateDistanceJoint()
+        private void UpdateLength()
         {
-            float verticalForceScaler = Mathf.Abs(_forceCalculator.AppliedVerticalForceScaler);
-
-            float angle = Vector2.Angle(_forceCalculator.AppliedForceDirection, _forceCalculator.transform.up);
-
-            if (angle > _extensionRetractionZone/2 && angle < (180 - _extensionRetractionZone/2))
+            if (_inputReader.InputData.Aim.magnitude < 0.05f)
             {
-                verticalForceScaler = 0;
+                return;
             }
 
-            if (_inputReader.InputData.ShootHeld && _connected)
+            float verticalScaler = Mathf.Abs(_forceCalculator.VerticalForceScaler);
+
+            float angle = Vector2.Angle(_inputReader.InputData.Aim, Vector2.up);
+
+            if (angle > _extensionRetractionZone/2 && angle < (180 - _extensionRetractionZone))
             {
-                if (angle < _extensionRetractionZone / 2)
-                {
-                    float minDist = _distanceJoint.distance;
-                    Vector2 dir = (_connectionPoint.position - transform.position).normalized;
-                    _appliedForce += dir * 4 * _rb.mass * 16 * 9.8f * verticalForceScaler;
-                    _distanceJoint.distance = Mathf.Clamp(Vector2.Distance(transform.position, _connectionPoint.transform.position), 0, minDist);
-                }
-                else
-                {
-                    _distanceJoint.distance += _extensionRetractionSpeed * verticalForceScaler * Time.deltaTime;
-                }
+                return;
+            }
+
+            if (angle < _extensionRetractionZone / 2)
+            {
+                float minDist = _distanceJoint.distance;
+                Vector2 dir = (_connectionPoint.position - transform.position).normalized;
+                _appliedForce += dir * Physics2D.gravity.magnitude * _forceCalculator.PlayerMass * _rb.gravityScale;
+                _appliedForce += dir * verticalScaler * _forceCalculator.PlayerMass * _extensionRetractionSpeed;
+
+                _distanceJoint.distance = Mathf.Clamp(Vector2.Distance(transform.position, _connectionPoint.position), 0, minDist);
+            }
+            else
+            {
+                _distanceJoint.distance += verticalScaler * _extensionRetractionSpeed * Time.deltaTime;
             }
         }
 
         private void Release()
         {
-            if (_connected && !_inputReader.InputData.ShootHeld)
+            if (_playerState.Connected && !_inputReader.InputData.ShootHeld)
             {
-                Vector2 directionToConnection = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
+                Vector2 direction = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
 
-                Vector2 parallelComponent = (Vector2.Dot(_forceCalculator.AppliedForceDirection, directionToConnection) / Vector2.SqrMagnitude(directionToConnection)) * directionToConnection;
+                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.Aim, direction) / Vector2.SqrMagnitude(direction)) * direction;
+                Vector2 perpendicularComponent = _inputReader.InputData.Aim - parallelComponent;
 
-                Vector2 perpendicularComponent = _forceCalculator.AppliedForceDirection - parallelComponent;
-
-                if (Vector2.Angle(parallelComponent, directionToConnection) > 45)
+                if (Vector2.Angle(parallelComponent, direction) > 45)
                 {
                     parallelComponent = Vector2.zero;
                 }
 
-                _rb.AddForce((parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler, ForceMode2D.Impulse);
+                _rb.AddForce((parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler * _forceCalculator.PlayerMass, ForceMode2D.Impulse);
             }
         }
     }
