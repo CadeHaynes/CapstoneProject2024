@@ -30,10 +30,11 @@ namespace Player
         private ForceCalculator _forceCalculator;
 
         private Rigidbody2D _rb;
+        private ConstantForce2D _constantForce;
         private SpringJoint2D _springJoint;
 
         private Rigidbody2D _connectedRB;
-        private Vector2 _appliedForce;
+        private ConstantForce2D _connectedCF;
         private List<Vector2> _stabiliserConnectionPoints;
 
         private void Awake()
@@ -44,6 +45,7 @@ namespace Player
             _forceCalculator = GetComponent<ForceCalculator>();
 
             _rb = GetComponent<Rigidbody2D>();
+            _constantForce = GetComponent<ConstantForce2D>();
             _springJoint = GetComponent<SpringJoint2D>();
 
             _stabiliserConnectionPoints = new List<Vector2>();
@@ -75,6 +77,35 @@ namespace Player
             if (_playerState.Locked)
             {
                 FireStabilisers();
+            }
+
+            if (_inputReader.InputData.ShootPressed)
+            {
+                DetectSurface();
+            }
+
+            if (_playerState.Grabbing)
+            {
+                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
+                {
+                    DeactivateHook();
+                }
+
+                if (_playerState.AwaitingConnection)
+                {
+                    _playerState.Connected = _drawer.FireHook(_connectionPoint.position);
+
+                    if (_playerState.Connected)
+                    {
+                        _playerState.AwaitingConnection = false;
+                    }
+                }
+
+                if (_playerState.Connected)
+                {
+                    _drawer.DrawHook(transform.position, _connectionPoint.position);
+                    ApplyMovementForce();
+                }
             }
         }
 
@@ -161,6 +192,7 @@ namespace Player
                 UpdateConnectionPoint(hit.point);
                 _connectionPoint.parent = hit.collider.transform;
                 _connectedRB = hit.collider.gameObject.GetComponent<Rigidbody2D>();
+                _connectedCF = hit.collider.gameObject.GetComponent<ConstantForce2D>();
                 _playerState.AwaitingConnection = true;
                 _playerState.Grabbing = true;
                 _drawer.ToggleRenderer(true);
@@ -169,8 +201,11 @@ namespace Player
 
         private void DeactivateHook()
         {
+            _constantForce.force = Vector2.zero;
+
             if (_connectedRB != null)
             {
+                _connectedCF.force = Vector2.zero;
                 LaunchObject();
             }
 
@@ -184,7 +219,21 @@ namespace Player
 
         private void ApplyMovementForce()
         {
+            float massDifference = _forceCalculator.PlayerMass - _connectedRB.mass;
 
+            Rigidbody2D target = massDifference < 0 ? _rb : _connectedRB;
+
+            ConstantForce2D constantForce = massDifference < 0 ? _constantForce : _connectedCF;
+
+            float targetMass = massDifference < 0 ? _forceCalculator.PlayerMass : _connectedRB.mass;
+
+            Vector2 appliedForce = Vector2.zero;
+
+            appliedForce += -Physics2D.gravity * target.gravityScale * target.mass;
+
+            appliedForce += _forceCalculator.AppliedForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
+
+            constantForce.force = appliedForce;
         }
 
         private void LaunchObject()

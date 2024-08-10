@@ -2771,7 +2771,7 @@ MonoBehaviour:
     m_Bits: 256
   _detectableLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 4360
   _connectionPoint: {fileID: 5134385599841541825}
   _drawer: {fileID: 7119623353122715992}
   _maximumDistance: 100
@@ -2794,7 +2794,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _validObjectLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 4096
   _detectableLayers:
     serializedVersion: 2
     m_Bits: 4360
@@ -2812,7 +2812,7 @@ MonoBehaviour:
   _minimumFrequency: 2
   _maximumFrequency: 5
   _frequencyRateOfChange: 10
-  _maximumMoveForce: 0
+  _maximumMoveForce: 10
   _maximumLaunchForce: 0
   _checksPerSegment: 5
 --- !u!114 &4016023113479370564
