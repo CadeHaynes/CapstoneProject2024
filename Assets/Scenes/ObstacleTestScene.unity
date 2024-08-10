@@ -1535,38 +1535,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 77c595419da8c4290a1df5e9f9f3dd58, type: 3}
---- !u!1 &1677105234 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7034399527730803821, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-  m_PrefabInstance: {fileID: 8900937407813380120}
-  m_PrefabAsset: {fileID: 0}
---- !u!234 &1677105245
-SliderJoint2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1677105234}
-  m_Enabled: 0
-  serializedVersion: 4
-  m_EnableCollision: 0
-  m_ConnectedRigidBody: {fileID: 0}
-  m_BreakForce: Infinity
-  m_BreakTorque: Infinity
-  m_BreakAction: 2
-  m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0}
-  m_AutoConfigureAngle: 1
-  m_Angle: 33.219475
-  m_UseMotor: 0
-  m_Motor:
-    m_MotorSpeed: 0
-    m_MaximumMotorForce: 10000
-  m_UseLimits: 1
-  m_TranslationLimits:
-    m_LowerTranslation: 0
-    m_UpperTranslation: 0.5
 --- !u!1001 &554891902806599764
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1650,6 +1618,10 @@ PrefabInstance:
     - target: {fileID: 6929287445906398051, guid: 1a7a339fbe3554db798d0f973555cbcc, type: 3}
       propertyPath: m_Points.Array.data[1].y
       value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 9162308839133191406, guid: 1a7a339fbe3554db798d0f973555cbcc, type: 3}
+      propertyPath: FORCE
+      value: 5000
       objectReference: {fileID: 0}
     - target: {fileID: 9162308839133191406, guid: 1a7a339fbe3554db798d0f973555cbcc, type: 3}
       propertyPath: MAX_LASER_LENGTH
@@ -19787,22 +19759,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -22.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: -14.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 7177127856550283461, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      propertyPath: m_AutoConfigureConnectedAnchor
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 7310948132373153975, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
       propertyPath: _healthBar
       value: 
@@ -19862,10 +19818,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7034399527730803821, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1677105245}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 95588d00c5492d7498eb0d7d79a00acd, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

@@ -17,7 +17,7 @@ namespace PlayerHealth
 		 */
 		private const int _maxVelocities = 10;
 		[SerializeField] private PlayerHealth _playerHealth;
-		[SerializeField] private PlayerHazardAttacher _hazardAttacher;
+		[SerializeField] private PlayerHazardController _playerHazardController;
 		[SerializeField] private Rigidbody2D _rigidbody;
 		private Queue<float> _velocities;
 
@@ -58,15 +58,15 @@ namespace PlayerHealth
 		/*
 		 * Called on the first frame when the script is enabled.
 		 * 
-		 * Checks that _playerHealth, _hazardAttacher and _rigidbody has been set.
+		 * Checks that _playerHealth, _playerHazardController and _rigidbody has been set.
 		 * The _velocities queue is initialised.
 		 */
 		public void Start()
 		{
 			if (_playerHealth == null)
 				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
-			if (_hazardAttacher == null)
-				Debug.LogError("PlayerHazardAttacher has not been set in PlayerDamageSensor!");
+			if (_playerHazardController == null)
+				Debug.LogError("PlayerHazardController has not been set in PlayerDamageSensor!");
 			if (_rigidbody == null)
 				Debug.LogError("Rigidbody2D has not been set in PlayerDamageSensor!");
 
@@ -127,7 +127,7 @@ namespace PlayerHealth
 				return;
 
 			if (hazard.IsSharp())
-				_hazardAttacher.Attach(collider.ClosestPoint(_rigidbody.transform.position));
+				_playerHazardController.Attach(collider.ClosestPoint(_rigidbody.transform.position));
 
 			_damage(hazard);
 
@@ -158,10 +158,11 @@ namespace PlayerHealth
 				return;
 
 			if (hazard.IsContinuous())
+			{
 				_damage(hazard);
-
-			//if (hazard.IsSharp())
-				//_hazardAttacher.Attach();
+				if (hazard.Force != Vector2.zero)
+					_playerHazardController.Push(hazard.Force);
+			}
 		}
 	}
 }

@@ -8,9 +8,11 @@ namespace Environment {
 		[SerializeField] private GameObject _endParticles;
 		[SerializeField] private GameObject _midParticles;
 		[SerializeField] private float MID_PARTICLE_STRIDE;
+		[SerializeField] private float FORCE;
 		private EdgeCollider2D _edgeCollider;
 		private List<GameObject> _midParticleObjects;
 		private GameObject _endParticleObject = null;
+		private PlayerHealth.Hazard _hazard;
 
 		public new void Awake()
 		{
@@ -20,6 +22,10 @@ namespace Environment {
 			_edgeCollider = GetComponent<EdgeCollider2D>();
 			if (_edgeCollider == null)
 				Debug.LogError("EdgeCollider2D missing in " + _name + "!");
+
+			_hazard = GetComponent<PlayerHealth.Hazard>();
+			if (_hazard == null)
+				Debug.LogError("Hazard missing in " + _name + "!");
 		}
 
 		public void Start()
@@ -49,6 +55,8 @@ namespace Environment {
 
 			List<Vector2> colliderPoints = new List<Vector2>() {startPoint, endPoint};
 			_edgeCollider.SetPoints(colliderPoints);
+
+			_hazard.Force = (endPoint - startPoint).normalized * FORCE;
 		}
 
 		private void _updateLaserParticles()

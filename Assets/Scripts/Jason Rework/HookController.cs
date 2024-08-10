@@ -31,7 +31,7 @@ namespace Tentacle
         private Rigidbody2D _rb;
         private DistanceJoint2D _distanceJoint;
         private ConstantForce2D _constantForce;
-        private PlayerHealth.PlayerHazardAttacher _playerHazardAttacher;
+        private PlayerHealth.PlayerHazardController _playerHazardController;
 
         private bool _connected;
         private bool _awaitingConnection;
@@ -45,7 +45,7 @@ namespace Tentacle
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
             _constantForce = GetComponent<ConstantForce2D>();
-            _playerHazardAttacher = GetComponent<PlayerHealth.PlayerHazardAttacher>();
+            _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
         }
 
         private void Update()
@@ -85,7 +85,7 @@ namespace Tentacle
 
             if (_connected && _appliedForce.magnitude > 0.0f)
             {
-                _playerHazardAttacher.Detach();
+                _playerHazardController.Detach();
             }
 
             _constantForce.force = _appliedForce;
