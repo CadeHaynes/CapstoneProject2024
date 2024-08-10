@@ -1,3 +1,4 @@
+using PlayerHealth;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -25,6 +26,7 @@ namespace Player
         private StateManager _playerState;
         private CrosshairController _crosshairController;
         private ForceCalculator _forceCalculator;
+        private PlayerHealth.PlayerHazardAttacher _playerHazardAttacher;
 
         private Rigidbody2D _rb;
         private DistanceJoint2D _distanceJoint;
@@ -38,6 +40,7 @@ namespace Player
             _playerState = GetComponent<StateManager>();
             _crosshairController = GetComponent<CrosshairController>();
             _forceCalculator = GetComponent<ForceCalculator>();
+            _playerHazardAttacher = GetComponent<PlayerHealth.PlayerHazardAttacher>();
 
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
@@ -82,6 +85,11 @@ namespace Player
                     UpdateAnchor();
                     UpdateSwingForce();
                     UpdateLength();
+
+                    if (_appliedForce.magnitude > 0.0f)
+                    {
+                        _playerHazardAttacher.Detach();
+                    }
                 }
 
                 _constantForce.force = _appliedForce;
