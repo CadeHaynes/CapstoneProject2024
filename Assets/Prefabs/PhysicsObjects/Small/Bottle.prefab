@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6862165294929485481}
   - component: {fileID: 6904032159100978001}
   - component: {fileID: 7809131903072697187}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Bottle
   m_TagString: Untagged
   m_Icon: {fileID: 0}

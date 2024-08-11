@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1934889922672220066}
   - component: {fileID: 4176761331893187865}
   - component: {fileID: 1078694176855870479}
+  - component: {fileID: -1646641416219924749}
   m_Layer: 12
   m_Name: Shotgun
   m_TagString: Untagged
@@ -186,6 +187,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.5625, y: 2.8125}
   m_EdgeRadius: 0
+--- !u!247 &-1646641416219924749
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2032687967185185507}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &6362900558293693754
 GameObject:
   m_ObjectHideFlags: 0

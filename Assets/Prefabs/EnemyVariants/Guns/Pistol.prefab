@@ -44,6 +44,7 @@ GameObject:
   - component: {fileID: 4681901813323579320}
   - component: {fileID: 3523292471903938719}
   - component: {fileID: 2192853139089728240}
+  - component: {fileID: -374055459405746514}
   m_Layer: 12
   m_Name: Pistol
   m_TagString: Untagged
@@ -217,6 +218,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.625, y: 1.125}
   m_EdgeRadius: 0
+--- !u!247 &-374055459405746514
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3815659830108669974}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &6447587314612834573
 GameObject:
   m_ObjectHideFlags: 0

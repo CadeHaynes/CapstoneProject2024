@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8742286343028716442}
   - component: {fileID: 4916089135226903019}
   - component: {fileID: 8241190858242039769}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Pencil
   m_TagString: Untagged
   m_Icon: {fileID: 0}

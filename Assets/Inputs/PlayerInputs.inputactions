@@ -2,13 +2,31 @@
     "name": "PlayerInputs",
     "maps": [
         {
-            "name": "Player",
-            "id": "6889bba0-5623-41c0-bcd9-9d23c54f278f",
+            "name": "Controller",
+            "id": "b3fe2a62-13d9-4e4b-a46b-9dddbd7e51a0",
             "actions": [
                 {
                     "name": "Aim",
                     "type": "Value",
-                    "id": "6de5df0f-f6c1-4747-a366-d28f4de597c0",
+                    "id": "c37a8116-f644-40e8-98ed-63a9eb93e3bc",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "MoveObject",
+                    "type": "Value",
+                    "id": "bc69d498-8f52-4bf1-a549-d38d9c161a80",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "AddForce",
+                    "type": "Value",
+                    "id": "a95df68c-a1f9-4513-9b9f-a122acd0363e",
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
@@ -17,26 +35,35 @@
                 {
                     "name": "Shoot",
                     "type": "Button",
-                    "id": "afc65a95-d0c8-4cbd-908c-207f9dbc3dda",
+                    "id": "4a22704d-ebad-420b-93cf-922e3f20cfd5",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Attack",
+                    "name": "Lock",
                     "type": "Button",
-                    "id": "2e04ec65-1238-4d35-8826-1d41a35c3783",
+                    "id": "5317853a-45c5-4845-a367-e050108d3293",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
                 },
                 {
-                    "name": "MouseDelta",
-                    "type": "PassThrough",
-                    "id": "732e4b28-373e-455a-8130-9900a876fbc5",
-                    "expectedControlType": "Delta",
+                    "name": "Extend",
+                    "type": "Button",
+                    "id": "6557a712-8f1f-4ae3-a7cc-55d3405534f5",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Retract",
+                    "type": "Button",
+                    "id": "a0bcb6ba-079a-40e1-b141-e37d73ec183f",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -45,8 +72,8 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "56ab694f-557d-4ab4-a05b-726c0dc1f2f2",
-                    "path": "<Mouse>/position",
+                    "id": "35730cf4-358d-42ea-bd16-6f4003202b49",
+                    "path": "<Gamepad>/leftStick",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -56,8 +83,30 @@
                 },
                 {
                     "name": "",
-                    "id": "1b4e6b08-4a78-472d-9a55-d400698e1dba",
-                    "path": "<Mouse>/leftButton",
+                    "id": "63bce741-6c2b-4388-950b-5a4bdca808e6",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MoveObject",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ad670fbe-274f-4545-99d8-95b7da7aa351",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "AddForce",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c0a2e4ab-6a6c-4c7d-95ad-71594cf8bbc1",
+                    "path": "<Gamepad>/rightTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -67,23 +116,34 @@
                 },
                 {
                     "name": "",
-                    "id": "fec56f43-a9a5-4387-8e1b-19b7cc77c378",
-                    "path": "<Mouse>/rightButton",
+                    "id": "13dbb434-1752-4753-8273-237abdd94979",
+                    "path": "<Gamepad>/leftTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Attack",
+                    "action": "Lock",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "c23385d9-df67-44e9-aec5-a15b765a73bd",
-                    "path": "<Mouse>/delta",
+                    "id": "7fa4703f-d9be-4386-8aa0-05c883539e23",
+                    "path": "<Gamepad>/leftShoulder",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "MouseDelta",
+                    "action": "Extend",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3045edf1-80e5-420b-a898-35d1c7a1b37b",
+                    "path": "<Gamepad>/rightShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Retract",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

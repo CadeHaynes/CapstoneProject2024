@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Cade.Enemy;
 using UnityEngine;
 
-namespace Tentacle
+namespace Player
 {
     public class AttackHandler : MonoBehaviour
     {
@@ -114,7 +114,7 @@ namespace Tentacle
                 _forceIndicator.transform.position = _inputReader.InputData.Aim;
                 _forceIndicator.gameObject.SetActive(true);
             }
-            else if (!_inputReader.InputData.ShootHold)
+            else if (!_inputReader.InputData.ShootHeld)
             {
                 _forceIndicator.gameObject.SetActive(false);
             }
@@ -151,7 +151,7 @@ namespace Tentacle
          */
         private void AttemptLaunch()
         {
-            if (!_inputReader.InputData.ShootHold && _grab)
+            if (!_inputReader.InputData.ShootHeld && _grab)
             {
                 _rb.gravityScale = _gravScale;
                 _rb.AddForce(-1 * _appliedForceDirection * _maxStrongForce * _appliedForcePercentage, ForceMode2D.Impulse);
@@ -179,7 +179,7 @@ namespace Tentacle
             {
                 _currentEndPoint = transform.position;
             }
-            if (_inputReader.InputData.ShootHold && _grab)
+            if (_inputReader.InputData.ShootHeld && _grab)
             {
                 _currentEndPoint = Vector2.MoveTowards(_currentEndPoint, _connectedObject.transform.position, Time.deltaTime * _incrementRate);
             }

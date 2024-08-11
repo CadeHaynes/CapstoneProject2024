@@ -5,7 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Tentacle
+namespace Player
 {
     public class ForceIndicatorHandler : MonoBehaviour
     {
@@ -88,7 +88,7 @@ namespace Tentacle
 
         private void GetMovementDirection()
         {
-            _moveDirection = (_inputReader.InputData.MouseDelta).normalized;
+            _moveDirection = (_inputReader.InputData.Force).normalized;
         }
 
         /*

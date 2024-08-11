@@ -24,13 +24,31 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
     ""name"": ""PlayerInputs"",
     ""maps"": [
         {
-            ""name"": ""Player"",
-            ""id"": ""6889bba0-5623-41c0-bcd9-9d23c54f278f"",
+            ""name"": ""Controller"",
+            ""id"": ""b3fe2a62-13d9-4e4b-a46b-9dddbd7e51a0"",
             ""actions"": [
                 {
                     ""name"": ""Aim"",
                     ""type"": ""Value"",
-                    ""id"": ""6de5df0f-f6c1-4747-a366-d28f4de597c0"",
+                    ""id"": ""c37a8116-f644-40e8-98ed-63a9eb93e3bc"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""MoveObject"",
+                    ""type"": ""Value"",
+                    ""id"": ""bc69d498-8f52-4bf1-a549-d38d9c161a80"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""AddForce"",
+                    ""type"": ""Value"",
+                    ""id"": ""a95df68c-a1f9-4513-9b9f-a122acd0363e"",
                     ""expectedControlType"": ""Vector2"",
                     ""processors"": """",
                     ""interactions"": """",
@@ -39,26 +57,35 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                 {
                     ""name"": ""Shoot"",
                     ""type"": ""Button"",
-                    ""id"": ""afc65a95-d0c8-4cbd-908c-207f9dbc3dda"",
+                    ""id"": ""4a22704d-ebad-420b-93cf-922e3f20cfd5"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""Attack"",
+                    ""name"": ""Lock"",
                     ""type"": ""Button"",
-                    ""id"": ""2e04ec65-1238-4d35-8826-1d41a35c3783"",
+                    ""id"": ""5317853a-45c5-4845-a367-e050108d3293"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""MouseDelta"",
-                    ""type"": ""PassThrough"",
-                    ""id"": ""732e4b28-373e-455a-8130-9900a876fbc5"",
-                    ""expectedControlType"": ""Delta"",
+                    ""name"": ""Extend"",
+                    ""type"": ""Button"",
+                    ""id"": ""6557a712-8f1f-4ae3-a7cc-55d3405534f5"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Retract"",
+                    ""type"": ""Button"",
+                    ""id"": ""a0bcb6ba-079a-40e1-b141-e37d73ec183f"",
+                    ""expectedControlType"": ""Button"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
@@ -67,8 +94,8 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""56ab694f-557d-4ab4-a05b-726c0dc1f2f2"",
-                    ""path"": ""<Mouse>/position"",
+                    ""id"": ""35730cf4-358d-42ea-bd16-6f4003202b49"",
+                    ""path"": ""<Gamepad>/leftStick"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -78,8 +105,30 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""1b4e6b08-4a78-472d-9a55-d400698e1dba"",
-                    ""path"": ""<Mouse>/leftButton"",
+                    ""id"": ""63bce741-6c2b-4388-950b-5a4bdca808e6"",
+                    ""path"": ""<Gamepad>/leftStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""MoveObject"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""ad670fbe-274f-4545-99d8-95b7da7aa351"",
+                    ""path"": ""<Gamepad>/leftStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""AddForce"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""c0a2e4ab-6a6c-4c7d-95ad-71594cf8bbc1"",
+                    ""path"": ""<Gamepad>/rightTrigger"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -89,23 +138,34 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""fec56f43-a9a5-4387-8e1b-19b7cc77c378"",
-                    ""path"": ""<Mouse>/rightButton"",
+                    ""id"": ""13dbb434-1752-4753-8273-237abdd94979"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Attack"",
+                    ""action"": ""Lock"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""c23385d9-df67-44e9-aec5-a15b765a73bd"",
-                    ""path"": ""<Mouse>/delta"",
+                    ""id"": ""7fa4703f-d9be-4386-8aa0-05c883539e23"",
+                    ""path"": ""<Gamepad>/leftShoulder"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""MouseDelta"",
+                    ""action"": ""Extend"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3045edf1-80e5-420b-a898-35d1c7a1b37b"",
+                    ""path"": ""<Gamepad>/rightShoulder"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Retract"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -114,12 +174,15 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
     ],
     ""controlSchemes"": []
 }");
-        // Player
-        m_Player = asset.FindActionMap("Player", throwIfNotFound: true);
-        m_Player_Aim = m_Player.FindAction("Aim", throwIfNotFound: true);
-        m_Player_Shoot = m_Player.FindAction("Shoot", throwIfNotFound: true);
-        m_Player_Attack = m_Player.FindAction("Attack", throwIfNotFound: true);
-        m_Player_MouseDelta = m_Player.FindAction("MouseDelta", throwIfNotFound: true);
+        // Controller
+        m_Controller = asset.FindActionMap("Controller", throwIfNotFound: true);
+        m_Controller_Aim = m_Controller.FindAction("Aim", throwIfNotFound: true);
+        m_Controller_MoveObject = m_Controller.FindAction("MoveObject", throwIfNotFound: true);
+        m_Controller_AddForce = m_Controller.FindAction("AddForce", throwIfNotFound: true);
+        m_Controller_Shoot = m_Controller.FindAction("Shoot", throwIfNotFound: true);
+        m_Controller_Lock = m_Controller.FindAction("Lock", throwIfNotFound: true);
+        m_Controller_Extend = m_Controller.FindAction("Extend", throwIfNotFound: true);
+        m_Controller_Retract = m_Controller.FindAction("Retract", throwIfNotFound: true);
     }
 
     public void Dispose()
@@ -178,80 +241,107 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
         return asset.FindBinding(bindingMask, out action);
     }
 
-    // Player
-    private readonly InputActionMap m_Player;
-    private List<IPlayerActions> m_PlayerActionsCallbackInterfaces = new List<IPlayerActions>();
-    private readonly InputAction m_Player_Aim;
-    private readonly InputAction m_Player_Shoot;
-    private readonly InputAction m_Player_Attack;
-    private readonly InputAction m_Player_MouseDelta;
-    public struct PlayerActions
+    // Controller
+    private readonly InputActionMap m_Controller;
+    private List<IControllerActions> m_ControllerActionsCallbackInterfaces = new List<IControllerActions>();
+    private readonly InputAction m_Controller_Aim;
+    private readonly InputAction m_Controller_MoveObject;
+    private readonly InputAction m_Controller_AddForce;
+    private readonly InputAction m_Controller_Shoot;
+    private readonly InputAction m_Controller_Lock;
+    private readonly InputAction m_Controller_Extend;
+    private readonly InputAction m_Controller_Retract;
+    public struct ControllerActions
     {
         private @PlayerInputs m_Wrapper;
-        public PlayerActions(@PlayerInputs wrapper) { m_Wrapper = wrapper; }
-        public InputAction @Aim => m_Wrapper.m_Player_Aim;
-        public InputAction @Shoot => m_Wrapper.m_Player_Shoot;
-        public InputAction @Attack => m_Wrapper.m_Player_Attack;
-        public InputAction @MouseDelta => m_Wrapper.m_Player_MouseDelta;
-        public InputActionMap Get() { return m_Wrapper.m_Player; }
+        public ControllerActions(@PlayerInputs wrapper) { m_Wrapper = wrapper; }
+        public InputAction @Aim => m_Wrapper.m_Controller_Aim;
+        public InputAction @MoveObject => m_Wrapper.m_Controller_MoveObject;
+        public InputAction @AddForce => m_Wrapper.m_Controller_AddForce;
+        public InputAction @Shoot => m_Wrapper.m_Controller_Shoot;
+        public InputAction @Lock => m_Wrapper.m_Controller_Lock;
+        public InputAction @Extend => m_Wrapper.m_Controller_Extend;
+        public InputAction @Retract => m_Wrapper.m_Controller_Retract;
+        public InputActionMap Get() { return m_Wrapper.m_Controller; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
         public bool enabled => Get().enabled;
-        public static implicit operator InputActionMap(PlayerActions set) { return set.Get(); }
-        public void AddCallbacks(IPlayerActions instance)
+        public static implicit operator InputActionMap(ControllerActions set) { return set.Get(); }
+        public void AddCallbacks(IControllerActions instance)
         {
-            if (instance == null || m_Wrapper.m_PlayerActionsCallbackInterfaces.Contains(instance)) return;
-            m_Wrapper.m_PlayerActionsCallbackInterfaces.Add(instance);
+            if (instance == null || m_Wrapper.m_ControllerActionsCallbackInterfaces.Contains(instance)) return;
+            m_Wrapper.m_ControllerActionsCallbackInterfaces.Add(instance);
             @Aim.started += instance.OnAim;
             @Aim.performed += instance.OnAim;
             @Aim.canceled += instance.OnAim;
+            @MoveObject.started += instance.OnMoveObject;
+            @MoveObject.performed += instance.OnMoveObject;
+            @MoveObject.canceled += instance.OnMoveObject;
+            @AddForce.started += instance.OnAddForce;
+            @AddForce.performed += instance.OnAddForce;
+            @AddForce.canceled += instance.OnAddForce;
             @Shoot.started += instance.OnShoot;
             @Shoot.performed += instance.OnShoot;
             @Shoot.canceled += instance.OnShoot;
-            @Attack.started += instance.OnAttack;
-            @Attack.performed += instance.OnAttack;
-            @Attack.canceled += instance.OnAttack;
-            @MouseDelta.started += instance.OnMouseDelta;
-            @MouseDelta.performed += instance.OnMouseDelta;
-            @MouseDelta.canceled += instance.OnMouseDelta;
+            @Lock.started += instance.OnLock;
+            @Lock.performed += instance.OnLock;
+            @Lock.canceled += instance.OnLock;
+            @Extend.started += instance.OnExtend;
+            @Extend.performed += instance.OnExtend;
+            @Extend.canceled += instance.OnExtend;
+            @Retract.started += instance.OnRetract;
+            @Retract.performed += instance.OnRetract;
+            @Retract.canceled += instance.OnRetract;
         }
 
-        private void UnregisterCallbacks(IPlayerActions instance)
+        private void UnregisterCallbacks(IControllerActions instance)
         {
             @Aim.started -= instance.OnAim;
             @Aim.performed -= instance.OnAim;
             @Aim.canceled -= instance.OnAim;
+            @MoveObject.started -= instance.OnMoveObject;
+            @MoveObject.performed -= instance.OnMoveObject;
+            @MoveObject.canceled -= instance.OnMoveObject;
+            @AddForce.started -= instance.OnAddForce;
+            @AddForce.performed -= instance.OnAddForce;
+            @AddForce.canceled -= instance.OnAddForce;
             @Shoot.started -= instance.OnShoot;
             @Shoot.performed -= instance.OnShoot;
             @Shoot.canceled -= instance.OnShoot;
-            @Attack.started -= instance.OnAttack;
-            @Attack.performed -= instance.OnAttack;
-            @Attack.canceled -= instance.OnAttack;
-            @MouseDelta.started -= instance.OnMouseDelta;
-            @MouseDelta.performed -= instance.OnMouseDelta;
-            @MouseDelta.canceled -= instance.OnMouseDelta;
+            @Lock.started -= instance.OnLock;
+            @Lock.performed -= instance.OnLock;
+            @Lock.canceled -= instance.OnLock;
+            @Extend.started -= instance.OnExtend;
+            @Extend.performed -= instance.OnExtend;
+            @Extend.canceled -= instance.OnExtend;
+            @Retract.started -= instance.OnRetract;
+            @Retract.performed -= instance.OnRetract;
+            @Retract.canceled -= instance.OnRetract;
         }
 
-        public void RemoveCallbacks(IPlayerActions instance)
+        public void RemoveCallbacks(IControllerActions instance)
         {
-            if (m_Wrapper.m_PlayerActionsCallbackInterfaces.Remove(instance))
+            if (m_Wrapper.m_ControllerActionsCallbackInterfaces.Remove(instance))
                 UnregisterCallbacks(instance);
         }
 
-        public void SetCallbacks(IPlayerActions instance)
+        public void SetCallbacks(IControllerActions instance)
         {
-            foreach (var item in m_Wrapper.m_PlayerActionsCallbackInterfaces)
+            foreach (var item in m_Wrapper.m_ControllerActionsCallbackInterfaces)
                 UnregisterCallbacks(item);
-            m_Wrapper.m_PlayerActionsCallbackInterfaces.Clear();
+            m_Wrapper.m_ControllerActionsCallbackInterfaces.Clear();
             AddCallbacks(instance);
         }
     }
-    public PlayerActions @Player => new PlayerActions(this);
-    public interface IPlayerActions
+    public ControllerActions @Controller => new ControllerActions(this);
+    public interface IControllerActions
     {
         void OnAim(InputAction.CallbackContext context);
+        void OnMoveObject(InputAction.CallbackContext context);
+        void OnAddForce(InputAction.CallbackContext context);
         void OnShoot(InputAction.CallbackContext context);
-        void OnAttack(InputAction.CallbackContext context);
-        void OnMouseDelta(InputAction.CallbackContext context);
+        void OnLock(InputAction.CallbackContext context);
+        void OnExtend(InputAction.CallbackContext context);
+        void OnRetract(InputAction.CallbackContext context);
     }
 }

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1692551600080161875}
   - component: {fileID: 6891460118239185634}
   - component: {fileID: 8457150624543662531}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Cannister
   m_TagString: Untagged
   m_Icon: {fileID: 0}

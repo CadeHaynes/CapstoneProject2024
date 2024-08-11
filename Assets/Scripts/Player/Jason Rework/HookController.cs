@@ -1,0 +1,199 @@
+using PlayerHealth;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+
+namespace Player
+{
+    public class HookController : MonoBehaviour
+    {
+        [SerializeField] private LayerMask _validConnectionLayers;
+        [SerializeField] private LayerMask _detectableLayers;
+
+        [SerializeField] private Transform _connectionPoint;
+
+        [SerializeField] private HookDrawer _drawer;
+
+        [SerializeField] private float _maximumDistance;
+        [SerializeField] private float _maximumSwingForce;
+        [SerializeField] private float _extensionRetractionZone;
+        [SerializeField] private float _extensionRetractionSpeed;
+        [SerializeField] private float _perpendicularLaunchForce;
+        [SerializeField] private float _parallelLaunchForce;
+
+        private InputReader _inputReader;
+        private StateManager _playerState;
+        private CrosshairController _crosshairController;
+        private ForceCalculator _forceCalculator;
+        private PlayerHealth.PlayerHazardAttacher _playerHazardAttacher;
+
+        private Rigidbody2D _rb;
+        private DistanceJoint2D _distanceJoint;
+        private ConstantForce2D _constantForce;
+
+        private Vector2 _appliedForce;
+
+        private void Awake()
+        {
+            _inputReader = GetComponent<InputReader>();
+            _playerState = GetComponent<StateManager>();
+            _crosshairController = GetComponent<CrosshairController>();
+            _forceCalculator = GetComponent<ForceCalculator>();
+            _playerHazardAttacher = GetComponent<PlayerHealth.PlayerHazardAttacher>();
+
+            _rb = GetComponent<Rigidbody2D>();
+            _distanceJoint = GetComponent<DistanceJoint2D>();
+            _constantForce = GetComponent<ConstantForce2D>();
+        }
+
+        private void Update()
+        {
+            if (_playerState.Grabbing)
+            {
+                return;
+            }
+
+            if (_inputReader.InputData.ShootPressed)
+            {
+                DetectSurface();
+            }
+
+            if (_playerState.Swinging)
+            {
+                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
+                {
+                    DeactivateHook();
+                }
+
+                if (_playerState.AwaitingConnection)
+                {
+                    _playerState.Connected = _drawer.FireHook(_connectionPoint.position);
+
+                    if (_playerState.Connected)
+                    {
+                        ActivateHook();
+                        _playerState.AwaitingConnection = false;
+                    }
+                }
+
+                _appliedForce = Vector2.zero;
+
+                if (_playerState.Connected)
+                {
+                    _drawer.DrawHook(transform.position, _connectionPoint.position);
+                    UpdateAnchor();
+                    UpdateSwingForce();
+                    UpdateLength();
+
+                    if (_appliedForce.magnitude > 0.0f)
+                    {
+                        _playerHazardAttacher.Detach();
+                    }
+                }
+
+                _constantForce.force = _appliedForce;
+            }
+        }
+
+        private void ActivateHook()
+        {
+            UpdateAnchor();
+            _distanceJoint.distance = Vector2.Distance(transform.position, _connectionPoint.position);
+            _distanceJoint.enabled = true;
+        }
+
+        private void DeactivateHook()
+        {
+            Release();
+
+            _playerState.Swinging = false;
+
+            _playerState.Connected = false;
+            _playerState.AwaitingConnection = false;
+
+            _distanceJoint.enabled = false;
+            _drawer.ToggleRenderer(false);
+        }
+
+        private void UpdateConnectionPoint(Vector2 position)
+        {
+            _connectionPoint.position = position;
+        }
+
+        private void DetectSurface()
+        {
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, _crosshairController.AimDirection, _maximumDistance, _detectableLayers);
+
+            if (hit.collider != null && UnityExtensions.IsInLayerMask(_validConnectionLayers, hit.collider.gameObject.layer))
+            {
+                UpdateConnectionPoint(hit.point);
+                _connectionPoint.parent = hit.collider.transform;
+                _playerState.Swinging = true;
+                _playerState.AwaitingConnection = true;
+                _drawer.ToggleRenderer(true);
+
+                Debug.Log("object detected");
+            }
+        }
+
+        private void UpdateAnchor()
+        {
+            _distanceJoint.connectedAnchor = _connectionPoint.transform.position;
+        }
+
+        private void UpdateSwingForce()
+        {
+            _appliedForce.x += _forceCalculator.HorizontalForceSclaer * _maximumSwingForce * _forceCalculator.PlayerMass;
+        }
+
+        private void UpdateLength()
+        {
+            if (_inputReader.InputData.Aim.magnitude < 0.05f)
+            {
+                return;
+            }
+
+            float verticalScaler = Mathf.Abs(_forceCalculator.VerticalForceScaler);
+
+            float angle = Vector2.Angle(_inputReader.InputData.Aim, Vector2.up);
+
+            if (angle > _extensionRetractionZone/2 && angle < (180 - _extensionRetractionZone))
+            {
+                return;
+            }
+
+            if (angle < _extensionRetractionZone / 2)
+            {
+                float minDist = _distanceJoint.distance;
+                Vector2 dir = (_connectionPoint.position - transform.position).normalized;
+                _appliedForce += dir * Physics2D.gravity.magnitude * _forceCalculator.PlayerMass * _rb.gravityScale;
+                _appliedForce += dir * verticalScaler * _forceCalculator.PlayerMass * _extensionRetractionSpeed;
+
+                _distanceJoint.distance = Mathf.Clamp(Vector2.Distance(transform.position, _connectionPoint.position), 0, minDist);
+            }
+            else
+            {
+                _distanceJoint.distance += verticalScaler * _extensionRetractionSpeed * Time.deltaTime;
+            }
+        }
+
+        private void Release()
+        {
+            if (_playerState.Connected && !_inputReader.InputData.ShootHeld)
+            {
+                Vector2 direction = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
+
+                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.Aim, direction) / Vector2.SqrMagnitude(direction)) * direction;
+                Vector2 perpendicularComponent = _inputReader.InputData.Aim - parallelComponent;
+
+                if (Vector2.Angle(parallelComponent, direction) > 45)
+                {
+                    parallelComponent = Vector2.zero;
+                }
+
+                _rb.AddForce((parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler * _forceCalculator.PlayerMass, ForceMode2D.Impulse);
+            }
+        }
+    }
+}

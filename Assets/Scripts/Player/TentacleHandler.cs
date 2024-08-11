@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Tentacle
+namespace Player
 {
     public class TentacleHandler : MonoBehaviour
     {
@@ -91,7 +91,7 @@ namespace Tentacle
 
         private void EnableAttacking()
         {
-            if (_inputReader.InputData.AttackPressed)
+            if (_inputReader.InputData.LockPressed)
             {
                 _attackHandler.enabled = true;
                 _movementHandler.enabled = false;
@@ -99,7 +99,7 @@ namespace Tentacle
             }
             
 
-            if(!_inputReader.InputData.AttackHold)
+            if(!_inputReader.InputData.LockHeld)
             {
                 _attackHandler.enabled = false;
                 _movementHandler.enabled = true;
