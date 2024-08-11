@@ -324,7 +324,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -554,6 +554,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!114 &4210032177365217763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -566,3 +567,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200

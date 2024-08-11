@@ -25,6 +25,7 @@ namespace Player
         [SerializeField] private float _maximumLaunchForce;
         [SerializeField] private float _checksPerSegment;
         [SerializeField] private float _slowDownRate;
+        [SerializeField] private float _lockedInStrength;
 
         private InputReader _inputReader;
         private StateManager _playerState;
@@ -97,7 +98,7 @@ namespace Player
 
                 if (_playerState.AwaitingConnection)
                 {
-                    _playerState.Connected = _drawer.FireHook(_connectionPoint.position);
+                    _playerState.Connected = _drawer.FireHook(transform.position, _connectionPoint.position);
 
                     if (_playerState.Connected)
                     {
@@ -183,7 +184,14 @@ namespace Player
 
             foreach (HookDrawer draw in _stabilisers)
             {
-                draw.FireHook(_stabiliserConnectionPoints[index]);
+                if (draw.Straighten)
+                {
+                    draw.DrawHook(transform.position, _stabiliserConnectionPoints[index]);
+                }
+                else
+                {
+                    draw.FireHook(transform.position, _stabiliserConnectionPoints[index]);
+                }
                 index++;
             }
         }
@@ -229,7 +237,7 @@ namespace Player
 
         private void ApplyMovementForce()
         {
-            float massDifference = _forceCalculator.PlayerMass - _connectedRB.mass;
+            float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
             Rigidbody2D target = massDifference < 0 ? _rb : _connectedRB;
 
@@ -248,8 +256,6 @@ namespace Player
                 Vector2 velocity = target.velocity;
                 velocity -= target.velocity.normalized * _slowDownRate * Time.deltaTime;
 
-                Debug.Log(velocity.magnitude);
-
                 if (velocity.magnitude > target.velocity.magnitude)
                 {
                     target.velocity = Vector2.zero;
@@ -265,7 +271,11 @@ namespace Player
 
         private void LaunchObject()
         {
+            float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
+            Vector2 appliedForce = _forceCalculator.AppliedForceScaler * _crosshairController.AimDirection * _maximumLaunchForce * Mathf.Clamp(massDifference, 0, Mathf.Abs(massDifference));
+
+            _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
         }
 
         private void ManageHeldGun()

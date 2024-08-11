@@ -68,7 +68,7 @@ namespace Player
 
                 if (_playerState.AwaitingConnection)
                 {
-                    _playerState.Connected = _drawer.FireHook(_connectionPoint.position);
+                    _playerState.Connected = _drawer.FireHook(transform.position, _connectionPoint.position);
 
                     if (_playerState.Connected)
                     {
