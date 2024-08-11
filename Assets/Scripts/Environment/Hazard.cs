@@ -25,6 +25,7 @@ namespace PlayerHealth
 		[SerializeField] private float _velocityMultiplier;
 		[SerializeField] private float _minimumDamage;
 		[SerializeField] private float _velocityThreshold;
+		public Vector2 Force = Vector2.zero;
 
 		private readonly float DAMAGE_MIN_WAIT_TIME = 0.01f;
 		private float _lastDamage = 0.0f;

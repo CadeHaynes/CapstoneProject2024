@@ -33,7 +33,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 5538898983290898745}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &795220408747400876
@@ -135,8 +136,8 @@ LineRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Positions:
-  - {x: 223.63478, y: -16.691437, z: 0.003068625}
-  - {x: 4.066578, y: -16.691467, z: 0.003068625}
+  - {x: 6.9999976, y: -19.999998, z: 0}
+  - {x: 6.9999714, y: 3.9333591, z: 0}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 2
@@ -208,6 +209,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d10a40bc58444ae58f770e9c8d5d0e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _endParticles: {fileID: 6488242032610348610, guid: 6b1fffb2a5ea345fcbf1bceb4cd26119, type: 3}
+  _midParticles: {fileID: 5953310520452583649, guid: ccacdeafd8608427983a7cd178990e90, type: 3}
+  MID_PARTICLE_STRIDE: 1
 --- !u!68 &6929287445906398051
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -246,7 +250,7 @@ EdgeCollider2D:
   m_EdgeRadius: 0
   m_Points:
   - {x: 0, y: 2}
-  - {x: -3.637979e-12, y: 221.56818}
+  - {x: -0.000000013884346, y: 25.933357}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -270,3 +274,34 @@ MonoBehaviour:
   _velocityMultiplier: 0
   _minimumDamage: 1
   _velocityThreshold: 0
+--- !u!1 &6751845103494046904
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5538898983290898745}
+  m_Layer: 11
+  m_Name: Particles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5538898983290898745
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6751845103494046904}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4553541682732082226}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

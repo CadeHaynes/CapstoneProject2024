@@ -586,7 +586,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _playerHealth: {fileID: 7310948132373153975}
-  _hazardAttacher: {fileID: 8452891823155750756}
+  _playerHazardController: {fileID: 8452891823155750756}
   _rigidbody: {fileID: 3805875620876814301}
   PrintDamageInformation: 0
 --- !u!70 &9214301071668402329
@@ -2080,7 +2080,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.625}
-  m_ConnectedAnchor: {x: 0, y: -0.6875}
+  m_ConnectedAnchor: {x: 0, y: -0.68749905}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2966,7 +2966,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7034399527730803821}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8b5572ed2b1764babbdc5778803b3a75, type: 3}
+  m_Script: {fileID: 11500000, guid: b9dc8883ecf954533ba7e67af88c99d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &3889112261755695308
@@ -3027,7 +3027,7 @@ FixedJoint2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   m_EnableCollision: 0
   m_ConnectedRigidBody: {fileID: 0}
@@ -4253,7 +4253,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.625}
-  m_ConnectedAnchor: {x: 0, y: -0.8125}
+  m_ConnectedAnchor: {x: 0, y: -0.81249905}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
