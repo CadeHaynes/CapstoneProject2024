@@ -10,6 +10,8 @@ namespace PlayerHealth
 		//private SliderJoint2D _joint;
 		private Rigidbody2D _rigidbody;
 		private Rigidbody2D[] _rigidbodies;
+		private Vector2 _currentForce = Vector2.zero;
+		private Vector2 _previousForce = Vector2.zero;
 
 		public void Awake()
 		{
@@ -42,6 +44,12 @@ namespace PlayerHealth
 			}
 		}
 
+		public void FixedUpdate()
+		{
+			_previousForce = _currentForce;
+			_currentForce = Vector2.zero;
+		}
+
 		public void Attach(Vector2 pos)
 		{
 			_joint.enabled = true;
@@ -56,6 +64,12 @@ namespace PlayerHealth
 		public void Push(Vector2 force)
 		{
 			_rigidbody.AddForce(force);
+			_currentForce += force;
+		}
+
+		public Vector2 GetForce()
+		{
+			return _previousForce;
 		}
 	}
 }

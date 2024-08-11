@@ -122,6 +122,7 @@ namespace PlayerHealth
 		 */
 		public void OnTriggerEnter2D(Collider2D collider)
 		{
+			Debug.Log("TriggerEnter2D");
 			Hazard hazard = _getHazard(collider);
 			if (hazard == null)
 				return;

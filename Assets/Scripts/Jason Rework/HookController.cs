@@ -81,11 +81,16 @@ namespace Tentacle
                 UpdateAnchor();
                 UpdateSwingForce();
                 UpdateDistanceJoint();
-            }
 
-            if (_connected && _appliedForce.magnitude > 0.0f)
-            {
-                _playerHazardController.Detach();
+                Vector2 beforeForce = _appliedForce;
+                _appliedForce += _playerHazardController.GetForce();
+                if (beforeForce != _appliedForce)
+                    Debug.Log("Force changed from " + beforeForce.magnitude + " to " + _appliedForce.magnitude);
+
+                if (_appliedForce.magnitude > 0.0f)
+                {
+                    _playerHazardController.Detach();
+                }
             }
 
             _constantForce.force = _appliedForce;
