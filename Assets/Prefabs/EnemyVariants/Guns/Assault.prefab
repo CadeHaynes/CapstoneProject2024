@@ -162,6 +162,7 @@ GameObject:
   - component: {fileID: 1586098303055210428}
   - component: {fileID: 7547001033511495600}
   - component: {fileID: 4546947998913316745}
+  - component: {fileID: -4702017844858855217}
   m_Layer: 12
   m_Name: Assault
   m_TagString: Untagged
@@ -335,6 +336,17 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
+--- !u!247 &-4702017844858855217
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4621318444890816328}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &8073351022404059860
 GameObject:
   m_ObjectHideFlags: 0

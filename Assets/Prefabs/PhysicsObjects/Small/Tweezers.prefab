@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2917313731848081968}
   - component: {fileID: 6572784488870094328}
   - component: {fileID: 8066157460756630949}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Tweezers
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -24,6 +24,7 @@ namespace Player
         [SerializeField] private float _maximumMoveForce;
         [SerializeField] private float _maximumLaunchForce;
         [SerializeField] private float _checksPerSegment;
+        [SerializeField] private float _slowDownRate;
 
         private InputReader _inputReader;
         private StateManager _playerState;
@@ -241,6 +242,23 @@ namespace Player
             appliedForce += -Physics2D.gravity * target.gravityScale * target.mass;
 
             appliedForce += _forceCalculator.AppliedForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
+
+            if (_forceCalculator.AppliedForceScaler < 0.01f)
+            {
+                Vector2 velocity = target.velocity;
+                velocity -= target.velocity.normalized * _slowDownRate * Time.deltaTime;
+
+                Debug.Log(velocity.magnitude);
+
+                if (velocity.magnitude > target.velocity.magnitude)
+                {
+                    target.velocity = Vector2.zero;
+                }
+                else
+                {
+                    target.velocity = velocity;
+                }
+            }
 
             constantForce.force = appliedForce;
         }

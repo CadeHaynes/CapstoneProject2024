@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2057321147292119337}
   - component: {fileID: 2786411285257692599}
   - component: {fileID: 8286869084900806518}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Crewmate
   m_TagString: Untagged
   m_Icon: {fileID: 0}

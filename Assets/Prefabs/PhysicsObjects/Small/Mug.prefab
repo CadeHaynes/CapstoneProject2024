@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2773488223041477735}
   - component: {fileID: 52251126802569480}
   - component: {fileID: 3591838395341195589}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Mug
   m_TagString: Untagged
   m_Icon: {fileID: 0}

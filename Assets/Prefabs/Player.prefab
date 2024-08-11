@@ -2779,8 +2779,8 @@ MonoBehaviour:
   _maximumSwingForce: 10
   _extensionRetractionZone: 30
   _extensionRetractionSpeed: 10
-  _perpendicularLaunchForce: 40
-  _parallelLaunchForce: 40
+  _perpendicularLaunchForce: 25
+  _parallelLaunchForce: 25
 --- !u!114 &1089019310655686089
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2816,6 +2816,7 @@ MonoBehaviour:
   _maximumMoveForce: 10
   _maximumLaunchForce: 0
   _checksPerSegment: 5
+  _slowDownRate: 0
 --- !u!114 &4016023113479370564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3035,7 +3036,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: -55.3, y: 99.9}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!1 &7150599594925539831
