@@ -26,7 +26,7 @@ namespace Player
         private StateManager _playerState;
         private CrosshairController _crosshairController;
         private ForceCalculator _forceCalculator;
-        private PlayerHealth.PlayerHazardAttacher _playerHazardAttacher;
+        private PlayerHealth.PlayerHazardController _playerHazardController;
 
         private Rigidbody2D _rb;
         private DistanceJoint2D _distanceJoint;
@@ -40,7 +40,7 @@ namespace Player
             _playerState = GetComponent<StateManager>();
             _crosshairController = GetComponent<CrosshairController>();
             _forceCalculator = GetComponent<ForceCalculator>();
-            _playerHazardAttacher = GetComponent<PlayerHealth.PlayerHazardAttacher>();
+            _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
 
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
@@ -88,7 +88,7 @@ namespace Player
 
                     if (_appliedForce.magnitude > 0.0f)
                     {
-                        _playerHazardAttacher.Detach();
+                        _playerHazardController.Detach();
                     }
                 }
 
