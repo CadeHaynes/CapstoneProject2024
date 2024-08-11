@@ -44,8 +44,8 @@ namespace Cade.Enemy
             if (gunAssign)
             {
                 //gunAssign.EquipGun(drop, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
-                gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
-                heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
+                heldByRagdoll = gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                //heldByRagdoll = transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
                 heldByRagdoll.GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
                 //heldByRagdoll.GetComponent<Rigidbody2D>().mass = 0.5f;
                 //heldByRagdoll.GetComponent<Rigidbody2D>().gravityScale = 0.5f;

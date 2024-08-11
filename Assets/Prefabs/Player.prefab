@@ -1117,7 +1117,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80baf40ae88ae4172abd67e41ea272ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _sprites: []
+  _sprites:
+  - {fileID: 1724364400, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  - {fileID: 1016475621, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  - {fileID: 887936073, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
 --- !u!1 &2757151570817971297
@@ -1605,7 +1608,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80baf40ae88ae4172abd67e41ea272ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _sprites: []
+  _sprites:
+  - {fileID: 154949708, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  - {fileID: 1112499806, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
+  - {fileID: -37758911, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
 --- !u!1 &3626417729380382521

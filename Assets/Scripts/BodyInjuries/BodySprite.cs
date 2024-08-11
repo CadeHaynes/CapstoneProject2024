@@ -40,12 +40,13 @@ namespace BodyInjuries
             {
                 _injuryLevel = MAX_INJURY_LEVEL;
                 DisconnectConnectedSprites();
-                return;
+                //return;
             }
             
             // If at -1, it means that this part has been disconnected and should display the maximum injury level
             if (_injuryLevel < 0)
             {
+                Debug.Log(name + "_sprites.Length: " + _sprites.Length);
                 _spriteRenderer.sprite = _sprites[MAX_INJURY_LEVEL];
                 return;
             }

@@ -13,7 +13,7 @@ namespace BodyInjuries
 
         public void Injure()
         {
-            for (int attempts = 0; attempts < 10; attempts++)
+            for (int attempts = 0; attempts < 30; attempts++)
             {
                 if (_bodySprites[Random.Range(0, _bodySprites.Length)].Injure())
                     break;
