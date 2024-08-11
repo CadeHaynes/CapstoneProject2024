@@ -25,6 +25,7 @@ namespace Cade.Enemy
         [SerializeField] float cooldown; //determines time between active/inactive
         //[SerializeField] Environment.GunLaserPointer laserPointer; //allows for activation/deactivation of laserPointer
         [SerializeField] GameObject gun;
+        [SerializeField] private Transform gunHand;
         GunFire fire;
 
         [Header("Layer Mask Properties - For Targeting")]
@@ -62,13 +63,17 @@ namespace Cade.Enemy
 
         void Update()
         {
-            if (!gun && transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").childCount != 0 )
+            if (!gun && gunHand.childCount != 0 )
             {
-                if (transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).GetComponent<GunFire>())
+                for (int i = 0; i < gunHand.childCount; i++)
                 {
-                    gun = transform.Find("Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand").GetChild(0).gameObject;
-                    fire = gun.GetComponent<GunFire>();
-                    shotTimer = fire.FireRate;
+                    if (gunHand.GetChild(i).GetComponent<GunFire>())
+                    {
+                        gun = gunHand.GetChild(i).gameObject;
+                        fire = gun.GetComponent<GunFire>();
+                        shotTimer = fire.FireRate;
+                        break;
+                    }
                 }
             }
 
