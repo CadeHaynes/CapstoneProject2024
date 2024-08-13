@@ -112,7 +112,7 @@ MonoBehaviour:
   laserPointer: {fileID: 4345894149644118157}
   spreadNo: 1
   spreadDegree: 45
-  bulletSpeed: 50
+  bulletSpeed: 75
   randBulletSpread: 1
 --- !u!50 &1447629560080746859
 Rigidbody2D:

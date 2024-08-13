@@ -132,8 +132,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -90
-    m_UpperAngle: 90
+    m_LowerAngle: -45
+    m_UpperAngle: 45
 --- !u!1 &601043306493184704
 GameObject:
   m_ObjectHideFlags: 0
@@ -259,7 +259,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
+  m_ConnectedAnchor: {x: 0.060001373, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -365,7 +365,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1057,8 +1057,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -90
-    m_UpperAngle: 90
+    m_LowerAngle: -45
+    m_UpperAngle: 45
 --- !u!1 &3080802848762483049
 GameObject:
   m_ObjectHideFlags: 0
@@ -1118,27 +1118,27 @@ MonoBehaviour:
     limbGroup: 0
   - bone: {fileID: 4173174632429471422}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 2
   - bone: {fileID: 1171912446738818824}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 2
   - bone: {fileID: 8283882232462459261}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 2
   - bone: {fileID: 7456211949858023307}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 3
   - bone: {fileID: 5522444872868364042}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 3
   - bone: {fileID: 4402187198192816680}
     restRotation: 0
-    force: 300
+    force: 100
     limbGroup: 3
   - bone: {fileID: 2311645608709157925}
     restRotation: -15
@@ -1464,7 +1464,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1627,7 +1627,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
+  m_ConnectedAnchor: {x: 0.060001373, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2184,7 +2184,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2504,7 +2504,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2745,7 +2745,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3196,7 +3196,7 @@ Rigidbody2D:
   m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0.5
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3738,7 +3738,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3764,9 +3764,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   logMessages: 0
   balancer: {fileID: 4341529536776981604}
-  range: 50
+  range: 100
   windUp: 1
-  cooldown: 1
+  cooldown: 0.5
   gun: {fileID: 0}
   gunHand: {fileID: 7964574538221693327}
   layerMaskIgnore:

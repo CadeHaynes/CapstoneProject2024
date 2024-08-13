@@ -245,15 +245,17 @@ namespace Cade.Enemy
         void AdjustRagdoll(Vector3 selfPos, Vector3 targetPos)
         {
             Vector3 direction = targetPos - selfPos;
-            float angle;
+            float angle = Quaternion.Angle(transform.rotation, Quaternion.Euler(transform.up));
 
             if (targetPos.x < selfPos.x) //if target is to left of self
             {
-                angle = -Vector3.Angle(direction, -transform.up);
+                angle *= 1;
+                angle += -Vector3.Angle(direction, -transform.up);
             }
             else //if target is to right of self
             {
-                angle = Vector3.Angle(direction, -transform.up);
+                angle *= -1;
+                angle += Vector3.Angle(direction, -transform.up);
             }
             
             //Debug.Log(transform.parent.localScale);

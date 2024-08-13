@@ -180,21 +180,20 @@ namespace Cade.Enemy
             if (limbGroup == Category.FrontArm || limbGroup == Category.BackArm)
             {
                 float angleDifference = Mathf.Abs(Mathf.DeltaAngle(bone.rotation, currentRotation));
+                
                 float lerpFactor = angleDifference >= 180 ? 1f: Mathf.Clamp01(angleDifference / 180f);
                 finalForce = force * lerpFactor;
-    
+
                 //float exponentialFactor = Mathf.Pow(2, -angleDifference);
                 //finalForce = force * exponentialFactor;
 
-                Debug.Log(force + ", " + finalForce);
-
-                if (finalForce <= force/2)
+                if (finalForce <= force/3)
                 {
-                    //finalForce = force/2;
+                    finalForce = force/3;
                 }
             }           
 
-            Debug.Log(force + ", " + finalForce);
+            //Debug.Log(force + ", " + finalForce);
 
             bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, finalForce * Time.deltaTime));
         }

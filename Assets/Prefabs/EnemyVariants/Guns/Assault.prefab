@@ -261,7 +261,7 @@ MonoBehaviour:
   laserPointer: {fileID: 1945983679207309370}
   spreadNo: 1
   spreadDegree: 30
-  bulletSpeed: 50
+  bulletSpeed: 75
   randBulletSpread: 1
 --- !u!61 &7547001033511495600
 BoxCollider2D:
