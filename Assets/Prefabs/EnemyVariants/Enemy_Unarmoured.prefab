@@ -124,7 +124,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399864, y: -0.54999924}
+  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000186}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -259,7 +259,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.647501}
+  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -393,7 +393,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_ConnectedAnchor: {x: 0, y: -0.44499993}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -688,7 +688,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -834579552, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1049,7 +1049,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399864, y: -0.54999924}
+  m_ConnectedAnchor: {x: 0.062400818, y: -0.55000186}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1357,7 +1357,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0.47500038}
+  m_ConnectedAnchor: {x: 0, y: 0.47499847}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1492,7 +1492,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749947}
+  m_ConnectedAnchor: {x: 0, y: -0.49749994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1627,7 +1627,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.647501}
+  m_ConnectedAnchor: {x: 0.059999943, y: -0.6474988}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2078,7 +2078,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500015}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2212,7 +2212,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_ConnectedAnchor: {x: 0, y: -0.44499993}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2532,7 +2532,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12899971}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2742,7 +2742,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 0.5
@@ -2773,7 +2773,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12899971}
+  m_ConnectedAnchor: {x: 0, y: 0.12900019}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2858,7 +2858,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -405708271, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3068,7 +3068,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -1144478487, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3224,7 +3224,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49749947}
+  m_ConnectedAnchor: {x: 0, y: -0.49749994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3463,7 +3463,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.75}
+  m_ConnectedAnchor: {x: 0, y: -1.7500015}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
