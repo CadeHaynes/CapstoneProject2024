@@ -7,7 +7,7 @@ using UnityEngine;
 *   but will make it separate anyway for easier editing of one without affecting the other.
 */
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyHealthEffects : MonoBehaviour
     {

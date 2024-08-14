@@ -4,7 +4,7 @@ using System.Xml.Serialization;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Cade.Menu
+namespace Menu
 {
     public class MainMenu : MonoBehaviour
     {

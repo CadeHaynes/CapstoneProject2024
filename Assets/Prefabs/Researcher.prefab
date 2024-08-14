@@ -96,7 +96,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -107,7 +107,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!233 &2153048365032609316
 HingeJoint2D:
   m_ObjectHideFlags: 0
@@ -615,7 +615,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -750,7 +750,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -846,6 +846,9 @@ GameObject:
   - component: {fileID: 2133373362921266228}
   - component: {fileID: 2254837327425858409}
   - component: {fileID: 18169668559840119}
+  - component: {fileID: 4551447074631875201}
+  - component: {fileID: 1529517979754668313}
+  - component: {fileID: 4965075076447584022}
   m_Layer: 16
   m_Name: Researcher_Body
   m_TagString: Untagged
@@ -944,7 +947,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1002,6 +1005,53 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.8125, y: 2.1875}
   m_EdgeRadius: 0
+--- !u!114 &4551447074631875201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e344f24b36610eb4b87f32f52b4933e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  logMessages: 1
+  balancer: {fileID: 1662570116665958719}
+  rb: {fileID: 2254837327425858409}
+  enemyDamageSensor: {fileID: 1529517979754668313}
+  enemyHealthEffects: {fileID: 4965075076447584022}
+  maxSeverity: 20
+  minSpeed: 20
+--- !u!114 &1529517979754668313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10f3e66a509fc0d49a8ad5b7c6856887, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  immuneTimer: 1
+--- !u!114 &4965075076447584022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4af37cb1aca878f428e5a48cd3c32346, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  bloodInjuryParticles: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
+  bodyInjuries: {fileID: 1161530638190742227}
 --- !u!1 &1956648897900103799
 GameObject:
   m_ObjectHideFlags: 0
@@ -1153,7 +1203,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1328,7 +1378,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1594,7 +1644,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1605,7 +1655,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!233 &7725533828695365078
 HingeJoint2D:
   m_ObjectHideFlags: 0
@@ -1987,7 +2037,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2176,7 +2226,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2351,7 +2401,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2753,7 +2803,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2888,7 +2938,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3023,7 +3073,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3070,6 +3120,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4608112897822811885}
+  - component: {fileID: 1662570116665958719}
+  - component: {fileID: 2024316800297832961}
+  - component: {fileID: 1161530638190742227}
   m_Layer: 16
   m_Name: Researcher
   m_TagString: Untagged
@@ -3093,6 +3146,106 @@ Transform:
   - {fileID: 3121347628126794280}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1662570116665958719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6023608221996756757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd7912b3303b55b4da66aef64b2f9179, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  muscles:
+  - bone: {fileID: 2254837327425858409}
+    restRotation: -5
+    force: 300
+    limbGroup: 1
+  - bone: {fileID: 3996948374980723854}
+    restRotation: 0
+    force: 300
+    limbGroup: 0
+  - bone: {fileID: 2046681291863248859}
+    restRotation: 0
+    force: 300
+    limbGroup: 2
+  - bone: {fileID: 2347620686606440351}
+    restRotation: 0
+    force: 300
+    limbGroup: 2
+  - bone: {fileID: 2702566087789920754}
+    restRotation: 0
+    force: 300
+    limbGroup: 2
+  - bone: {fileID: 2445191701857604822}
+    restRotation: 0
+    force: 300
+    limbGroup: 3
+  - bone: {fileID: 465165507441157867}
+    restRotation: 0
+    force: 300
+    limbGroup: 3
+  - bone: {fileID: 6903193968075995695}
+    restRotation: 0
+    force: 300
+    limbGroup: 3
+  - bone: {fileID: 3499065212013535289}
+    restRotation: 0
+    force: 300
+    limbGroup: 4
+  - bone: {fileID: 8623935664363652183}
+    restRotation: 0
+    force: 300
+    limbGroup: 4
+  - bone: {fileID: 2625159177864065425}
+    restRotation: 0
+    force: 300
+    limbGroup: 4
+  - bone: {fileID: 1453054795305377311}
+    restRotation: 15
+    force: 300
+    limbGroup: 5
+  - bone: {fileID: 1709994878223316893}
+    restRotation: 0
+    force: 300
+    limbGroup: 5
+  - bone: {fileID: 1481786015603440124}
+    restRotation: 0
+    force: 300
+    limbGroup: 5
+  enemyScore: {fileID: 2024316800297832961}
+  killScore: 5000
+  alive: 1
+  flipped: 0
+--- !u!114 &2024316800297832961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6023608221996756757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a6d8405bf3dcfc4785e072d303a84a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreTracker: {fileID: 0}
+--- !u!114 &1161530638190742227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6023608221996756757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e93806da33b2489790f6fa9ecb2bb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bodySprites: []
+  _injureButton: 0
 --- !u!1 &7024734189488330823
 GameObject:
   m_ObjectHideFlags: 0

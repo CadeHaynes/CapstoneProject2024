@@ -4,7 +4,7 @@ using UnityEngine;
 using Score;
 using System.Xml.Serialization;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyScore : MonoBehaviour
     {

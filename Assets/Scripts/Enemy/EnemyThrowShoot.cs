@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyThrowShoot : EnemyShoot
     {

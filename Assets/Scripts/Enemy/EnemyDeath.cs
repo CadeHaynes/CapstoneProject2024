@@ -4,7 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using PlayerHealth;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyDeath : MonoBehaviour
     {
@@ -12,7 +12,7 @@ namespace Cade.Enemy
         public bool logMessages = false;
 
         [Header("Reference Variables")]
-        [SerializeField] EnemyRagdollBalance balancer;
+        [SerializeField] BaseRagdollBalance balancer;
         [SerializeField] Rigidbody2D rb;
         [SerializeField] EnemyDamageSensor enemyDamageSensor;
         [SerializeField] EnemyHealthEffects enemyHealthEffects;
@@ -25,7 +25,7 @@ namespace Cade.Enemy
         void Start()
         {
             rb = gameObject.GetComponent<Rigidbody2D>();
-            balancer = gameObject.GetComponentInParent<EnemyRagdollBalance>();
+            balancer = gameObject.GetComponentInParent<BaseRagdollBalance>();
             enemyDamageSensor = gameObject.GetComponent<EnemyDamageSensor>();
             enemyHealthEffects = gameObject.GetComponent<EnemyHealthEffects>();
 

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Cade.Menu
+namespace Menu
 {
     public class PauseMenu : MonoBehaviour
     {
