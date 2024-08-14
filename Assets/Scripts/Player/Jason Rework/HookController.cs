@@ -14,6 +14,7 @@ namespace Player
         [SerializeField] private Transform _connectionPoint;
 
         [SerializeField] private HookDrawer _drawer;
+        [SerializeField] private PlayerStatManager _stats;
 
         [SerializeField] private float _maximumDistance;
         [SerializeField] private float _maximumSwingForce;
@@ -45,6 +46,16 @@ namespace Player
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
             _constantForce = GetComponent<ConstantForce2D>();
+
+            _validConnectionLayers = _stats.ValidSwingingLayers;
+            _detectableLayers = _stats.DetectableLayers;
+
+            _maximumDistance = _stats.MaximumDistance;
+            _maximumSwingForce = _stats.MaximumSwingForce;
+            _extensionRetractionZone = _stats.ExtensionRetractionZone;
+            _extensionRetractionSpeed = _stats.ExtensionRetractionSpeed;
+            _perpendicularLaunchForce = _stats.PerpendicularLaunchForce;
+            _parallelLaunchForce = _stats.ParallelLaunchForce;
         }
 
         private void Update()
@@ -194,6 +205,11 @@ namespace Player
 
                 _rb.AddForce((parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler * _forceCalculator.PlayerMass, ForceMode2D.Impulse);
             }
+        }
+
+        public void SetNewConnectionPoint(Transform connectionPoint)
+        {
+            _connectionPoint = connectionPoint;
         }
     }
 }

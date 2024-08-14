@@ -959,6 +959,7 @@ GameObject:
   - component: {fileID: 6933915011242357436}
   - component: {fileID: 3763722541076258843}
   - component: {fileID: 9166949078406297514}
+  - component: {fileID: 2076713712677753121}
   m_Layer: 3
   m_Name: Enemy_Body
   m_TagString: Untagged
@@ -1131,6 +1132,7 @@ MonoBehaviour:
   windUp: 1
   cooldown: 1
   gun: {fileID: 8803962356602873635}
+  gunHand: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
@@ -1154,7 +1156,7 @@ MonoBehaviour:
   rb: {fileID: 5138910471122125470}
   enemyDamageSensor: {fileID: 3763722541076258843}
   enemyHealthEffects: {fileID: 9166949078406297514}
-  minSeverity: 20
+  maxSeverity: 0
   minSpeed: 20
 --- !u!114 &3763722541076258843
 MonoBehaviour:
@@ -1182,6 +1184,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  bloodInjuryParticles: {fileID: 0}
+  bodyInjuries: {fileID: 0}
+--- !u!247 &2076713712677753121
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3520721377832768839}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &3828154551416021888
 GameObject:
   m_ObjectHideFlags: 0
@@ -2231,6 +2246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!114 &2579782914229045116
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2243,6 +2259,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!1 &6856369659984081742
 GameObject:
   m_ObjectHideFlags: 0
@@ -2722,8 +2739,12 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  gunAssign: {fileID: 0}
+  gunChoice: 0
   drop: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
   heldByRagdoll: {fileID: 8803962356602873635}
+  enemyScore: {fileID: 0}
+  killScore: 0
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0

@@ -19,6 +19,7 @@ namespace BodyInjuries
             foreach (BodySprite part in _connectedSprites)
             {
                 part.Disconnect();
+                part.gameObject.AddComponent<ConstantForce2D>();
             }
         }
 

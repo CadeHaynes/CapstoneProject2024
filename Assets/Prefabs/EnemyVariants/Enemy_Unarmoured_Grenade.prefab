@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4738017493969830609}
   - component: {fileID: 8319932074698634638}
   - component: {fileID: 5490141912410292584}
+  - component: {fileID: 7162102019538238453}
   m_Layer: 3
   m_Name: Enemy_Body
   m_TagString: Untagged
@@ -186,6 +187,7 @@ MonoBehaviour:
   windUp: 1
   cooldown: 1
   gun: {fileID: 0}
+  gunHand: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
@@ -211,12 +213,24 @@ MonoBehaviour:
   windUp: 1
   cooldown: 1
   gun: {fileID: 6512969959717210092}
+  gunHand: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 192
+--- !u!247 &7162102019538238453
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 990457248872627842}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &2911408201389673772
 GameObject:
   m_ObjectHideFlags: 0
@@ -3017,6 +3031,12 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  gunAssign: {fileID: 0}
+  gunChoice: 0
+  drop: {fileID: 0}
+  heldByRagdoll: {fileID: 0}
+  enemyScore: {fileID: 0}
+  killScore: 0
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
@@ -3232,6 +3252,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!114 &4547997679004068109
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3244,3 +3265,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200

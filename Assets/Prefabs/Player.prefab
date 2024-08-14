@@ -338,7 +338,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 1.0000002}
+  m_ConnectedAnchor: {x: -0.0625, y: 1}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -856,7 +856,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 0.87500024}
+  m_ConnectedAnchor: {x: -0.0625, y: 0.875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2380,7 +2380,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 1.1250002}
+  m_ConnectedAnchor: {x: 0, y: 1.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2409,7 +2409,6 @@ GameObject:
   - component: {fileID: 2028337803113561872}
   - component: {fileID: 7746431533936710938}
   - component: {fileID: 8452891823155750756}
-  - component: {fileID: 3889112261755695308}
   - component: {fileID: 7623456909885526816}
   - component: {fileID: 3508790362863692903}
   - component: {fileID: 8734993365433825578}
@@ -2477,6 +2476,7 @@ MonoBehaviour:
     m_Bits: 4360
   _connectionPoint: {fileID: 5134385599841541825}
   _drawer: {fileID: 3013865378593333146}
+  _stats: {fileID: 3590013396852012618}
   _maximumDistance: 100
   _maximumSwingForce: 10
   _extensionRetractionZone: 30
@@ -2497,7 +2497,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _validObjectLayers:
     serializedVersion: 2
-    m_Bits: 4096
+    m_Bits: 4104
   _detectableLayers:
     serializedVersion: 2
     m_Bits: 4360
@@ -2511,6 +2511,7 @@ MonoBehaviour:
   - {fileID: 4985298881159795749}
   - {fileID: 1796213993237246953}
   - {fileID: 8889815893399715252}
+  _stats: {fileID: 3590013396852012618}
   _maximumDistance: 100
   _minimumFrequency: 2
   _maximumFrequency: 5
@@ -2535,6 +2536,7 @@ MonoBehaviour:
   _crosshairDistance: 10
   _minimumInputThreshold: 0.5
   _crosshair: {fileID: 6990047939275717099}
+  _stats: {fileID: 3590013396852012618}
 --- !u!50 &3805875620876814301
 Rigidbody2D:
   serializedVersion: 4
@@ -2672,20 +2674,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9dc8883ecf954533ba7e67af88c99d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &3889112261755695308
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7034399527730803821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _crosshairDistance: 0
-  _minimumThreshold: 0
 --- !u!114 &7623456909885526816
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2754,6 +2742,7 @@ GameObject:
   - component: {fileID: 3590013396852012618}
   - component: {fileID: 7310948132373153975}
   - component: {fileID: 386929801191423394}
+  - component: {fileID: 1593343016429906653}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -2793,8 +2782,50 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _crosshairDistance: 0
-  _minimumThreshold: 0
+  CrosshairDistance: 10
+  MinimumThreshold: 0.5
+  ValidSwingingLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  ValidGrabbingLayers:
+    serializedVersion: 2
+    m_Bits: 4104
+  StabiliserLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  DetectableLayers:
+    serializedVersion: 2
+    m_Bits: 4360
+  MaximumDistance: 100
+  MaximumSwingForce: 10
+  ExtensionRetractionZone: 30
+  ExtensionRetractionSpeed: 10
+  PerpendicularLaunchForce: 25
+  ParallelLaunchForce: 25
+  MaximumMoveForce: 10
+  MaximumLaunchForce: 50
+  SlowDownRate: 25
+  LockedInStrength: 2
+  MinimumFrequency: 2
+  MaximumFrequency: 5
+  FrequencyRateOfChange: 10
+  ChecksPerSegment: 5
+  Resolution: 0
+  StraightenSpeed: 0
+  HookShape:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  StartingSize: 0
+  ProgressionCurve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  ProgressionSpeed: 0
 --- !u!114 &7310948132373153975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2840,6 +2871,62 @@ MonoBehaviour:
   - {fileID: 3773322125090400287}
   - {fileID: 3988104126677409902}
   _injureButton: 0
+--- !u!114 &1593343016429906653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7150599594925539831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CrosshairDistance: 10
+  MinimumThreshold: 0.5
+  ValidSwingingLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  ValidGrabbingLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  StabiliserLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  DetectableLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  MaximumDistance: 0
+  MaximumSwingForce: 0
+  ExtensionRetractionZone: 0
+  ExtensionRetractionSpeed: 0
+  PerpendicularLaunchForce: 0
+  ParallelLaunchForce: 0
+  MaximumMoveForce: 0
+  MaximumLaunchForce: 0
+  SlowDownRate: 0
+  LockedInStrength: 0
+  MinimumFrequency: 0
+  MaximumFrequency: 0
+  FrequencyRateOfChange: 0
+  ChecksPerSegment: 0
+  Resolution: 0
+  StraightenSpeed: 0
+  HookShape:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  StartingSize: 0
+  ProgressionCurve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  ProgressionSpeed: 0
 --- !u!1 &7228592400482104550
 GameObject:
   m_ObjectHideFlags: 0

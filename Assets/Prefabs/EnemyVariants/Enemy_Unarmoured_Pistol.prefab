@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 574316283901470473}
   - component: {fileID: 8643479272773127122}
   - component: {fileID: 637017826353142311}
+  - component: {fileID: 5170778746063600907}
   m_Layer: 3
   m_Name: Enemy_Body
   m_TagString: Untagged
@@ -188,6 +189,7 @@ MonoBehaviour:
   windUp: 1
   cooldown: 1
   gun: {fileID: 2969497864659750843}
+  gunHand: {fileID: 0}
   layerMaskIgnore:
     serializedVersion: 2
     m_Bits: 3080
@@ -211,7 +213,7 @@ MonoBehaviour:
   rb: {fileID: 310534556318003843}
   enemyDamageSensor: {fileID: 637017826353142311}
   enemyHealthEffects: {fileID: 8643479272773127122}
-  minSeverity: 20
+  maxSeverity: 0
   minSpeed: 20
 --- !u!114 &8643479272773127122
 MonoBehaviour:
@@ -226,6 +228,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  bloodInjuryParticles: {fileID: 0}
+  bodyInjuries: {fileID: 0}
 --- !u!114 &637017826353142311
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -239,6 +243,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   immuneTimer: 1
+--- !u!247 &5170778746063600907
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 131768533379224468}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
 --- !u!1 &731262561653328706
 GameObject:
   m_ObjectHideFlags: 0
@@ -2338,8 +2353,12 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  gunAssign: {fileID: 0}
+  gunChoice: 0
   drop: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
   heldByRagdoll: {fileID: 2969497864659750843}
+  enemyScore: {fileID: 0}
+  killScore: 0
   _testHeadRotation: 0
   _testBodyRotation: 0
   _testFrontArmRotation: 0
@@ -2555,6 +2574,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!114 &2096355234150685853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2567,6 +2587,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ac23feb7b90944bbb568501d51604a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
 --- !u!1 &5950848646364157254
 GameObject:
   m_ObjectHideFlags: 0

@@ -26,6 +26,8 @@ namespace Player
          * _aim stores the last aim direction
          */
         [SerializeField] private Transform _crosshair;
+
+        [SerializeField] private PlayerStatManager _stats;
         
         private InputReader _inputReader;
 
@@ -37,6 +39,9 @@ namespace Player
         {
             _inputReader = GetComponent<InputReader>();
             _spriteRenderer = _crosshair.gameObject.GetComponent<SpriteRenderer>();
+
+            _crosshairDistance = _stats.CrosshairDistance;
+            _minimumInputThreshold = _stats.MinimumThreshold;
         }
 
         private void Update()

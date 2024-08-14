@@ -16,6 +16,7 @@ namespace Player
 
         [SerializeField] private HookDrawer _drawer;
         [SerializeField] private HookDrawer[] _stabilisers;
+        [SerializeField] private PlayerStatManager _stats;
 
         [SerializeField] private float _maximumDistance;
         [SerializeField] private float _minimumFrequency;
@@ -54,6 +55,20 @@ namespace Player
             _springJoint = GetComponent<SpringJoint2D>();
 
             _stabiliserConnectionPoints = new List<Vector2>();
+
+            _validObjectLayers = _stats.ValidGrabbingLayers;
+            _detectableLayers = _stats.DetectableLayers;
+            _stabilisierLayers = _stats.StabiliserLayers;
+
+            _maximumDistance = _stats.MaximumDistance;
+            _minimumFrequency = _stats.MinimumFrequency;
+            _maximumFrequency = _stats.MaximumFrequency;
+            _frequencyRateOfChange = _stats.FrequencyRateOfChange;
+            _maximumMoveForce = _stats.MaximumMoveForce;
+            _maximumLaunchForce = _stats.MaximumLaunchForce;
+            _checksPerSegment = _stats.ChecksPerSegment;
+            _slowDownRate = _stats.SlowDownRate;
+            _lockedInStrength = _stats.LockedInStrength;
         }
 
         private void Start()
@@ -211,6 +226,10 @@ namespace Player
                 _connectionPoint.parent = hit.collider.transform;
                 _connectedRB = hit.collider.gameObject.GetComponent<Rigidbody2D>();
                 _connectedCF = hit.collider.gameObject.GetComponent<ConstantForce2D>();
+                if (_connectedCF == null)
+                {
+                    _connectedCF = hit.collider.gameObject.AddComponent<ConstantForce2D>();
+                }
                 _playerState.AwaitingConnection = true;
                 _playerState.Grabbing = true;
                 _drawer.ToggleRenderer(true);
