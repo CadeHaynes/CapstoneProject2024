@@ -3819,7 +3819,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   logMessages: 0
   balancer: {fileID: 4341529536776981604}
-  range: 100
+  range: 50
   windUp: 1
   cooldown: 0.5
   gun: {fileID: 0}
