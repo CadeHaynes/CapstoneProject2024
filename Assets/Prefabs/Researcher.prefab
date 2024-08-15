@@ -1017,7 +1017,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e344f24b36610eb4b87f32f52b4933e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  logMessages: 1
+  logMessages: 0
   balancer: {fileID: 1662570116665958719}
   rb: {fileID: 2254837327425858409}
   enemyDamageSensor: {fileID: 1529517979754668313}
