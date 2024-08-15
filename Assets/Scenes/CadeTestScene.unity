@@ -3531,6 +3531,33 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &325532472 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1561482304695939013, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+  m_PrefabInstance: {fileID: 7810434700161948588}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &325532474
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 325532472}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 553aa45c2c679df47a9f2e1e365694fc, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &326670267
 GameObject:
   m_ObjectHideFlags: 0
@@ -427470,6 +427497,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2023359803774881507, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_LowerArm1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3038401980263254773, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_Foot1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4009550598475184599, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_LowerLeg1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213550577381829313, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_Hand1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4535707631964235496, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_UpperArm1
+      objectReference: {fileID: 0}
     - target: {fileID: 4608112897822811885, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 26.53
@@ -427510,6 +427557,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5359389578096190884, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: Researcher_UpperLeg1
+      objectReference: {fileID: 0}
     - target: {fileID: 6023608221996756757, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
       propertyPath: m_Name
       value: Researcher
@@ -427517,7 +427568,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1561482304695939013, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 325532474}
   m_SourcePrefab: {fileID: 100100000, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
