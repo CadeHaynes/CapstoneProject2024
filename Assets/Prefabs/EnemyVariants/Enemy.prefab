@@ -1073,7 +1073,7 @@ GameObject:
   - component: {fileID: 3160982208841739697}
   - component: {fileID: 8126885371688254990}
   m_Layer: 3
-  m_Name: Enemy_Unarmoured
+  m_Name: Enemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
