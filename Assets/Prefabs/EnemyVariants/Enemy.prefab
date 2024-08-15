@@ -1164,20 +1164,14 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
+  enemyScore: {fileID: 3160982208841739697}
+  killScore: 5000
+  alive: 1
+  flipped: 0
   gunAssign: {fileID: 1959858934228390106}
   gunChoice: 0
   drop: {fileID: 0}
   heldByRagdoll: {fileID: 0}
-  enemyScore: {fileID: 3160982208841739697}
-  killScore: 5000
-  _testHeadRotation: 0
-  _testBodyRotation: 0
-  _testFrontArmRotation: 0
-  _testBackArmRotation: 0
-  _testFrontLegRotation: 0
-  _testBackLegRotation: 0
-  alive: 1
-  flipped: 0
 --- !u!114 &1959858934228390106
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2338,6 +2332,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3821709624742735794}
   - component: {fileID: 8944411844801726951}
+  - component: {fileID: 8686582331975659779}
+  - component: {fileID: 1265142828414124337}
+  - component: {fileID: 3834453533582019107}
   m_Layer: 3
   m_Name: Enemy_Helmet
   m_TagString: Untagged
@@ -2407,6 +2404,63 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.875, y: 0.6875}
   m_EdgeRadius: 0
+--- !u!50 &8686582331975659779
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5032417547596645760}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!247 &1265142828414124337
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5032417547596645760}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
+--- !u!255 &3834453533582019107
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5032417547596645760}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 1121755551411133980}
+  m_BreakForce: 0.01
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: 0.55000305}
+  m_DampingRatio: 0
+  m_Frequency: 0
 --- !u!1 &5140454439853263171
 GameObject:
   m_ObjectHideFlags: 0
