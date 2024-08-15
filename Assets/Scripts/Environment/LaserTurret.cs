@@ -42,7 +42,7 @@ namespace Environment {
 			{
 				if (UpdateLaserLine())
 				{
-					_updateLaserCollider();
+					//_updateLaserCollider();
 					_updateLaserParticles();
 				}
 			}
