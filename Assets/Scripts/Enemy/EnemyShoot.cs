@@ -35,10 +35,10 @@ namespace Enemy
                 shotTimer = fire.FireRate;
             }
             windTimer = windUp;
-            target = GameObject.Find("Player/Ragdoll");
+            target = GameObject.Find("Player");
             if (target == null)
             {
-                Debug.LogError("EnemyShoot could not find Player/Ragdoll!");
+                Debug.LogError("EnemyShoot could not find Player!");
                 return;
             }
         }

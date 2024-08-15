@@ -143,8 +143,6 @@ namespace Player
                 _playerState.Swinging = true;
                 _playerState.AwaitingConnection = true;
                 _drawer.ToggleRenderer(true);
-
-                Debug.Log("object detected");
             }
         }
 

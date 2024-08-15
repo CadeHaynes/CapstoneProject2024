@@ -30,7 +30,7 @@ namespace Enemy
 			//logic below is for applying force to player when hit
 			if (col.gameObject.layer == LayerMask.NameToLayer("BodyParts") || col.gameObject.layer == LayerMask.NameToLayer("Player"))
 			{
-				var ragdoll = GameObject.Find("Player/Ragdoll");
+				var ragdoll = GameObject.Find("Player");
 				var rdCol = ragdoll.GetComponent<Rigidbody2D>();
 
 				Vector3 forceDirection = _rigidbody.velocity.normalized;
