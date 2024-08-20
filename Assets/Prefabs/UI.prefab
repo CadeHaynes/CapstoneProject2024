@@ -694,4 +694,4 @@ MonoBehaviour:
   timeIncrement: 3
   increaseIncrement: 10
   killstreakMultiplier: 2
-  killstreakIncrement: 1000
+  killstreakIncrement: 3

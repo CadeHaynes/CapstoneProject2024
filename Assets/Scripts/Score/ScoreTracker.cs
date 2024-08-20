@@ -72,7 +72,7 @@ namespace Score
                 {
                     killstreakTimer -= Time.deltaTime;
 
-                    if (killstreakTimer >= killstreakIncrement)
+                    if (killstreakTimer < 0)
                     {
                         killstreakTimer = 0;
                     }
@@ -110,6 +110,7 @@ namespace Score
             {
                 killstreakScore *= killstreakMultiplier;
             }
+            killstreakTimer = killstreakIncrement;
 
             UpdateScore(killstreakScore);
         }
@@ -148,6 +149,10 @@ namespace Score
                     scoreTimer = 0;
                     isIncrementing = false;
                 }
+            }
+            else
+            {
+                isIncrementing = false;
             }
         }
 
