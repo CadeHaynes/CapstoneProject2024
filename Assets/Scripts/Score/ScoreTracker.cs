@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Serialization;
 using Unity.VisualScripting;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,15 +12,18 @@ namespace Score
     {
         [Header("Generic Variables")]
         [SerializeField] float score;
-        [SerializeField] float scoreLoss;
+        //[SerializeField] float scoreLoss;
         [SerializeField] float timeIncrement;
         [SerializeField] float increaseIncrement;
 
-        private float displayScore;
+        private float bonusScore;
+        private float finalScore;
         private float currentIncreaseIncrement;
+        private bool isIncrementing = false;
 
         [Header("HUD Variables")]
         private Text text;
+        private Text bonusText;
 
         [Header("Killstreak Variables")]
         [SerializeField] float killstreakMultiplier;
@@ -45,44 +49,57 @@ namespace Score
         void Awake()
         {
             text = GetComponent<Text>();
-            displayScore = score;            
+            bonusText = GameObject.Find("BonusScoreDisplay").GetComponent<Text>();
+            finalScore = score;
+            currentIncreaseIncrement = increaseIncrement;
         }
 
         void Update()
         {
-            scoreTimer += Time.deltaTime;
-
-            if (scoreTimer >= timeIncrement)
+            if (text && bonusText)
             {
-                scoreTimer -= timeIncrement;
-                UpdateScore(-scoreLoss);
-            }
+                /*
+                scoreTimer += Time.deltaTime;
 
-            if (killstreakTimer > 0)
-            {
-                killstreakTimer -= Time.deltaTime;
-
-                if (killstreakTimer >= killstreakIncrement)
+                if (scoreTimer >= timeIncrement)
                 {
-                    killstreakTimer = 0;
+                    scoreTimer -= timeIncrement;
+                    UpdateScore(-scoreLoss);
                 }
-            }
+                */
 
-            if (displayScore != score)
-            {
-                UpdateDisplayScore();
-            }
+                if (killstreakTimer > 0)
+                {
+                    killstreakTimer -= Time.deltaTime;
 
-            //Displays the current value of displayScore
-            if (text)
-            {
-                text.text = "Score: " + (int)displayScore;
+                    if (killstreakTimer >= killstreakIncrement)
+                    {
+                        killstreakTimer = 0;
+                    }
+                }
+
+                if (bonusScore > 0)
+                {
+                    scoreTimer += Time.deltaTime;
+                    bonusText.text = "+" + (int)bonusScore;
+                    UpdateBonusScore();
+                }
+                else
+                {
+                    bonusText.text = "";
+                }
+
+                //Displays the current value of displayScore
+                text.text = "Score: " + (int)score;
             }
         }
 
         public void UpdateScore(float newScore)
         {
-            score += newScore;
+            InterruptIncrement();
+            finalScore += newScore;
+            bonusScore += newScore;
+            scoreTimer = 0;
         }
 
         public void UpdateScoreEnemy(float newScore)
@@ -94,9 +111,47 @@ namespace Score
                 killstreakScore *= killstreakMultiplier;
             }
 
-            score += killstreakScore;
+            UpdateScore(killstreakScore);
         }
 
+        void InterruptIncrement()
+        {
+            if (isIncrementing)
+            {
+                isIncrementing = false;
+                score = finalScore;
+                bonusScore = 0;
+            }
+        }
+
+        void UpdateBonusScore()
+        {
+            if (scoreTimer >= timeIncrement)
+            {
+                isIncrementing = true;
+                
+                if (currentIncreaseIncrement <= 0)
+                {
+                    currentIncreaseIncrement = increaseIncrement;
+                }
+
+                currentIncreaseIncrement -= Time.deltaTime;
+                var value = bonusScore / currentIncreaseIncrement;
+
+                score += value;
+                bonusScore -= value;
+
+                if ((int)bonusScore == 0)
+                {
+                    bonusScore = 0;
+                    score = finalScore;
+                    scoreTimer = 0;
+                    isIncrementing = false;
+                }
+            }
+        }
+
+        /*
         void UpdateDisplayScore()
         {
             float value = score - displayScore;
@@ -112,7 +167,7 @@ namespace Score
             {
                 increment = -1;
             }
-            */
+            
 
             displayScore += increment;
 
@@ -121,5 +176,6 @@ namespace Score
                 displayScore = score;
             }
         }
+        */
     }
 }

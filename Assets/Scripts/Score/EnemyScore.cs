@@ -12,7 +12,7 @@ namespace Enemy
 
         void Start()
         {
-            
+            scoreTracker = GameObject.Find("ScoreDisplay").GetComponent<ScoreTracker>();
         }
 
         // Update is called once per frame
