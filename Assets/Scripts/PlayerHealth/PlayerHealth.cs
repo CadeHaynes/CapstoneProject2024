@@ -17,6 +17,7 @@ namespace PlayerHealth
 		private const float HEALTH_INJURY_STEP = 25.0f;
 		private float _health = MAX_HEALTH;
 		private float _lastInjuryHealthValue = MAX_HEALTH;
+		[SerializeField] private int INJURY_SCORE;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 		[SerializeField] private PlayerHealthEffects _healthEffects;
 		[SerializeField] private HealthBar _healthBar;
@@ -30,6 +31,11 @@ namespace PlayerHealth
 
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
+
+			if (_playerScore == null)
+			{
+				gameObject.GetComponent<PlayerScore>();
+			}
 		}
 
 		/*
@@ -56,6 +62,7 @@ namespace PlayerHealth
 				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
 				{
 					_bodyInjuries.Injure();
+					_playerScore.AddScore(INJURY_SCORE);
 					_healthEffects.SprayInjuryBlood();
 					_lastInjuryHealthValue = _health;
 				}

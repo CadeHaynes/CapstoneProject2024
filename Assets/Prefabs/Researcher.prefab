@@ -849,6 +849,7 @@ GameObject:
   - component: {fileID: 4551447074631875201}
   - component: {fileID: 1529517979754668313}
   - component: {fileID: 4965075076447584022}
+  - component: {fileID: 1415057001535174899}
   m_Layer: 16
   m_Name: Researcher_Body
   m_TagString: Untagged
@@ -1022,8 +1023,8 @@ MonoBehaviour:
   rb: {fileID: 2254837327425858409}
   enemyDamageSensor: {fileID: 1529517979754668313}
   enemyHealthEffects: {fileID: 4965075076447584022}
-  maxSeverity: 20
-  minSpeed: 20
+  maxSeverity: 15
+  minSpeed: 15
 --- !u!114 &1529517979754668313
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1052,6 +1053,28 @@ MonoBehaviour:
   bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
   bloodInjuryParticles: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   bodyInjuries: {fileID: 1161530638190742227}
+--- !u!95 &1415057001535174899
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 553aa45c2c679df47a9f2e1e365694fc, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1956648897900103799
 GameObject:
   m_ObjectHideFlags: 0
@@ -1340,7 +1363,7 @@ GameObject:
   - component: {fileID: 2345922308914532031}
   - component: {fileID: 511558259648145840}
   m_Layer: 16
-  m_Name: Researcher_LowerArm
+  m_Name: Researcher_LowerArm1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1561,7 +1584,7 @@ GameObject:
   - component: {fileID: 1481786015603440124}
   - component: {fileID: 7725533828695365078}
   m_Layer: 16
-  m_Name: Researcher_Foot
+  m_Name: Researcher_Foot1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1953,7 +1976,7 @@ GameObject:
   - component: {fileID: 1709994878223316893}
   - component: {fileID: 7935036481045060397}
   m_Layer: 16
-  m_Name: Researcher_LowerLeg
+  m_Name: Researcher_LowerLeg1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2089,7 +2112,7 @@ GameObject:
   - component: {fileID: 6903193968075995695}
   - component: {fileID: 4574721331265533075}
   m_Layer: 16
-  m_Name: Researcher_Hand
+  m_Name: Researcher_Hand1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2363,7 +2386,7 @@ GameObject:
   - component: {fileID: 3496294701080384076}
   - component: {fileID: 9100462502855126869}
   m_Layer: 16
-  m_Name: Researcher_UpperArm
+  m_Name: Researcher_UpperArm1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2854,7 +2877,7 @@ GameObject:
   - component: {fileID: 1453054795305377311}
   - component: {fileID: 1016477183759140895}
   m_Layer: 16
-  m_Name: Researcher_UpperLeg
+  m_Name: Researcher_UpperLeg1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
