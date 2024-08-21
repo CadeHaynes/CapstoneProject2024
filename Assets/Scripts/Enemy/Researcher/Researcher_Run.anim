@@ -80,9 +80,9 @@ AnimationClip:
     intParameter: 0
     messageOptions: 0
   - time: 1
-    functionName: 
+    functionName: AnimateMuscle
     data: 
-    objectReferenceParameter: {fileID: 0}
+    objectReferenceParameter: {fileID: 11400000, guid: 2d155b45a7faca84683692b0e3a66f40, type: 2}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0

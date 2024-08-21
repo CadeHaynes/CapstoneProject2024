@@ -427827,7 +427827,8 @@ PrefabInstance:
       propertyPath: m_GravityScale
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1415057001535174899, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7904516399664827820, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
