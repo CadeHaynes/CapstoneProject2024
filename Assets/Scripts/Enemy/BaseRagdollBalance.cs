@@ -161,6 +161,17 @@ namespace Enemy
                 _backLegRotation = value;
             }
         }
+
+        public void AnimateMuscle(ResearcherAnimEventParameters parameters)
+        {
+            if (parameters.category.Count == parameters.rotation.Count)
+            {
+                for (int i = 0; i < parameters.category.Count; i++)
+                {
+                    LimbRotation(parameters.category[i], parameters.rotation[i]);
+                }
+            }
+        }
     }
 
     [System.Serializable]
