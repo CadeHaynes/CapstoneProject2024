@@ -64,6 +64,8 @@ namespace PlayerHealth
 					_bodyInjuries.Injure();
 					_playerScore.AddScore(INJURY_SCORE);
 					_healthEffects.SprayInjuryBlood();
+					_healthEffects.Zoom();
+					_healthEffects.SlowTime();
 					_lastInjuryHealthValue = _health;
 				}
 			}
