@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0523b3dac70e2f44880a6ef1980ae97d, type: 3}
   m_Name: ResearcherRunFrame1
   m_EditorClassIdentifier: 
-  category: 0400000005000000
+  category: 0400000005000000020000000300000001000000
   rotation:
   - 45
   - -45
+  - -135
+  - -135
+  - 15
   addRotation1: 0
   addRotation2: 0
   force: 0
