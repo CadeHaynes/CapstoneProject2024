@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{b3c0b553-1efc-405d-873c-f8a490eb1d9f}">
+		<property name="assetPath">
+			<value>Ambience/amb_noon_loop.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>6</value>
+		</property>
+		<property name="length">
+			<value>62.734375</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d2a8a4c0-d0e1-495e-a22f-c70bf70551a5}</destination>
+		</relationship>
+	</object>
+</objects>

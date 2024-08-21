@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{c8c5d87d-a674-445c-a14f-bd5fdc94c371}">
+		<property name="assetPath">
+			<value>Weapons/Explosion/weapons_explosion_small.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.99160997732426304</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d2a8a4c0-d0e1-495e-a22f-c70bf70551a5}</destination>
+		</relationship>
+	</object>
+</objects>

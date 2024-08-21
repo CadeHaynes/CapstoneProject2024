@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{35517f8f-84da-4eab-b911-b1105ef2c7e2}">
+		<property name="assetPath">
+			<value>Ambience/City/ambience_city_walla_chatter_2.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>4.1022291666666666</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d2a8a4c0-d0e1-495e-a22f-c70bf70551a5}</destination>
+		</relationship>
+	</object>
+</objects>

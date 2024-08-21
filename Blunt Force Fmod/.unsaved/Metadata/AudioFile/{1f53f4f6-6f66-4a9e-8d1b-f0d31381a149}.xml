@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{1f53f4f6-6f66-4a9e-8d1b-f0d31381a149}">
+		<property name="assetPath">
+			<value>Music/music_lvl_01_drone_loop.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>9.0566041666666663</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d2a8a4c0-d0e1-495e-a22f-c70bf70551a5}</destination>
+		</relationship>
+	</object>
+</objects>

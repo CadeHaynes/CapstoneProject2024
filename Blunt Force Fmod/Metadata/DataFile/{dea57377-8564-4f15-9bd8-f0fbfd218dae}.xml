@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="DataFile" id="{dea57377-8564-4f15-9bd8-f0fbfd218dae}">
+		<property name="assetPath">
+			<value>Glass-Breaking-Sound-Effects/Break/Glass Bottle 4.m4a</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d2a8a4c0-d0e1-495e-a22f-c70bf70551a5}</destination>
+		</relationship>
+	</object>
+</objects>
