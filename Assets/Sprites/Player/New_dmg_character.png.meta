@@ -97,55 +97,55 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New_dmg_character_0
+      name: Hat
       rect:
         serializedVersion: 2
         x: 0
-        y: 144
-        width: 32
-        height: 47
-      alignment: 9
-      pivot: {x: 0.3669632, y: 0.8972983}
+        y: 183
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e3af5439ea333544c998c803c3b06839
-      internalID: 1823914712
+      spriteID: 1b5f5e718181817439f4e963280f9af0
+      internalID: 1691812104
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_1
+      name: Head
       rect:
         serializedVersion: 2
         x: 32
-        y: 143
-        width: 32
-        height: 48
-      alignment: 9
-      pivot: {x: 0.16803491, y: 0.8786475}
+        y: 179
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6a84b68c104e9640a6655fd590a71f6
-      internalID: -1196621720
+      spriteID: 3d9d4588e26197543afd1ef6dca83c24
+      internalID: -267758621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_2
+      name: UpperLeg
       rect:
         serializedVersion: 2
         x: 64
-        y: 143
-        width: 32
-        height: 48
+        y: 169
+        width: 10
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,41 +153,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 99184288f9d13744c981d23e640d1a75
-      internalID: 2076392816
+      spriteID: 105f50bac7f961f4e9b14b3aa9d569f8
+      internalID: 1377995485
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_3
-      rect:
-        serializedVersion: 2
-        x: 96
-        y: 143
-        width: 32
-        height: 48
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6c036b4c723066546a05d89f47e2bdf6
-      internalID: -823215005
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New_dmg_character_4
+      name: LowerArm
       rect:
         serializedVersion: 2
         x: 128
-        y: 143
-        width: 32
-        height: 48
+        y: 177
+        width: 6
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bc7fe05ce7dbba941a306ef3756df352
-      internalID: -1488143237
+      spriteID: 6bca6a28997673640bb69bcf90556b23
+      internalID: -205968058
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_5
+      name: BloodHead
       rect:
         serializedVersion: 2
         x: 160
-        y: 143
-        width: 32
-        height: 48
+        y: 179
+        width: 10
+        height: 12
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -216,20 +195,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33aca385cf73e774f9cbea2a51909ae4
-      internalID: 718383909
+      spriteID: 5a1a768b2c8d31347be31b9a383e445e
+      internalID: -1988842573
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_6
+      name: BloodUpperArm
       rect:
         serializedVersion: 2
         x: 192
-        y: 143
-        width: 32
-        height: 48
+        y: 175
+        width: 6
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,20 +216,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 09d899e71f06c7144b45435a3651ba36
-      internalID: -2060705114
+      spriteID: ad234628922372040bed83da1cc96c76
+      internalID: 1142175938
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_7
+      name: BloodUpperLeg
       rect:
         serializedVersion: 2
         x: 224
-        y: 143
-        width: 32
-        height: 48
+        y: 169
+        width: 10
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -258,20 +237,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9e04fc0050e932e49bfcef3266a28ba9
-      internalID: -2099231629
+      spriteID: 31f866da7fa1ecc419b987bd2fe70d89
+      internalID: -135700561
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_8
+      name: DamagedHead
       rect:
         serializedVersion: 2
         x: 256
-        y: 143
-        width: 32
-        height: 48
+        y: 179
+        width: 10
+        height: 12
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -279,41 +258,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 56781276d416b794092f1be5832b945b
-      internalID: -1055031740
+      spriteID: f5a1618adb6453144bd222bd105bba21
+      internalID: -821610181
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_9
-      rect:
-        serializedVersion: 2
-        x: 288
-        y: 143
-        width: 32
-        height: 48
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: dc17848ad79390942bada17b1142e22f
-      internalID: -31763025
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New_dmg_character_10
+      name: DamagedUpperLeg
       rect:
         serializedVersion: 2
         x: 320
-        y: 143
-        width: 32
-        height: 48
+        y: 169
+        width: 10
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,20 +279,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dae05085b24fe884abb4749914c87367
-      internalID: 2088985857
+      spriteID: 9a9bdbbd67fccac4bb0d67fb11fd0fa1
+      internalID: 1100458269
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_11
+      name: DamagedUpperArm
       rect:
         serializedVersion: 2
         x: 352
-        y: 143
-        width: 32
-        height: 48
+        y: 175
+        width: 6
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -342,20 +300,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e2e5bad1d31197e45b18a5a8b583ee4e
-      internalID: 1422648265
+      spriteID: f4b485296bb7ee149bea667a87410035
+      internalID: 773851280
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_12
+      name: Tentacle
       rect:
         serializedVersion: 2
         x: 0
-        y: 95
-        width: 32
-        height: 49
+        y: 121
+        width: 18
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -363,41 +321,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6ee7dc17a496c8c48a2e38e7651865af
-      internalID: 1754734170
+      spriteID: 951685f60f15fc64aa57a92f760bf22a
+      internalID: -1251161736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_13
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 95
-        width: 32
-        height: 48
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d2f1d86de7d41f24c93c5ba0e2748783
-      internalID: -1662980411
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New_dmg_character_14
+      name: LowerLeg
       rect:
         serializedVersion: 2
         x: 64
-        y: 95
-        width: 32
-        height: 48
+        y: 125
+        width: 8
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -405,41 +342,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 04829db8cd3f2f04489271e344f28066
-      internalID: 296029708
+      spriteID: fe4414fcb966e5d469e86305e4ae6ab6
+      internalID: 997661368
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_15
-      rect:
-        serializedVersion: 2
-        x: 96
-        y: 95
-        width: 32
-        height: 48
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2b30e73d3e7ba94478d12a882592f371
-      internalID: -1102949128
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New_dmg_character_16
+      name: Body
       rect:
         serializedVersion: 2
         x: 128
-        y: 95
-        width: 32
-        height: 48
+        y: 107
+        width: 14
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -447,20 +363,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0712f54b72f6992458e1bd1bd0343a26
-      internalID: 343477723
+      spriteID: 6f4515abd43746343b757f150decf636
+      internalID: -1234797948
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_17
+      name: BloodBody
       rect:
         serializedVersion: 2
         x: 160
-        y: 95
-        width: 32
-        height: 48
+        y: 107
+        width: 14
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -468,20 +384,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1374f3493cddc874f88344aa71fb1001
-      internalID: 159546882
+      spriteID: 6cd40b22bf21f8a4d97efef69a30f4fa
+      internalID: -237107499
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_18
+      name: BloodLowerArm
       rect:
         serializedVersion: 2
         x: 192
-        y: 95
-        width: 32
-        height: 48
+        y: 129
+        width: 6
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -489,20 +405,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a3ad63fdde2d6174e8919b416d2afd8d
-      internalID: 1963470255
+      spriteID: 4096e854196fca7408b98c74bee898f8
+      internalID: 611500934
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_19
+      name: BloodLowerLeg
       rect:
         serializedVersion: 2
         x: 224
-        y: 95
-        width: 32
-        height: 48
+        y: 125
+        width: 8
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -510,20 +426,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 96f772cb31704284f978b60a8c544455
-      internalID: 256997141
+      spriteID: 745b19fd185e44c479d96b1fbeeeb4c8
+      internalID: -1887638806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_20
+      name: DamagedBody
       rect:
         serializedVersion: 2
         x: 256
-        y: 95
-        width: 32
-        height: 48
+        y: 107
+        width: 14
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -531,20 +447,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6c9dc6b9747969b4c833b7ee037e52c6
-      internalID: 355614421
+      spriteID: 48c075a766253c04bb6dc05185eb8e9a
+      internalID: 555596037
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_21
+      name: DamagedLowerArm
       rect:
         serializedVersion: 2
         x: 288
-        y: 95
-        width: 32
-        height: 48
+        y: 129
+        width: 6
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -552,20 +468,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ec2e2da9414a4d7419eff60b1d58753f
-      internalID: 1652014654
+      spriteID: 9e4d0f5b03828414b92e021ebfacf54d
+      internalID: -1100134903
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_22
+      name: DamagedLowerLeg
       rect:
         serializedVersion: 2
         x: 320
-        y: 95
-        width: 32
-        height: 48
+        y: 125
+        width: 8
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -573,8 +489,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d8ed2af7ca2f0954897f8ec7184da493
-      internalID: -1662268284
+      spriteID: ecd0e7664fb4e974089b2bf47c50e820
+      internalID: -2090452843
       vertices: []
       indices: 
       edges: []
@@ -584,9 +500,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 47
-        width: 32
-        height: 48
+        y: 67
+        width: 20
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -594,20 +510,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 56304cb10533a6f40aa34cad297c4815
-      internalID: -693176213
+      spriteID: 6a95f04faf829f047bb6b70dfe3204ac
+      internalID: 1443134712
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_24
+      name: Foot
       rect:
         serializedVersion: 2
         x: 64
-        y: 47
-        width: 32
-        height: 48
+        y: 89
+        width: 12
+        height: 6
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -615,8 +531,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 23d8ba66c423e8b4cab7f9db97cdc005
-      internalID: -234194109
+      spriteID: 134d5602fefe42042a9b02444e116d6a
+      internalID: 154949708
       vertices: []
       indices: 
       edges: []
@@ -626,9 +542,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 96
-        y: 47
-        width: 32
-        height: 48
+        y: 87
+        width: 6
+        height: 8
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -636,20 +552,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4f8c3a89dd6920349991674d945a5cf9
-      internalID: 1535572485
+      spriteID: d7ef2937f4fb0d841a4ad61e3c3af3c2
+      internalID: 1724364400
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_26
+      name: UpperArm
       rect:
         serializedVersion: 2
         x: 128
-        y: 47
-        width: 32
-        height: 48
+        y: 79
+        width: 6
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -657,20 +573,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f9fd23e4b02922547bea37f68681f68c
-      internalID: 516846379
+      spriteID: f1eea79df0550124586c1cb2d4013de2
+      internalID: 98463000
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_27
+      name: BloodHand
       rect:
         serializedVersion: 2
         x: 192
-        y: 47
-        width: 32
-        height: 48
+        y: 87
+        width: 6
+        height: 8
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -678,20 +594,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9b2b511813b984243bbb313671fba871
-      internalID: 482636700
+      spriteID: 19961ef83a77a4c4a992bb2a9258a5ae
+      internalID: 1016475621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_28
+      name: BloodFoot
       rect:
         serializedVersion: 2
         x: 224
-        y: 47
-        width: 32
-        height: 48
+        y: 89
+        width: 12
+        height: 6
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -699,20 +615,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 81c465daa0963c64bb31034a97eedc22
-      internalID: 1808922500
+      spriteID: 9f748029700b0f54c9a77d7b0b3f33af
+      internalID: 1112499806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_29
+      name: DamagedHand
       rect:
         serializedVersion: 2
         x: 288
-        y: 47
-        width: 32
-        height: 48
+        y: 87
+        width: 6
+        height: 8
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -720,20 +636,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c264f3c6805cc9445b0c27d400e1d0b2
-      internalID: -868317347
+      spriteID: 9eb4d34e30c1c60459d2f57068a4a983
+      internalID: 887936073
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: New_dmg_character_30
+      name: DamagedFoot
       rect:
         serializedVersion: 2
         x: 320
-        y: 47
-        width: 32
-        height: 48
+        y: 89
+        width: 12
+        height: 6
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -741,8 +657,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02d93d3aef6af1e4eb92c09b9c9ccf06
-      internalID: -1118689327
+      spriteID: 5d7c7644941017d46b8671f877126547
+      internalID: -37758911
       vertices: []
       indices: 
       edges: []
@@ -750,7 +666,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 63e0d27b1cc9717488125a493361480e
+    spriteID: e777f1e3ac78bd0478a7520aad6d2c6e
     internalID: 0
     vertices: []
     indices: 
@@ -758,37 +674,37 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      New_dmg_character_0: 1823914712
-      New_dmg_character_1: -1196621720
-      New_dmg_character_10: 2088985857
-      New_dmg_character_11: 1422648265
-      New_dmg_character_12: 1754734170
-      New_dmg_character_13: -1662980411
-      New_dmg_character_14: 296029708
-      New_dmg_character_15: -1102949128
-      New_dmg_character_16: 343477723
-      New_dmg_character_17: 159546882
-      New_dmg_character_18: 1963470255
-      New_dmg_character_19: 256997141
-      New_dmg_character_2: 2076392816
-      New_dmg_character_20: 355614421
-      New_dmg_character_21: 1652014654
-      New_dmg_character_22: -1662268284
-      New_dmg_character_23: -693176213
-      New_dmg_character_24: -234194109
-      New_dmg_character_25: 1535572485
-      New_dmg_character_26: 516846379
-      New_dmg_character_27: 482636700
-      New_dmg_character_28: 1808922500
-      New_dmg_character_29: -868317347
-      New_dmg_character_3: -823215005
-      New_dmg_character_30: -1118689327
-      New_dmg_character_4: -1488143237
-      New_dmg_character_5: 718383909
-      New_dmg_character_6: -2060705114
-      New_dmg_character_7: -2099231629
-      New_dmg_character_8: -1055031740
-      New_dmg_character_9: -31763025
+      BloodBody: -237107499
+      BloodFoot: 1112499806
+      BloodHand: 1016475621
+      BloodHead: -1988842573
+      BloodLowerArm: 611500934
+      BloodLowerLeg: -1887638806
+      BloodUpperArm: 1142175938
+      BloodUpperLeg: -135700561
+      Body: -1234797948
+      DamagedBody: 555596037
+      DamagedFoot: -37758911
+      DamagedHand: 887936073
+      DamagedHead: -821610181
+      DamagedLowerArm: -1100134903
+      DamagedLowerLeg: -2090452843
+      DamagedUpperArm: 773851280
+      DamagedUpperLeg: 1100458269
+      Foot: 154949708
+      Hat: 1691812104
+      Head: -267758621
+      LowerArm: -205968058
+      LowerLeg: 997661368
+      New_dmg_character_13: 1219097229
+      New_dmg_character_15: 430823411
+      New_dmg_character_23: 1443134712
+      New_dmg_character_25: 1724364400
+      New_dmg_character_3: 1346681598
+      New_dmg_character_9: 1212916211
+      Tentacle: -1251161736
+      UpperArm: 98463000
+      UpperLeg: 1377995485
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

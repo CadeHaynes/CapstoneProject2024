@@ -4,7 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using PlayerHealth;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyDeath : MonoBehaviour
     {
@@ -12,7 +12,7 @@ namespace Cade.Enemy
         public bool logMessages = false;
 
         [Header("Reference Variables")]
-        [SerializeField] EnemyRagdollBalance balancer;
+        [SerializeField] BaseRagdollBalance balancer;
         [SerializeField] Rigidbody2D rb;
         [SerializeField] EnemyDamageSensor enemyDamageSensor;
         [SerializeField] EnemyHealthEffects enemyHealthEffects;
@@ -25,7 +25,7 @@ namespace Cade.Enemy
         void Start()
         {
             rb = gameObject.GetComponent<Rigidbody2D>();
-            balancer = gameObject.GetComponentInParent<EnemyRagdollBalance>();
+            balancer = gameObject.GetComponentInParent<BaseRagdollBalance>();
             enemyDamageSensor = gameObject.GetComponent<EnemyDamageSensor>();
             enemyHealthEffects = gameObject.GetComponent<EnemyHealthEffects>();
 
@@ -83,6 +83,12 @@ namespace Cade.Enemy
             CollisionDamage(col);
         }
 
+        private void Kill()
+        {
+            balancer.alive = false;
+            enemyHealthEffects.DeathEffects();
+        }
+
         void CollisionDamage(Collision2D col)
         {
             var hazard = col.gameObject.GetComponentInChildren<Hazard>();
@@ -105,8 +111,7 @@ namespace Cade.Enemy
 
                         if (colRb.velocity.magnitude >= minSpeed && !enemyDamageSensor.CheckColliderInMemory(col.collider))
                         {
-                            balancer.alive = false;
-                            enemyHealthEffects.SprayBlood();
+                            Kill();
                             enemyDamageSensor.SetColliderMemory(col.collider); //this actually isnt relevant right now, but would make it so that the enemy can't be hurt multiple times quickly by the same collider
                         }
                     } 
@@ -126,7 +131,7 @@ namespace Cade.Enemy
 
                         if (enemyDamageSensor.HazardDamage >= maxSeverity)
                         {
-                            balancer.alive = false;
+                            Kill();
                         }
                     }
                 }

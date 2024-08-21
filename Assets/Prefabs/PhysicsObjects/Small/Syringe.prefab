@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2922634598318697190}
   - component: {fileID: 1468921361357545767}
   - component: {fileID: 6389432385970882894}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Syringe
   m_TagString: Untagged
   m_Icon: {fileID: 0}

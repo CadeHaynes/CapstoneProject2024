@@ -1,9 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
-using Cade.Enemy;
+using Enemy;
 using UnityEngine;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyDamageSensor : MonoBehaviour
     {

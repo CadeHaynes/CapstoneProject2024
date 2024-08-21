@@ -98,7 +98,7 @@ GameObject:
   - component: {fileID: 1672147038071832201}
   - component: {fileID: 2551378587019343587}
   - component: {fileID: 444227385608401760}
-  m_Layer: 11
+  m_Layer: 13
   m_Name: BulletHazard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -139,6 +139,7 @@ MonoBehaviour:
   _velocityMultiplier: 0
   _minimumDamage: 5
   _velocityThreshold: 0
+  Force: {x: 0, y: 0}
 --- !u!61 &2551378587019343587
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -225,7 +226,7 @@ GameObject:
   - component: {fileID: 3968801400530848291}
   - component: {fileID: 6649737336653125815}
   - component: {fileID: 2405234236052002505}
-  m_Layer: 14
+  m_Layer: 3
   m_Name: Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -450,3 +451,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _bulletBreakParticles: {fileID: 3111506339504481769, guid: c3194c7d603aa4af5a6f9c31b930230b, type: 3}
+  _knockbackForce: 10

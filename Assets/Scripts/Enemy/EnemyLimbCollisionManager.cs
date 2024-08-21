@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyLimbCollisionManager : MonoBehaviour
     {
@@ -68,6 +68,7 @@ namespace Cade.Enemy
         void OnCollisionStay2D(Collision2D col)
         {
             // I need to figure out how to make the ragdoll not clip into the tilemap, so for now all of this will be commented.
+            // The above comment can be solved by adjusting Rigidbody values, so none of this is needed :) I'll maybe delete when researchers are finished
 
             /*
             if (body)

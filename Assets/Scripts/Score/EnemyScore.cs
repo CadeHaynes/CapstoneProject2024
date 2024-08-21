@@ -4,7 +4,7 @@ using UnityEngine;
 using Score;
 using System.Xml.Serialization;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyScore : MonoBehaviour
     {
@@ -12,7 +12,7 @@ namespace Cade.Enemy
 
         void Start()
         {
-            
+            scoreTracker = GameObject.Find("ScoreDisplay").GetComponent<ScoreTracker>();
         }
 
         // Update is called once per frame

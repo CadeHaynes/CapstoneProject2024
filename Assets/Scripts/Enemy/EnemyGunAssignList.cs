@@ -4,7 +4,7 @@ using System.Xml.Serialization;
 using UnityEngine;
 using UnityEngine.InputSystem.Interactions;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     [CreateAssetMenu(menuName = "Enemy/Gun Assign List",fileName = "GunAssignList")]
     public class EnemyGunAssignList : ScriptableObject

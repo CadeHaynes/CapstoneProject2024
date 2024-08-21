@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Cade.Menu
+namespace Menu
 {
     public class Volume : MonoBehaviour
     {

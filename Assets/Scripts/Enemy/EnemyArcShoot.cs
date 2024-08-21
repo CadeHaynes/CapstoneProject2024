@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Cade.Enemy
+namespace Enemy
 {
     public class EnemyArcShoot : EnemyShoot
     {

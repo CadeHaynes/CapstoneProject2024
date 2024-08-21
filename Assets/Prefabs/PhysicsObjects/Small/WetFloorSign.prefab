@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2471452995909490580}
   - component: {fileID: 2344733215266948914}
   - component: {fileID: 8497188111200732303}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: WetFloorSign
   m_TagString: Untagged
   m_Icon: {fileID: 0}

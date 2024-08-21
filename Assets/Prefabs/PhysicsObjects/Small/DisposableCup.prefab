@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4867221212215119545}
   - component: {fileID: 2909539051169188972}
   - component: {fileID: 1781410900672783278}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: DisposableCup
   m_TagString: Untagged
   m_Icon: {fileID: 0}

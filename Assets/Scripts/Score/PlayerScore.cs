@@ -2,17 +2,17 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using Score;
+using BodyInjuries;
 
 namespace PlayerHealth
 {
     public class PlayerScore : MonoBehaviour
     {
         [SerializeField] ScoreTracker scoreTracker;
-        [SerializeField] float damageScoreMultiplier;
 
         void Start()
         {
-            
+            scoreTracker = GameObject.Find("ScoreDisplay").GetComponent<ScoreTracker>();
         }
 
         // Update is called once per frame
@@ -25,8 +25,7 @@ namespace PlayerHealth
         {
             if (scoreTracker)
             {
-                int finalScore = Mathf.FloorToInt(newScore * damageScoreMultiplier);
-                scoreTracker.UpdateScore(finalScore);
+                scoreTracker.UpdateScore(newScore);
             }
         }
     }

@@ -1,0 +1,686 @@
+fileFormatVersion: 2
+guid: 6e6322dc9e64a40478691605802d3acd
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: researcher_glasses
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 9
+        height: 2
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b0841f49166f34d8aa5c7587b335ce
+      internalID: -824176243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperarm0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 284
+        width: 6
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe644dc40c39cdd46a9abb3a928973b6
+      internalID: -602800124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_head1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 289
+        width: 11
+        height: 11
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e0eb13689a96ed4b9113b48466fe22a
+      internalID: -804496193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperarm1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 284
+        width: 6
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d05aed91e271e4398c47296fe24076
+      internalID: 1075445569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_head2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 289
+        width: 10
+        height: 11
+      alignment: 9
+      pivot: {x: 0.55, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375f5d55f0c7b704eb5b78e9058949db
+      internalID: -1961766562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperarm2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 284
+        width: 6
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c1afffec7be6f4ba506e3be2aceff5
+      internalID: 78885725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_coat
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 11
+        height: 35
+      alignment: 9
+      pivot: {x: 0.59090906, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb1f2fe980a5a94eaf15b89710d260b
+      internalID: 1895151114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_body0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 217
+        width: 13
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9858c21676e6540ad393eb5ba8e9cb
+      internalID: -1291787605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerarm0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 238
+        width: 5
+        height: 14
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 080d19a8e8b17da42a179dd2804d08f5
+      internalID: -88689140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_body1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 218
+        width: 13
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe1a287aef395614ba36f300049601c3
+      internalID: -705721302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerarm1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 238
+        width: 5
+        height: 14
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aa46e823d5c7c646ac0cd3c307b06cc
+      internalID: -1319759303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_body2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 221
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4714c5db4ad07e343a77f0241d85580d
+      internalID: 966477782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerarm2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 240
+        width: 5
+        height: 14
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75da51bb5f81abe4aafe4afdd4e34e5d
+      internalID: -1848148879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperleg0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 183
+        width: 9
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.85714287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9654a0ff34307c64a8cd8a32910e8ee4
+      internalID: -382270691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_hand0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 198
+        width: 5
+        height: 6
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a819a611a3d57fa4eaa5e34eece74d7c
+      internalID: 441911856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperleg1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 185
+        width: 9
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.85714287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3268212255af5f748a5c6683f8c8d70e
+      internalID: -194849067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_hand1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 198
+        width: 5
+        height: 6
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2337c2b38edbaef48813f51602205ec3
+      internalID: -784811030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_upperleg2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 186
+        width: 9
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8181818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea5e57cf706e3744faff42c0daeb3879
+      internalID: -1552829017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_hand2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 198
+        width: 5
+        height: 6
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a899754474889114bb8f432a97947ec1
+      internalID: 450411275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerleg0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 138
+        width: 8
+        height: 18
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29822eb4780190d419a462e9e7298a13
+      internalID: 735217222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_foot
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 151
+        width: 11
+        height: 5
+      alignment: 9
+      pivot: {x: 0.27272728, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7efe4633623b71047ba22ae7561db695
+      internalID: 1377783187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerleg1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 140
+        width: 8
+        height: 18
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d19fc4a933b6746bd5af1c53198432
+      internalID: -701390387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_foot1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 151
+        width: 11
+        height: 5
+      alignment: 9
+      pivot: {x: 0.27272728, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e8a202fd4fd7244a97268a087eabb6
+      internalID: -1576488395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_lowerleg2
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 145
+        width: 8
+        height: 16
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51fa0522cb8df143b4003f260574169
+      internalID: -1955040998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_foot2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 151
+        width: 12
+        height: 5
+      alignment: 9
+      pivot: {x: 0.25, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f56f20f29b5534bbeba44b392e0d74
+      internalID: -1668029556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: researcher_head0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 289
+        width: 11
+        height: 11
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0708c1c57a020e4aab13303ce149227
+      internalID: -497128286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 045f3faacd7140143b56a93e1396771f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      researcher_body0: -1291787605
+      researcher_body1: -705721302
+      researcher_body2: 966477782
+      researcher_coat: 1895151114
+      researcher_foot: 1377783187
+      researcher_foot1: -1576488395
+      researcher_foot2: -1668029556
+      researcher_glasses: -824176243
+      researcher_hand0: 441911856
+      researcher_hand1: -784811030
+      researcher_hand2: 450411275
+      researcher_head0: -497128286
+      researcher_head1: -804496193
+      researcher_head2: -1961766562
+      researcher_lowerarm0: -88689140
+      researcher_lowerarm1: -1319759303
+      researcher_lowerarm2: -1848148879
+      researcher_lowerleg0: 735217222
+      researcher_lowerleg1: -701390387
+      researcher_lowerleg2: -1955040998
+      researcher_upperarm0: -602800124
+      researcher_upperarm1: 1075445569
+      researcher_upperarm2: 78885725
+      researcher_upperleg0: -382270691
+      researcher_upperleg1: -194849067
+      researcher_upperleg2: -1552829017
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

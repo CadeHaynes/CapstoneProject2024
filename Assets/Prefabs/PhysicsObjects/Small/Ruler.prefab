@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 184006347512789196}
   - component: {fileID: 4885905313584193066}
   - component: {fileID: 1244562442658215118}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Ruler
   m_TagString: Untagged
   m_Icon: {fileID: 0}
