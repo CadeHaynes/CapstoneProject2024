@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   category: 0400000005000000
   rotation:
-  - -45
-  - 45
+  - -40
+  - 40
   addRotation1: 0
   addRotation2: 0
-  force: 0
+  force: 200

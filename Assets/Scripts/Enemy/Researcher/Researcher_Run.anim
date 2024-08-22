@@ -18,7 +18,7 @@ AnimationClip:
   m_ScaleCurves: []
   m_FloatCurves: []
   m_PPtrCurves: []
-  m_SampleRate: 60
+  m_SampleRate: 50
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
@@ -31,7 +31,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 1
+    m_StopTime: 1.2
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -65,28 +65,28 @@ AnimationClip:
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 0.25
+  - time: 0.3
     functionName: AnimateMuscle
     data: 
     objectReferenceParameter: {fileID: 11400000, guid: 02935b79ced5dc3408fb79efc93f6eba, type: 2}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 0.5
+  - time: 0.6
     functionName: AnimateMuscle
     data: 
     objectReferenceParameter: {fileID: 11400000, guid: 2d155b45a7faca84683692b0e3a66f40, type: 2}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 0.75
+  - time: 0.9
     functionName: AnimateMuscle
     data: 
     objectReferenceParameter: {fileID: 11400000, guid: 02935b79ced5dc3408fb79efc93f6eba, type: 2}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 1
+  - time: 1.2
     functionName: AnimateMuscle
     data: 
     objectReferenceParameter: {fileID: 11400000, guid: 2d155b45a7faca84683692b0e3a66f40, type: 2}
