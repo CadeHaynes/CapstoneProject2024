@@ -289,16 +289,16 @@ MonoBehaviour:
     HasValue: 0
   displaySortOrder: 0
   childIdentifiers:
+  - e7a046c753c3c3d4aacc91f6597f310d
+  - 0f8eb3f400726694eb47beb1a9f94ce8
+  - c88d16e5272a4e241b0ef0ac2e53b73d
+  - b7716510a1f36934c87976f3a81dbf3d
+  - 52eb9df5db46521439908db3a29a1bbb
+  - de700ef3f37a49b58a57ae3addf01ad9
+  - 2c5177b11d81d824dbb064f9ac8527da
+  - fd7c55dab0fce234b8c25f6ffca523c1
   - 46fbfdf3fc43db0458918377fd40293e
   - 2fea114e74ecf3c4f920e1d5cc1c4c40
-  - 52eb9df5db46521439908db3a29a1bbb
-  - b7716510a1f36934c87976f3a81dbf3d
-  - de700ef3f37a49b58a57ae3addf01ad9
-  - 0f8eb3f400726694eb47beb1a9f94ce8
-  - fd7c55dab0fce234b8c25f6ffca523c1
-  - c88d16e5272a4e241b0ef0ac2e53b73d
-  - e7a046c753c3c3d4aacc91f6597f310d
-  - 2c5177b11d81d824dbb064f9ac8527da
   codecChannels:
     Value: []
     HasValue: 0
@@ -536,8 +536,8 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 1
   HasPlatforms: 1
-  sourceProjectPath: C:/Users/ausph/Documents/FMOD Studio/Blunt Force/Blunt Force.fspro
-  sourceBankPath: C:/Users/ausph/Documents/FMOD Studio/Blunt Force/Build
+  sourceProjectPath: ../../FMOD Studio/blunt-force-fmod/blunt-force-fmod.fspro
+  sourceBankPath: ../../FMOD Studio/blunt-force-fmod/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
@@ -558,8 +558,10 @@ MonoBehaviour:
   VirtualChannelSettings: []
   RealChannelSettings: []
   Plugins: []
-  MasterBanks: []
-  Banks: []
+  MasterBanks:
+  - Master
+  Banks:
+  - SFX
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
@@ -572,21 +574,21 @@ MonoBehaviour:
   SharedLibraryUpdateStage: 0
   SharedLibraryTimeSinceStart: 0
   CurrentVersion: 131619
-  HideSetupWizard: 0
+  HideSetupWizard: 1
   LastEventReferenceScanVersion: 131619
   Platforms:
-  - {fileID: -2231610769696393934}
+  - {fileID: -5903541184651474916}
+  - {fileID: -5229985941490852225}
+  - {fileID: -4828047877636003947}
   - {fileID: -4711478877077067425}
+  - {fileID: -2769640268075957775}
+  - {fileID: -2231610769696393934}
+  - {fileID: -1057191769986493422}
+  - {fileID: 2146194771175793355}
+  - {fileID: 5089302841159411126}
+  - {fileID: 6449286598622140786}
   - {fileID: 6887719465486502971}
   - {fileID: 8698031821859734088}
-  - {fileID: -1057191769986493422}
-  - {fileID: -2769640268075957775}
-  - {fileID: 2146194771175793355}
-  - {fileID: -5229985941490852225}
-  - {fileID: 6449286598622140786}
-  - {fileID: -4828047877636003947}
-  - {fileID: -5903541184651474916}
-  - {fileID: 5089302841159411126}
   MigratedPlatforms: 080000001200000006000000050000000b000000000000000a000000090000000c000000150000000200000001000000
 --- !u!114 &2146194771175793355
 MonoBehaviour:

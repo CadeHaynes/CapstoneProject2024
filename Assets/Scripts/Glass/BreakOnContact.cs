@@ -2,12 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class BreakOnContact : MonoBehaviour
 {
     private Explodable exploder;
     [SerializeField] private LayerMask breakingLayers;
     [SerializeField] private float minimumBreakVelocity;
+    [SerializeField] private EventReference breakSound;
 
     private void Start()
     {
@@ -21,6 +23,7 @@ public class BreakOnContact : MonoBehaviour
             if ((breakingLayers & (1 << collision.gameObject.layer)) != 0)
             {
                 exploder.explode();
+                AudioManager.instance.PlayOneShot(breakSound, this.transform.position);
             }
         }
     }
