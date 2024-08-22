@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 12.5966, y: -2.4096, z: 0.36030576}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 3.9287431, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -129,7 +129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75953d6b31f574644be1238b08e89b8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  allowRuntimeFragmentation: 0
+  allowRuntimeFragmentation: 1
   extraPoints: 3
   subshatterSteps: 0
   fragmentLayer: Interactable
@@ -201,3 +201,10 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 192
   minimumBreakVelocity: 10
+  breakSound:
+    Guid:
+      Data1: 864365989
+      Data2: 1283803255
+      Data3: 597167532
+      Data4: -591859523
+    Path: event:/Glass-Window-Break
