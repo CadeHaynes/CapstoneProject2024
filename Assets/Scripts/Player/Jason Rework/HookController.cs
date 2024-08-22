@@ -60,37 +60,32 @@ namespace Player
 
         private void Update()
         {
-            if (_playerState.Grabbing)
-            {
-                return;
-            }
-
-            if (_inputReader.InputData.ShootPressed)
+            if (_inputReader.InputData.SwingPressed)
             {
                 DetectSurface();
             }
 
             if (_playerState.Swinging)
             {
-                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
+                if (!_inputReader.InputData.SwingPressed && !_inputReader.InputData.SwingHeld)
                 {
                     DeactivateHook();
                 }
 
-                if (_playerState.AwaitingConnection)
+                if (_playerState.AwaitingSwingConnection)
                 {
-                    _playerState.Connected = _drawer.FireHook(transform.position, _connectionPoint.position);
+                    _playerState.SwingConnected = _drawer.FireHook(transform.position, _connectionPoint.position);
 
-                    if (_playerState.Connected)
+                    if (_playerState.SwingConnected)
                     {
                         ActivateHook();
-                        _playerState.AwaitingConnection = false;
+                        _playerState.AwaitingSwingConnection = false;
                     }
                 }
 
                 _appliedForce = Vector2.zero;
 
-                if (_playerState.Connected)
+                if (_playerState.SwingConnected)
                 {
                     _drawer.DrawHook(transform.position, _connectionPoint.position);
                     UpdateAnchor();
@@ -120,8 +115,8 @@ namespace Player
 
             _playerState.Swinging = false;
 
-            _playerState.Connected = false;
-            _playerState.AwaitingConnection = false;
+            _playerState.SwingConnected = false;
+            _playerState.AwaitingSwingConnection = false;
 
             _distanceJoint.enabled = false;
             _drawer.ToggleRenderer(false);
@@ -141,7 +136,7 @@ namespace Player
                 UpdateConnectionPoint(hit.point);
                 _connectionPoint.parent = hit.collider.transform;
                 _playerState.Swinging = true;
-                _playerState.AwaitingConnection = true;
+                _playerState.AwaitingSwingConnection = true;
                 _drawer.ToggleRenderer(true);
             }
         }
@@ -153,19 +148,22 @@ namespace Player
 
         private void UpdateSwingForce()
         {
-            _appliedForce.x += _forceCalculator.HorizontalForceSclaer * _maximumSwingForce * _forceCalculator.PlayerMass;
+            float invert = MenuState.InvertForces ? -1 : 1;
+            _appliedForce.x += invert * _forceCalculator.HorizontalForceSclaer * _maximumSwingForce * _forceCalculator.PlayerMass;
         }
 
         private void UpdateLength()
         {
-            if (_inputReader.InputData.Aim.magnitude < 0.05f)
+            if (_inputReader.InputData.Force.magnitude < 0.05f)
             {
                 return;
             }
 
             float verticalScaler = Mathf.Abs(_forceCalculator.VerticalForceScaler);
 
-            float angle = Vector2.Angle(_inputReader.InputData.Aim, Vector2.up);
+            Vector2 axisVector = MenuState.ParallelRetraction ? _connectionPoint.transform.position - transform.position : Vector2.up;
+
+            float angle = Vector2.Angle(_inputReader.InputData.Force, axisVector);
 
             if (angle > _extensionRetractionZone/2 && angle < (180 - _extensionRetractionZone))
             {
@@ -189,19 +187,21 @@ namespace Player
 
         private void Release()
         {
-            if (_playerState.Connected && !_inputReader.InputData.ShootHeld)
+            if (_playerState.SwingConnected && !_inputReader.InputData.SwingHeld)
             {
                 Vector2 direction = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
 
-                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.Aim, direction) / Vector2.SqrMagnitude(direction)) * direction;
-                Vector2 perpendicularComponent = _inputReader.InputData.Aim - parallelComponent;
+                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.Force, direction) / Vector2.SqrMagnitude(direction)) * direction;
+                Vector2 perpendicularComponent = _inputReader.InputData.Force - parallelComponent;
 
                 if (Vector2.Angle(parallelComponent, direction) > 45)
                 {
                     parallelComponent = Vector2.zero;
                 }
 
-                _rb.AddForce((parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler * _forceCalculator.PlayerMass, ForceMode2D.Impulse);
+                float invert = MenuState.InvertLaunch ? -1 : 1;
+
+                _rb.AddForce(invert * (parallelComponent * _parallelLaunchForce + perpendicularComponent * _perpendicularLaunchForce) * _forceCalculator.AppliedForceScaler * _forceCalculator.PlayerMass, ForceMode2D.Impulse);
             }
         }
 

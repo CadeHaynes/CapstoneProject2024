@@ -99,29 +99,36 @@ namespace Player
                 FireStabilisers();
             }
 
-            if (_inputReader.InputData.ShootPressed)
+            if (_inputReader.InputData.GrabPressed)
             {
                 DetectSurface();
             }
 
             if (_playerState.Grabbing)
             {
-                if (!_inputReader.InputData.ShootPressed && !_inputReader.InputData.ShootHeld)
+                if (MenuState.ToggleGrab)
+                {
+                    if (_inputReader.InputData.GrabPressed && _playerState.GrabConnected)
+                    {
+                        DeactivateHook();
+                    }
+                }
+                else if (!_inputReader.InputData.GrabPressed && !_inputReader.InputData.GrabHeld)
                 {
                     DeactivateHook();
                 }
 
-                if (_playerState.AwaitingConnection)
+                if (_playerState.AwaitingGrabConnection)
                 {
-                    _playerState.Connected = _drawer.FireHook(transform.position, _connectionPoint.position);
+                    _playerState.GrabConnected = _drawer.FireHook(transform.position, _connectionPoint.position);
 
-                    if (_playerState.Connected)
+                    if (_playerState.GrabConnected)
                     {
-                        _playerState.AwaitingConnection = false;
+                        _playerState.AwaitingGrabConnection = false;
                     }
                 }
 
-                if (_playerState.Connected)
+                if (_playerState.GrabConnected)
                 {
                     _drawer.DrawHook(transform.position, _connectionPoint.position);
                     ApplyMovementForce();
@@ -230,7 +237,7 @@ namespace Player
                 {
                     _connectedCF = hit.collider.gameObject.AddComponent<ConstantForce2D>();
                 }
-                _playerState.AwaitingConnection = true;
+                _playerState.AwaitingGrabConnection = true;
                 _playerState.Grabbing = true;
                 _drawer.ToggleRenderer(true);
             }
@@ -248,8 +255,8 @@ namespace Player
 
             _playerState.Grabbing = false;
 
-            _playerState.Connected = false;
-            _playerState.AwaitingConnection = false;
+            _playerState.GrabConnected = false;
+            _playerState.AwaitingGrabConnection = false;
 
             _drawer.ToggleRenderer(false);
         }
@@ -268,9 +275,9 @@ namespace Player
 
             appliedForce += -Physics2D.gravity * target.gravityScale * target.mass;
 
-            appliedForce += _forceCalculator.AppliedForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
+            appliedForce += _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
 
-            if (_forceCalculator.AppliedForceScaler < 0.01f)
+            if (_forceCalculator.GrabForceScaler < 0.01f)
             {
                 Vector2 velocity = target.velocity;
                 velocity -= target.velocity.normalized * _slowDownRate * Time.deltaTime;
@@ -292,7 +299,7 @@ namespace Player
         {
             float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
-            Vector2 appliedForce = _forceCalculator.AppliedForceScaler * _crosshairController.AimDirection * _maximumLaunchForce * Mathf.Clamp(massDifference, 0, Mathf.Abs(massDifference));
+            Vector2 appliedForce = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumLaunchForce * Mathf.Clamp(massDifference, 0, Mathf.Abs(massDifference));
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
         }

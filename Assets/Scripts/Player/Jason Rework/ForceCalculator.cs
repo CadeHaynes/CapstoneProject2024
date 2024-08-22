@@ -15,6 +15,7 @@ namespace Player
         private float _appliedForceScaler;
         private float _horizontalForceScaler;
         private float _verticalForceScaler;
+        private float _grabForceScaler;
 
         private float _playerMass;
 
@@ -30,21 +31,27 @@ namespace Player
             _appliedForceScaler = CalculateAppliedForceScaler();
             _horizontalForceScaler = CalculateHorizontalScaler();
             _verticalForceScaler = CalculateVerticalScaler();
+            _grabForceScaler = CalculateGrabForceScaler();
         }
 
         private float CalculateAppliedForceScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Aim.magnitude, 0, 1);
+            return Mathf.Clamp(_inputReader.InputData.Force.magnitude, 0, 1);
         }
 
         private float CalculateHorizontalScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Aim.x, -1, 1);
+            return Mathf.Clamp(_inputReader.InputData.Force.x, -1, 1);
         }
 
         private float CalculateVerticalScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Aim.y, -1, 1);
+            return Mathf.Clamp(_inputReader.InputData.Force.y, -1, 1);
+        }
+
+        private float CalculateGrabForceScaler()
+        {
+            return Mathf.Clamp(_inputReader.InputData.Move.magnitude, 0, 1);
         }
 
         private float CalculatePlayerMass()
@@ -62,6 +69,7 @@ namespace Player
         public float AppliedForceScaler { get { return _appliedForceScaler; } }
         public float HorizontalForceSclaer { get { return _horizontalForceScaler; } }
         public float VerticalForceScaler { get { return _verticalForceScaler; } }
+        public float GrabForceScaler { get { return _grabForceScaler; } }
         public float PlayerMass { get { return _playerMass; } }
     }
 }

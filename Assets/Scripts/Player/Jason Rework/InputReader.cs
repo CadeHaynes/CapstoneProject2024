@@ -25,7 +25,8 @@ namespace Player
         private InputAction _aim;
         private InputAction _move;
         private InputAction _force;
-        private InputAction _shoot;
+        private InputAction _swing;
+        private InputAction _grab;
         private InputAction _lock;
         private InputAction _extend;
         private InputAction _retract;
@@ -61,8 +62,11 @@ namespace Player
             _force = _pi.Controller.AddForce;
             _force.Enable();
 
-            _shoot = _pi.Controller.Shoot;
-            _shoot.Enable();
+            _swing = _pi.Controller.Swing;
+            _swing.Enable();
+
+            _grab = _pi.Controller.Grab;
+            _grab.Enable();
 
             _lock = _pi.Controller.Lock;
             _lock.Enable();
@@ -83,7 +87,8 @@ namespace Player
             _aim.Disable();
             _move.Disable();
             _force.Disable();
-            _shoot.Disable();
+            _swing.Disable();
+            _grab.Disable();
             _lock.Disable();
             _extend.Disable();
             _retract.Disable();
@@ -111,8 +116,10 @@ namespace Player
                 Aim = _aim.ReadValue<Vector2>(),
                 Move = _move.ReadValue<Vector2>(),
                 Force = _force.ReadValue<Vector2>(),
-                ShootPressed = _shoot.triggered,
-                ShootHeld = _shoot.IsPressed(),
+                SwingPressed = _swing.triggered,
+                SwingHeld = _swing.IsPressed(),
+                GrabPressed = _grab.triggered,
+                GrabHeld = _grab.IsPressed(),
                 LockPressed = _lock.triggered,
                 LockHeld = _lock.IsPressed(),
                 ExtendPressed = _extend.triggered,
@@ -131,8 +138,10 @@ namespace Player
             public Vector2 Aim;
             public Vector2 Move;
             public Vector2 Force;
-            public bool ShootPressed;
-            public bool ShootHeld;
+            public bool SwingPressed;
+            public bool SwingHeld;
+            public bool GrabPressed;
+            public bool GrabHeld;
             public bool LockPressed;
             public bool LockHeld;
             public bool ExtendPressed;
