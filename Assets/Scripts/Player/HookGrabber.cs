@@ -27,6 +27,7 @@ namespace Player
         [SerializeField] private float _checksPerSegment;
         [SerializeField] private float _slowDownRate;
         [SerializeField] private float _lockedInStrength;
+        [SerializeField] private float _velocityCap;
 
         private InputReader _inputReader;
         private StateManager _playerState;
@@ -127,17 +128,20 @@ namespace Player
                         _playerState.AwaitingGrabConnection = false;
                     }
                 }
+            }
+        }
 
-                if (_playerState.GrabConnected)
+        private void FixedUpdate()
+        {
+            if (_playerState.GrabConnected)
+            {
+                _drawer.DrawHook(transform.position, _connectionPoint.position);
+                ApplyMovementForce();
+                ManageHeldGun();
+
+                if (_constantForce.force.magnitude > 0.0f)
                 {
-                    _drawer.DrawHook(transform.position, _connectionPoint.position);
-                    ApplyMovementForce();
-                    ManageHeldGun();
-
-                    if (_constantForce.force.magnitude > 0.0f)
-                    {
-                        _playerHazardController.Detach();
-                    }
+                    _playerHazardController.Detach();
                 }
             }
         }
@@ -265,34 +269,30 @@ namespace Player
         {
             float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
-            Rigidbody2D target = massDifference < 0 ? _rb : _connectedRB;
+            Rigidbody2D target = _connectedRB;
 
-            ConstantForce2D constantForce = massDifference < 0 ? _constantForce : _connectedCF;
+            ConstantForce2D constantForce = _connectedCF;
 
-            float targetMass = massDifference < 0 ? _forceCalculator.PlayerMass : _connectedRB.mass;
+            constantForce.force = Mathf.Clamp(massDifference, 0, 1) * -Physics2D.gravity * target.gravityScale;
 
-            Vector2 appliedForce = Vector2.zero;
-
-            appliedForce += -Physics2D.gravity * target.gravityScale * target.mass;
-
-            appliedForce += _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
+            Vector2 velocity = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
 
             if (_forceCalculator.GrabForceScaler < 0.01f)
             {
-                Vector2 velocity = target.velocity;
-                velocity -= target.velocity.normalized * _slowDownRate * Time.deltaTime;
+                Vector2 slowDownVelocity = velocity;
+                slowDownVelocity -= velocity.normalized * _slowDownRate * Time.fixedDeltaTime;
 
-                if (velocity.magnitude > target.velocity.magnitude)
+                if (slowDownVelocity.magnitude > velocity.magnitude)
                 {
-                    target.velocity = Vector2.zero;
+                    velocity = Vector2.zero;
                 }
                 else
                 {
-                    target.velocity = velocity;
+                    velocity = slowDownVelocity;
                 }
             }
 
-            constantForce.force = appliedForce;
+            target.velocity = velocity;
         }
 
         private void LaunchObject()
