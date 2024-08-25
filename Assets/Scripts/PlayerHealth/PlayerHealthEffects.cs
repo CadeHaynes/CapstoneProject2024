@@ -10,10 +10,10 @@ namespace PlayerHealth
 		[SerializeField] private GameObject _bloodInjuryPrefab;
 		[SerializeField] private GameObject _bloodTricklePrefab;
 		[SerializeField] private PlayerCamera _camera;
-		[SerializeField] private readonly float ZOOM_SCALE = 3.0f;
-		[SerializeField] private readonly float ZOOM_PERIOD = 2.0f;
-		[SerializeField] private readonly float TIME_SLOW_SCALE = 0.5f;
-		[SerializeField] private readonly float TIME_SLOW_PERIOD = 2.0f;
+		[SerializeField] private float ZOOM_SCALE = 3.0f;
+		[SerializeField] private float ZOOM_PERIOD = 2.5f;
+		[SerializeField] private float TIME_SLOW_SCALE = 0.1f;
+		[SerializeField] private float TIME_SLOW_PERIOD = 2.5f;
 		private const float MAX_BLOOD_TRICKLE = 30.0f;
 		
 		private ParticleSystem _bloodTrickle;
@@ -35,6 +35,10 @@ namespace PlayerHealth
 				return;
 			}
 			SetBloodTrickle(0.0f);
+
+			// Adjusts zoom and time slow periods by the time slow scale
+			ZOOM_PERIOD *= TIME_SLOW_SCALE;
+			TIME_SLOW_PERIOD *= TIME_SLOW_SCALE;
 		}
 
 		public void Update()

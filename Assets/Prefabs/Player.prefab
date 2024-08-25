@@ -106,6 +106,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2143401586414349530}
   _bodyPartParent: {fileID: 2142031473189675109}
+  Disconnected: 0
 --- !u!1 &637657120180262662
 GameObject:
   m_ObjectHideFlags: 0
@@ -231,7 +232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 0.875}
+  m_ConnectedAnchor: {x: -0.06249829, y: 0.8749997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -474,6 +475,7 @@ MonoBehaviour:
   - {fileID: 887936073, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &1345473643178367618
 GameObject:
   m_ObjectHideFlags: 0
@@ -599,7 +601,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.625}
-  m_ConnectedAnchor: {x: 0, y: -0.6875}
+  m_ConnectedAnchor: {x: -0.0000014696267, y: -0.68749994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -621,7 +623,7 @@ GameObject:
   - component: {fileID: 5211970335360885747}
   - component: {fileID: 3549072274190681309}
   m_Layer: 6
-  m_Name: LoweLegSprite
+  m_Name: LowerLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -715,6 +717,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2130859099502127415}
   _bodyPartParent: {fileID: 5809819795515385918}
+  Disconnected: 0
 --- !u!1 &1957656091328195322
 GameObject:
   m_ObjectHideFlags: 0
@@ -820,6 +823,7 @@ MonoBehaviour:
   - {fileID: -37758911, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &2024756015973365863
 GameObject:
   m_ObjectHideFlags: 0
@@ -926,6 +930,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 1269062205777857839}
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &2142031473189675109
 GameObject:
   m_ObjectHideFlags: 0
@@ -1051,7 +1056,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.375}
-  m_ConnectedAnchor: {x: 0, y: -0.5}
+  m_ConnectedAnchor: {x: -0.00000038929275, y: -0.49999923}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1186,7 +1191,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.4375}
-  m_ConnectedAnchor: {x: -0.0625, y: 1}
+  m_ConnectedAnchor: {x: -0.0625001, y: 0.9999994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1438,7 +1443,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.375}
-  m_ConnectedAnchor: {x: 0, y: -0.5}
+  m_ConnectedAnchor: {x: -0.00000038929275, y: -0.49999923}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1495,6 +1500,11 @@ MonoBehaviour:
   _bloodParticlesPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
   _bloodInjuryPrefab: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
+  _camera: {fileID: 0}
+  ZOOM_SCALE: 3
+  ZOOM_PERIOD: 1
+  TIME_SLOW_SCALE: 0.5
+  TIME_SLOW_PERIOD: 1
 --- !u!1 &3766034400104914821
 GameObject:
   m_ObjectHideFlags: 0
@@ -1600,6 +1610,7 @@ MonoBehaviour:
   - {fileID: 555596037, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &3798618647601383166
 GameObject:
   m_ObjectHideFlags: 0
@@ -1792,6 +1803,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 3260019016529404278}
   _bodyPartParent: {fileID: 3334558811748013097}
+  Disconnected: 0
 --- !u!1 &5130047910531296412
 GameObject:
   m_ObjectHideFlags: 0
@@ -1897,6 +1909,7 @@ MonoBehaviour:
   - {fileID: -37758911, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &5135806649274438353
 GameObject:
   m_ObjectHideFlags: 0
@@ -2022,7 +2035,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.5}
-  m_ConnectedAnchor: {x: 0, y: -0.625}
+  m_ConnectedAnchor: {x: -0.0000023553143, y: -0.62500095}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2157,7 +2170,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.375}
-  m_ConnectedAnchor: {x: 0, y: 1.125}
+  m_ConnectedAnchor: {x: 0.0000027436756, y: 1.1250002}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2581,6 +2594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: accb5cf2ec6264f00a074db0f02f8951, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  INJURY_SCORE: 0
   _uiRagdoll: {fileID: 0}
   _healthEffects: {fileID: 159621403209830367}
   _healthBar: {fileID: 0}
@@ -2719,6 +2733,7 @@ MonoBehaviour:
   - {fileID: -821610181, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &5703751071525328774
 GameObject:
   m_ObjectHideFlags: 0
@@ -2825,6 +2840,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 3549072274190681309}
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &5809819795515385918
 GameObject:
   m_ObjectHideFlags: 0
@@ -2950,7 +2966,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.5}
-  m_ConnectedAnchor: {x: 0, y: -0.625}
+  m_ConnectedAnchor: {x: 0.0000014584508, y: -0.6250009}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3066,6 +3082,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 8486284808524245375}
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &6339910670592745588
 GameObject:
   m_ObjectHideFlags: 0
@@ -3171,6 +3188,7 @@ MonoBehaviour:
   - {fileID: 887936073, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &6752899626085696413
 GameObject:
   m_ObjectHideFlags: 0
@@ -3296,7 +3314,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.625}
-  m_ConnectedAnchor: {x: 0, y: -0.8125}
+  m_ConnectedAnchor: {x: 0.00000030174843, y: -0.8124978}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3577,6 +3595,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 5552616056135230189}
   _bodyPartParent: {fileID: 5135806649274438353}
+  Disconnected: 0
 --- !u!1 &8627073904710308404
 GameObject:
   m_ObjectHideFlags: 0
@@ -3683,6 +3702,7 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2214640216839201963}
   _bodyPartParent: {fileID: 0}
+  Disconnected: 0
 --- !u!1 &8704469332861012142
 GameObject:
   m_ObjectHideFlags: 0

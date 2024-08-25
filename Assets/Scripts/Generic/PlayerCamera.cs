@@ -62,12 +62,29 @@ public class PlayerCamera : MonoBehaviour
 
     private float _zoomDenominator(float timeOffset)
     {
-        float a, b;
-        float height = _zoomMaxDenominator - 1.0f;
+        /*
+         * Returns the value that the camera size should be divided by, based on the time since the zoom effect started.
+         * Assumes that we the zoom has started and that it is before the zoom is supposed to finish.
+         * 
+         * Return value is a quartic function in the form f(x)=-((b-1)/a^4)*(x-a)^4+b
+         *   Where:
+         *     x = timeOffset
+         *     f(x) = Return value. Camera size will be: defaultZoom / f(x)
+         *     a = _zoomPeriod / 2, which is the turning point x of the graph
+         *     b = _zoomMaxDenominator, which is the turning point y of the graph
+         *   The turning point is (a, b)
+         *   The graph intersects at (0, 1)
+         *   The graph is symmetrical and returns to f(x)=1 at x=_zoomPeriod
+         * 
+         * The purpose of this function is to increase from 1 to _zoomMaxDenominator, decrease back to 1, over the
+         * domain [0,_zoomPeriod]. A quartic function was used over a parabola because it's a sharper increase and
+         * decrease.
+         */
 
-        a = (-4.0f * height) / (_zoomPeriod * _zoomPeriod);
-        b = ( 4.0f * height) / _zoomPeriod;
-
-        return a * timeOffset * timeOffset + b * timeOffset + 1.0f;
+        float turningPointX = _zoomPeriod / 2.0f;
+        float turningPointY = _zoomMaxDenominator;
+        float a = -(turningPointY - 1) / Mathf.Pow(turningPointX, 4.0f);
+        
+        return a * Mathf.Pow(timeOffset - turningPointX, 4.0f) + turningPointY;
     }
 }
