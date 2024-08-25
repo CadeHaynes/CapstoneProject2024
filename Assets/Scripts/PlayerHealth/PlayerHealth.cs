@@ -32,10 +32,8 @@ namespace PlayerHealth
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
 
-			if (_playerScore == null)
-			{
+			if (_playerScore != null)
 				gameObject.GetComponent<PlayerScore>();
-			}
 		}
 
 		/*
@@ -61,10 +59,27 @@ namespace PlayerHealth
 			{
 				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
 				{
-					_bodyInjuries.Injure();
-					_playerScore.AddScore(INJURY_SCORE);
-					_healthEffects.SprayInjuryBlood();
+					int injuryEffect = _bodyInjuries.Injure();
+					
+					switch (injuryEffect)
+					{
+						case 1:
+							// Was injured normally
+							_healthEffects.SprayInjuryBlood();
+							break;
+						case 2:
+							// Was injured, and lost a limb
+							_healthEffects.Zoom();
+							_healthEffects.SlowTime();
+							break;
+						default:
+							// No injury possible
+							break;
+					}
 					_lastInjuryHealthValue = _health;
+
+					if (_playerScore != null)
+						_playerScore.AddScore(INJURY_SCORE);
 				}
 			}
 			if (_playerScore)

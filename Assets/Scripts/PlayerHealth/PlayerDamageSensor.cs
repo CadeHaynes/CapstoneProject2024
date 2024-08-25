@@ -131,6 +131,12 @@ namespace PlayerHealth
 
 			_damage(hazard);
 
+			if (hazard.Force != Vector2.zero)
+			{
+				Debug.Log("Exerted force on player");
+				_playerHazardController.Push(hazard.Force);
+			}
+
 			if (hazard.IsDisposable())
 				Destroy(hazard.gameObject);
 		}

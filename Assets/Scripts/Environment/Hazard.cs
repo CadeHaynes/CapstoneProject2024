@@ -25,6 +25,8 @@ namespace PlayerHealth
 		[SerializeField] private float _velocityMultiplier;
 		[SerializeField] private float _minimumDamage;
 		[SerializeField] private float _velocityThreshold;
+		[SerializeField] private GameObject _deathParticlePrefab;
+		[SerializeField] private GameObject _parent;
 		public Vector2 Force = Vector2.zero;
 
 		private readonly float DAMAGE_MIN_WAIT_TIME = 0.01f;
@@ -71,6 +73,22 @@ namespace PlayerHealth
 		public bool IsDisposable()
 		{
 			return _isDisposable;
+		}
+
+		public void SpawnDeathParticles()
+		{
+			if (_deathParticlePrefab != null)
+			{
+				Instantiate(_deathParticlePrefab, transform.position, Quaternion.identity);
+			}
+		}
+
+		public void OnDestroy()
+		{
+			if (_parent != null)
+			{
+				Destroy(_parent);
+			}
 		}
 	}
 }
