@@ -578,7 +578,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &913317967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -657,7 +657,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 10.13, y: 3.32, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1025015600}
   - {fileID: 1586287811}
@@ -49444,11 +49444,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1760207215989550201, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 14.1
       objectReference: {fileID: 0}
     - target: {fileID: 1760207215989550201, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 8.08
       objectReference: {fileID: 0}
     - target: {fileID: 1760207215989550201, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
       propertyPath: m_LocalPosition.z
@@ -49490,6 +49490,10 @@ PrefabInstance:
       propertyPath: _healthBar
       value: 
       objectReference: {fileID: 573162542}
+    - target: {fileID: 7482340591861958740, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 1.125
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

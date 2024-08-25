@@ -273,9 +273,9 @@ namespace Player
 
             ConstantForce2D constantForce = _connectedCF;
 
-            constantForce.force = Mathf.Clamp(massDifference, 0, 1) * -Physics2D.gravity * target.gravityScale;
+            constantForce.force = target.mass * -Physics2D.gravity * target.gravityScale;
 
-            Vector2 velocity = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumMoveForce * Mathf.Abs(massDifference);
+            Vector2 velocity = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumMoveForce;
 
             if (_forceCalculator.GrabForceScaler < 0.01f)
             {
