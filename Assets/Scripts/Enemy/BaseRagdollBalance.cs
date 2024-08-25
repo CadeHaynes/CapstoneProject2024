@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 
 namespace Enemy
@@ -91,6 +93,7 @@ namespace Enemy
                 }
 
                 muscle.bone.mass = 1;
+                muscle.bone.gravityScale = 4;
 
                 if (muscle == muscles[muscles.Length - 1])
                 {
@@ -159,6 +162,36 @@ namespace Enemy
             if (category == Muscle.Category.BackLeg)
             {
                 _backLegRotation = value;
+            }
+        }
+
+        public void AnimateMuscle(ResearcherAnimEventParameters parameters)
+        {
+            if (parameters.category.Count == parameters.rotation.Count)
+            {
+                for (int i = 0; i < parameters.category.Count; i++)
+                {
+                    if (!flipped)
+                    {
+                        LimbRotation(parameters.category[i], parameters.rotation[i]);
+                    }
+                    else
+                    {
+                        LimbRotation(parameters.category[i], -parameters.rotation[i]);
+                    }
+                    AlterForce(parameters.category[i], parameters.force);
+                }
+            }
+        }
+
+        public void AlterForce(Muscle.Category category, float value)
+        {
+            foreach (Muscle muscle in muscles)
+            {
+                if (muscle.limbGroup == category)
+                {
+                    muscle.force = value;
+                }
             }
         }
     }

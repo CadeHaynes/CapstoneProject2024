@@ -392,6 +392,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7382225697492024472, guid: 5122cb4094ab7144f9173cd0c8286202, type: 3}
   m_PrefabInstance: {fileID: 1374035460}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &81787447 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 367498971622839502, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+  m_PrefabInstance: {fileID: 7810434700161948588}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f81ed5d925c5141ace335b8baf4c57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &85659219
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3199,7 +3210,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &289189068
 Transform:
   m_ObjectHideFlags: 0
@@ -427526,13 +427537,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1272953204898665585, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: floorTrigger
+      value: 
+      objectReference: {fileID: 81787447}
+    - target: {fileID: 3728374244584114399, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
+      propertyPath: m_Name
+      value: FloorTrigger
+      objectReference: {fileID: 0}
     - target: {fileID: 4608112897822811885, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 26.53
+      value: 55.5
       objectReference: {fileID: 0}
     - target: {fileID: 4608112897822811885, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 13.27
+      value: 9.04
       objectReference: {fileID: 0}
     - target: {fileID: 4608112897822811885, guid: 993329521df1b4f499d42ee9604e32fd, type: 3}
       propertyPath: m_LocalPosition.z
