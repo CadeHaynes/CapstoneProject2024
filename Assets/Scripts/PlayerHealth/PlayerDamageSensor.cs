@@ -133,7 +133,6 @@ namespace PlayerHealth
 
 			if (hazard.Force != Vector2.zero)
 			{
-				Debug.Log("Exerted force on player");
 				_playerHazardController.Push(hazard.Force);
 			}
 
