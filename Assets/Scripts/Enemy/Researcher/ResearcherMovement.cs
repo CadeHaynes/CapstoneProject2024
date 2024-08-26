@@ -26,6 +26,11 @@ namespace Enemy
         float moveCD = 0.1f;
         float currentCD = 0;
 
+        void Start()
+        {
+            speed *= transform.localScale.x;
+        }
+
         void FixedUpdate()
         {
             if (activeTriggered)

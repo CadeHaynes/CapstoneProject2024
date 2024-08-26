@@ -24,7 +24,7 @@ namespace Enemy
             }
             */
 
-            transform.position = obj.transform.position + offset;
+            transform.position = obj.transform.position + offset * gameObject.transform.lossyScale.x;
         }
 
         void OnTriggerEnter2D(Collider2D col)
