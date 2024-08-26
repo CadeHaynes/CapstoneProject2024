@@ -43,8 +43,8 @@ GameObject:
   - component: {fileID: 3363640450185197021}
   - component: {fileID: 4681901813323579320}
   - component: {fileID: 3523292471903938719}
-  - component: {fileID: 2192853139089728240}
   - component: {fileID: -374055459405746514}
+  - component: {fileID: 1952971099561577913}
   m_Layer: 12
   m_Name: Pistol
   m_TagString: Untagged
@@ -172,7 +172,18 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!61 &2192853139089728240
+--- !u!247 &-374055459405746514
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3815659830108669974}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
+--- !u!61 &1952971099561577913
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -188,7 +199,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 24576
+    m_Bits: 0
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -216,19 +227,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.625, y: 1.125}
+  m_Size: {x: 0.15625, y: 0.28125}
   m_EdgeRadius: 0
---- !u!247 &-374055459405746514
-ConstantForce2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3815659830108669974}
-  m_Enabled: 1
-  m_Force: {x: 0, y: 0}
-  m_RelativeForce: {x: 0, y: 0}
-  m_Torque: 0
 --- !u!1 &7417774707163363669
 GameObject:
   m_ObjectHideFlags: 0

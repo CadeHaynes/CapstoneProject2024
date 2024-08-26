@@ -21,7 +21,7 @@ namespace Enemy
         {
             if (gunAssign)
             {
-                heldByRagdoll = gunAssign.EquipGun(gunChoice, transform.Find("Enemy_Body/Enemy_UpperArm/Enemy_LowerArm/Enemy_Hand"));
+                heldByRagdoll = gunAssign.EquipGun(gunChoice, transform.Find("Body/FrontUpperArm/FrontLowerArm/FrontHand"));
                 heldByRagdoll.GetComponent<BoxCollider2D>().excludeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
                 var gun = gunAssign.GunObject(gunChoice);
 
