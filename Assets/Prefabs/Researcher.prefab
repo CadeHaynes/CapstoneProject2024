@@ -3292,8 +3292,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 26.53, y: 13.27, z: -0.049541593}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3121347628126794280}
   - {fileID: 3026337840798773309}
@@ -3439,6 +3439,7 @@ MonoBehaviour:
   speed: 250
   floorTrigger: {fileID: 0}
   shouldMove: 0
+  activeCD: 1
 --- !u!1 &7024734189488330823
 GameObject:
   m_ObjectHideFlags: 0
