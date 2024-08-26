@@ -176,6 +176,13 @@ MonoBehaviour:
   spreadDegree: 20
   bulletSpeed: 30
   randBulletSpread: 1
+  gunshotSound:
+    Guid:
+      Data1: 900186073
+      Data2: 1121850014
+      Data3: 639269787
+      Data4: 2019468047
+    Path: event:/Gunshot
 --- !u!50 &4546947998913316745
 Rigidbody2D:
   serializedVersion: 4

@@ -73,12 +73,13 @@ MonoBehaviour:
   EditorEvents:
   - {fileID: -4822771959579921652}
   - {fileID: -17549727874926626}
+  - {fileID: 6217505281010281630}
   EditorParameters: []
   MasterBanks:
   - {fileID: 6880283487006446194}
   StringsBanks:
   - {fileID: 1742192010429263111}
-  cacheTime: 638602968078492463
+  cacheTime: 638603481126050257
   cacheVersion: 131619
 --- !u!114 &1742192010429263111
 MonoBehaviour:
@@ -95,10 +96,10 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638602968038189729
+  lastModified: 638603481124376260
   FileSizes:
   - Name: Desktop
-    Value: 866
+    Value: 916
   Exists: 1
 --- !u!114 &6135145685505215501
 MonoBehaviour:
@@ -115,11 +116,38 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 638602968078492463
+  lastModified: 638603481126050257
   FileSizes:
   - Name: Desktop
-    Value: 1052704
+    Value: 1080640
   Exists: 1
+--- !u!114 &6217505281010281630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Gunshot
+  m_EditorClassIdentifier: 
+  Path: event:/Gunshot
+  Guid:
+    Data1: 900186073
+    Data2: 1121850014
+    Data3: 639269787
+    Data4: 2019468047
+  Banks:
+  - {fileID: 6135145685505215501}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 500
 --- !u!114 &6880283487006446194
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135,7 +163,7 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638602968038139875
+  lastModified: 638603481124329905
   FileSizes:
   - Name: Desktop
     Value: 1036
