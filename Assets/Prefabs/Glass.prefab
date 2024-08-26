@@ -200,4 +200,4 @@ MonoBehaviour:
   breakingLayers:
     serializedVersion: 2
     m_Bits: 192
-  minimumBreakVelocity: 10
+  minimumBreakVelocity: 2.5
