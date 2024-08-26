@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8422603161658291633}
   - component: {fileID: 2471452995909490580}
   - component: {fileID: 2344733215266948914}
-  - component: {fileID: 8497188111200732303}
+  - component: {fileID: 4513420544104669569}
   m_Layer: 12
   m_Name: WetFloorSign
   m_TagString: Untagged
@@ -104,7 +104,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -127,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &8497188111200732303
-BoxCollider2D:
+--- !u!60 &4513420544104669569
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -161,15 +161,25 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.009162188, y: 0.13937998}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1333334, y: 2.1333334}
+    oldSize: {x: 0.5007825, y: 0.5007825}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.0719705, y: 1.8781271}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: -0.0009162314, y: 0.22219399}
+      - {x: 0.00077576935, y: 0.21733011}
+      - {x: -0.08874793, y: 0.0941209}
+      - {x: -0.15917298, y: -0.16269784}
+      - {x: -0.16312063, y: -0.22043177}
+      - {x: 0.1908951, y: -0.22395623}
+      - {x: 0.16756171, y: -0.060483024}
+      - {x: 0.15917298, y: 0.1547323}
+      - {x: 0.09262752, y: 0.22395621}
+  m_UseDelaunayMesh: 0

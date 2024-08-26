@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4714228012586860672}
   - component: {fileID: 2773488223041477735}
   - component: {fileID: 52251126802569480}
-  - component: {fileID: 3591838395341195589}
+  - component: {fileID: 7923167386754684413}
   m_Layer: 12
   m_Name: Mug
   m_TagString: Untagged
@@ -104,7 +104,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -127,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &3591838395341195589
-BoxCollider2D:
+--- !u!60 &7923167386754684413
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -161,15 +161,23 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.021828651, y: 0.05730915}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1333334, y: 2.1333334}
+    oldSize: {x: 0.5007825, y: 0.5007825}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.7930546, y: 0.6448078}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.12609375, y: 0.06259781}
+      - {x: -0.06427729, y: 0.06296936}
+      - {x: -0.061836302, y: -0.0940527}
+      - {x: 0.06259781, y: -0.094053656}
+      - {x: 0.062148273, y: -0.09389672}
+      - {x: 0.12535208, y: -0.029541433}
+      - {x: 0.12831965, y: 0.061992764}
+  m_UseDelaunayMesh: 0

@@ -12,8 +12,7 @@ GameObject:
   - component: {fileID: 6556697000116127020}
   - component: {fileID: 5355257874738806530}
   - component: {fileID: 4771128674835917519}
-  - component: {fileID: 1604792970041995281}
-  - component: {fileID: 6088959644514016452}
+  - component: {fileID: 4058951146394988744}
   m_Layer: 12
   m_Name: Laptop
   m_TagString: Untagged
@@ -128,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &1604792970041995281
-BoxCollider2D:
+--- !u!60 &4058951146394988744
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -162,61 +161,24 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.33259296, y: 0.066518545}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2, y: 0.93333334}
+    oldSize: {x: 0.47619048, y: 0.22222222}
     newSize: {x: 2, y: 0.93333334}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.3348141, y: 0.8002963}
-  m_EdgeRadius: 0
---- !u!61 &6088959644514016452
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 72772890488897275}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: -0.06651878, y: -0.39911056}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2, y: 0.93333334}
-    newSize: {x: 2, y: 0.93333334}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.8669624, y: 0.13511229}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: -0.08037622, y: 0.11193366}
+      - {x: -0.082019806, y: -0.0756526}
+      - {x: -0.23891732, y: -0.077846944}
+      - {x: -0.23809525, y: -0.11111112}
+      - {x: 0.20685479, y: -0.11275573}
+      - {x: 0.20688248, y: -0.08228111}
+      - {x: 0.239954, y: -0.07982206}
+      - {x: 0.23809525, y: 0.11111112}
+  m_UseDelaunayMesh: 0
