@@ -10,6 +10,7 @@ namespace PlayerHealth
 		[SerializeField] private GameObject _bloodContinuousPrefab;
 		[SerializeField] private GameObject _bloodInjuryPrefab;
 		[SerializeField] private GameObject _bloodTricklePrefab;
+		[SerializeField] private GameObject[] _bloodSplatPrefabs;
 		[SerializeField] private PlayerCamera _camera;
 		[SerializeField] private float ZOOM_SCALE = 3.0f;
 		[SerializeField] private float ZOOM_PERIOD = 2.5f;
@@ -70,6 +71,11 @@ namespace PlayerHealth
 		{
 			var em = _bloodTrickle.emission;
 			em.rateOverTime = ratio * MAX_BLOOD_TRICKLE;
+		}
+
+		public void BloodSplat()
+		{
+			Instantiate(_bloodSplatPrefabs[Random.Range(0, _bloodSplatPrefabs.Length)], transform.position, Quaternion.identity);
 		}
 
 		public void Zoom()

@@ -66,9 +66,12 @@ namespace PlayerHealth
 						case 1:
 							// Was injured normally
 							_healthEffects.SprayInjuryBlood();
+							_healthEffects.BloodSplat();
 							break;
 						case 2:
 							// Was injured, and lost a limb
+							_healthEffects.SprayInjuryBlood();
+							_healthEffects.BloodSplat();
 							_healthEffects.Zoom();
 							_healthEffects.SlowTime();
 							break;
