@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 541908010767850927}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.15699959, y: 0.43700004, z: -0.068257794}
+  m_LocalPosition: {x: 0.03925, y: 0.10925, z: -0.068257794}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -56,7 +56,7 @@ Transform:
   m_GameObject: {fileID: 867159022233056546}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.088000834, y: -0.937, z: -0.047651816}
+  m_LocalPosition: {x: -0.022, y: -0.23425, z: -0.047651816}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -73,9 +73,9 @@ GameObject:
   - component: {fileID: 3619915782196725942}
   - component: {fileID: 426094283685419691}
   - component: {fileID: 1586098303055210428}
-  - component: {fileID: 7547001033511495600}
   - component: {fileID: 4546947998913316745}
   - component: {fileID: -4702017844858855217}
+  - component: {fileID: 7973253481447785176}
   m_Layer: 12
   m_Name: Assault
   m_TagString: Untagged
@@ -173,55 +173,9 @@ MonoBehaviour:
   fireRate: 1
   laserPointer: {fileID: 6503322456571368677}
   spreadNo: 1
-  spreadDegree: 30
-  bulletSpeed: 75
+  spreadDegree: 20
+  bulletSpeed: 30
   randBulletSpread: 1
---- !u!61 &7547001033511495600
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4621318444890816328}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 24576
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.625, y: 2}
-    newSize: {x: 0.625, y: 2}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.625, y: 2}
-  m_EdgeRadius: 0
 --- !u!50 &4546947998913316745
 Rigidbody2D:
   serializedVersion: 4
@@ -260,6 +214,52 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
+--- !u!61 &7973253481447785176
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4621318444890816328}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.15625, y: 0.5}
+    newSize: {x: 0.625, y: 2}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.15625, y: 0.5}
+  m_EdgeRadius: 0
 --- !u!1001 &5603275060871182673
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -274,11 +274,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3067994941410655561, guid: 76f4c9261a6234b7683a1420489dd373, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.094
+      value: 0.0235
       objectReference: {fileID: 0}
     - target: {fileID: 3067994941410655561, guid: 76f4c9261a6234b7683a1420489dd373, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7815
+      value: -0.195375
       objectReference: {fileID: 0}
     - target: {fileID: 3067994941410655561, guid: 76f4c9261a6234b7683a1420489dd373, type: 3}
       propertyPath: m_LocalPosition.z

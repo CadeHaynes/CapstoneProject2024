@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7744439201192328269}
   - component: {fileID: 2922634598318697190}
   - component: {fileID: 1468921361357545767}
-  - component: {fileID: 6389432385970882894}
+  - component: {fileID: 3854917064333587656}
   m_Layer: 12
   m_Name: Syringe
   m_TagString: Untagged
@@ -104,7 +104,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -127,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &6389432385970882894
-BoxCollider2D:
+--- !u!60 &3854917064333587656
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -161,15 +161,37 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.06726956, y: 0.20136213}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1333334, y: 2.1333334}
+    oldSize: {x: 0.5007825, y: 0.5007825}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.67683935, y: 1.2118273}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.03010729, y: 0.1896193}
+      - {x: 0.0023832321, y: 0.19081044}
+      - {x: -0.0024591684, y: 0.1913678}
+      - {x: -0.003950119, y: 0.12639332}
+      - {x: -0.03336954, y: 0.12567711}
+      - {x: -0.03091383, y: -0.06075096}
+      - {x: -0.06397867, y: -0.05855751}
+      - {x: -0.064162254, y: -0.09749317}
+      - {x: -0.0007300377, y: -0.09754276}
+      - {x: -0.005003929, y: -0.123280525}
+      - {x: -0.029866338, y: -0.12757885}
+      - {x: -0.02954945, y: -0.15831944}
+      - {x: 0.062485218, y: -0.15522003}
+      - {x: 0.06452799, y: -0.12484932}
+      - {x: 0.035283566, y: -0.11954117}
+      - {x: 0.037661076, y: -0.09431362}
+      - {x: 0.09555578, y: -0.094965935}
+      - {x: 0.097471565, y: -0.06060788}
+      - {x: 0.06593123, y: -0.056957096}
+      - {x: 0.05997315, y: 0.12662819}
+      - {x: 0.037015557, y: 0.12757885}
+  m_UseDelaunayMesh: 0

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gunAndPos:
   - gun: {fileID: 3815659830108669974, guid: bd79c07e163b6854c9675b53e26129a5, type: 3}
-    position: {x: 0.09, y: -0.125, z: 0.068257794}
+    position: {x: 0.0235, y: -0.031, z: 0.068257794}
     rotations:
     - 0
     - 0

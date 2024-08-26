@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 12.5966, y: -2.4096, z: 0.36030576}
-  m_LocalScale: {x: 1, y: 3.9287431, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -129,7 +129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75953d6b31f574644be1238b08e89b8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  allowRuntimeFragmentation: 1
+  allowRuntimeFragmentation: 0
   extraPoints: 3
   subshatterSteps: 0
   fragmentLayer: Interactable
@@ -177,13 +177,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 5}
+    oldSize: {x: 0.25, y: 1.25}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 5}
+  m_Size: {x: 0.25, y: 1.25}
   m_EdgeRadius: 0
 --- !u!114 &1484173899370583561
 MonoBehaviour:
@@ -200,11 +200,4 @@ MonoBehaviour:
   breakingLayers:
     serializedVersion: 2
     m_Bits: 192
-  minimumBreakVelocity: 10
-  breakSound:
-    Guid:
-      Data1: 864365989
-      Data2: 1283803255
-      Data3: 597167532
-      Data4: -591859523
-    Path: event:/Glass-Window-Break
+  minimumBreakVelocity: 2.5

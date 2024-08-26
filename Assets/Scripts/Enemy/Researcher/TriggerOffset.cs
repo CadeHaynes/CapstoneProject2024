@@ -8,6 +8,7 @@ namespace Enemy
     {
         [SerializeField] GameObject obj;
         [SerializeField] BaseRagdollBalance balancer;
+        [SerializeField] LayerMask layerMask;
         public Vector3 offset;
         public bool overlap = false;
 
@@ -23,12 +24,12 @@ namespace Enemy
             }
             */
 
-            transform.position = obj.transform.position + offset;
+            transform.position = obj.transform.position + offset * gameObject.transform.lossyScale.x;
         }
 
         void OnTriggerEnter2D(Collider2D col)
         {
-            if (col.gameObject.layer == LayerMask.NameToLayer("Hookable"))
+            if (layerMask == (layerMask | (1<<col.gameObject.layer)))
             {
                 overlap = true;
             }
@@ -36,7 +37,7 @@ namespace Enemy
 
         void OnTriggerExit2D(Collider2D col)
         {
-            if (col.gameObject.layer == LayerMask.NameToLayer("Hookable"))
+            if (layerMask == (layerMask | (1<<col.gameObject.layer)))
             {
                 overlap = false;
             }

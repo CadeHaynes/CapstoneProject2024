@@ -12,8 +12,7 @@ GameObject:
   - component: {fileID: 3748219266163928656}
   - component: {fileID: 8049988714104163912}
   - component: {fileID: 2362993163226118372}
-  - component: {fileID: 8166958582398450339}
-  - component: {fileID: 1680515100757371458}
+  - component: {fileID: 2045038457985022592}
   m_Layer: 0
   m_Name: ControlPanelRightFacing
   m_TagString: Untagged
@@ -98,7 +97,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 226890029893004147}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -128,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &8166958582398450339
-BoxCollider2D:
+--- !u!60 &2045038457985022592
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -162,61 +161,22 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -1.974936}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 7.866667, y: 6.9333334}
+    oldSize: {x: 1.8730159, y: 1.0476191}
     newSize: {x: 7.866667, y: 6.9333334}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 7.866667, y: 2.9834614}
-  m_EdgeRadius: 0
---- !u!61 &1680515100757371458
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 226890029893004147}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: -0.8688879, y: 0.14115477}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 7.866667, y: 6.9333334}
-    newSize: {x: 7.866667, y: 6.9333334}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 6.128891, y: 1.5921128}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: -0.936508, y: 0.52380955}
+      - {x: -0.936508, y: -0.52380955}
+      - {x: 0.936508, y: -0.52380955}
+      - {x: 0.94098073, y: 0.1799564}
+      - {x: 0.7177944, y: 0.18148088}
+      - {x: 0.52065897, y: 0.52380955}
+  m_UseDelaunayMesh: 0

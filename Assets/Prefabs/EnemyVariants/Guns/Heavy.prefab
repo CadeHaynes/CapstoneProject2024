@@ -12,8 +12,8 @@ GameObject:
   - component: {fileID: 4543737522337035085}
   - component: {fileID: 1508062164151428123}
   - component: {fileID: 1447629560080746859}
-  - component: {fileID: 3931708784529965802}
   - component: {fileID: 6820614448173880137}
+  - component: {fileID: 4321655786878233408}
   m_Layer: 12
   m_Name: Heavy
   m_TagString: Untagged
@@ -111,8 +111,8 @@ MonoBehaviour:
   fireRate: 1
   laserPointer: {fileID: 3424379793016572380}
   spreadNo: 1
-  spreadDegree: 45
-  bulletSpeed: 75
+  spreadDegree: 30
+  bulletSpeed: 30
   randBulletSpread: 1
 --- !u!50 &1447629560080746859
 Rigidbody2D:
@@ -141,7 +141,18 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!61 &3931708784529965802
+--- !u!247 &6820614448173880137
+ConstantForce2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 838530043061816103}
+  m_Enabled: 1
+  m_Force: {x: 0, y: 0}
+  m_RelativeForce: {x: 0, y: 0}
+  m_Torque: 0
+--- !u!61 &4321655786878233408
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -157,7 +168,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 24576
+    m_Bits: 0
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -179,25 +190,14 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.9375, y: 2.9375}
+    oldSize: {x: 0.234375, y: 0.734375}
     newSize: {x: 0.9375, y: 2.9375}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9375, y: 2.9375}
+  m_Size: {x: 0.234375, y: 0.734375}
   m_EdgeRadius: 0
---- !u!247 &6820614448173880137
-ConstantForce2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 838530043061816103}
-  m_Enabled: 1
-  m_Force: {x: 0, y: 0}
-  m_RelativeForce: {x: 0, y: 0}
-  m_Torque: 0
 --- !u!1 &1368857925544864078
 GameObject:
   m_ObjectHideFlags: 0
@@ -223,7 +223,7 @@ Transform:
   m_GameObject: {fileID: 1368857925544864078}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.18700027, y: 0.52999973, z: 0}
+  m_LocalPosition: {x: 0.04675, y: 0.1325, z: 0}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -254,7 +254,7 @@ Transform:
   m_GameObject: {fileID: 5922596517883057358}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.188, y: -1.404, z: 0.020605978}
+  m_LocalPosition: {x: -0.047, y: -0.351, z: 0.020605978}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -278,7 +278,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3067994941410655561, guid: 76f4c9261a6234b7683a1420489dd373, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.25
+      value: -0.3125
       objectReference: {fileID: 0}
     - target: {fileID: 3067994941410655561, guid: 76f4c9261a6234b7683a1420489dd373, type: 3}
       propertyPath: m_LocalPosition.z

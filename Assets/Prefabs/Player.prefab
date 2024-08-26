@@ -158,7 +158,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -232,7 +232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
+  m_ConnectedAnchor: {x: -0.015626479, y: 0.21875012}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -253,7 +253,7 @@ GameObject:
   - component: {fileID: 609273172704183826}
   - component: {fileID: 6666796512936363278}
   - component: {fileID: 1474298668863679646}
-  - component: {fileID: 8690042888327787551}
+  - component: {fileID: 1021403552636577702}
   m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
@@ -293,7 +293,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -351,7 +351,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.21875, y: 0.5625}
   m_EdgeRadius: 0
---- !u!255 &8690042888327787551
+--- !u!255 &1021403552636577702
 FixedJoint2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -360,7 +360,7 @@ FixedJoint2D:
   m_GameObject: {fileID: 911184316373924053}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 2177310401739524969}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -527,7 +527,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -601,7 +601,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.171875}
+  m_ConnectedAnchor: {x: 0.0000012256205, y: -0.17187352}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1013,7 +1013,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1087,7 +1087,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1148,7 +1148,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1222,7 +1222,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
+  m_ConnectedAnchor: {x: -0.015625272, y: 0.24999976}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1400,7 +1400,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1474,7 +1474,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1725,8 +1725,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 1.15, y: 2.42}
+  m_Offset: {x: -0.002171144, y: -0.0002059638}
+  m_Size: {x: 0.2766666, y: 0.66448057}
   m_Direction: 0
 --- !u!1 &4303114858225274369
 GameObject:
@@ -1992,7 +1992,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2066,7 +2066,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0, y: -0.16874981}
+  m_ConnectedAnchor: {x: 0.0000003501773, y: -0.16875148}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2127,7 +2127,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2201,7 +2201,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28125}
+  m_ConnectedAnchor: {x: -0.0000018291175, y: 0.2812522}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2285,7 +2285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CrosshairDistance: 10
+  CrosshairDistance: 1
   MinimumThreshold: 0.5
   ValidSwingingLayers:
     serializedVersion: 2
@@ -2300,14 +2300,14 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4360
   MaximumDistance: 100
-  MaximumSwingForce: 10
-  ExtensionRetractionZone: 30
-  ExtensionRetractionSpeed: 10
-  PerpendicularLaunchForce: 25
-  ParallelLaunchForce: 25
-  MaximumMoveForce: 10
-  MaximumLaunchForce: 50
-  SlowDownRate: 25
+  MaximumSwingForce: 2.5
+  ExtensionRetractionZone: 7.5
+  ExtensionRetractionSpeed: 2.5
+  PerpendicularLaunchForce: 6.125
+  ParallelLaunchForce: 6.125
+  MaximumMoveForce: 2.5
+  MaximumLaunchForce: 12.5
+  SlowDownRate: 12.5
   LockedInStrength: 2
   MinimumFrequency: 2
   MaximumFrequency: 5
@@ -2489,12 +2489,12 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 0.875, y: 2.25}
-    newSize: {x: 2, y: 3}
+    newSize: {x: 0.875, y: 2.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.875, y: 2.25}
+  m_Size: {x: 0.21875, y: 0.5625}
   m_EdgeRadius: 0
 --- !u!247 &158664153059879592
 ConstantForce2D:
@@ -2612,7 +2612,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -55.3, y: 99.9}
+  m_ConnectedAnchor: {x: -34.048, y: 38.861}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!114 &7482138531313505484
@@ -2925,7 +2925,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2999,7 +2999,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0, y: -0.15625}
+  m_ConnectedAnchor: {x: 0.000001475215, y: -0.15624683}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3273,7 +3273,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3347,7 +3347,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.203125}
+  m_ConnectedAnchor: {x: 0.000000026077032, y: -0.20312318}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

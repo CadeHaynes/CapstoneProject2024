@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6321261186043351165}
   - component: {fileID: 4382738107216090151}
   - component: {fileID: 7062136238111739064}
-  - component: {fileID: 5513046964582952282}
+  - component: {fileID: 6203878197467926002}
   m_Layer: 12
   m_Name: Sword
   m_TagString: Untagged
@@ -104,7 +104,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 4
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -127,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!61 &5513046964582952282
-BoxCollider2D:
+--- !u!60 &6203878197467926002
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -161,15 +161,32 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.13556218, y: 0.33596373}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1333334, y: 2.1333334}
+    oldSize: {x: 0.5007825, y: 0.5007825}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.609345, y: 1.4989634}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.09709406, y: 0.18881917}
+      - {x: -0.038441896, y: 0.03453484}
+      - {x: -0.15795135, y: 0.06519604}
+      - {x: -0.16045761, y: -0.0022010803}
+      - {x: -0.10032749, y: -0.05832672}
+      - {x: -0.19093513, y: -0.12611675}
+      - {x: -0.19118762, y: -0.18881917}
+      - {x: -0.12260008, y: -0.18549824}
+      - {x: -0.054270834, y: -0.10001397}
+      - {x: -0.0010809898, y: -0.15711308}
+      - {x: 0.06275463, y: -0.15740299}
+      - {x: 0.065932274, y: -0.09412289}
+      - {x: 0.031393528, y: -0.09296608}
+      - {x: 0.03594017, y: -0.035731316}
+      - {x: 0.18881917, y: 0.09508023}
+      - {x: 0.19118714, y: 0.1864512}
+  m_UseDelaunayMesh: 0

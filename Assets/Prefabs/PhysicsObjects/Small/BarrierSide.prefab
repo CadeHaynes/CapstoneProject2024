@@ -165,7 +165,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.8125, y: 1.25}
+    oldSize: {x: 0.203125, y: 0.3125}
     newSize: {x: 0.8125, y: 1.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -173,8 +173,8 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.40625, y: 0.625}
-      - {x: -0.40625, y: -0.625}
-      - {x: 0.40625, y: -0.625}
-      - {x: 0.40625, y: 0.625}
+    - - {x: -0.03763318, y: 0.14007473}
+      - {x: -0.1015625, y: -0.15625}
+      - {x: 0.1015625, y: -0.15625}
+      - {x: 0.03840351, y: 0.13930416}
   m_UseDelaunayMesh: 0
