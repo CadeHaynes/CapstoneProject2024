@@ -27,6 +27,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2993
+--- !u!114 &-17549727874926626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Main-Theme
+  m_EditorClassIdentifier: 
+  Path: event:/Main-Theme
+  Guid:
+    Data1: -1961162301
+    Data2: 1332455413
+    Data3: 1155106233
+    Data4: -595512796
+  Banks:
+  - {fileID: 6135145685505215501}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 77472
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45,12 +72,13 @@ MonoBehaviour:
   - {fileID: 6135145685505215501}
   EditorEvents:
   - {fileID: -4822771959579921652}
+  - {fileID: -17549727874926626}
   EditorParameters: []
   MasterBanks:
   - {fileID: 6880283487006446194}
   StringsBanks:
   - {fileID: 1742192010429263111}
-  cacheTime: 638599193504238343
+  cacheTime: 638602968078492463
   cacheVersion: 131619
 --- !u!114 &1742192010429263111
 MonoBehaviour:
@@ -67,10 +95,10 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638599193496981365
+  lastModified: 638602968038189729
   FileSizes:
   - Name: Desktop
-    Value: 814
+    Value: 866
   Exists: 1
 --- !u!114 &6135145685505215501
 MonoBehaviour:
@@ -87,10 +115,10 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 638599193504238343
+  lastModified: 638602968078492463
   FileSizes:
   - Name: Desktop
-    Value: 35232
+    Value: 1052704
   Exists: 1
 --- !u!114 &6880283487006446194
 MonoBehaviour:
@@ -107,7 +135,7 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638599193496920184
+  lastModified: 638602968038139875
   FileSizes:
   - Name: Desktop
     Value: 1036
