@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 874606338220203291}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.03875, y: -1.0925, z: -0.047651816}
+  m_LocalPosition: {x: -0.03875, y: -0.1186, z: -0.047651816}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -142,8 +142,8 @@ MonoBehaviour:
   fireRate: 1
   laserPointer: {fileID: 1781996724584555139}
   spreadNo: 1
-  spreadDegree: 30
-  bulletSpeed: 75
+  spreadDegree: 20
+  bulletSpeed: 30
   randBulletSpread: 1
 --- !u!50 &3523292471903938719
 Rigidbody2D:
