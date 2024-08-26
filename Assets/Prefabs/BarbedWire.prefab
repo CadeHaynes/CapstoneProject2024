@@ -109,6 +109,8 @@ MonoBehaviour:
   _velocityMultiplier: 0
   _minimumDamage: 20
   _velocityThreshold: 0
+  _deathParticlePrefab: {fileID: 0}
+  _parent: {fileID: 0}
   Force: {x: 0, y: 0}
 --- !u!61 &4733765840941158399
 BoxCollider2D:
@@ -140,21 +142,21 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 1
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.1, y: -0.4}
+  m_Offset: {x: -0.030167043, y: 0.0015877485}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1333334, y: 2.1333334}
+    oldSize: {x: 0.5007825, y: 0.5007825}
     newSize: {x: 2.1333334, y: 2.1333334}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.7, y: 0.75}
+  m_Size: {x: 0.4404484, y: 0.2181654}
   m_EdgeRadius: 0
 --- !u!250 &4884987272152412506
 PointEffector2D:

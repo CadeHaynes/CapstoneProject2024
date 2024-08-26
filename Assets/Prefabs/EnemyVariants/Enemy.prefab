@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1861371846921967074}
   - component: {fileID: 5226456461763536598}
   m_Layer: 3
-  m_Name: Enemy_Foot
+  m_Name: FrontFoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28,7 +28,7 @@ Transform:
   m_GameObject: {fileID: 588350648568342336}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.3124, y: -0.83, z: 0}
+  m_LocalPosition: {x: 0.046875, y: -0.1875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -69,7 +69,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0054330826, y: -0.003112793}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -79,7 +79,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.75, y: 0.5625}
+  m_Size: {x: 0.17391396, y: 0.119888306}
   m_EdgeRadius: 0
 --- !u!50 &1861371846921967074
 Rigidbody2D:
@@ -123,8 +123,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399983, y: -0.54999924}
+  m_Anchor: {x: -0.050510406, y: 0.03894806}
+  m_ConnectedAnchor: {x: -0.0036315918, y: -0.14855194}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -147,7 +147,7 @@ GameObject:
   - component: {fileID: 4076359962035503898}
   - component: {fileID: 7984624074633498207}
   m_Layer: 3
-  m_Name: Enemy_LowerLeg
+  m_Name: FrontLowerLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -162,7 +162,7 @@ Transform:
   m_GameObject: {fileID: 601043306493184704}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.2175, z: 0}
+  m_LocalPosition: {x: 0, y: -0.28125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -204,7 +204,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0021448135, y: -0.0000038146973}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -214,7 +214,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5, y: 1.125}
+  m_Size: {x: 0.088113785, y: 0.2668991}
   m_EdgeRadius: 0
 --- !u!50 &4076359962035503898
 Rigidbody2D:
@@ -258,8 +258,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.6475029}
+  m_Anchor: {x: 0.01292038, y: 0.1126709}
+  m_ConnectedAnchor: {x: 0.012924194, y: -0.1685791}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -282,7 +282,7 @@ GameObject:
   - component: {fileID: 8283882232462459261}
   - component: {fileID: 584109066548657230}
   m_Layer: 3
-  m_Name: Enemy_Hand
+  m_Name: FrontHand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -297,7 +297,7 @@ Transform:
   m_GameObject: {fileID: 680359363440294077}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.625, z: 0}
+  m_LocalPosition: {x: 0.015625, y: -0.140625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -338,7 +338,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.0000038146973}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -348,7 +348,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 0.375}
+  m_Size: {x: 0.04982376, y: 0.065971375}
   m_EdgeRadius: 0
 --- !u!50 &8283882232462459261
 Rigidbody2D:
@@ -392,8 +392,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_Anchor: {x: 0.005722046, y: 0.044792175}
+  m_ConnectedAnchor: {x: 0.021347046, y: -0.095832825}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -415,7 +415,7 @@ GameObject:
   - component: {fileID: 5590732564206270157}
   - component: {fileID: 8106416795759631335}
   m_Layer: 3
-  m_Name: FootSprite
+  m_Name: FrontFootSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -478,7 +478,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_Sprite: {fileID: 124671141, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -520,7 +520,7 @@ GameObject:
   - component: {fileID: 4615220037378031843}
   - component: {fileID: 8827590601762646734}
   m_Layer: 3
-  m_Name: LowerLegSprite
+  m_Name: BackLowerLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -583,7 +583,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_Sprite: {fileID: 705849107, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -627,7 +627,7 @@ GameObject:
   - component: {fileID: 4360388720528555940}
   - component: {fileID: 2664297148469604405}
   m_Layer: 3
-  m_Name: HandSprite
+  m_Name: FrontHandSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -690,7 +690,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 13
   m_Sprite: {fileID: -834579552, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -732,7 +732,7 @@ GameObject:
   - component: {fileID: 4347649463799673706}
   - component: {fileID: 6703909776119556412}
   m_Layer: 3
-  m_Name: FootSprite
+  m_Name: BackFootSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -795,7 +795,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_Sprite: {fileID: 124671141, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -837,7 +837,7 @@ GameObject:
   - component: {fileID: 3336300242535570355}
   - component: {fileID: 57636526487780147}
   m_Layer: 3
-  m_Name: TorsoSprite
+  m_Name: BodySprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -900,7 +900,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: 6
   m_Sprite: {fileID: 560710726, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -943,7 +943,7 @@ GameObject:
   - component: {fileID: 1777767852485249990}
   - component: {fileID: 2749150037018990220}
   m_Layer: 3
-  m_Name: Enemy_Foot
+  m_Name: BackFootSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -958,7 +958,7 @@ Transform:
   m_GameObject: {fileID: 1869111617565587528}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.3124, y: -0.83, z: 0}
+  m_LocalPosition: {x: 0.046875, y: -0.1875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -999,7 +999,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.010464668, y: 0.0024871826}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1009,7 +1009,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.75, y: 0.5625}
+  m_Size: {x: 0.17597008, y: 0.1415863}
   m_EdgeRadius: 0
 --- !u!50 &1777767852485249990
 Rigidbody2D:
@@ -1053,8 +1053,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: -0.25, y: 0.28}
-  m_ConnectedAnchor: {x: 0.062399983, y: -0.54999924}
+  m_Anchor: {x: -0.04729271, y: 0.050964355}
+  m_ConnectedAnchor: {x: -0.0004196167, y: -0.13653564}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1244,7 +1244,7 @@ GameObject:
   - component: {fileID: 1121755551411133980}
   - component: {fileID: 6083100076634771235}
   m_Layer: 3
-  m_Name: Enemy_Head
+  m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1259,7 +1259,7 @@ Transform:
   m_GameObject: {fileID: 3182468428569149868}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.405, z: 0}
+  m_LocalPosition: {x: 0, y: 0.375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1300,7 +1300,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.008347511, y: 0.008350372}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.05}
@@ -1310,7 +1310,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.625, y: 0.75}
+  m_Size: {x: 0.20343208, y: 0.2616501}
   m_EdgeRadius: 0
 --- !u!50 &1121755551411133980
 Rigidbody2D:
@@ -1354,8 +1354,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0.4050026}
+  m_Anchor: {x: -0.0062618256, y: -0.12313843}
+  m_ConnectedAnchor: {x: -0.006263733, y: 0.25186157}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1378,7 +1378,7 @@ GameObject:
   - component: {fileID: 1171912446738818824}
   - component: {fileID: 5081505859557174650}
   m_Layer: 3
-  m_Name: Enemy_LowerArm
+  m_Name: FrontLowerArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1393,7 +1393,7 @@ Transform:
   m_GameObject: {fileID: 3216969267212046109}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.9375, z: 0}
+  m_LocalPosition: {x: 0, y: -0.21875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1435,7 +1435,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.004225731, y: 0.0036506653}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1445,7 +1445,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 0.875}
+  m_Size: {x: 0.06281471, y: 0.20044708}
   m_EdgeRadius: 0
 --- !u!50 &1171912446738818824
 Rigidbody2D:
@@ -1489,8 +1489,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49750137}
+  m_Anchor: {x: -0.0046463013, y: 0.09329224}
+  m_ConnectedAnchor: {x: -0.0046463013, y: -0.12545776}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1513,7 +1513,7 @@ GameObject:
   - component: {fileID: 4303102780352872052}
   - component: {fileID: 4207771965698119450}
   m_Layer: 3
-  m_Name: Enemy_LowerLeg
+  m_Name: BackLowerLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1528,7 +1528,7 @@ Transform:
   m_GameObject: {fileID: 3551844798799232912}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.2175, z: 0}
+  m_LocalPosition: {x: 0, y: -0.28125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1570,7 +1570,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.009928703, y: 0.012767792}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1580,7 +1580,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5, y: 1.125}
+  m_Size: {x: 0.10571861, y: 0.25417328}
   m_EdgeRadius: 0
 --- !u!50 &4303102780352872052
 Rigidbody2D:
@@ -1624,8 +1624,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0.06, y: 0.57}
-  m_ConnectedAnchor: {x: 0.059999943, y: -0.6475029}
+  m_Anchor: {x: 0.007007599, y: 0.10852051}
+  m_ConnectedAnchor: {x: 0.007003784, y: -0.17272949}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1647,7 +1647,7 @@ GameObject:
   - component: {fileID: 7373290878748659935}
   - component: {fileID: 5830156671706464561}
   m_Layer: 3
-  m_Name: UpperLegSprite
+  m_Name: BackUpperLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1710,7 +1710,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_Sprite: {fileID: 801207683, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1754,7 +1754,7 @@ GameObject:
   - component: {fileID: 3845811933941330478}
   - component: {fileID: 7843042370971971678}
   m_Layer: 3
-  m_Name: LowerArmSprite
+  m_Name: BackLowerArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1817,7 +1817,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -405708271, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1861,7 +1861,7 @@ GameObject:
   - component: {fileID: 3000261923141859706}
   - component: {fileID: 1017086222767687793}
   m_Layer: 3
-  m_Name: HandSprite
+  m_Name: BackHandSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1924,7 +1924,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_Sprite: {fileID: -834579552, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1967,7 +1967,7 @@ GameObject:
   - component: {fileID: 5293654997098769611}
   - component: {fileID: 275641748875301186}
   m_Layer: 3
-  m_Name: Enemy_UpperLeg (1)
+  m_Name: BackUpperLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1982,7 +1982,7 @@ Transform:
   m_GameObject: {fileID: 4305775420600250417}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.4, z: 0}
+  m_LocalPosition: {x: 0, y: -0.328125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2024,7 +2024,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0078372955, y: 0.015544891}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2034,7 +2034,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5625, y: 1.3125}
+  m_Size: {x: 0.10792923, y: 0.31653595}
   m_EdgeRadius: 0
 --- !u!50 &5293654997098769611
 Rigidbody2D:
@@ -2078,8 +2078,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.7499962}
+  m_Anchor: {x: -0.005176544, y: 0.14011383}
+  m_ConnectedAnchor: {x: -0.0051727295, y: -0.18801117}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2102,7 +2102,7 @@ GameObject:
   - component: {fileID: 4402187198192816680}
   - component: {fileID: 6786127069175957215}
   m_Layer: 3
-  m_Name: Enemy_Hand
+  m_Name: BackHand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2117,7 +2117,7 @@ Transform:
   m_GameObject: {fileID: 4325165034993724554}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.625, z: 0}
+  m_LocalPosition: {x: 0.015625, y: -0.14065, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2158,7 +2158,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0075540543, y: 0.008350372}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2168,7 +2168,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 0.375}
+  m_Size: {x: 0.063596725, y: 0.076789856}
   m_EdgeRadius: 0
 --- !u!50 &4402187198192816680
 Rigidbody2D:
@@ -2212,8 +2212,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.18}
-  m_ConnectedAnchor: {x: 0, y: -0.4449997}
+  m_Anchor: {x: 0.0035915375, y: 0.042755127}
+  m_ConnectedAnchor: {x: 0.019218445, y: -0.09789491}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2235,7 +2235,7 @@ GameObject:
   - component: {fileID: 6630786956172853083}
   - component: {fileID: 144752848987273019}
   m_Layer: 3
-  m_Name: LowerLegSprite
+  m_Name: FrontLowerLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2298,7 +2298,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 11
   m_Sprite: {fileID: 705849107, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2343,7 +2343,7 @@ GameObject:
   - component: {fileID: 7456211949858023307}
   - component: {fileID: 3552412768057638107}
   m_Layer: 3
-  m_Name: Enemy_UpperArm (1)
+  m_Name: BackUpperArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2358,7 +2358,7 @@ Transform:
   m_GameObject: {fileID: 5140454439853263171}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.18100011, z: 0}
+  m_LocalPosition: {x: -0.015625, y: 0.140625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2400,7 +2400,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0020895004, y: -0.0074005127}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2410,7 +2410,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.375, y: 1}
+  m_Size: {x: 0.09084129, y: 0.26678467}
   m_EdgeRadius: 0
 --- !u!50 &7456211949858023307
 Rigidbody2D:
@@ -2455,7 +2455,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12900162}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.45062494}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2477,7 +2477,7 @@ GameObject:
   - component: {fileID: 566893786532511408}
   - component: {fileID: 1712859486052182746}
   m_Layer: 3
-  m_Name: UpperArmSprite
+  m_Name: BackUpperArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2585,7 +2585,7 @@ GameObject:
   - component: {fileID: 4173174632429471422}
   - component: {fileID: 2655407224618646458}
   m_Layer: 3
-  m_Name: Enemy_UpperArm
+  m_Name: FrontUpperArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2600,7 +2600,7 @@ Transform:
   m_GameObject: {fileID: 6151474682047502616}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.18100011, z: 0}
+  m_LocalPosition: {x: -0.015625, y: 0.109375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2642,7 +2642,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.003490448, y: 0.0000038146973}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2652,7 +2652,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.375, y: 1}
+  m_Size: {x: 0.074798584, y: 0.2273941}
   m_EdgeRadius: 0
 --- !u!50 &4173174632429471422
 Rigidbody2D:
@@ -2696,8 +2696,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.31}
-  m_ConnectedAnchor: {x: 0, y: 0.12900162}
+  m_Anchor: {x: 0, y: 0.07727814}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.18665314}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2719,7 +2719,7 @@ GameObject:
   - component: {fileID: 2135757885480311941}
   - component: {fileID: 4293852767602488940}
   m_Layer: 3
-  m_Name: LowerArmSprite
+  m_Name: FrontLowerArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2782,7 +2782,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 14
   m_Sprite: {fileID: -405708271, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2889,7 +2889,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 8
   m_Sprite: {fileID: -1858659289, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2931,7 +2931,7 @@ GameObject:
   - component: {fileID: 2682243191040475908}
   - component: {fileID: 7987488415535810264}
   m_Layer: 3
-  m_Name: UpperArmSprite
+  m_Name: FrontUpperArmSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2994,7 +2994,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 15
   m_Sprite: {fileID: -1144478487, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3039,7 +3039,7 @@ GameObject:
   - component: {fileID: 5522444872868364042}
   - component: {fileID: 7538391847327401019}
   m_Layer: 3
-  m_Name: Enemy_LowerArm
+  m_Name: BackLowerArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3054,7 +3054,7 @@ Transform:
   m_GameObject: {fileID: 7402184671929341918}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.9375, z: 0}
+  m_LocalPosition: {x: 0, y: -0.21875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3096,7 +3096,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0012407303, y: -0.0073661804}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3106,7 +3106,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 0.875}
+  m_Size: {x: 0.06733513, y: 0.20050812}
   m_EdgeRadius: 0
 --- !u!50 &5522444872868364042
 Rigidbody2D:
@@ -3151,7 +3151,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.44}
-  m_ConnectedAnchor: {x: 0, y: -0.49750137}
+  m_ConnectedAnchor: {x: 0, y: 0.22125006}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3174,7 +3174,7 @@ GameObject:
   - component: {fileID: 2311645608709157925}
   - component: {fileID: 4629895421541238453}
   m_Layer: 3
-  m_Name: Enemy_UpperLeg
+  m_Name: FrontUpperLeg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3189,7 +3189,7 @@ Transform:
   m_GameObject: {fileID: 7988600860691523209}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.4, z: 0}
+  m_LocalPosition: {x: 0, y: -0.359375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3231,7 +3231,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0035629272, y: 0.010948181}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3241,7 +3241,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5625, y: 1.3125}
+  m_Size: {x: 0.11730194, y: 0.31661987}
   m_EdgeRadius: 0
 --- !u!50 &2311645608709157925
 Rigidbody2D:
@@ -3285,8 +3285,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.65}
-  m_ConnectedAnchor: {x: 0, y: -1.7499962}
+  m_Anchor: {x: -0.005531311, y: 0.13562012}
+  m_ConnectedAnchor: {x: -0.005531311, y: -0.22375488}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3308,7 +3308,7 @@ GameObject:
   - component: {fileID: 4229437893561327071}
   - component: {fileID: 6150179349453736936}
   m_Layer: 3
-  m_Name: UpperLegSprite
+  m_Name: FrontUpperLegSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3371,7 +3371,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 12
   m_Sprite: {fileID: 801207683, guid: 99b63494f6bdd024082e2ab6620d41fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3420,7 +3420,7 @@ GameObject:
   - component: {fileID: 6270586908659933834}
   - component: {fileID: 1390060280602990488}
   m_Layer: 3
-  m_Name: Enemy_Body
+  m_Name: Body
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3435,7 +3435,7 @@ Transform:
   m_GameObject: {fileID: 8712162830812418602}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.1625, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3481,7 +3481,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0035705566, y: 0.033936262}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.8}
@@ -3491,7 +3491,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.8125, y: 2.1875}
+  m_Size: {x: 0.176651, y: 0.43352985}
   m_EdgeRadius: 0
 --- !u!50 &5412398695532755930
 Rigidbody2D:

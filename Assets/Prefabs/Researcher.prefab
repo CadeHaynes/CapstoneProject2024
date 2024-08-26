@@ -3448,8 +3448,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 26.53, y: 13.27, z: -0.049541593}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3121347628126794280}
   - {fileID: 3026337840798773309}
@@ -3606,6 +3606,7 @@ MonoBehaviour:
   interactableTrigger: {fileID: 4920210570092014153}
   shouldMove: 0
   activeCD: 1
+<<<<<<< HEAD
 --- !u!1 &6143538209996810555
 GameObject:
   m_ObjectHideFlags: 0
@@ -3759,6 +3760,8 @@ MonoBehaviour:
     m_Bits: 256
   offset: {x: 7, y: 0, z: 0}
   overlap: 0
+=======
+>>>>>>> eb441dcd2154fde15ab1e87c4d35bb686800e909
 --- !u!1 &7024734189488330823
 GameObject:
   m_ObjectHideFlags: 0
