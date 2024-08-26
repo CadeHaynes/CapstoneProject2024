@@ -6,7 +6,8 @@ namespace PlayerHealth
 {
 	public class PlayerHealthEffects : MonoBehaviour
 	{
-		[SerializeField] private GameObject _bloodParticlesPrefab;
+		[SerializeField] private GameObject _bloodStandardPrefab;
+		[SerializeField] private GameObject _bloodContinuousPrefab;
 		[SerializeField] private GameObject _bloodInjuryPrefab;
 		[SerializeField] private GameObject _bloodTricklePrefab;
 		[SerializeField] private PlayerCamera _camera;
@@ -50,9 +51,14 @@ namespace PlayerHealth
 			}
 		}
 
-		public void SprayBlood()
+		public void SprayStandardBlood()
 		{
-			Instantiate(_bloodParticlesPrefab, transform);
+			Instantiate(_bloodStandardPrefab, transform);
+		}
+
+		public void SprayContinuousBlood()
+		{
+			Instantiate(_bloodContinuousPrefab, transform);
 		}
 
 		public void SprayInjuryBlood()
