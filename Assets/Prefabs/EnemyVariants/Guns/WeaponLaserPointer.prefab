@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3067994941410655561}
   - component: {fileID: 6189793264271830348}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: WeaponLaserPointer
   m_TagString: Untagged
   m_Icon: {fileID: 0}

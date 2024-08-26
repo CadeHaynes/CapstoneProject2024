@@ -7,25 +7,39 @@ namespace Enemy
 {
 	public class Bullet : MonoBehaviour
 	{
-		[SerializeField] private GameObject _bulletBreakParticles;
 		[SerializeField] private float _knockbackForce;
+		[SerializeField] private PlayerHealth.Hazard _hazard;
 
 		private Rigidbody2D _rigidbody;
 
 		public void Start()
 		{
+			if (_hazard == null)
+			{
+				Debug.LogError("Missing Hazard in bullet!");
+				return;
+			}
+
 			_rigidbody = gameObject.GetComponent<Rigidbody2D>();
 			if (_rigidbody == null)
-				Debug.LogError("Missing Rigidbody2D in Bullet!");
-			
+			{
+				Debug.LogError("Could not find Rigidbody2D component in Bullet!");
+				return;
+			}
+
+			_hazard.Force = _rigidbody.velocity.normalized * _knockbackForce;
+
 			Vector2 v = _rigidbody.velocity;
 			var angle = Mathf.Atan2(v.y, v.x) * Mathf.Rad2Deg;
 			transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
 		}
 		
-		public void OnCollisionEnter2D(Collision2D col)
+		public void OnTriggerEnter2D(Collider2D col)
 		{
-			_createBreakParticles();
+			_hazard.SpawnDeathParticles();
+			Destroy(gameObject);
+		}
+			/*_createBreakParticles();
 
 			//logic below is for applying force to player when hit
 			if (col.gameObject.layer == LayerMask.NameToLayer("BodyParts") || col.gameObject.layer == LayerMask.NameToLayer("Player"))
@@ -45,6 +59,6 @@ namespace Enemy
 		private void _createBreakParticles()
 		{
 			Instantiate(_bulletBreakParticles, transform.position, Quaternion.identity);
-		}
+		}*/
 	}
 }

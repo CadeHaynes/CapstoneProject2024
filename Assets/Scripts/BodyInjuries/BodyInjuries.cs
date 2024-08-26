@@ -10,14 +10,36 @@ namespace BodyInjuries
         [SerializeField] private BodySprite[] _bodySprites;
         [SerializeField] private bool _injureButton = false;
         private bool _injureOnNextUpdate = false;
+        private bool _logsEnabled = false;
 
-        public void Injure()
+        public int Injure()
         {
+            /*
+             * Return
+             *   0: Could not injure anything
+             *   1: Injured a BodySprite normally but nothing was disconnected
+             *   2: Injured a BodySprite and something was disconnected
+             */
+
             for (int attempts = 0; attempts < 30; attempts++)
             {
-                if (_bodySprites[Random.Range(0, _bodySprites.Length)].Injure())
-                    break;
+                int injuryResult = _bodySprites[Random.Range(0, _bodySprites.Length)].Injure();
+                switch (injuryResult)
+                {
+                    case 0:
+                        break;
+                    case 1:
+                        return 1;
+                    case 2:
+                        return 2;
+                    default:
+                        Debug.LogError("Unknown return value " + injuryResult + " for BodySprite::Injure() in BodyInjuries!");
+                        break;
+                }
             }
+
+            if (_logsEnabled) Debug.Log("Failed to injure");
+            return 0;
         }
 
         public void OnValidate()

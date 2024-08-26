@@ -209,9 +209,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d10a40bc58444ae58f770e9c8d5d0e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_LASER_LENGTH: 200
   _endParticles: {fileID: 6488242032610348610, guid: 6b1fffb2a5ea345fcbf1bceb4cd26119, type: 3}
   _midParticles: {fileID: 5953310520452583649, guid: ccacdeafd8608427983a7cd178990e90, type: 3}
   MID_PARTICLE_STRIDE: 1
+  FORCE: 0
 --- !u!68 &6929287445906398051
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -242,7 +244,7 @@ EdgeCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -274,6 +276,7 @@ MonoBehaviour:
   _velocityMultiplier: 0
   _minimumDamage: 1
   _velocityThreshold: 0
+  Force: {x: 0, y: 0}
 --- !u!1 &6751845103494046904
 GameObject:
   m_ObjectHideFlags: 0
