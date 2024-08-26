@@ -4621,10 +4621,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1357328337312614284, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 3.9287431
-      objectReference: {fileID: 0}
-    - target: {fileID: 1357328337312614284, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
       propertyPath: m_LocalPosition.x
       value: 55.5
       objectReference: {fileID: 0}
@@ -4664,26 +4660,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1484173899370583561, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: breakSound.Path
-      value: event:/Glass-Window-Break
-      objectReference: {fileID: 0}
-    - target: {fileID: 1484173899370583561, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: breakSound.Guid.Data1
-      value: 864365989
-      objectReference: {fileID: 0}
-    - target: {fileID: 1484173899370583561, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: breakSound.Guid.Data2
-      value: 1283803255
-      objectReference: {fileID: 0}
-    - target: {fileID: 1484173899370583561, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: breakSound.Guid.Data3
-      value: 597167532
-      objectReference: {fileID: 0}
-    - target: {fileID: 1484173899370583561, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: breakSound.Guid.Data4
-      value: -591859523
-      objectReference: {fileID: 0}
     - target: {fileID: 7263663123062379373, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
       propertyPath: fragments.Array.size
       value: 0
@@ -4719,10 +4695,6 @@ PrefabInstance:
     - target: {fileID: 7263663123062379373, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
       propertyPath: 'fragments.Array.data[7]'
       value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 7263663123062379373, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
-      propertyPath: allowRuntimeFragmentation
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9040199358181923538, guid: 0fe1234e39f3ecd4c87e98463c5d1d66, type: 3}
       propertyPath: m_Name
