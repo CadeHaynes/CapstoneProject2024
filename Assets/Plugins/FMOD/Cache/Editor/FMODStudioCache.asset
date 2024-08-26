@@ -79,7 +79,7 @@ MonoBehaviour:
   - {fileID: 6880283487006446194}
   StringsBanks:
   - {fileID: 1742192010429263111}
-  cacheTime: 638603481126050257
+  cacheTime: 638603486923386612
   cacheVersion: 131619
 --- !u!114 &1742192010429263111
 MonoBehaviour:
@@ -116,7 +116,7 @@ MonoBehaviour:
   Path: ../../FMOD Studio/blunt-force-fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 638603481126050257
+  lastModified: 638603486923386612
   FileSizes:
   - Name: Desktop
     Value: 1080640
