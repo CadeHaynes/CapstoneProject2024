@@ -23,7 +23,7 @@ MonoBehaviour:
     - 0
     - 0
   - gun: {fileID: 4621318444890816328, guid: 03b28273035ada7468e1761c8762412c, type: 3}
-    position: {x: 0.157, y: -0.437, z: 0.068257794}
+    position: {x: 0.0385, y: -0.1096, z: 0.068257794}
     rotations:
     - 310
     - 40
@@ -32,7 +32,7 @@ MonoBehaviour:
     - 0
     - 0
   - gun: {fileID: 838530043061816103, guid: 33b4a30d63b08074b8f83f9b2d46e271, type: 3}
-    position: {x: 0.187, y: -0.53, z: 0}
+    position: {x: 0.0461, y: -0.1332, z: 0}
     rotations:
     - 310
     - 40
@@ -41,7 +41,7 @@ MonoBehaviour:
     - 0
     - 0
   - gun: {fileID: 2032687967185185507, guid: ae5c65260297eca47879618be8a89ebd, type: 3}
-    position: {x: 0.188, y: -0.22, z: 0}
+    position: {x: 0.0468, y: -0.0859, z: 0}
     rotations:
     - 310
     - 40
