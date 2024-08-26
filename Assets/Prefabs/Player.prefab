@@ -106,7 +106,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2143401586414349530}
   _bodyPartParent: {fileID: 2142031473189675109}
-  Disconnected: 0
 --- !u!1 &637657120180262662
 GameObject:
   m_ObjectHideFlags: 0
@@ -135,7 +134,7 @@ Transform:
   m_GameObject: {fileID: 637657120180262662}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.015625, y: 0.109375, z: 0}
+  m_LocalPosition: {x: -0.0625, y: 0.4375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -214,7 +213,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.09375, y: 0.25}
+  m_Size: {x: 0.375, y: 1}
   m_EdgeRadius: 0
 --- !u!233 &1008559382281008770
 HingeJoint2D:
@@ -231,8 +230,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
+  m_Anchor: {x: 0, y: 0.4375}
+  m_ConnectedAnchor: {x: -0.0625, y: 0.875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -349,7 +348,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.21875, y: 0.5625}
+  m_Size: {x: 0.875, y: 2.25}
   m_EdgeRadius: 0
 --- !u!255 &8690042888327787551
 FixedJoint2D:
@@ -397,7 +396,7 @@ Transform:
   m_GameObject: {fileID: 1149847916142128027}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.015625, y: -0.140625, z: 0}
+  m_LocalPosition: {x: 0.0625, y: -0.5625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -475,7 +474,6 @@ MonoBehaviour:
   - {fileID: 887936073, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &1345473643178367618
 GameObject:
   m_ObjectHideFlags: 0
@@ -504,7 +502,7 @@ Transform:
   m_GameObject: {fileID: 1345473643178367618}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.328125, z: 0}
+  m_LocalPosition: {x: 0, y: -1.3125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -583,7 +581,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.140625, y: 0.34375}
+  m_Size: {x: 0.5625, y: 1.375}
   m_EdgeRadius: 0
 --- !u!233 &9120203005725835627
 HingeJoint2D:
@@ -600,8 +598,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.171875}
+  m_Anchor: {x: 0, y: 0.625}
+  m_ConnectedAnchor: {x: 0, y: -0.6875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -717,7 +715,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2130859099502127415}
   _bodyPartParent: {fileID: 5809819795515385918}
-  Disconnected: 0
 --- !u!1 &1957656091328195322
 GameObject:
   m_ObjectHideFlags: 0
@@ -745,7 +742,7 @@ Transform:
   m_GameObject: {fileID: 1957656091328195322}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.046875, y: -0.1875, z: 0}
+  m_LocalPosition: {x: 0.1875, y: -0.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -823,7 +820,6 @@ MonoBehaviour:
   - {fileID: -37758911, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &1966729546530967235
 GameObject:
   m_ObjectHideFlags: 0
@@ -961,7 +957,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 1269062205777857839}
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &2142031473189675109
 GameObject:
   m_ObjectHideFlags: 0
@@ -990,7 +985,7 @@ Transform:
   m_GameObject: {fileID: 2142031473189675109}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.21875, z: 0}
+  m_LocalPosition: {x: 0, y: -0.875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1069,7 +1064,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.09375, y: 0.21875}
+  m_Size: {x: 0.375, y: 0.875}
   m_EdgeRadius: 0
 --- !u!233 &1608294227563107078
 HingeJoint2D:
@@ -1086,8 +1081,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_Anchor: {x: 0, y: 0.375}
+  m_ConnectedAnchor: {x: 0, y: -0.5}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1125,7 +1120,7 @@ Transform:
   m_GameObject: {fileID: 2312522001860848466}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.015625, y: 0.140625, z: 0}
+  m_LocalPosition: {x: -0.0625, y: 0.5625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1204,7 +1199,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.09375, y: 0.25}
+  m_Size: {x: 0.375, y: 1}
   m_EdgeRadius: 0
 --- !u!233 &1929041436157554215
 HingeJoint2D:
@@ -1221,8 +1216,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
+  m_Anchor: {x: 0, y: 0.4375}
+  m_ConnectedAnchor: {x: -0.0625, y: 1}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1289,7 +1284,7 @@ Transform:
   m_GameObject: {fileID: 2642492855800423895}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03125, y: 0.09375, z: 0}
+  m_LocalPosition: {x: 0.125, y: 0.375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1377,7 +1372,7 @@ Transform:
   m_GameObject: {fileID: 3334558811748013097}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.21875, z: 0}
+  m_LocalPosition: {x: 0, y: -0.875, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1456,7 +1451,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.09375, y: 0.21875}
+  m_Size: {x: 0.375, y: 0.875}
   m_EdgeRadius: 0
 --- !u!233 &7330218521314100001
 HingeJoint2D:
@@ -1473,8 +1468,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_Anchor: {x: 0, y: 0.375}
+  m_ConnectedAnchor: {x: 0, y: -0.5}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1531,11 +1526,6 @@ MonoBehaviour:
   _bloodParticlesPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
   _bloodInjuryPrefab: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
-  _camera: {fileID: 0}
-  ZOOM_SCALE: 3
-  ZOOM_PERIOD: 2.5
-  TIME_SLOW_SCALE: 0.1
-  TIME_SLOW_PERIOD: 2.5
 --- !u!1 &3766034400104914821
 GameObject:
   m_ObjectHideFlags: 0
@@ -1641,7 +1631,6 @@ MonoBehaviour:
   - {fileID: 555596037, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &3798618647601383166
 GameObject:
   m_ObjectHideFlags: 0
@@ -1834,7 +1823,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 3260019016529404278}
   _bodyPartParent: {fileID: 3334558811748013097}
-  Disconnected: 0
 --- !u!1 &5130047910531296412
 GameObject:
   m_ObjectHideFlags: 0
@@ -1862,7 +1850,7 @@ Transform:
   m_GameObject: {fileID: 5130047910531296412}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.046875, y: -0.1875, z: 0}
+  m_LocalPosition: {x: 0.1875, y: -0.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1940,7 +1928,6 @@ MonoBehaviour:
   - {fileID: -37758911, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &5135806649274438353
 GameObject:
   m_ObjectHideFlags: 0
@@ -1969,7 +1956,7 @@ Transform:
   m_GameObject: {fileID: 5135806649274438353}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.28125, z: 0}
+  m_LocalPosition: {x: 0, y: -1.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2048,7 +2035,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.125, y: 0.28125}
+  m_Size: {x: 0.5, y: 1.125}
   m_EdgeRadius: 0
 --- !u!233 &4084620789621854763
 HingeJoint2D:
@@ -2065,8 +2052,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0, y: -0.16874981}
+  m_Anchor: {x: 0, y: 0.5}
+  m_ConnectedAnchor: {x: 0, y: -0.625}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2104,7 +2091,7 @@ Transform:
   m_GameObject: {fileID: 5364982010625236671}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.375, z: 0}
+  m_LocalPosition: {x: 0, y: 1.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2183,7 +2170,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.15625, y: 0.1875}
+  m_Size: {x: 0.625, y: 0.75}
   m_EdgeRadius: 0
 --- !u!233 &7482340591861958740
 HingeJoint2D:
@@ -2200,8 +2187,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28125}
+  m_Anchor: {x: 0, y: -0.375}
+  m_ConnectedAnchor: {x: 0, y: 1.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2406,7 +2393,6 @@ MonoBehaviour:
   _checksPerSegment: 5
   _slowDownRate: 25
   _lockedInStrength: 2
-  _velocityCap: 0
 --- !u!114 &2116045648316742640
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2438,7 +2424,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2766,7 +2752,6 @@ MonoBehaviour:
   - {fileID: -821610181, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &5703751071525328774
 GameObject:
   m_ObjectHideFlags: 0
@@ -2873,7 +2858,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 3549072274190681309}
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &5809819795515385918
 GameObject:
   m_ObjectHideFlags: 0
@@ -2902,7 +2886,7 @@ Transform:
   m_GameObject: {fileID: 5809819795515385918}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.28125, z: 0}
+  m_LocalPosition: {x: 0, y: -1.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2981,7 +2965,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.125, y: 0.28125}
+  m_Size: {x: 0.5, y: 1.125}
   m_EdgeRadius: 0
 --- !u!233 &999079417944806221
 HingeJoint2D:
@@ -2998,8 +2982,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0, y: -0.15625}
+  m_Anchor: {x: 0, y: 0.5}
+  m_ConnectedAnchor: {x: 0, y: -0.625}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3115,7 +3099,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 8486284808524245375}
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &6339910670592745588
 GameObject:
   m_ObjectHideFlags: 0
@@ -3143,7 +3126,7 @@ Transform:
   m_GameObject: {fileID: 6339910670592745588}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.015625, y: -0.140625, z: 0}
+  m_LocalPosition: {x: 0.0625, y: -0.5625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3221,7 +3204,6 @@ MonoBehaviour:
   - {fileID: 887936073, guid: e8b6059989109214b8922ca4c37806c2, type: 3}
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &6752899626085696413
 GameObject:
   m_ObjectHideFlags: 0
@@ -3250,7 +3232,7 @@ Transform:
   m_GameObject: {fileID: 6752899626085696413}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.359375, z: 0}
+  m_LocalPosition: {x: 0, y: -1.4375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3329,7 +3311,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.140625, y: 0.34375}
+  m_Size: {x: 0.5625, y: 1.375}
   m_EdgeRadius: 0
 --- !u!233 &7555552907510714460
 HingeJoint2D:
@@ -3346,8 +3328,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.203125}
+  m_Anchor: {x: 0, y: 0.625}
+  m_ConnectedAnchor: {x: 0, y: -0.8125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3462,7 +3444,7 @@ Transform:
   m_GameObject: {fileID: 7438475268939317419}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.078, z: 0}
+  m_LocalPosition: {x: 0, y: 0.312, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3628,7 +3610,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 5552616056135230189}
   _bodyPartParent: {fileID: 5135806649274438353}
-  Disconnected: 0
 --- !u!1 &8627073904710308404
 GameObject:
   m_ObjectHideFlags: 0
@@ -3735,7 +3716,6 @@ MonoBehaviour:
   _connectedSprites:
   - {fileID: 2214640216839201963}
   _bodyPartParent: {fileID: 0}
-  Disconnected: 0
 --- !u!1 &8704469332861012142
 GameObject:
   m_ObjectHideFlags: 0
