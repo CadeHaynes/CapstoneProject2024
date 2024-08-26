@@ -201,3 +201,10 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 192
   minimumBreakVelocity: 2.5
+  breakSound:
+    Guid:
+      Data1: 864365989
+      Data2: 1283803255
+      Data3: 597167532
+      Data4: -591859523
+    Path: event:/Glass-Window-Break
