@@ -232,7 +232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21874994}
+  m_ConnectedAnchor: {x: -0.015626479, y: 0.21875012}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -601,7 +601,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.171875}
+  m_ConnectedAnchor: {x: 0.0000012256205, y: -0.17187352}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1087,7 +1087,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1222,7 +1222,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.24999994}
+  m_ConnectedAnchor: {x: -0.015625272, y: 0.24999976}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1474,7 +1474,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2066,7 +2066,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0, y: -0.16874999}
+  m_ConnectedAnchor: {x: 0.0000003501773, y: -0.16875148}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2201,7 +2201,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28124994}
+  m_ConnectedAnchor: {x: -0.0000018291175, y: 0.2812522}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2289,24 +2289,27 @@ MonoBehaviour:
   MinimumThreshold: 0.5
   ValidSwingingLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 33024
   ValidGrabbingLayers:
     serializedVersion: 2
-    m_Bits: 4104
+    m_Bits: 69704
   StabiliserLayers:
     serializedVersion: 2
     m_Bits: 256
-  DetectableLayers:
+  SwingingDetectableLayers:
     serializedVersion: 2
-    m_Bits: 4360
-  MaximumDistance: 100
-  MaximumSwingForce: 2.5
+    m_Bits: 33024
+  GrabbingDetectableLayers:
+    serializedVersion: 2
+    m_Bits: 102728
+  MaximumDistance: 40
+  MaximumSwingForce: 6
   ExtensionRetractionZone: 60
-  ExtensionRetractionSpeed: 2.5
-  PerpendicularLaunchForce: 6.125
-  ParallelLaunchForce: 6.125
+  ExtensionRetractionSpeed: 3.5
+  PerpendicularLaunchForce: 8
+  ParallelLaunchForce: 8
   MaximumMoveForce: 2.5
-  MaximumLaunchForce: 12.5
+  MaximumLaunchForce: 5
   SlowDownRate: 12.5
   LockedInStrength: 2
   MinimumFrequency: 2
@@ -2999,7 +3002,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0, y: -0.15625}
+  m_ConnectedAnchor: {x: 0.000001475215, y: -0.15624683}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3347,7 +3350,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.203125}
+  m_ConnectedAnchor: {x: 0.000000026077032, y: -0.20312318}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
