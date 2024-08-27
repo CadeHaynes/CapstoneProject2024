@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using FMODUnity;
 
 namespace Player
 {
@@ -34,6 +35,10 @@ namespace Player
         private ConstantForce2D _constantForce;
 
         private Vector2 _appliedForce;
+
+        //Fmod sounds
+        [SerializeField] private EventReference tentGrabSound, tentShootSound;
+
 
         private void Awake()
         {
@@ -78,6 +83,8 @@ namespace Player
 
                     if (_playerState.SwingConnected)
                     {
+                        //Play Sound
+                        AudioManager.instance.PlayOneShot(tentGrabSound, this.transform.position);
                         ActivateHook();
                         _playerState.AwaitingSwingConnection = false;
                     }
@@ -138,6 +145,8 @@ namespace Player
                 _playerState.Swinging = true;
                 _playerState.AwaitingSwingConnection = true;
                 _drawer.ToggleRenderer(true);
+                //Play Sound
+                AudioManager.instance.PlayOneShot(tentShootSound, this.transform.position);
             }
         }
 

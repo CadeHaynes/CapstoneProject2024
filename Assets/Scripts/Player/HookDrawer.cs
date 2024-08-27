@@ -46,7 +46,6 @@ namespace Player
 
                 _lineRenderer.SetPosition(i, currentPosition);
             }
-
             return _straighten = _lineRenderer.GetPosition(_resolution - 1).x == endPos.x;
         }
 
