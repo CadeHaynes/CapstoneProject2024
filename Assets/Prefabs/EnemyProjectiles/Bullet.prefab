@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6902562367312911884}
   - component: {fileID: 6164492118337409313}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: BulletSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -395,7 +395,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3

@@ -59,3 +59,6 @@ TagManager:
   - name: Indicator
     uniqueID: 3289206901
     locked: 0
+  - name: PixelSplats
+    uniqueID: 1873694581
+    locked: 0

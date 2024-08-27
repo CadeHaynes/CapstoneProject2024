@@ -7,7 +7,7 @@ public class PlayerCamera : MonoBehaviour
     [SerializeField] private Transform target;
     [SerializeField] private float smoothingSpeed = 0.125f;
     [SerializeField] private Vector3 offset;
-    [SerializeField] private readonly float SIZE = 25.0f;
+    [SerializeField] private float SIZE = 5.0f;
     private Camera _camera;
     private float _timeStartedZoom = 0.0f;
     private float _zoomPeriod = 0.0f;

@@ -536,8 +536,8 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 1
   HasPlatforms: 1
-  sourceProjectPath: ../../FMOD Studio/blunt-force-fmod/blunt-force-fmod.fspro
-  sourceBankPath: ../../FMOD Studio/blunt-force-fmod/Build
+  sourceProjectPath: FMOD/blunt-force-fmod/blunt-force-fmod.fspro
+  sourceBankPath: FMOD/blunt-force-fmod/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
