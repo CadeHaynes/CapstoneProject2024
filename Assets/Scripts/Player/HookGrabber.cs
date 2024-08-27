@@ -100,7 +100,7 @@ namespace Player
                 FireStabilisers();
             }
 
-            if (_inputReader.InputData.GrabPressed)
+            if (_inputReader.InputData.GrabPressed && !_playerState.GrabConnected)
             {
                 DetectSurface();
             }
@@ -128,20 +128,17 @@ namespace Player
                         _playerState.AwaitingGrabConnection = false;
                     }
                 }
-            }
-        }
 
-        private void FixedUpdate()
-        {
-            if (_playerState.GrabConnected)
-            {
-                _drawer.DrawHook(transform.position, _connectionPoint.position);
-                ApplyMovementForce();
-                ManageHeldGun();
-
-                if (_constantForce.force.magnitude > 0.0f)
+                if (_playerState.GrabConnected)
                 {
-                    _playerHazardController.Detach();
+                    _drawer.DrawHook(transform.position, _connectionPoint.position);
+                    ApplyMovementForce();
+                    ManageHeldGun();
+
+                    if (_constantForce.force.magnitude > 0.0f)
+                    {
+                        _playerHazardController.Detach();
+                    }
                 }
             }
         }
