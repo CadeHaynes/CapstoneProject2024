@@ -12,6 +12,15 @@ namespace BodyInjuries
         private bool _injureOnNextUpdate = false;
         private bool _logsEnabled = false;
 
+        public void Start()
+        {
+            for (int i = 0; i < _bodySprites.Length; i++)
+            {
+                if (_bodySprites[i] == null)
+                    Debug.LogError("BodySprite in BodyInjuries of " + gameObject.name + " is null!");
+            }
+        }
+
         public int Injure()
         {
             /*
@@ -23,7 +32,12 @@ namespace BodyInjuries
 
             for (int attempts = 0; attempts < 30; attempts++)
             {
-                int injuryResult = _bodySprites[Random.Range(0, _bodySprites.Length)].Injure();
+                BodySprite spriteToInjure = _bodySprites[Random.Range(0, _bodySprites.Length)];
+                if (spriteToInjure == null)
+                {
+                    continue;
+                }
+                int injuryResult = spriteToInjure.Injure();
                 switch (injuryResult)
                 {
                     case 0:
