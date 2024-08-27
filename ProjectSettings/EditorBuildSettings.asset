@@ -6,13 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Test Scenes/CadeMainMenuScene.unity
-    guid: 70beef90bd9eb86469bf1bd953812268
+    path: Assets/Scenes/SplashScreen.unity
+    guid: eb7acefac4e619246b5121fcd447fc53
   - enabled: 1
-    path: Assets/Scenes/Level AT.unity
-    guid: a6cbb06ca2394c9458b1668ca079499c
-  - enabled: 1
-    path: Assets/Scenes/MattsTestLevel.unity
-    guid: 4026fec14af4de94ba6cf95f7d80c4bf
+    path: Assets/Scenes/ArtReady.unity
+    guid: f74b08e445b9832478744ee47f7bf9f7
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

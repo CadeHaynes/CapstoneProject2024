@@ -15,7 +15,7 @@ public class RuntimeControl : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Q))
         {
-            SceneManager.LoadScene("CadeMainMenuScene");
+            SceneManager.LoadScene("SplashScreen");
         }
     }
 }
