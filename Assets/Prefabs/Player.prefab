@@ -1528,9 +1528,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dcea95afddd24fec99c37ecd34cbc6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _bloodParticlesPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  _bloodStandardPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  _bloodContinuousPrefab: {fileID: 3111506339504481769, guid: d9f1d9748b2bc436f9b6130536ed8732, type: 3}
   _bloodInjuryPrefab: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
+  _bloodSplatPrefabs:
+  - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
+  - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
+  - {fileID: 35273300046720531, guid: 2390aefdd81614d8cb02cae5b87c66df, type: 3}
+  - {fileID: 1765419920006499318, guid: f8777db830bc147ef8a08eb9b754d622, type: 3}
+  - {fileID: 1324863480011455432, guid: f4e840801024c4ed8bc8cab5ed62ac24, type: 3}
+  - {fileID: 2759895586568850487, guid: 3f3b5cba06bdd4ccf8a3688ee3c1f9a7, type: 3}
+  - {fileID: 8004907575545867753, guid: d0d17ff0da3304aec8ab426a845774c6, type: 3}
+  - {fileID: 5248627084805038720, guid: 54ab56001f27a4076bd0bec578d891cf, type: 3}
+  - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
+  - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
   _camera: {fileID: 0}
   ZOOM_SCALE: 3
   ZOOM_PERIOD: 2.5
