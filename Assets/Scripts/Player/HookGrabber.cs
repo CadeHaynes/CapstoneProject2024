@@ -58,7 +58,7 @@ namespace Player
             _stabiliserConnectionPoints = new List<Vector2>();
 
             _validObjectLayers = _stats.ValidGrabbingLayers;
-            _detectableLayers = _stats.DetectableLayers;
+            _detectableLayers = _stats.GrabbingDetectableLayers;
             _stabilisierLayers = _stats.StabiliserLayers;
 
             _maximumDistance = _stats.MaximumDistance;

@@ -21,7 +21,8 @@ namespace Player
         [SerializeField] public LayerMask ValidSwingingLayers;
         [SerializeField] public LayerMask ValidGrabbingLayers;
         [SerializeField] public LayerMask StabiliserLayers;
-        [SerializeField] public LayerMask DetectableLayers;
+        [SerializeField] public LayerMask SwingingDetectableLayers;
+        [SerializeField] public LayerMask GrabbingDetectableLayers;
 
         [Header("Generic Hook Settings")]
         [SerializeField] public float MaximumDistance;

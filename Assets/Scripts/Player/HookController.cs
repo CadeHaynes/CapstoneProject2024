@@ -48,7 +48,7 @@ namespace Player
             _constantForce = GetComponent<ConstantForce2D>();
 
             _validConnectionLayers = _stats.ValidSwingingLayers;
-            _detectableLayers = _stats.DetectableLayers;
+            _detectableLayers = _stats.SwingingDetectableLayers;
 
             _maximumDistance = _stats.MaximumDistance;
             _maximumSwingForce = _stats.MaximumSwingForce;
