@@ -18,7 +18,7 @@ public class BreakOnContact : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.GetComponent<Rigidbody2D>().velocity.magnitude >= minimumBreakVelocity)
+        if (collision.relativeVelocity.magnitude >= minimumBreakVelocity)
         {
             if (UnityExtensions.IsInLayerMask(breakingLayers, collision.gameObject.layer))
             {

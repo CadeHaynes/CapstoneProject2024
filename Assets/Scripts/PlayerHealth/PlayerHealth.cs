@@ -13,7 +13,7 @@ namespace PlayerHealth
 		 * _uiRagdoll is tracked in order to visually apply injuries. _uiRagdoll is not required.
 		 * _healthBar is the temporary health bar displayed in the UI.
 		 */
-		private const float MAX_HEALTH = 1000.0f;
+		private const float MAX_HEALTH = 2000.0f;
 		private const float HEALTH_INJURY_STEP = 25.0f;
 		private float _health = MAX_HEALTH;
 		private float _lastInjuryHealthValue = MAX_HEALTH;

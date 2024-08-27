@@ -282,7 +282,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.45, y: 0.25}
+  m_Size: {x: 0.125, y: 0.125}
   m_EdgeRadius: 0
 --- !u!50 &4873315677525569238
 Rigidbody2D:
@@ -323,7 +323,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b60c2738602f04dc2adff9de6bf7adb4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _knockbackForce: 2500
+  _knockbackForce: 1250
   _hazard: {fileID: 78839223933040006}
 --- !u!1 &6626652891726540516
 GameObject:
@@ -424,5 +424,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.25, y: 0.25}
   m_EdgeRadius: 0
