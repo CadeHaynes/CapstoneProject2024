@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{092c0706-bed1-4636-82ef-4624e2f00af5}">
+		<property name="assetPath">
+			<value>Glass-Breaking-Sound-Effects/Break/Window Break 3.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>5.3351458333333337</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fdaeccfd-4354-4238-b8ce-eebafe91818b}</destination>
+		</relationship>
+	</object>
+</objects>

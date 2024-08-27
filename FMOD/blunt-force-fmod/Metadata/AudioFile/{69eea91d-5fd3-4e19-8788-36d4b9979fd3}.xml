@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{69eea91d-5fd3-4e19-8788-36d4b9979fd3}">
+		<property name="assetPath">
+			<value>gunshot.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>24</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.8079999999999998</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fdaeccfd-4354-4238-b8ce-eebafe91818b}</destination>
+		</relationship>
+	</object>
+</objects>
