@@ -232,7 +232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21874994}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1222,7 +1222,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.24999994}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2201,7 +2201,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28124994}
+  m_ConnectedAnchor: {x: 0, y: 0.28125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2289,24 +2289,27 @@ MonoBehaviour:
   MinimumThreshold: 0.5
   ValidSwingingLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 33024
   ValidGrabbingLayers:
     serializedVersion: 2
-    m_Bits: 4104
+    m_Bits: 69704
   StabiliserLayers:
     serializedVersion: 2
     m_Bits: 256
-  DetectableLayers:
+  SwingingDetectableLayers:
     serializedVersion: 2
-    m_Bits: 4360
-  MaximumDistance: 100
-  MaximumSwingForce: 2.5
+    m_Bits: 33024
+  GrabbingDetectableLayers:
+    serializedVersion: 2
+    m_Bits: 102728
+  MaximumDistance: 40
+  MaximumSwingForce: 6
   ExtensionRetractionZone: 60
-  ExtensionRetractionSpeed: 2.5
-  PerpendicularLaunchForce: 6.125
-  ParallelLaunchForce: 6.125
+  ExtensionRetractionSpeed: 3.5
+  PerpendicularLaunchForce: 8
+  ParallelLaunchForce: 8
   MaximumMoveForce: 2.5
-  MaximumLaunchForce: 12.5
+  MaximumLaunchForce: 5
   SlowDownRate: 12.5
   LockedInStrength: 2
   MinimumFrequency: 2
@@ -2368,6 +2371,20 @@ MonoBehaviour:
   _extensionRetractionSpeed: 10
   _perpendicularLaunchForce: 25
   _parallelLaunchForce: 25
+  tentGrabSound:
+    Guid:
+      Data1: -1304982225
+      Data2: 1145533613
+      Data3: 1582959750
+      Data4: 1888091660
+    Path: event:/Tentacle-Grab
+  tentShootSound:
+    Guid:
+      Data1: 1521205172
+      Data2: 1137001521
+      Data3: 1566627755
+      Data4: 1932227842
+    Path: event:/Tentacle-Shoot
 --- !u!114 &2736652260182346109
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2407,6 +2424,20 @@ MonoBehaviour:
   _slowDownRate: 25
   _lockedInStrength: 2
   _velocityCap: 0
+  tentGrabSound:
+    Guid:
+      Data1: -1304982225
+      Data2: 1145533613
+      Data3: 1582959750
+      Data4: 1888091660
+    Path: event:/Tentacle-Grab
+  tentShootSound:
+    Guid:
+      Data1: 1521205172
+      Data2: 1137001521
+      Data3: 1566627755
+      Data4: 1932227842
+    Path: event:/Tentacle-Shoot
 --- !u!114 &2116045648316742640
 MonoBehaviour:
   m_ObjectHideFlags: 0
