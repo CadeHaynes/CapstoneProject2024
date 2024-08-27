@@ -14,6 +14,7 @@ namespace Enemy
         [SerializeField] private GameObject bloodParticles;
         [SerializeField] private GameObject bloodInjuryParticles;
         [SerializeField] private BodyInjuries.BodyInjuries bodyInjuries;
+        [SerializeField] private GameObject[] _bloodSplatPrefabs;
         private const int INJURY_COUNT = 12;
 
         public void SprayBlood()
@@ -28,9 +29,15 @@ namespace Enemy
 
         public void DeathEffects()
         {
+            BloodSplat();
             SprayInjuryBlood();
             for (int i = 0; i < INJURY_COUNT; i++)
                 bodyInjuries.Injure();
+        }
+
+        public void BloodSplat()
+        {
+            Instantiate(_bloodSplatPrefabs[Random.Range(0, _bloodSplatPrefabs.Length)], transform.position, Quaternion.identity);
         }
     }
 }
