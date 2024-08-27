@@ -2301,7 +2301,7 @@ MonoBehaviour:
   MinimumThreshold: 0.5
   ValidSwingingLayers:
     serializedVersion: 2
-    m_Bits: 33024
+    m_Bits: 256
   ValidGrabbingLayers:
     serializedVersion: 2
     m_Bits: 69704
@@ -2321,7 +2321,7 @@ MonoBehaviour:
   PerpendicularLaunchForce: 8
   ParallelLaunchForce: 8
   MaximumMoveForce: 2.5
-  MaximumLaunchForce: 5
+  MaximumLaunchForce: 10
   SlowDownRate: 12.5
   LockedInStrength: 2
   MinimumFrequency: 2

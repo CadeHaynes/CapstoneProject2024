@@ -20,7 +20,7 @@ public class BreakOnContact : MonoBehaviour
     {
         if (collision.gameObject.GetComponent<Rigidbody2D>().velocity.magnitude >= minimumBreakVelocity)
         {
-            if ((breakingLayers & (1 << collision.gameObject.layer)) != 0)
+            if (UnityExtensions.IsInLayerMask(breakingLayers, collision.gameObject.layer))
             {
                 exploder.explode();
                 AudioManager.instance.PlayOneShot(breakSound, this.transform.position);
