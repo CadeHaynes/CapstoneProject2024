@@ -4440,6 +4440,7 @@ GameObject:
   - component: {fileID: 1199229260}
   - component: {fileID: 1199229262}
   - component: {fileID: 1199229261}
+  - component: {fileID: 1199229264}
   m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
@@ -4556,6 +4557,19 @@ Transform:
   - {fileID: 623195074}
   m_Father: {fileID: 763946781}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1199229264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1199229259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2472ff6a768d16b4ea6f8a28a3ee6a79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rotationSpeed: 40
 --- !u!1 &1209653979
 GameObject:
   m_ObjectHideFlags: 0
@@ -6293,7 +6307,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 21300000, guid: a8abc489211f3cb45aed71059aa67bae, type: 3}
+  m_Sprite: {fileID: 21300000, guid: addb943c00ab6f442a286cfd1627d9bb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6313,8 +6327,8 @@ Transform:
   m_GameObject: {fileID: 1644756726}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.07, y: 1.91, z: 0}
-  m_LocalScale: {x: 0.22813201, y: 0.22813201, z: 0.22813201}
+  m_LocalPosition: {x: 0.27, y: 2, z: 0}
+  m_LocalScale: {x: 0.16788234, y: 0.16788234, z: 0.16788234}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
