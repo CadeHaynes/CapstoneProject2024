@@ -230,3 +230,17 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   _progressionSpeed: 5
+  tentGrabSound:
+    Guid:
+      Data1: -1304982225
+      Data2: 1145533613
+      Data3: 1582959750
+      Data4: 1888091660
+    Path: event:/Tentacle-Grab
+  tentShootSound:
+    Guid:
+      Data1: 1521205172
+      Data2: 1137001521
+      Data3: 1566627755
+      Data4: 1932227842
+    Path: event:/Tentacle-Shoot

@@ -3,6 +3,7 @@ using PlayerHealth;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 namespace Player
 {
@@ -28,6 +29,7 @@ namespace Player
         [SerializeField] private float _slowDownRate;
         [SerializeField] private float _lockedInStrength;
         [SerializeField] private float _velocityCap;
+        [SerializeField] private bool _stabilised;
 
         private InputReader _inputReader;
         private StateManager _playerState;
@@ -42,6 +44,9 @@ namespace Player
         private Rigidbody2D _connectedRB;
         private ConstantForce2D _connectedCF;
         private List<Vector2> _stabiliserConnectionPoints;
+        //Fmod sounds
+        [SerializeField] private EventReference tentGrabSound, tentShootSound;
+
 
         private void Awake()
         {
@@ -70,6 +75,7 @@ namespace Player
             _checksPerSegment = _stats.ChecksPerSegment;
             _slowDownRate = _stats.SlowDownRate;
             _lockedInStrength = _stats.LockedInStrength;
+            _stabilised = false;
         }
 
         private void Start()
@@ -88,6 +94,7 @@ namespace Player
             if (!_inputReader.InputData.LockPressed && !_inputReader.InputData.LockHeld)
             {
                 ToggleJoint(false);
+                _stabilised = false;
             }
 
             if (_springJoint.enabled && _springJoint.frequency < _maximumFrequency)
@@ -125,6 +132,8 @@ namespace Player
 
                     if (_playerState.GrabConnected)
                     {
+                        //Play Sound
+                        AudioManager.instance.PlayOneShot(tentGrabSound, this.transform.position);
                         _playerState.AwaitingGrabConnection = false;
                     }
                 }
@@ -197,6 +206,8 @@ namespace Player
                     }
                 }
 
+                //Play Sound
+                AudioManager.instance.PlayOneShot(tentShootSound, this.transform.position);
                 _stabiliserConnectionPoints.Add(closestPoint);
             }
         }
@@ -216,7 +227,13 @@ namespace Player
                     draw.FireHook(transform.position, _stabiliserConnectionPoints[index]);
                 }
                 index++;
+                if (!_stabilised)
+                {
+                    //Play Sound
+                    AudioManager.instance.PlayOneShot(tentGrabSound, this.transform.position);
+                }
             }
+            _stabilised = true;
         }
 
         private void UpdateConnectionPoint(Vector2 position)
@@ -242,6 +259,8 @@ namespace Player
                 _playerState.Grabbing = true;
                 _drawer.ToggleRenderer(true);
             }
+            //Play Sound
+            AudioManager.instance.PlayOneShot(tentShootSound, this.transform.position);
         }
 
         private void DeactivateHook()

@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 namespace Enemy
 {
@@ -25,6 +26,9 @@ namespace Enemy
         [SerializeField] bool randBulletSpread = false; //determines if randomized bullet spread is used
         //private Vector2 previousBulletDirection;
 
+
+        //gunshot sound ref
+        [SerializeField] private EventReference gunshotSound;
         public float FireRate
         {
             get
@@ -82,6 +86,9 @@ namespace Enemy
                     GameObject bulletClone = Instantiate(bullet, barrelPos.position, barrelPos.rotation);
                     //bulletClone.SetActive(true);
                     Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
+                    
+                    //play sound
+                     AudioManager.instance.PlayOneShot(gunshotSound, this.transform.position);
 
                     if (isPlayer) bullet.layer = LayerMask.NameToLayer("PlayerProjectile");
                     else bullet.layer = LayerMask.NameToLayer("Enemy");
