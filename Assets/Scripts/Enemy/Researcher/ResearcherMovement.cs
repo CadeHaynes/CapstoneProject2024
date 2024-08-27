@@ -25,10 +25,16 @@ namespace Enemy
         public bool activeCD = true;
         float moveCD = 0.1f;
         float currentCD = 0;
+        Rigidbody2D frontFootRb;
+        Rigidbody2D backFootRb;
+        PhysicsMaterial2D mat;
 
         void Start()
         {
             speed *= transform.localScale.x;
+            frontFootRb = GameObject.Find("Researcher_Body/Researcher_UpperLeg/Researcher_LowerLeg/Researcher_Foot").GetComponent<Rigidbody2D>();
+            backFootRb = GameObject.Find("Researcher_Body/Researcher_UpperLeg1/Researcher_LowerLeg1/Researcher_Foot1").GetComponent<Rigidbody2D>();
+            mat = frontFootRb.sharedMaterial;
         }
 
         void FixedUpdate()
@@ -102,6 +108,17 @@ namespace Enemy
             else
             {
                 anim.SetBool("isRunning", false);
+            }
+
+            if (activeTriggered && frontFootRb && backFootRb)
+            {
+                frontFootRb.sharedMaterial = mat;
+                backFootRb.sharedMaterial = mat;
+            }
+            else if (!activeTriggered && frontFootRb && backFootRb)
+            {
+                frontFootRb.sharedMaterial = null;
+                backFootRb.sharedMaterial = null;
             }
         }
 
