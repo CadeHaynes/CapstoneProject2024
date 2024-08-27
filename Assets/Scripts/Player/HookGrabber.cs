@@ -63,7 +63,7 @@ namespace Player
             _stabiliserConnectionPoints = new List<Vector2>();
 
             _validObjectLayers = _stats.ValidGrabbingLayers;
-            _detectableLayers = _stats.DetectableLayers;
+            _detectableLayers = _stats.GrabbingDetectableLayers;
             _stabilisierLayers = _stats.StabiliserLayers;
 
             _maximumDistance = _stats.MaximumDistance;
@@ -107,7 +107,7 @@ namespace Player
                 FireStabilisers();
             }
 
-            if (_inputReader.InputData.GrabPressed)
+            if (_inputReader.InputData.GrabPressed && !_playerState.GrabConnected)
             {
                 DetectSurface();
             }
@@ -137,20 +137,17 @@ namespace Player
                         _playerState.AwaitingGrabConnection = false;
                     }
                 }
-            }
-        }
 
-        private void FixedUpdate()
-        {
-            if (_playerState.GrabConnected)
-            {
-                _drawer.DrawHook(transform.position, _connectionPoint.position);
-                ApplyMovementForce();
-                ManageHeldGun();
-
-                if (_constantForce.force.magnitude > 0.0f)
+                if (_playerState.GrabConnected)
                 {
-                    _playerHazardController.Detach();
+                    _drawer.DrawHook(transform.position, _connectionPoint.position);
+                    ApplyMovementForce();
+                    ManageHeldGun();
+
+                    if (_constantForce.force.magnitude > 0.0f)
+                    {
+                        _playerHazardController.Detach();
+                    }
                 }
             }
         }
@@ -318,7 +315,7 @@ namespace Player
         {
             float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
-            Vector2 appliedForce = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumLaunchForce * Mathf.Clamp(massDifference, 0, Mathf.Abs(massDifference));
+            Vector2 appliedForce = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumLaunchForce;
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
         }

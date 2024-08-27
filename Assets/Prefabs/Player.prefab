@@ -166,7 +166,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -225,7 +225,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 637657120180262662}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6666796512936363278}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -290,7 +290,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 4
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -301,7 +301,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -535,7 +535,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -594,7 +594,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 1345473643178367618}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6666796512936363278}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -1021,7 +1021,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -1080,7 +1080,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 2142031473189675109}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 5450298933017918813}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -1156,7 +1156,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -1215,7 +1215,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 2312522001860848466}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6666796512936363278}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -1408,7 +1408,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -1467,7 +1467,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 3334558811748013097}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 5758444721770652907}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -2000,7 +2000,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -2059,7 +2059,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 5135806649274438353}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6338361201539385254}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -2135,7 +2135,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -2194,7 +2194,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 5364982010625236671}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6666796512936363278}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -2289,24 +2289,27 @@ MonoBehaviour:
   MinimumThreshold: 0.5
   ValidSwingingLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 33024
   ValidGrabbingLayers:
     serializedVersion: 2
-    m_Bits: 4104
+    m_Bits: 69704
   StabiliserLayers:
     serializedVersion: 2
     m_Bits: 256
-  DetectableLayers:
+  SwingingDetectableLayers:
     serializedVersion: 2
-    m_Bits: 4360
-  MaximumDistance: 100
-  MaximumSwingForce: 2.5
-  ExtensionRetractionZone: 7.5
-  ExtensionRetractionSpeed: 2.5
-  PerpendicularLaunchForce: 6.125
-  ParallelLaunchForce: 6.125
+    m_Bits: 33024
+  GrabbingDetectableLayers:
+    serializedVersion: 2
+    m_Bits: 102728
+  MaximumDistance: 40
+  MaximumSwingForce: 6
+  ExtensionRetractionZone: 60
+  ExtensionRetractionSpeed: 3.5
+  PerpendicularLaunchForce: 8
+  ParallelLaunchForce: 8
   MaximumMoveForce: 2.5
-  MaximumLaunchForce: 12.5
+  MaximumLaunchForce: 5
   SlowDownRate: 12.5
   LockedInStrength: 2
   MinimumFrequency: 2
@@ -2961,7 +2964,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -3020,7 +3023,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 5809819795515385918}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 2180309520012148148}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
@@ -3309,7 +3312,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
@@ -3368,7 +3371,7 @@ HingeJoint2D:
   m_GameObject: {fileID: 6752899626085696413}
   m_Enabled: 1
   serializedVersion: 4
-  m_EnableCollision: 0
+  m_EnableCollision: 1
   m_ConnectedRigidBody: {fileID: 6666796512936363278}
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
