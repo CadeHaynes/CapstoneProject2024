@@ -315,7 +315,7 @@ namespace Player
         {
             float massDifference = _playerState.Locked ? _lockedInStrength * _connectedRB.mass : _forceCalculator.PlayerMass - _connectedRB.mass;
 
-            Vector2 appliedForce = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumLaunchForce * Mathf.Clamp(massDifference, 0, Mathf.Abs(massDifference));
+            Vector2 appliedForce = _forceCalculator.GrabForceScaler * _crosshairController.AimDirection * _maximumLaunchForce;
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
         }
