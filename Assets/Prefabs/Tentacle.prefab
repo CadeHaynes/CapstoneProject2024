@@ -152,7 +152,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _resolution: 40
-  _straightenSpeed: 20
+  _straightenSpeed: 5
   _hookShape:
     serializedVersion: 2
     m_Curve:
@@ -204,7 +204,7 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  _startingSize: 2
+  _startingSize: 0.5
   _progressionCurve:
     serializedVersion: 2
     m_Curve:
@@ -230,17 +230,3 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   _progressionSpeed: 5
-  tentGrabSound:
-    Guid:
-      Data1: -1304982225
-      Data2: 1145533613
-      Data3: 1582959750
-      Data4: 1888091660
-    Path: event:/Tentacle-Grab
-  tentShootSound:
-    Guid:
-      Data1: 1521205172
-      Data2: 1137001521
-      Data3: 1566627755
-      Data4: 1932227842
-    Path: event:/Tentacle-Shoot
