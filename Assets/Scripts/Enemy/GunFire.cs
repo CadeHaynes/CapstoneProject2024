@@ -90,8 +90,8 @@ namespace Enemy
                     //play sound
                      AudioManager.instance.PlayOneShot(gunshotSound, this.transform.position);
 
-                    if (isPlayer) bullet.layer = LayerMask.NameToLayer("PlayerProjectile");
-                    else bullet.layer = LayerMask.NameToLayer("Enemy");
+                    if (isPlayer) bulletClone.layer = LayerMask.NameToLayer("PlayerProjectile");
+                    else bulletClone.layer = LayerMask.NameToLayer("Enemy");
 
                     //randomizes the bullet spread by 10% if randBulletSpread is enabled
                     float finalBulletSpeed;
