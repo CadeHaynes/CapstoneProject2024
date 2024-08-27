@@ -86,7 +86,7 @@ namespace Enemy
                     || ((!floorTrigger.overlap || wallTrigger.overlap || interactableTrigger.overlap) && balancer.flipped && speed < 0))) //This line is the opposite of above (moving left and has been flipped, making him currently face to the left) 
                 {
                     speed *= -1;
-                    rb.gameObject.transform.position += new Vector3(0, 1, 0); //this is to minimise his foot from clipping into the ground upon flipping.
+                    rb.gameObject.transform.position += new Vector3(0, 1 * gameObject.transform.lossyScale.x, 0); //this is to minimise his foot from clipping into the ground upon flipping.
                     floorTrigger.offset.x *= -1;
                     wallTrigger.offset.x *= -1;
                     interactableTrigger.offset.x *= -1;

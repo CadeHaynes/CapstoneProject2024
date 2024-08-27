@@ -1052,6 +1052,7 @@ MonoBehaviour:
   bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
   bloodInjuryParticles: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   bodyInjuries: {fileID: 1161530638190742227}
+  _bloodSplatPrefabs: []
 --- !u!1 &1956648897900103799
 GameObject:
   m_ObjectHideFlags: 0
@@ -3596,7 +3597,7 @@ MonoBehaviour:
   anim: {fileID: 3838413767441350106}
   rb: {fileID: 2254837327425858409}
   speed: 250
-  activeRadius: 10
+  activeRadius: 5
   radiusLayerMask:
     serializedVersion: 2
     m_Bits: 192
@@ -4081,7 +4082,7 @@ MonoBehaviour:
   balancer: {fileID: 1662570116665958719}
   layerMask:
     serializedVersion: 2
-    m_Bits: 4096
+    m_Bits: 4296
   offset: {x: 7, y: -2, z: 0}
   overlap: 0
 --- !u!1 &8194992357936573630
