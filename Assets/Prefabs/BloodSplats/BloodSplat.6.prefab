@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5772509021101800759
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 938060134166519766, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 32
+      objectReference: {fileID: 0}
+    - target: {fileID: 938060134166519766, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 32
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 56.151684
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.7558613
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976541669630416578, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6381737351228972560, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 259f581e1473b11439a76b417bc00c4f, type: 3}
+    - target: {fileID: 8525609000876142848, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_Name
+      value: BloodSplat.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8995923199357290420, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1389082958, guid: d37ece6c4eb0c084f9a7e5c47d55238e, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de42ae3b79ab548a4b9715fef1443362, type: 3}
