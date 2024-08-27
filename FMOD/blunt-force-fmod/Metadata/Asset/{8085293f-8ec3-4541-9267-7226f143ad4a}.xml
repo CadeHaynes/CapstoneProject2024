@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EncodableAsset" id="{8085293f-8ec3-4541-9267-7226f143ad4a}">
+		<property name="assetPath">
+			<value>Glass-Breaking-Sound-Effects/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fdaeccfd-4354-4238-b8ce-eebafe91818b}</destination>
+		</relationship>
+	</object>
+</objects>
