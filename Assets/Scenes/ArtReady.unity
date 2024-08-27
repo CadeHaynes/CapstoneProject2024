@@ -1536251,6 +1536251,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 159621403209830367, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
+      propertyPath: _camera
+      value: 
+      objectReference: {fileID: 7620912596781824083}
     - target: {fileID: 999079417944806221, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 0.000001475215
@@ -1594409,6 +1594413,17 @@ MonoBehaviour:
     mipBias: 0
     varianceClampScale: 0.9
     contrastAdaptiveSharpening: 0
+--- !u!114 &7620912596781824083 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6880136149369592031, guid: a633909367b8d28448d6c4ce603e4ff1, type: 3}
+  m_PrefabInstance: {fileID: 7620912596781824080}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7620912596781824081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3ef3c8ff6afd2540b6030d3dce6bb70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
