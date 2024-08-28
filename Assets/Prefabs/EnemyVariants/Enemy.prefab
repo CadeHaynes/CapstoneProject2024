@@ -3563,7 +3563,7 @@ MonoBehaviour:
   enemyDamageSensor: {fileID: 6270586908659933834}
   enemyHealthEffects: {fileID: 1393590018007467794}
   maxSeverity: 15
-  minSpeed: 2.5
+  minSpeed: 5
 --- !u!114 &1393590018007467794
 MonoBehaviour:
   m_ObjectHideFlags: 0

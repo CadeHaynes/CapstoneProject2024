@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7814424123790244457}
   - component: {fileID: 5155300397610792838}
-  - component: {fileID: 3585586349513665130}
   m_Layer: 0
   m_Name: Emergency Light
   m_TagString: Untagged
@@ -89,19 +88,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &3585586349513665130
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3237433614391449124}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2472ff6a768d16b4ea6f8a28a3ee6a79, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  rotationSpeed: 100
 --- !u!1 &4586318229411531028
 GameObject:
   m_ObjectHideFlags: 0

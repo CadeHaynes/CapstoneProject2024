@@ -200,7 +200,7 @@ MonoBehaviour:
   breakingLayers:
     serializedVersion: 2
     m_Bits: 28872
-  minimumBreakVelocity: 2.5
+  minimumBreakVelocity: 5
   breakSound:
     Guid:
       Data1: 864365989

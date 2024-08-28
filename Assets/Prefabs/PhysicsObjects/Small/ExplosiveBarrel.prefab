@@ -176,7 +176,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rb: {fileID: 4636485949146328127}
-  minSpeed: 3
+  minSpeed: 5
   minSeverity: 0
   explosion: {fileID: 2402278961990260656, guid: 744de4781e54445449502f8b80341bd4, type: 3}
 --- !u!247 &3546601138015697789
