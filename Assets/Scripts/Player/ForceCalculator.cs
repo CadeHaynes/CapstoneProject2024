@@ -36,22 +36,22 @@ namespace Player
 
         private float CalculateAppliedForceScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Force.magnitude, 0, 1);
+            return Mathf.Clamp(_inputReader.InputData.SwingForce.magnitude, 0, 1);
         }
 
         private float CalculateHorizontalScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Force.x, -1, 1);
+            return Mathf.Clamp(_inputReader.InputData.SwingForce.x, -1, 1);
         }
 
         private float CalculateVerticalScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Force.y, -1, 1);
+            return Mathf.Clamp(_inputReader.InputData.SwingForce.y, -1, 1);
         }
 
         private float CalculateGrabForceScaler()
         {
-            return Mathf.Clamp(_inputReader.InputData.Move.magnitude, 0, 1);
+            return Mathf.Clamp(_inputReader.InputData.GrabForce.magnitude, 0, 1);
         }
 
         private float CalculatePlayerMass()

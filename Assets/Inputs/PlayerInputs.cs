@@ -28,34 +28,7 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
             ""id"": ""b3fe2a62-13d9-4e4b-a46b-9dddbd7e51a0"",
             ""actions"": [
                 {
-                    ""name"": ""Aim"",
-                    ""type"": ""Value"",
-                    ""id"": ""c37a8116-f644-40e8-98ed-63a9eb93e3bc"",
-                    ""expectedControlType"": ""Vector2"",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": true
-                },
-                {
-                    ""name"": ""MoveObject"",
-                    ""type"": ""Value"",
-                    ""id"": ""bc69d498-8f52-4bf1-a549-d38d9c161a80"",
-                    ""expectedControlType"": ""Vector2"",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": true
-                },
-                {
-                    ""name"": ""AddForce"",
-                    ""type"": ""Value"",
-                    ""id"": ""a95df68c-a1f9-4513-9b9f-a122acd0363e"",
-                    ""expectedControlType"": ""Vector2"",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": true
-                },
-                {
-                    ""name"": ""Swing"",
+                    ""name"": ""SwingShoot"",
                     ""type"": ""Button"",
                     ""id"": ""4a22704d-ebad-420b-93cf-922e3f20cfd5"",
                     ""expectedControlType"": ""Button"",
@@ -64,13 +37,49 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""Grab"",
+                    ""name"": ""SwingAim"",
+                    ""type"": ""Value"",
+                    ""id"": ""c37a8116-f644-40e8-98ed-63a9eb93e3bc"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""SwingForce"",
+                    ""type"": ""Value"",
+                    ""id"": ""4b543850-2c05-4365-b0a3-5bafc38da1fa"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""GrabShoot"",
                     ""type"": ""Button"",
                     ""id"": ""2a664644-43b6-442f-af26-550eb507746b"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""GrabAim"",
+                    ""type"": ""Value"",
+                    ""id"": ""bc69d498-8f52-4bf1-a549-d38d9c161a80"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""GrabForce"",
+                    ""type"": ""Value"",
+                    ""id"": ""a95df68c-a1f9-4513-9b9f-a122acd0363e"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
                 },
                 {
                     ""name"": ""Lock"",
@@ -103,45 +112,23 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""35730cf4-358d-42ea-bd16-6f4003202b49"",
-                    ""path"": ""<Gamepad>/rightStick"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Aim"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
                     ""id"": ""63bce741-6c2b-4388-950b-5a4bdca808e6"",
                     ""path"": ""<Gamepad>/rightStick"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""MoveObject"",
+                    ""action"": ""GrabAim"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
                     ""id"": ""ad670fbe-274f-4545-99d8-95b7da7aa351"",
-                    ""path"": ""<Gamepad>/leftStick"",
+                    ""path"": ""<Gamepad>/rightStick"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""AddForce"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""c0a2e4ab-6a6c-4c7d-95ad-71594cf8bbc1"",
-                    ""path"": ""<Gamepad>/rightTrigger"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Swing"",
+                    ""action"": ""GrabForce"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -159,7 +146,7 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""7fa4703f-d9be-4386-8aa0-05c883539e23"",
-                    ""path"": ""<Gamepad>/leftShoulder"",
+                    ""path"": ""<Gamepad>/dpad/down"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -170,11 +157,22 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""3045edf1-80e5-420b-a898-35d1c7a1b37b"",
-                    ""path"": ""<Gamepad>/rightShoulder"",
+                    ""path"": ""<Gamepad>/dpad/up"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
                     ""action"": ""Retract"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""2c1bd9fb-3d55-4b51-8dc1-efa8b388efa0"",
+                    ""path"": ""<Gamepad>/rightStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwingForce"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -185,18 +183,29 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Grab"",
+                    ""action"": ""GrabShoot"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""b5a8ef10-1ea1-42a9-bf32-a9c01d1bc527"",
-                    ""path"": ""<Gamepad>/buttonSouth"",
+                    ""id"": ""c0a2e4ab-6a6c-4c7d-95ad-71594cf8bbc1"",
+                    ""path"": ""<Gamepad>/rightTrigger"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Grab"",
+                    ""action"": ""SwingShoot"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""35730cf4-358d-42ea-bd16-6f4003202b49"",
+                    ""path"": ""<Gamepad>/rightStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwingAim"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -207,11 +216,12 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
 }");
         // Controller
         m_Controller = asset.FindActionMap("Controller", throwIfNotFound: true);
-        m_Controller_Aim = m_Controller.FindAction("Aim", throwIfNotFound: true);
-        m_Controller_MoveObject = m_Controller.FindAction("MoveObject", throwIfNotFound: true);
-        m_Controller_AddForce = m_Controller.FindAction("AddForce", throwIfNotFound: true);
-        m_Controller_Swing = m_Controller.FindAction("Swing", throwIfNotFound: true);
-        m_Controller_Grab = m_Controller.FindAction("Grab", throwIfNotFound: true);
+        m_Controller_SwingShoot = m_Controller.FindAction("SwingShoot", throwIfNotFound: true);
+        m_Controller_SwingAim = m_Controller.FindAction("SwingAim", throwIfNotFound: true);
+        m_Controller_SwingForce = m_Controller.FindAction("SwingForce", throwIfNotFound: true);
+        m_Controller_GrabShoot = m_Controller.FindAction("GrabShoot", throwIfNotFound: true);
+        m_Controller_GrabAim = m_Controller.FindAction("GrabAim", throwIfNotFound: true);
+        m_Controller_GrabForce = m_Controller.FindAction("GrabForce", throwIfNotFound: true);
         m_Controller_Lock = m_Controller.FindAction("Lock", throwIfNotFound: true);
         m_Controller_Extend = m_Controller.FindAction("Extend", throwIfNotFound: true);
         m_Controller_Retract = m_Controller.FindAction("Retract", throwIfNotFound: true);
@@ -276,11 +286,12 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
     // Controller
     private readonly InputActionMap m_Controller;
     private List<IControllerActions> m_ControllerActionsCallbackInterfaces = new List<IControllerActions>();
-    private readonly InputAction m_Controller_Aim;
-    private readonly InputAction m_Controller_MoveObject;
-    private readonly InputAction m_Controller_AddForce;
-    private readonly InputAction m_Controller_Swing;
-    private readonly InputAction m_Controller_Grab;
+    private readonly InputAction m_Controller_SwingShoot;
+    private readonly InputAction m_Controller_SwingAim;
+    private readonly InputAction m_Controller_SwingForce;
+    private readonly InputAction m_Controller_GrabShoot;
+    private readonly InputAction m_Controller_GrabAim;
+    private readonly InputAction m_Controller_GrabForce;
     private readonly InputAction m_Controller_Lock;
     private readonly InputAction m_Controller_Extend;
     private readonly InputAction m_Controller_Retract;
@@ -288,11 +299,12 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
     {
         private @PlayerInputs m_Wrapper;
         public ControllerActions(@PlayerInputs wrapper) { m_Wrapper = wrapper; }
-        public InputAction @Aim => m_Wrapper.m_Controller_Aim;
-        public InputAction @MoveObject => m_Wrapper.m_Controller_MoveObject;
-        public InputAction @AddForce => m_Wrapper.m_Controller_AddForce;
-        public InputAction @Swing => m_Wrapper.m_Controller_Swing;
-        public InputAction @Grab => m_Wrapper.m_Controller_Grab;
+        public InputAction @SwingShoot => m_Wrapper.m_Controller_SwingShoot;
+        public InputAction @SwingAim => m_Wrapper.m_Controller_SwingAim;
+        public InputAction @SwingForce => m_Wrapper.m_Controller_SwingForce;
+        public InputAction @GrabShoot => m_Wrapper.m_Controller_GrabShoot;
+        public InputAction @GrabAim => m_Wrapper.m_Controller_GrabAim;
+        public InputAction @GrabForce => m_Wrapper.m_Controller_GrabForce;
         public InputAction @Lock => m_Wrapper.m_Controller_Lock;
         public InputAction @Extend => m_Wrapper.m_Controller_Extend;
         public InputAction @Retract => m_Wrapper.m_Controller_Retract;
@@ -305,21 +317,24 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
         {
             if (instance == null || m_Wrapper.m_ControllerActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_ControllerActionsCallbackInterfaces.Add(instance);
-            @Aim.started += instance.OnAim;
-            @Aim.performed += instance.OnAim;
-            @Aim.canceled += instance.OnAim;
-            @MoveObject.started += instance.OnMoveObject;
-            @MoveObject.performed += instance.OnMoveObject;
-            @MoveObject.canceled += instance.OnMoveObject;
-            @AddForce.started += instance.OnAddForce;
-            @AddForce.performed += instance.OnAddForce;
-            @AddForce.canceled += instance.OnAddForce;
-            @Swing.started += instance.OnSwing;
-            @Swing.performed += instance.OnSwing;
-            @Swing.canceled += instance.OnSwing;
-            @Grab.started += instance.OnGrab;
-            @Grab.performed += instance.OnGrab;
-            @Grab.canceled += instance.OnGrab;
+            @SwingShoot.started += instance.OnSwingShoot;
+            @SwingShoot.performed += instance.OnSwingShoot;
+            @SwingShoot.canceled += instance.OnSwingShoot;
+            @SwingAim.started += instance.OnSwingAim;
+            @SwingAim.performed += instance.OnSwingAim;
+            @SwingAim.canceled += instance.OnSwingAim;
+            @SwingForce.started += instance.OnSwingForce;
+            @SwingForce.performed += instance.OnSwingForce;
+            @SwingForce.canceled += instance.OnSwingForce;
+            @GrabShoot.started += instance.OnGrabShoot;
+            @GrabShoot.performed += instance.OnGrabShoot;
+            @GrabShoot.canceled += instance.OnGrabShoot;
+            @GrabAim.started += instance.OnGrabAim;
+            @GrabAim.performed += instance.OnGrabAim;
+            @GrabAim.canceled += instance.OnGrabAim;
+            @GrabForce.started += instance.OnGrabForce;
+            @GrabForce.performed += instance.OnGrabForce;
+            @GrabForce.canceled += instance.OnGrabForce;
             @Lock.started += instance.OnLock;
             @Lock.performed += instance.OnLock;
             @Lock.canceled += instance.OnLock;
@@ -333,21 +348,24 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
 
         private void UnregisterCallbacks(IControllerActions instance)
         {
-            @Aim.started -= instance.OnAim;
-            @Aim.performed -= instance.OnAim;
-            @Aim.canceled -= instance.OnAim;
-            @MoveObject.started -= instance.OnMoveObject;
-            @MoveObject.performed -= instance.OnMoveObject;
-            @MoveObject.canceled -= instance.OnMoveObject;
-            @AddForce.started -= instance.OnAddForce;
-            @AddForce.performed -= instance.OnAddForce;
-            @AddForce.canceled -= instance.OnAddForce;
-            @Swing.started -= instance.OnSwing;
-            @Swing.performed -= instance.OnSwing;
-            @Swing.canceled -= instance.OnSwing;
-            @Grab.started -= instance.OnGrab;
-            @Grab.performed -= instance.OnGrab;
-            @Grab.canceled -= instance.OnGrab;
+            @SwingShoot.started -= instance.OnSwingShoot;
+            @SwingShoot.performed -= instance.OnSwingShoot;
+            @SwingShoot.canceled -= instance.OnSwingShoot;
+            @SwingAim.started -= instance.OnSwingAim;
+            @SwingAim.performed -= instance.OnSwingAim;
+            @SwingAim.canceled -= instance.OnSwingAim;
+            @SwingForce.started -= instance.OnSwingForce;
+            @SwingForce.performed -= instance.OnSwingForce;
+            @SwingForce.canceled -= instance.OnSwingForce;
+            @GrabShoot.started -= instance.OnGrabShoot;
+            @GrabShoot.performed -= instance.OnGrabShoot;
+            @GrabShoot.canceled -= instance.OnGrabShoot;
+            @GrabAim.started -= instance.OnGrabAim;
+            @GrabAim.performed -= instance.OnGrabAim;
+            @GrabAim.canceled -= instance.OnGrabAim;
+            @GrabForce.started -= instance.OnGrabForce;
+            @GrabForce.performed -= instance.OnGrabForce;
+            @GrabForce.canceled -= instance.OnGrabForce;
             @Lock.started -= instance.OnLock;
             @Lock.performed -= instance.OnLock;
             @Lock.canceled -= instance.OnLock;
@@ -376,11 +394,12 @@ public partial class @PlayerInputs: IInputActionCollection2, IDisposable
     public ControllerActions @Controller => new ControllerActions(this);
     public interface IControllerActions
     {
-        void OnAim(InputAction.CallbackContext context);
-        void OnMoveObject(InputAction.CallbackContext context);
-        void OnAddForce(InputAction.CallbackContext context);
-        void OnSwing(InputAction.CallbackContext context);
-        void OnGrab(InputAction.CallbackContext context);
+        void OnSwingShoot(InputAction.CallbackContext context);
+        void OnSwingAim(InputAction.CallbackContext context);
+        void OnSwingForce(InputAction.CallbackContext context);
+        void OnGrabShoot(InputAction.CallbackContext context);
+        void OnGrabAim(InputAction.CallbackContext context);
+        void OnGrabForce(InputAction.CallbackContext context);
         void OnLock(InputAction.CallbackContext context);
         void OnExtend(InputAction.CallbackContext context);
         void OnRetract(InputAction.CallbackContext context);

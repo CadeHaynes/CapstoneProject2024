@@ -232,7 +232,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015626479, y: 0.21875012}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -476,6 +476,120 @@ MonoBehaviour:
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
   Disconnected: 0
+--- !u!1 &1227446922383359312
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2708784586073276491}
+  - component: {fileID: 7354300168719952997}
+  - component: {fileID: 8206251225679544749}
+  m_Layer: 0
+  m_Name: GrabCrosshair
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2708784586073276491
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227446922383359312}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1760207215989550201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &7354300168719952997
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227446922383359312}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: 655b710f3bdc57948b3e6d5cd720838d, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!50 &8206251225679544749
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227446922383359312}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
 --- !u!1 &1345473643178367618
 GameObject:
   m_ObjectHideFlags: 0
@@ -601,7 +715,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0.0000012256205, y: -0.17187352}
+  m_ConnectedAnchor: {x: 0, y: -0.171875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1087,7 +1201,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
+  m_ConnectedAnchor: {x: 0, y: -0.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1222,7 +1336,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625272, y: 0.24999976}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1474,7 +1588,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: -0.00000035576522, y: -0.12500164}
+  m_ConnectedAnchor: {x: 0, y: -0.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2078,7 +2192,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0.0000003501773, y: -0.16875148}
+  m_ConnectedAnchor: {x: 0, y: -0.16874999}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2213,7 +2327,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: -0.0000018291175, y: 0.2812522}
+  m_ConnectedAnchor: {x: 0, y: 0.28125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2237,6 +2351,7 @@ GameObject:
   - component: {fileID: 4515033051296793387}
   - component: {fileID: 2736652260182346109}
   - component: {fileID: 2116045648316742640}
+  - component: {fileID: 303400551034571717}
   - component: {fileID: 2177310401739524969}
   - component: {fileID: 6582997969095750490}
   - component: {fileID: 158664153059879592}
@@ -2283,6 +2398,7 @@ Transform:
   - {fileID: 2158427120677163352}
   - {fileID: 9026318064022958864}
   - {fileID: 5469569387019564383}
+  - {fileID: 2708784586073276491}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7263944398238267629
@@ -2377,6 +2493,7 @@ MonoBehaviour:
   _connectionPoint: {fileID: 7901411132595999349}
   _drawer: {fileID: 231114491347817262}
   _stats: {fileID: 7263944398238267629}
+  _crosshairController: {fileID: 2116045648316742640}
   _maximumDistance: 100
   _maximumSwingForce: 10
   _extensionRetractionZone: 30
@@ -2437,6 +2554,7 @@ MonoBehaviour:
   _lockedInStrength: 2
   _velocityCap: 0
   _stabilised: 0
+  _crosshairController: {fileID: 303400551034571717}
   tentGrabSound:
     Guid:
       Data1: -1304982225
@@ -2465,7 +2583,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _crosshairDistance: 10
   _minimumInputThreshold: 0.5
+  _useGrabAim: 0
   _crosshair: {fileID: 5469569387019564383}
+  _stats: {fileID: 7263944398238267629}
+--- !u!114 &303400551034571717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5438455995834431705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad1ddfaf2572a314eaae46002a7bfe7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crosshairDistance: 10
+  _minimumInputThreshold: 0.5
+  _useGrabAim: 1
+  _crosshair: {fileID: 2708784586073276491}
   _stats: {fileID: 7263944398238267629}
 --- !u!50 &2177310401739524969
 Rigidbody2D:
@@ -3043,7 +3179,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0.000001475215, y: -0.15624683}
+  m_ConnectedAnchor: {x: 0, y: -0.15625}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3391,7 +3527,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0.000000026077032, y: -0.20312318}
+  m_ConnectedAnchor: {x: 0, y: -0.203125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

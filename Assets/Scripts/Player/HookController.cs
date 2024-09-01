@@ -16,6 +16,7 @@ namespace Player
 
         [SerializeField] private HookDrawer _drawer;
         [SerializeField] private PlayerStatManager _stats;
+        [SerializeField] private CrosshairController _crosshairController;
 
         [SerializeField] private float _maximumDistance;
         [SerializeField] private float _maximumSwingForce;
@@ -26,7 +27,6 @@ namespace Player
 
         private InputReader _inputReader;
         private StateManager _playerState;
-        private CrosshairController _crosshairController;
         private ForceCalculator _forceCalculator;
         private PlayerHealth.PlayerHazardController _playerHazardController;
 
@@ -44,7 +44,6 @@ namespace Player
         {
             _inputReader = GetComponent<InputReader>();
             _playerState = GetComponent<StateManager>();
-            _crosshairController = GetComponent<CrosshairController>();
             _forceCalculator = GetComponent<ForceCalculator>();
             _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
 
@@ -65,14 +64,14 @@ namespace Player
 
         private void Update()
         {
-            if (_inputReader.InputData.SwingPressed)
+            if (_inputReader.InputData.SwingShootPressed)
             {
                 DetectSurface();
             }
 
             if (_playerState.Swinging)
             {
-                if (!_inputReader.InputData.SwingPressed && !_inputReader.InputData.SwingHeld)
+                if (!_inputReader.InputData.SwingShootPressed && !_inputReader.InputData.SwingShootHeld)
                 {
                     DeactivateHook();
                 }
@@ -163,7 +162,7 @@ namespace Player
 
         private void UpdateLength()
         {
-            if (_inputReader.InputData.Force.magnitude < 0.05f)
+            if (_inputReader.InputData.SwingForce.magnitude < 0.05f)
             {
                 return;
             }
@@ -172,7 +171,7 @@ namespace Player
 
             Vector2 axisVector = MenuState.ParallelRetraction ? _connectionPoint.transform.position - transform.position : Vector2.up;
 
-            float angle = Vector2.Angle(_inputReader.InputData.Force, axisVector);
+            float angle = Vector2.Angle(_inputReader.InputData.SwingForce, axisVector);
 
             if (angle > _extensionRetractionZone/2 && angle < (180 - _extensionRetractionZone))
             {
@@ -196,12 +195,12 @@ namespace Player
 
         private void Release()
         {
-            if (_playerState.SwingConnected && !_inputReader.InputData.SwingHeld)
+            if (_playerState.SwingConnected && !_inputReader.InputData.SwingShootHeld)
             {
                 Vector2 direction = (_distanceJoint.connectedAnchor - (Vector2)transform.position).normalized;
 
-                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.Force, direction) / Vector2.SqrMagnitude(direction)) * direction;
-                Vector2 perpendicularComponent = _inputReader.InputData.Force - parallelComponent;
+                Vector2 parallelComponent = (Vector2.Dot(_inputReader.InputData.SwingForce, direction) / Vector2.SqrMagnitude(direction)) * direction;
+                Vector2 perpendicularComponent = _inputReader.InputData.SwingForce - parallelComponent;
 
                 if (Vector2.Angle(parallelComponent, direction) > 45)
                 {

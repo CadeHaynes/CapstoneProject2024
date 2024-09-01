@@ -19,6 +19,7 @@ namespace Player
          */
         [SerializeField] private float _crosshairDistance;
         [SerializeField] private float _minimumInputThreshold;
+        [SerializeField] private bool _useGrabAim;
 
         /*
          * _crosshair is a reference to the crosshair object
@@ -75,9 +76,20 @@ namespace Player
          */
         private void UpdateAim()
         {
-            if (_inputReader.InputData.Aim.magnitude > _minimumInputThreshold)
+            
+            if (_useGrabAim)
             {
-                _aim = _inputReader.InputData.Aim.normalized;
+                if (_inputReader.InputData.GrabAim.magnitude > _minimumInputThreshold)
+                {
+                    _aim = _inputReader.InputData.GrabAim.normalized;
+                }
+            }
+            else
+            {
+                if (_inputReader.InputData.SwingAim.magnitude > _minimumInputThreshold)
+                {
+                    _aim = _inputReader.InputData.SwingAim.normalized;
+                }
             }
         }
 
