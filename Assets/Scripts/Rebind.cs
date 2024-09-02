@@ -12,8 +12,9 @@ using UnityEngine.UIElements;
 public class Rebind : MonoBehaviour
 {
     [SerializeField] private InputActionReference _actionToRemap;
-    [SerializeField] private InputReader _inputReader;
     [SerializeField] private TextMeshProUGUI _text;
+
+    private InputReader _inputReader;
 
     private string _defaultBinding;
 
@@ -23,6 +24,11 @@ public class Rebind : MonoBehaviour
         SetTextToBinding(binding);
 
         _defaultBinding = _actionToRemap.action.SaveBindingOverridesAsJson();
+    }
+
+    private void Start()
+    {
+        _inputReader = InputReader.GetInstance();
     }
 
     private void SetTextToBinding(string val)
@@ -69,6 +75,8 @@ public class Rebind : MonoBehaviour
 
         string newBinding = InputControlPath.ToHumanReadableString(_actionToRemap.action.bindings[0].effectivePath, InputControlPath.HumanReadableStringOptions.OmitDevice);
         SetTextToBinding(newBinding);
+
+        Debug.Log(_inputReader);
 
         _inputReader.UpdateBindings(_actionToRemap.action.name, _actionToRemap.action.SaveBindingOverridesAsJson());
     }

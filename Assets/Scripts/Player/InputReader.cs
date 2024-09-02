@@ -11,6 +11,7 @@ namespace Player
         /*
          * This class handles reading the player's inputs.
          */
+        public static InputReader Instance;
 
         /*
          * _pi is a reference to the PlayerInputs script.
@@ -48,6 +49,16 @@ namespace Player
         private void Awake()
         {
             _pi = new PlayerInputs();
+
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+        }
+
+        public static InputReader GetInstance()
+        {
+            return Instance;
         }
 
         /*
