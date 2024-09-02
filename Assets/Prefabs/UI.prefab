@@ -1655,7 +1655,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   score: 0
-  timeIncrement: 3
+  timeIncrement: 0
   increaseIncrement: 10
   killstreakMultiplier: 2
   killstreakIncrement: 3

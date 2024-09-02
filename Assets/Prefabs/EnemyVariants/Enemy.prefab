@@ -124,7 +124,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.050510406, y: 0.03894806}
-  m_ConnectedAnchor: {x: -0.0036392212, y: -0.14855194}
+  m_ConnectedAnchor: {x: -0.0036315918, y: -0.14855194}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -259,7 +259,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.01292038, y: 0.1126709}
-  m_ConnectedAnchor: {x: 0.012916565, y: -0.1685791}
+  m_ConnectedAnchor: {x: 0.012924194, y: -0.1685791}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1203,6 +1203,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreTracker: {fileID: 0}
+  scorePos: {fileID: 4513350774711114049}
 --- !u!114 &8126885371688254990
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1625,7 +1626,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.007007599, y: 0.10852051}
-  m_ConnectedAnchor: {x: 0.0070114136, y: -0.17272949}
+  m_ConnectedAnchor: {x: 0.007003784, y: -0.17272949}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2079,7 +2080,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.005176544, y: 0.14011383}
-  m_ConnectedAnchor: {x: -0.005180359, y: -0.18801117}
+  m_ConnectedAnchor: {x: -0.0051727295, y: -0.18801117}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
