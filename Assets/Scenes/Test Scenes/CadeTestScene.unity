@@ -428366,10 +428366,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1272953204898665585, guid: 3947e24727ddf6a45a13bdf839d9c260, type: 3}
-      propertyPath: speed
-      value: 250
-      objectReference: {fileID: 0}
     - target: {fileID: 4608112897822811885, guid: 3947e24727ddf6a45a13bdf839d9c260, type: 3}
       propertyPath: m_LocalPosition.x
       value: -166.14

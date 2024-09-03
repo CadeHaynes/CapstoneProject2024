@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class EnemyScoreDisplay : MonoBehaviour
 {
-    private Transform position;
+    private Vector3 position;
     private Camera cam;
     private Text text;
     // Start is called before the first frame update
@@ -17,12 +17,12 @@ public class EnemyScoreDisplay : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = cam.WorldToScreenPoint(position.position);
+        transform.position = cam.WorldToScreenPoint(position);
     }
 
     public void ActivateDisplay(Transform pos, Camera camera, float score)
     {
-        position = pos;
+        position = pos.position;
         cam = camera;
         text = gameObject.GetComponent<Text>();
         text.text = score.ToString();
