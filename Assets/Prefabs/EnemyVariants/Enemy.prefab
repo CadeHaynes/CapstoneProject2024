@@ -3542,10 +3542,10 @@ MonoBehaviour:
   gunHand: {fileID: 7964574538221693327}
   layerMaskIgnore:
     serializedVersion: 2
-    m_Bits: 3080
+    m_Bits: 2147581695
   layerMaskTarget:
     serializedVersion: 2
-    m_Bits: 192
+    m_Bits: 131072
 --- !u!114 &6074322732358250415
 MonoBehaviour:
   m_ObjectHideFlags: 0

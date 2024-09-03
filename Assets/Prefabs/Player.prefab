@@ -1779,7 +1779,7 @@ GameObject:
   - component: {fileID: 2035210181033576683}
   - component: {fileID: 7754525520625327131}
   - component: {fileID: 6141139615376462893}
-  m_Layer: 7
+  m_Layer: 17
   m_Name: PlayerDamageSensor
   m_TagString: Untagged
   m_Icon: {fileID: 0}

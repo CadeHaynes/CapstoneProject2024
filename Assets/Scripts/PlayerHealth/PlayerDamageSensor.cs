@@ -137,7 +137,7 @@ namespace PlayerHealth
 
 			if (hazard.Force != Vector2.zero)
 			{
-				//_playerHazardController.Push(hazard.Force);
+				_playerHazardController.Push(hazard.Force);
 			}
 
 			if (hazard.IsDisposable())
