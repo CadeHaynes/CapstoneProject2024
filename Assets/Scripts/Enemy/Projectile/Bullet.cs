@@ -39,26 +39,5 @@ namespace Enemy
 			_hazard.SpawnDeathParticles();
 			Destroy(gameObject);
 		}
-			/*_createBreakParticles();
-
-			//logic below is for applying force to player when hit
-			if (col.gameObject.layer == LayerMask.NameToLayer("BodyParts") || col.gameObject.layer == LayerMask.NameToLayer("Player"))
-			{
-				var ragdoll = GameObject.Find("Player");
-				var rdCol = ragdoll.GetComponent<Rigidbody2D>();
-
-				Vector3 forceDirection = _rigidbody.velocity.normalized;
-				float forceMagnitude = _rigidbody.velocity.magnitude * _knockbackForce;
-
-				rdCol.AddForce(forceDirection * forceMagnitude, ForceMode2D.Impulse);
-			}
-
-			Destroy(gameObject);
-		}
-
-		private void _createBreakParticles()
-		{
-			Instantiate(_bulletBreakParticles, transform.position, Quaternion.identity);
-		}*/
 	}
 }
