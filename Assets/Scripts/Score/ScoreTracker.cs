@@ -131,7 +131,6 @@ namespace Score
             //Text display here
             if (enemyScoreText)
             {
-                Debug.Log("called this");
                 var enemyScoreDupe = Instantiate(enemyScoreText, this.transform);
                 var enemyScoreDupeDisplay = enemyScoreDupe.GetComponent<EnemyScoreDisplay>();
                 enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
