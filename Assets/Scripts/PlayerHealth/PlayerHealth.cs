@@ -91,7 +91,7 @@ namespace PlayerHealth
 			if (continuous)
 				_healthEffects.SprayContinuousBlood();
 			else
-				_healthEffects.SprayStandardBlood();
+				_healthEffects.SprayStandardBlood(damage.Severity);
 			
 			if (_health / MAX_HEALTH < 0.7f)
 				_healthEffects.SetBloodTrickle((MAX_HEALTH - _health) / MAX_HEALTH);

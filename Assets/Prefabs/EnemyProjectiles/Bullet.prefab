@@ -375,7 +375,7 @@ MonoBehaviour:
   _isDisposable: 1
   _damageType: projectile
   _velocityMultiplier: 0
-  _minimumDamage: 25
+  _minimumDamage: 12
   _velocityThreshold: 0
   _deathParticlePrefab: {fileID: 3111506339504481769, guid: c3194c7d603aa4af5a6f9c31b930230b, type: 3}
   _parent: {fileID: 3851529463915834737}
