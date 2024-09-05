@@ -93,7 +93,7 @@ namespace PlayerHealth
 			
 			if (hazard == null)
 			{
-				Debug.LogError("Collided with object in hazard layer, but the collider does not contain the Hazard script!");
+				Debug.LogError("Collided with object " + collider.gameObject.name + " in hazard layer, but the collider does not contain the Hazard script!");
 				return null;
 			}
 
@@ -118,7 +118,11 @@ namespace PlayerHealth
 		}
 
 		/*
-		 * Gets the 
+		 * When detecting a hazard, applies affects (if applicable):
+		 *   Attaches player to hazard
+		 *   Applies damage
+		 *   Pushes the player
+		 *   Destroys the hazard
 		 */
 		public void OnTriggerEnter2D(Collider2D collider)
 		{
@@ -133,7 +137,7 @@ namespace PlayerHealth
 
 			if (hazard.Force != Vector2.zero)
 			{
-				//_playerHazardController.Push(hazard.Force);
+				_playerHazardController.Push(hazard.Force);
 			}
 
 			if (hazard.IsDisposable())
@@ -141,7 +145,7 @@ namespace PlayerHealth
 		}
 
 		/*
-		 *
+		 * When exiting a hazard, applies damage if sharp
 		 */
 		public void OnTriggerExit2D(Collider2D collider)
 		{
@@ -154,7 +158,9 @@ namespace PlayerHealth
 		}
 
 		/*
-		 *
+		 * When inside a hazard, if the hazard is continuous:
+		 *   Applies damage
+		 *   Pushes the player
 		 */
 		public void OnTriggerStay2D(Collider2D collider)
 		{

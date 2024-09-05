@@ -231,9 +231,21 @@ namespace Enemy
                 {
                     finalForce = force/3;
                 }
-            }           
 
-            bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, finalForce * Time.deltaTime));
+                if (angleDifference <= 1 & angleDifference >= -1)
+                {
+                    finalForce = 0;
+                }
+            }
+
+            if (finalForce != 0)
+            {
+                bone.MoveRotation(Mathf.LerpAngle(bone.rotation, currentRotation, finalForce * Time.deltaTime));
+            }
+            else
+            {
+                bone.velocity = Vector2.zero;
+            }
         }
 
         public void SetRotation(bool flip, float limbRotation)
