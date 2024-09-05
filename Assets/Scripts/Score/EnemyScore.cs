@@ -9,6 +9,7 @@ namespace Enemy
     public class EnemyScore : MonoBehaviour
     {
         [SerializeField] ScoreTracker scoreTracker;
+        [SerializeField] Transform scorePos;
 
         void Start()
         {
@@ -25,7 +26,7 @@ namespace Enemy
         {
             if (scoreTracker)
             {
-                scoreTracker.UpdateScoreEnemy(newScore);
+                scoreTracker.UpdateScoreEnemy(newScore, scorePos);
             }
         }
     }

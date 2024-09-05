@@ -30,10 +30,10 @@ namespace Player
         [SerializeField] private float _lockedInStrength;
         [SerializeField] private float _velocityCap;
         [SerializeField] private bool _stabilised;
+        [SerializeField] private CrosshairController _crosshairController;
 
         private InputReader _inputReader;
         private StateManager _playerState;
-        private CrosshairController _crosshairController;
         private ForceCalculator _forceCalculator;
         private PlayerHealth.PlayerHazardController _playerHazardController;
 
@@ -52,7 +52,6 @@ namespace Player
         {
             _inputReader = GetComponent<InputReader>();
             _playerState = GetComponent<StateManager>();
-            _crosshairController = GetComponent<CrosshairController>();
             _forceCalculator = GetComponent<ForceCalculator>();
             _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
 
@@ -107,7 +106,7 @@ namespace Player
                 FireStabilisers();
             }
 
-            if (_inputReader.InputData.GrabPressed && !_playerState.GrabConnected)
+            if (_inputReader.InputData.GrabShootPressed && !_playerState.GrabConnected)
             {
                 DetectSurface();
             }
@@ -116,12 +115,12 @@ namespace Player
             {
                 if (MenuState.ToggleGrab)
                 {
-                    if (_inputReader.InputData.GrabPressed && _playerState.GrabConnected)
+                    if (_inputReader.InputData.GrabShootPressed && _playerState.GrabConnected)
                     {
                         DeactivateHook();
                     }
                 }
-                else if (!_inputReader.InputData.GrabPressed && !_inputReader.InputData.GrabHeld)
+                else if (!_inputReader.InputData.GrabShootPressed && !_inputReader.InputData.GrabShootHeld)
                 {
                     DeactivateHook();
                 }

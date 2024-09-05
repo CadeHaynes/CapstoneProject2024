@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Serialization;
+using FMODUnity;
 using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
@@ -15,7 +16,7 @@ namespace Score
         //[SerializeField] float scoreLoss;
         [SerializeField] float timeIncrement;
         [SerializeField] float increaseIncrement;
-
+        private Camera cam;
         private float bonusScore;
         private float finalScore;
         private float currentIncreaseIncrement;
@@ -24,13 +25,15 @@ namespace Score
         [Header("HUD Variables")]
         private Text text;
         private Text bonusText;
+        [SerializeField] bool displayBonusScore;
+        [SerializeField] GameObject enemyScoreText;
 
-        [Header("Killstreak Variables")]
-        [SerializeField] float killstreakMultiplier;
-        [SerializeField] float killstreakIncrement;
+        [Header("Score Streak Variables")]
+        [SerializeField] float streakMultiplier;
+        [SerializeField] float streakIncrement;
 
         private float scoreTimer = 0;
-        private float killstreakTimer;
+        private float streakTimer;
 
 
         public float Score
@@ -48,10 +51,17 @@ namespace Score
 
         void Awake()
         {
+            cam = GameObject.Find("Main Camera").GetComponent<Camera>();
             text = GetComponent<Text>();
             bonusText = GameObject.Find("BonusScoreDisplay").GetComponent<Text>();
             finalScore = score;
             currentIncreaseIncrement = increaseIncrement;
+
+            //Hides bonusText (sets text to completely transparent) if displayBonusScore isn't true
+            if (!displayBonusScore)
+            {
+                bonusText.CrossFadeAlpha(0.0f, 0, true); 
+            }
         }
 
         void Update()
@@ -68,13 +78,13 @@ namespace Score
                 }
                 */
 
-                if (killstreakTimer > 0)
+                if (streakTimer > 0)
                 {
-                    killstreakTimer -= Time.deltaTime;
+                    streakTimer -= Time.deltaTime;
 
-                    if (killstreakTimer < 0)
+                    if (streakTimer < 0)
                     {
-                        killstreakTimer = 0;
+                        streakTimer = 0;
                     }
                 }
 
@@ -102,17 +112,46 @@ namespace Score
             scoreTimer = 0;
         }
 
-        public void UpdateScoreEnemy(float newScore)
+        /*
+        * Pending update to UpdateScoreEnemy functionality
+        * - Will need to take a Transform as a parameter
+        * - Uses that Transform to print the score the player would receive above the enemy
+        * - 
+        */
+        public void UpdateScoreEnemy(float newScore, Transform scorePos)
         {
-            float killstreakScore = newScore;
+            float streakScore = newScore;
 
-            if (killstreakTimer != 0)
+            if (streakTimer != 0)
             {
-                killstreakScore *= killstreakMultiplier;
+                streakScore *= streakMultiplier;
             }
-            killstreakTimer = killstreakIncrement;
+            streakTimer = streakIncrement;
 
-            UpdateScore(killstreakScore);
+            //Text display here
+            if (enemyScoreText)
+            {
+                Debug.Log("called this");
+                var enemyScoreDupe = Instantiate(enemyScoreText, this.transform);
+                var enemyScoreDupeDisplay = enemyScoreDupe.GetComponent<EnemyScoreDisplay>();
+                enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
+            }
+
+            UpdateScore(streakScore);
+        }
+
+        //This is the same as UpdateScoreEnemy without Transform stuff
+        public void UpdateScoreStreak(float newScore)
+        {
+            float streakScore = newScore;
+
+            if (streakTimer != 0)
+            {
+                streakScore *= streakMultiplier;
+            }
+            streakTimer = streakIncrement;
+
+            UpdateScore(streakScore);
         }
 
         void InterruptIncrement()

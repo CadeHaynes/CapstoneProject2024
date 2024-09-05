@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -10,9 +11,11 @@ namespace Player
         /*
          * This class handles reading the player's inputs.
          */
+        public static InputReader Instance;
 
         /*
          * _pi is a reference to the PlayerInputs script.
+         * 
          * _aim determines the direction the player is aiming.
          * _move determines which direction the player wants to move an object.
          * _force determines which direction the player wants to add forces to the player.
@@ -22,11 +25,12 @@ namespace Player
          * _retract records whether or not the retract button is pressed/held.
          */
         private PlayerInputs _pi;
-        private InputAction _aim;
-        private InputAction _move;
-        private InputAction _force;
-        private InputAction _swing;
-        private InputAction _grab;
+        private InputAction _swingShoot;
+        private InputAction _swingAim;
+        private InputAction _swingForce;
+        private InputAction _grabShoot;
+        private InputAction _grabAim;
+        private InputAction _grabForce;
         private InputAction _lock;
         private InputAction _extend;
         private InputAction _retract;
@@ -45,6 +49,16 @@ namespace Player
         private void Awake()
         {
             _pi = new PlayerInputs();
+
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+        }
+
+        public static InputReader GetInstance()
+        {
+            return Instance;
         }
 
         /*
@@ -53,20 +67,23 @@ namespace Player
          */
         private void OnEnable()
         {
-            _aim = _pi.Controller.Aim;
-            _aim.Enable();
+            _swingShoot = _pi.Controller.SwingShoot;
+            _swingShoot.Enable();
 
-            _move = _pi.Controller.MoveObject;
-            _move.Enable();
+            _swingAim = _pi.Controller.SwingAim;
+            _swingAim.Enable();
 
-            _force = _pi.Controller.AddForce;
-            _force.Enable();
+            _swingForce = _pi.Controller.SwingForce;
+            _swingForce.Enable();
 
-            _swing = _pi.Controller.Swing;
-            _swing.Enable();
+            _grabShoot = _pi.Controller.GrabShoot;
+            _grabShoot.Enable();
 
-            _grab = _pi.Controller.Grab;
-            _grab.Enable();
+            _grabAim = _pi.Controller.GrabAim;
+            _grabAim.Enable();
+
+            _grabForce = _pi.Controller.GrabForce;
+            _grabForce.Enable();
 
             _lock = _pi.Controller.Lock;
             _lock.Enable();
@@ -84,11 +101,12 @@ namespace Player
         */
         private void OnDisable()
         {
-            _aim.Disable();
-            _move.Disable();
-            _force.Disable();
-            _swing.Disable();
-            _grab.Disable();
+            _swingShoot.Disable();
+            _swingAim.Disable();
+            _swingForce.Disable();
+            _grabShoot.Disable();
+            _grabAim.Disable();
+            _grabForce.Disable();
             _lock.Disable();
             _extend.Disable();
             _retract.Disable();
@@ -113,20 +131,29 @@ namespace Player
         {
             InputData = new Inputs
             {
-                Aim = _aim.ReadValue<Vector2>(),
-                Move = _move.ReadValue<Vector2>(),
-                Force = _force.ReadValue<Vector2>(),
-                SwingPressed = _swing.triggered,
-                SwingHeld = _swing.IsPressed(),
-                GrabPressed = _grab.triggered,
-                GrabHeld = _grab.IsPressed(),
+                SwingShootPressed = _swingShoot.triggered,
+                SwingShootHeld = _swingShoot.IsPressed(),
+                SwingAim = _swingAim.ReadValue<Vector2>(),
+                SwingForce = _swingForce.ReadValue<Vector2>(),
+
+                GrabShootPressed = _grabShoot.triggered,
+                GrabShootHeld = _grabShoot.IsPressed(),
+                GrabAim = _grabAim.ReadValue<Vector2>(),
+                GrabForce = _grabForce.ReadValue<Vector2>(),
+
                 LockPressed = _lock.triggered,
                 LockHeld = _lock.IsPressed(),
+
                 ExtendPressed = _extend.triggered,
                 ExtendHeld = _extend.IsPressed(),
+                RetractPressed = _retract.triggered,
                 RetractHeld = _retract.IsPressed(),
-                RetractPressed = _extend.IsPressed(),
             };
+        }
+
+        public void UpdateBindings(string action, string json)
+        {
+            _pi.FindAction(action).LoadBindingOverridesFromJson(json);
         }
 
         /*
@@ -135,15 +162,19 @@ namespace Player
          */
         public struct Inputs
         {
-            public Vector2 Aim;
-            public Vector2 Move;
-            public Vector2 Force;
-            public bool SwingPressed;
-            public bool SwingHeld;
-            public bool GrabPressed;
-            public bool GrabHeld;
+            public bool SwingShootPressed;
+            public bool SwingShootHeld;
+            public Vector2 SwingAim;
+            public Vector2 SwingForce;
+
+            public bool GrabShootPressed;
+            public bool GrabShootHeld;
+            public Vector2 GrabAim;
+            public Vector2 GrabForce;
+
             public bool LockPressed;
             public bool LockHeld;
+
             public bool ExtendPressed;
             public bool ExtendHeld;
             public bool RetractPressed;

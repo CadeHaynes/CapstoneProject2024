@@ -425371,10 +425371,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 275641748875301186, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -0.0051727295
-      objectReference: {fileID: 0}
     - target: {fileID: 2749150037018990220, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.0004119873
@@ -425383,18 +425379,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy
       objectReference: {fileID: 0}
-    - target: {fileID: 3552412768057638107, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: 0.24613953
-      objectReference: {fileID: 0}
-    - target: {fileID: 4207771965698119450, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: 0.007003784
-      objectReference: {fileID: 0}
-    - target: {fileID: 4341529536776981604, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: gunChoice
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 4629895421541238453, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.0055236816
@@ -425402,10 +425386,6 @@ PrefabInstance:
     - target: {fileID: 5081505859557174650, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.004638672
-      objectReference: {fileID: 0}
-    - target: {fileID: 5226456461763536598, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -0.0036315918
       objectReference: {fileID: 0}
     - target: {fileID: 5853137588491952118, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -425458,18 +425438,6 @@ PrefabInstance:
     - target: {fileID: 6786127069175957215, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -0.097896576
-      objectReference: {fileID: 0}
-    - target: {fileID: 7538391847327401019, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -0.003768921
-      objectReference: {fileID: 0}
-    - target: {fileID: 7538391847327401019, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: -0.15912628
-      objectReference: {fileID: 0}
-    - target: {fileID: 7984624074633498207, guid: 5cd8d9cf6c55acf4081b201b6b14dfd3, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: 0.012924194
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -426856,6 +426824,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1887953007730066802, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
+      propertyPath: enemyScoreText
+      value: 
+      objectReference: {fileID: 450216800969789356, guid: 0c6d7949eb82bdb48a5391680e3c4ed1, type: 3}
     - target: {fileID: 5205658578283496173, guid: 2b65a0c50e82d4919b717301731a903c, type: 3}
       propertyPath: m_Name
       value: UI
