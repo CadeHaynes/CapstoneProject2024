@@ -15,7 +15,7 @@ MonoBehaviour:
   Path: FMOD/blunt-force-fmod/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638603614268855060
+  lastModified: 638607958237911899
   FileSizes:
   - Name: Desktop
     Value: 1008
@@ -128,7 +128,7 @@ MonoBehaviour:
   - {fileID: 2921555621958936583}
   StringsBanks:
   - {fileID: -8282609023724906238}
-  cacheTime: 638603614268914583
+  cacheTime: 638607958237951940
   cacheVersion: 131619
 --- !u!114 &2921555621958936583
 MonoBehaviour:
@@ -145,7 +145,7 @@ MonoBehaviour:
   Path: FMOD/blunt-force-fmod/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638603614268840180
+  lastModified: 638607958237911899
   FileSizes:
   - Name: Desktop
     Value: 1036
@@ -165,7 +165,7 @@ MonoBehaviour:
   Path: FMOD/blunt-force-fmod/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 638603614268914583
+  lastModified: 638607958237951940
   FileSizes:
   - Name: Desktop
     Value: 1125792

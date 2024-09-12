@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class MenuState : MonoBehaviour
 {
-    public static bool ToggleGrab = true;
+    public static bool ToggleGrab;
     public static bool InvertForces;
     public static bool InvertLaunch;
     public static bool ParallelRetraction;
