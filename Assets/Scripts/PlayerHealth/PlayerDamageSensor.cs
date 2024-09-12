@@ -8,7 +8,6 @@ namespace PlayerHealth
 	{
 		[SerializeField] private PlayerHealth _playerHealth;
 
-		//private Dictionary<string, Damage> _damageBuffers;
 		private Dictionary<string, float> _damageBufferTimers;
 		private float _injuryBufferTimer = 0.1f;
 
@@ -21,7 +20,6 @@ namespace PlayerHealth
 			if (_playerHealth == null)
 				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
 
-			//_damageBuffers = new Dictionary<string, Damage>();
 			_damageBufferTimers = new Dictionary<string, float>();
 		}
 
@@ -36,15 +34,11 @@ namespace PlayerHealth
 			foreach (KeyValuePair<string, float> timer in _damageBufferTimers)
 			{
 				if (timer.Value < Time.time)
-				{
-					//_playerHealth.Damage(_damageBuffers[timer.Key]);
 					timersToEnd.Add(timer.Key);
-				}
 			}
 
 			foreach (string timer in timersToEnd)
 			{
-				//_damageBuffers.Remove(timer);
 				_damageBufferTimers.Remove(timer);
 			}
 		}
@@ -67,10 +61,10 @@ namespace PlayerHealth
 			}
 			else
 			{
-				_requestBufferedDamage(damage);
-
 				if (!_damageBufferTimers.ContainsKey(damage.Type))
 				{
+					_damageBufferTimers.Add(damage.Type, Time.time + _injuryBufferTimer);
+					_playerHealth.Damage(damage);
 					_playerHealth.ApplyHazardInitialEffects(hazard, collider);
 				}
 				else
@@ -96,23 +90,6 @@ namespace PlayerHealth
 		{
 			if (hazard.IsSticky())
 				_playerHealth.Damage(hazard.GetDamage(0.0f));
-		}
-
-		// Apply the damage through the buffer; it is delayed and replaces or is replaced by any other buffered damage
-		// of the same type
-		private void _requestBufferedDamage(Damage damage)
-		{
-			if (!_damageBufferTimers.ContainsKey(damage.Type))
-			{
-				_damageBufferTimers.Add(damage.Type, Time.time + _injuryBufferTimer);
-				_playerHealth.Damage(damage);
-				//_damageBuffers.Add(damage.Type, damage);
-			}
-			/*else
-			{
-				if (_damageBuffers[damage.Type].Severity < damage.Severity)
-					_damageBuffers[damage.Type] = damage;
-			}*/
 		}
 	}
 }

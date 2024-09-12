@@ -7,16 +7,9 @@ namespace PlayerHealth
 {
 	public class PlayerHealth : MonoBehaviour
 	{
-		/*
-		 * MAX_HEALTH is the starting health.
-		 * _health is a simple health pool.
-		 * _uiRagdoll is tracked in order to visually apply injuries. _uiRagdoll is not required.
-		 * _healthBar is the temporary health bar displayed in the UI.
-		 */
-		private const float MAX_HEALTH = 2000.0f;
-		private const float HEALTH_INJURY_STEP = 25.0f;
-		private float _health = MAX_HEALTH;
-		private float _lastInjuryHealthValue = MAX_HEALTH;
+		[SerializeField] private float MAX_HEALTH;
+		[SerializeField] private float HEALTH_INJURY_STEP;
+		[SerializeField] private float BLOOD_SPLAT_THRESHOLD;
 		[SerializeField] private int INJURY_SCORE;
 		
 		[SerializeField] private PlayerHealthEffects _healthEffects;
@@ -28,8 +21,14 @@ namespace PlayerHealth
 		[SerializeField] private PlayerScore _playerScore;
 		[SerializeField] private UI.UIRagdoll _uiRagdoll;
 
+		private float _health;
+		private float _lastInjuryHealthValue;
+
 		public void Start()
 		{
+			_health = MAX_HEALTH;
+			_lastInjuryHealthValue = MAX_HEALTH;
+			
 			if (_healthEffects == null)
 				Debug.LogError("PlayerHealthEffects missing in PlayerHealth!");
 
@@ -57,8 +56,6 @@ namespace PlayerHealth
 			if (damage.Severity <= 0.0f)
 				return;
 
-			Debug.Log("Damge: " + damage.Type);
-
 			_health -= damage.Severity;
 			
 			if (_health <= 0.0f)
@@ -70,6 +67,14 @@ namespace PlayerHealth
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
 
+			// Blood splats
+			//if (damage.Severity > BLOOD_SPLAT_THRESHOLD)
+				//_healthEffects.BloodSplat();
+
+			// Blood particles
+			_healthEffects.SprayStandardBlood(damage.Severity);
+
+			// Apply injuries
 			if (_bodyInjuries != null)
 			{
 				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
@@ -81,7 +86,7 @@ namespace PlayerHealth
 						case 1:
 							// Was injured normally
 							//_healthEffects.SprayInjuryBlood();
-							//_healthEffects.BloodSplat();
+							_healthEffects.BloodSplat();
 							break;
 						case 2:
 							// Was injured, and lost a limb
@@ -103,8 +108,6 @@ namespace PlayerHealth
 
 			if (_playerScore)
 				_playerScore.AddScore(Mathf.FloorToInt(damage.Severity));
-
-			_healthEffects.SprayStandardBlood(damage.Severity);
 			
 			if (_health / MAX_HEALTH < 0.7f)
 				_healthEffects.SetBloodTrickle((MAX_HEALTH - _health) / MAX_HEALTH);

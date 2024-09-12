@@ -2879,6 +2879,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: accb5cf2ec6264f00a074db0f02f8951, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MAX_HEALTH: 2000
+  HEALTH_INJURY_STEP: 25
+  BLOOD_SPLAT_THRESHOLD: 10
   INJURY_SCORE: 0
   _healthEffects: {fileID: 159621403209830367}
   _playerHazardController: {fileID: 6892978736088263632}
