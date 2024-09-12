@@ -19,7 +19,7 @@ namespace PlayerHealth
 	public class Hazard : MonoBehaviour
 	{
 		[SerializeField] private bool _isContinuous = false;
-		[SerializeField] private bool _isSharp = false;
+		[SerializeField] private bool _isSticky = false;
 		[SerializeField] private bool _isDisposable = false;
 		[SerializeField] private string _damageType = "projectile";
 		[SerializeField] private float _velocityMultiplier;
@@ -60,9 +60,9 @@ namespace PlayerHealth
 			return new Damage(severity, _damageType);
 		}
 
-		public bool IsSharp()
+		public bool IsSticky()
 		{
-			return _isSharp;
+			return _isSticky;
 		}
 
 		public bool IsContinuous()

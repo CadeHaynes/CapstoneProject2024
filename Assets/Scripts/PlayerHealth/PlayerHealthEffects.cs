@@ -52,9 +52,14 @@ namespace PlayerHealth
 			}
 		}
 
-		public void SprayStandardBlood()
+		public void SprayStandardBlood(float severity)
 		{
-			Instantiate(_bloodStandardPrefab, transform);
+			GameObject blood = Instantiate(_bloodStandardPrefab, transform);
+			BloodParticles bloodParticles = blood.GetComponent<BloodParticles>();
+			if (bloodParticles != null)
+			{
+				bloodParticles.Severity = severity / 25.0f;
+			}
 		}
 
 		public void SprayContinuousBlood()

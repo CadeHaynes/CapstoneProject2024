@@ -7,7 +7,6 @@ namespace PlayerHealth
 	public class PlayerHazardController : MonoBehaviour
 	{
 		private FixedJoint2D _joint;
-		//private SliderJoint2D _joint;
 		private Rigidbody2D _rigidbody;
 		private Rigidbody2D[] _rigidbodies;
 		private Vector2 _currentForce = Vector2.zero;
@@ -21,12 +20,6 @@ namespace PlayerHealth
 				Debug.LogError("Could not find FixedJoint2D in PlayerHazardController!");
 				return;
 			}
-			/*_joint = GetComponent<SliderJoint2D>();
-			if (_joint == null)
-			{
-				Debug.LogError("Could not find SliderJoint2D in PlayerHazardController!");
-				return;
-			}*/
 			_joint.enabled = false;
 
 			_rigidbody = GetComponent<Rigidbody2D>();

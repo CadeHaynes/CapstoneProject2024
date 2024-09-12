@@ -327,6 +327,7 @@ GameObject:
   - component: {fileID: 6055022636430136861}
   - component: {fileID: 5139226178841809439}
   - component: {fileID: 7446870987529419853}
+  - component: {fileID: 8055888917723938561}
   m_Layer: 8
   m_Name: Ground
   m_TagString: Untagged
@@ -692,6 +693,28 @@ SpriteMask:
   m_IsCustomRangeActive: 0
   m_SpriteSortPoint: 0
   m_MaskSource: 1
+--- !u!114 &8055888917723938561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5524242068993363862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bfbed93fe854028873622033fa4644, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _isContinuous: 0
+  _isSticky: 0
+  _isDisposable: 0
+  _damageType: blunt
+  _velocityMultiplier: 0.7
+  _minimumDamage: 0
+  _velocityThreshold: 10
+  _deathParticlePrefab: {fileID: 0}
+  _parent: {fileID: 0}
+  Force: {x: 0, y: 0}
 --- !u!1 &8121333309502245736
 GameObject:
   m_ObjectHideFlags: 0
@@ -976,7 +999,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _isContinuous: 0
-  _isSharp: 1
+  _isSticky: 0
   _isDisposable: 0
   _damageType: slash
   _velocityMultiplier: 0.25
