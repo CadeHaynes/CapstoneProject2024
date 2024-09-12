@@ -20,7 +20,7 @@ namespace Enemy
 				return;
 			}
 
-			_rigidbody = gameObject.GetComponent<Rigidbody2D>();
+			_rigidbody = GetComponent<Rigidbody2D>();
 			if (_rigidbody == null)
 			{
 				Debug.LogError("Could not find Rigidbody2D component in Bullet!");

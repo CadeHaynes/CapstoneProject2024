@@ -127,7 +127,8 @@ namespace Enemy
                             Debug.Log(hazard.GetDamage(colRb.velocity.magnitude).Severity);
 
                         enemyDamageSensor.AddHazards(hazard.GetDamage(colRb.velocity.magnitude).Severity);
-                        enemyHealthEffects.SprayBlood();
+                        
+                        if (hazard.GetDamage(colRb.velocity.magnitude).Severity > 0.0f) enemyHealthEffects.SprayBlood();
 
                         if (enemyDamageSensor.HazardDamage >= maxSeverity)
                         {

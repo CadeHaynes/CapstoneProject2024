@@ -7,7 +7,7 @@ namespace PlayerHealth
     public class BloodParticles : MonoBehaviour
     {
         public float _severity;
-        private float _maxSeverity = 150.0f;
+        private float _maxSeverity = 200.0f;
         private ParticleSystem _particleSystem;
         private ParticleSystem.EmissionModule _emission;
 
