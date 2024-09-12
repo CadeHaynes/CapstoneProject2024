@@ -1380,7 +1380,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  m_IsOn: 1
+  m_IsOn: 0
 --- !u!1 &5116565776393369059
 GameObject:
   m_ObjectHideFlags: 0
@@ -1657,8 +1657,10 @@ MonoBehaviour:
   score: 0
   timeIncrement: 0
   increaseIncrement: 10
-  killstreakMultiplier: 2
-  killstreakIncrement: 3
+  displayBonusScore: 0
+  enemyScoreText: {fileID: 0}
+  streakMultiplier: 0
+  streakIncrement: 0
 --- !u!1 &6338569875639333889
 GameObject:
   m_ObjectHideFlags: 0
