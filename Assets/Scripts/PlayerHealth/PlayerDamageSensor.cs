@@ -8,9 +8,9 @@ namespace PlayerHealth
 	{
 		[SerializeField] private PlayerHealth _playerHealth;
 
-		private Dictionary<string, Damage> _damageBuffers;
+		//private Dictionary<string, Damage> _damageBuffers;
 		private Dictionary<string, float> _damageBufferTimers;
-		private float _injuryBufferTimer = 0.5f;
+		private float _injuryBufferTimer = 0.1f;
 
 		// Set to true in the inspector to display information about damage taken in the console.
 		public bool PrintDamageInformation = false;
@@ -21,7 +21,7 @@ namespace PlayerHealth
 			if (_playerHealth == null)
 				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
 
-			_damageBuffers = new Dictionary<string, Damage>();
+			//_damageBuffers = new Dictionary<string, Damage>();
 			_damageBufferTimers = new Dictionary<string, float>();
 		}
 
@@ -37,14 +37,14 @@ namespace PlayerHealth
 			{
 				if (timer.Value < Time.time)
 				{
-					_playerHealth.Damage(_damageBuffers[timer.Key]);
+					//_playerHealth.Damage(_damageBuffers[timer.Key]);
 					timersToEnd.Add(timer.Key);
 				}
 			}
 
 			foreach (string timer in timersToEnd)
 			{
-				_damageBuffers.Remove(timer);
+				//_damageBuffers.Remove(timer);
 				_damageBufferTimers.Remove(timer);
 			}
 		}
@@ -105,13 +105,14 @@ namespace PlayerHealth
 			if (!_damageBufferTimers.ContainsKey(damage.Type))
 			{
 				_damageBufferTimers.Add(damage.Type, Time.time + _injuryBufferTimer);
-				_damageBuffers.Add(damage.Type, damage);
+				_playerHealth.Damage(damage);
+				//_damageBuffers.Add(damage.Type, damage);
 			}
-			else
+			/*else
 			{
 				if (_damageBuffers[damage.Type].Severity < damage.Severity)
 					_damageBuffers[damage.Type] = damage;
-			}
+			}*/
 		}
 	}
 }
