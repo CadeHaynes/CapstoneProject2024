@@ -16,6 +16,7 @@ namespace PlayerHealth
 		[SerializeField] private float ZOOM_PERIOD = 2.5f;
 		[SerializeField] private float TIME_SLOW_SCALE = 0.1f;
 		[SerializeField] private float TIME_SLOW_PERIOD = 2.5f;
+		[SerializeField] private float BLOOD_SPLAT_SPREAD_DISTANCE;
 		private const float MAX_BLOOD_TRICKLE = 30.0f;
 		
 		private ParticleSystem _bloodTrickle;
@@ -78,9 +79,32 @@ namespace PlayerHealth
 			em.rateOverTime = ratio * MAX_BLOOD_TRICKLE;
 		}
 
-		public void BloodSplat()
+		public void BloodSplat(int number)
 		{
-			Instantiate(_bloodSplatPrefabs[Random.Range(0, _bloodSplatPrefabs.Length)], transform.position, Quaternion.identity);
+			Vector2[] positions = new Vector2[number];
+			
+			if (number == 1)
+			{
+				positions[0] = transform.position;
+			}
+			else
+			{
+				float tau = Mathf.PI * 2.0f;
+				float firstAngle = Random.Range(0.0f, tau);
+				for (int i = 0; i < number; i++)
+				{
+					float angle = firstAngle + (tau / number);
+					if (angle >= tau) angle -= tau;
+					
+					positions[i] = new Vector2(
+						transform.position.x + (BLOOD_SPLAT_SPREAD_DISTANCE * Mathf.Cos(angle)),
+						transform.position.y + (BLOOD_SPLAT_SPREAD_DISTANCE * Mathf.Sin(angle))
+					);
+				}
+			}
+
+			for (int i = 0; i < number; i++)
+				Instantiate(_bloodSplatPrefabs[Random.Range(0, _bloodSplatPrefabs.Length)], positions[i], Quaternion.identity);
 		}
 
 		public void Zoom()

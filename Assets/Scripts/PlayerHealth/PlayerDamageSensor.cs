@@ -8,8 +8,9 @@ namespace PlayerHealth
 	{
 		[SerializeField] private PlayerHealth _playerHealth;
 
-		private Dictionary<string, float> _damageBufferTimers;
+		private float _bluntForceTimer = -1.0f;
 		private float _injuryBufferTimer = 0.1f;
+		private List<Hazard> _hazardsDetectedThisFrame;
 
 		// Set to true in the inspector to display information about damage taken in the console.
 		public bool PrintDamageInformation = false;
@@ -20,7 +21,7 @@ namespace PlayerHealth
 			if (_playerHealth == null)
 				Debug.LogError("PlayerHealth has not been set in PlayerDamageSensor!");
 
-			_damageBufferTimers = new Dictionary<string, float>();
+			_hazardsDetectedThisFrame = new List<Hazard>();
 		}
 
 		/*
@@ -30,17 +31,10 @@ namespace PlayerHealth
 		 */
 		public void FixedUpdate()
 		{
-			List<string> timersToEnd = new List<string>();
-			foreach (KeyValuePair<string, float> timer in _damageBufferTimers)
-			{
-				if (timer.Value < Time.time)
-					timersToEnd.Add(timer.Key);
-			}
+			if (_bluntForceTimer < Time.time)
+				_bluntForceTimer = -1.0f;
 
-			foreach (string timer in timersToEnd)
-			{
-				_damageBufferTimers.Remove(timer);
-			}
+			_hazardsDetectedThisFrame.Clear();
 		}
 
 		// Called anytime a hazard collides with a DamageSensorHelper
@@ -54,16 +48,22 @@ namespace PlayerHealth
 					+ "Collision may do " + damage.Severity + " " + damage.Type + " damage.");
 			}
 			
-			if (hazard.IsContinuous())
+			if (hazard.IsContinuous() || damage.Type != "blunt")
 			{
+				if (_hazardsDetectedThisFrame.Contains(hazard))
+					return;
+				
 				_playerHealth.Damage(damage);
 				_playerHealth.ApplyHazardInitialEffects(hazard, collider);
+				_hazardsDetectedThisFrame.Add(hazard);
+				if (hazard.IsDisposable())
+					Destroy(hazard.gameObject);
 			}
 			else
 			{
-				if (!_damageBufferTimers.ContainsKey(damage.Type))
+				if (_bluntForceTimer < 0.0f)
 				{
-					_damageBufferTimers.Add(damage.Type, Time.time + _injuryBufferTimer);
+					_bluntForceTimer = Time.time + _injuryBufferTimer;
 					_playerHealth.Damage(damage);
 					_playerHealth.ApplyHazardInitialEffects(hazard, collider);
 				}

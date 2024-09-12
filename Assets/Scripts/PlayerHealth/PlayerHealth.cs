@@ -9,7 +9,10 @@ namespace PlayerHealth
 	{
 		[SerializeField] private float MAX_HEALTH;
 		[SerializeField] private float HEALTH_INJURY_STEP;
-		[SerializeField] private float BLOOD_SPLAT_THRESHOLD;
+		[SerializeField] private float BLOOD_SPLAT_THRESHOLD_MIN;
+		[SerializeField] private float BLOOD_SPLAT_THRESHOLD_MAX;
+		[SerializeField] private float SLOWMO_THRESHOLD;
+		[SerializeField] private float RECENT_DAMAGE_BUFFER_TIME;
 		[SerializeField] private int INJURY_SCORE;
 		
 		[SerializeField] private PlayerHealthEffects _healthEffects;
@@ -23,6 +26,8 @@ namespace PlayerHealth
 
 		private float _health;
 		private float _lastInjuryHealthValue;
+		private float _recentDamage = 0.0f;
+		private float _recentDamageResetTime = 0.0f;
 
 		public void Start()
 		{
@@ -45,6 +50,12 @@ namespace PlayerHealth
 				Debug.LogError("Rigidbody2D has not been set in PlayerHealth!");
 		}
 
+		public void FixedUpdate()
+		{
+			if (Time.time > _recentDamageResetTime)
+				_recentDamage = 0.0f;
+		}
+
 		/*
 		 * Applies the given damage (type and severity).
 		 * 
@@ -57,6 +68,9 @@ namespace PlayerHealth
 				return;
 
 			_health -= damage.Severity;
+
+			_recentDamage += damage.Severity;
+			_recentDamageResetTime = Time.time + RECENT_DAMAGE_BUFFER_TIME;
 			
 			if (_health <= 0.0f)
 				SceneManager.LoadScene(SceneManager.GetActiveScene().name);
@@ -67,9 +81,20 @@ namespace PlayerHealth
 			if (_healthBar != null)
 				_healthBar.UpdateHealthDisplay(_health);
 
-			// Blood splats
-			//if (damage.Severity > BLOOD_SPLAT_THRESHOLD)
-				//_healthEffects.BloodSplat();
+			// Blood splats (threshold interpolates between min and max, based on player health out of max health)
+			float bloodSplatThreshold = BLOOD_SPLAT_THRESHOLD_MIN + ((BLOOD_SPLAT_THRESHOLD_MAX - BLOOD_SPLAT_THRESHOLD_MIN) * (_health / MAX_HEALTH));
+			if (_recentDamage > (bloodSplatThreshold))
+			{
+				_healthEffects.BloodSplat((int)(_recentDamage / bloodSplatThreshold));
+			}
+
+			// Slowmo and zoom
+			if (_recentDamage > SLOWMO_THRESHOLD)
+			{
+				_healthEffects.Zoom();
+				_healthEffects.SlowTime();
+				_recentDamage = 0.0f;
+			}
 
 			// Blood particles
 			_healthEffects.SprayStandardBlood(damage.Severity);
@@ -85,13 +110,11 @@ namespace PlayerHealth
 					{
 						case 1:
 							// Was injured normally
-							//_healthEffects.SprayInjuryBlood();
-							_healthEffects.BloodSplat();
 							break;
 						case 2:
 							// Was injured, and lost a limb
 							_healthEffects.SprayInjuryBlood();
-							_healthEffects.BloodSplat();
+							_healthEffects.BloodSplat(4);
 							_healthEffects.Zoom();
 							_healthEffects.SlowTime();
 							break;
