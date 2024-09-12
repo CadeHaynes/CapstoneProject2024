@@ -12,6 +12,7 @@ namespace PlayerHealth
 		[SerializeField] private float BLOOD_SPLAT_THRESHOLD_MIN;
 		[SerializeField] private float BLOOD_SPLAT_THRESHOLD_MAX;
 		[SerializeField] private float SLOWMO_THRESHOLD;
+		[SerializeField] private float BLOOD_HOSE_THRESHOLD;
 		[SerializeField] private float RECENT_DAMAGE_BUFFER_TIME;
 		[SerializeField] private int INJURY_SCORE;
 		
@@ -88,6 +89,13 @@ namespace PlayerHealth
 				_healthEffects.BloodSplat((int)(_recentDamage / bloodSplatThreshold));
 			}
 
+			// Blood particles
+			_healthEffects.SprayStandardBlood(damage.Severity);
+
+			// Blood hose particles
+			if (_recentDamage > BLOOD_HOSE_THRESHOLD)
+				_healthEffects.StartHoseBloodTrickle();
+
 			// Slowmo and zoom
 			if (_recentDamage > SLOWMO_THRESHOLD)
 			{
@@ -95,9 +103,6 @@ namespace PlayerHealth
 				_healthEffects.SlowTime();
 				_recentDamage = 0.0f;
 			}
-
-			// Blood particles
-			_healthEffects.SprayStandardBlood(damage.Severity);
 
 			// Apply injuries
 			if (_bodyInjuries != null)

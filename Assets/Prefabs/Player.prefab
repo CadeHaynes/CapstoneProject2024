@@ -1730,6 +1730,7 @@ MonoBehaviour:
   _bloodContinuousPrefab: {fileID: 3111506339504481769, guid: d9f1d9748b2bc436f9b6130536ed8732, type: 3}
   _bloodInjuryPrefab: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
   _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
+  _bloodHosePrefab: {fileID: 3111506339504481769, guid: c4d6cd267f9794db3b620182543832c0, type: 3}
   _bloodSplatPrefabs:
   - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
   - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
@@ -2885,6 +2886,7 @@ MonoBehaviour:
   BLOOD_SPLAT_THRESHOLD_MIN: 10
   BLOOD_SPLAT_THRESHOLD_MAX: 35
   SLOWMO_THRESHOLD: 50
+  BLOOD_HOSE_THRESHOLD: 50
   RECENT_DAMAGE_BUFFER_TIME: 0.5
   INJURY_SCORE: 0
   _healthEffects: {fileID: 159621403209830367}
