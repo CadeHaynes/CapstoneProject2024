@@ -10,6 +10,7 @@ namespace PlayerHealth
 		[SerializeField] private float MAX_HEALTH;
 		[SerializeField] private float HEALTH_INJURY_STEP;
 		[SerializeField] private float BLOOD_SPLAT_THRESHOLD;
+		[SerializeField] private float RECENT_DAMAGE_BUFFER_TIME;
 		[SerializeField] private int INJURY_SCORE;
 		
 		[SerializeField] private PlayerHealthEffects _healthEffects;
@@ -23,6 +24,8 @@ namespace PlayerHealth
 
 		private float _health;
 		private float _lastInjuryHealthValue;
+		private float _recentDamage = 0.0f;
+		private float _recentDamageResetTime = 0.0f;
 
 		public void Start()
 		{
@@ -45,6 +48,12 @@ namespace PlayerHealth
 				Debug.LogError("Rigidbody2D has not been set in PlayerHealth!");
 		}
 
+		public void FixedUpdate()
+		{
+			if (Time.time > _recentDamageResetTime)
+				_recentDamage = 0.0f;
+		}
+
 		/*
 		 * Applies the given damage (type and severity).
 		 * 
@@ -57,6 +66,9 @@ namespace PlayerHealth
 				return;
 
 			_health -= damage.Severity;
+
+			_recentDamage += damage.Severity;
+			_recentDamageResetTime = Time.time + RECENT_DAMAGE_BUFFER_TIME;
 			
 			if (_health <= 0.0f)
 				SceneManager.LoadScene(SceneManager.GetActiveScene().name);
