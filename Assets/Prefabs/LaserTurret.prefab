@@ -271,7 +271,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _isContinuous: 1
-  _isSharp: 0
+  _isSticky: 0
   _isDisposable: 0
   _damageType: projectile
   _velocityMultiplier: 0

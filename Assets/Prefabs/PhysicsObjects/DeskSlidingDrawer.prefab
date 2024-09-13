@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4882183690152814084}
   - component: {fileID: 1148233541777740166}
   - component: {fileID: 6040059608272201166}
-  - component: {fileID: 2558146600684805893}
+  - component: {fileID: 1813210754798739793}
   m_Layer: 0
   m_Name: DeskSlidingDrawer
   m_TagString: Untagged
@@ -166,7 +166,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.0158731, y: 0.7619048}
+    oldSize: {x: 1, y: 0.75}
     newSize: {x: 4.266667, y: 3.2}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -183,7 +183,7 @@ PolygonCollider2D:
       - {x: 0.44996268, y: -0.3862229}
       - {x: 0.44732863, y: 0.34933048}
   m_UseDelaunayMesh: 0
---- !u!114 &2558146600684805893
+--- !u!114 &1813210754798739793
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -205,21 +205,21 @@ MonoBehaviour:
   m_AlphaCutoff: 0.1
   m_ApplyToSortingLayers: 0000000023fdb36c878b3add75500dc4754fae6f
   m_ShapePath:
-  - {x: -0.5079365, y: -0.38095284, z: 0}
-  - {x: -0.5079365, y: 0.38095236, z: 0}
-  - {x: 0.5079365, y: 0.38095236, z: 0}
-  - {x: 0.5079365, y: -0.38095284, z: 0}
+  - {x: -0.5, y: -0.375, z: 0}
+  - {x: -0.5, y: 0.375, z: 0}
+  - {x: 0.5, y: 0.375, z: 0}
+  - {x: 0.5, y: -0.375, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 1320643690496866704}
   m_ShadowShape2DProvider:
-    rid: 2277412136486174737
+    rid: 2277412136486175014
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
       m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0.4779358, y: 0.35095215, z: 0}
+      m_Extent: {x: 0.47000122, y: 0.34500122, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.03
     m_FlipX: 0
@@ -233,6 +233,6 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 2277412136486174737
+    - rid: 2277412136486175014
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

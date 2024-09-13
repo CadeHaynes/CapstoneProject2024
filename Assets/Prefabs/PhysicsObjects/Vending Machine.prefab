@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2243495993402565188}
   - component: {fileID: 1854801344024376026}
   - component: {fileID: 5453307412070614657}
-  - component: {fileID: -2154844136454052151}
+  - component: {fileID: 7121810261311973799}
   m_Layer: 12
   m_Name: Vending Machine
   m_TagString: Untagged
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 6.17, y: -6.220535, z: -0.04150925}
-  m_LocalScale: {x: 2.66, y: 2.66, z: 2.66}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -162,19 +162,19 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.008088291, y: -0.016746119}
+  m_Offset: {x: -0.007897377, y: 0.008504987}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.24208038, y: 0.68925285}
-    oldSize: {x: 0.75, y: 0.75}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.40625, y: 0.53125}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3792972, y: 0.49961302}
+  m_Size: {x: 0.39045525, y: 0.51424}
   m_EdgeRadius: 0
---- !u!114 &-2154844136454052151
+--- !u!114 &7121810261311973799
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -196,26 +196,26 @@ MonoBehaviour:
   m_AlphaCutoff: 0.1
   m_ApplyToSortingLayers: 0000000023fdb36c878b3add75500dc4754fae6f
   m_ShapePath:
-  - {x: -0.18156028, y: -0.51693964, z: 0}
-  - {x: -0.18156028, y: 0.23306036, z: 0}
-  - {x: 0.5684397, y: 0.23306036, z: 0}
-  - {x: 0.5684397, y: -0.51693964, z: 0}
+  - {x: -0.203125, y: -0.265625, z: 0}
+  - {x: -0.203125, y: 0.265625, z: 0}
+  - {x: 0.203125, y: 0.265625, z: 0}
+  - {x: 0.203125, y: -0.265625, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 5264611731664635119}
   m_ShadowShape2DProvider:
-    rid: 2277412136486174726
+    rid: 2277412136486175004
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: 0.029380798, y: -0.040382385, z: 0}
-      m_Extent: {x: 0.12093353, y: 0.18343353, z: 0}
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.12312317, y: 0.18562317, z: 0}
     m_EdgeProcessing: 1
-    m_TrimEdge: 0.09
+    m_TrimEdge: 0.08
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.09
+    m_InitialTrim: 0.08
   m_CastingOption: 1
   m_PreviousTrimEdge: 0
   m_PreviousEdgeProcessing: -1
@@ -224,6 +224,6 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 2277412136486174726
+    - rid: 2277412136486175004
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

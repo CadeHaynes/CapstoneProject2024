@@ -327,6 +327,7 @@ GameObject:
   - component: {fileID: 5139226178841809439}
   - component: {fileID: 7446870987529419853}
   - component: {fileID: 3246426956462119960}
+  - component: {fileID: 3127487551905249298}
   m_Layer: 8
   m_Name: Ground
   m_TagString: Untagged
@@ -745,3 +746,25 @@ MonoBehaviour:
     - rid: 2277412136486174724
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &3127487551905249298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5524242068993363862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bfbed93fe854028873622033fa4644, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _isContinuous: 0
+  _isSticky: 0
+  _isDisposable: 0
+  _damageType: blunt
+  _velocityMultiplier: 0.7
+  _minimumDamage: 0
+  _velocityThreshold: 10
+  _deathParticlePrefab: {fileID: 0}
+  _parent: {fileID: 0}
+  Force: {x: 0, y: 0}

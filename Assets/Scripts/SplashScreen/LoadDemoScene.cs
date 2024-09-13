@@ -9,7 +9,7 @@ public class LoadDemoScene : MonoBehaviour
     [SerializeField] Image fade;
     [SerializeField] private float fadeSpeed;
 
-    [SerializeField] private string demonSceneName;
+    [SerializeField] private string demoSceneName;
 
     private bool loadNextScene;
 
@@ -22,12 +22,11 @@ public class LoadDemoScene : MonoBehaviour
 
         if (loadNextScene)
         {
-            fade.color = new Color(fade.color.r, fade.color.g, fade.color.b, Mathf.Lerp(fade.color.a, 1, Time.deltaTime * fadeSpeed));
+            SceneManager.LoadScene(demoSceneName);
         }
 
-        if (fade.color.a == 1)
+        if (fade.color.a >= 0.95)
         {
-            SceneManager.LoadScene(demonSceneName);
         }
     }
 }
