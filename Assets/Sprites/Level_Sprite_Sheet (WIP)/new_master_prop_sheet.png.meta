@@ -1,0 +1,2403 @@
+fileFormatVersion: 2
+guid: b352f45ec148bd9488e9d545e5b1fb8e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: new_master_prop_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1835
+        width: 41
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c29d2ad4febcd4c937a2bf272538d2
+      internalID: -468824290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1835
+        width: 41
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd78803bb6ee6fb4686c994ae179e864
+      internalID: 1066248807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1835
+        width: 107
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f531ac2e37889674b8fec77cc9643806
+      internalID: -1097773005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1941
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe895ab62e34fe46b3a357e693f4b27
+      internalID: -1479748758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1836
+        width: 165
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56267ea1e24c9424d845a936df4fc631
+      internalID: 63298315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1833
+        width: 165
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb47415e5102ca4dad0797811e5a759
+      internalID: -190316377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1832
+        width: 16
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f70140cc551f0f44845fcd7bbc8a5ae
+      internalID: -1806657123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1832
+        width: 16
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4061953837afff6459f1b61695541903
+      internalID: 2115522159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1832
+        width: 16
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9de7027617e0894ab42aa44db6ba238
+      internalID: 775758462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1832
+        width: 16
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5cdb0fed040d149a1cd8a145be437a
+      internalID: -391046684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1899
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7b8be531c16d340afd390fc2a581d2
+      internalID: 1451995903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1835
+        width: 107
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f21c8336ba98944b87a9753bdde3f1
+      internalID: 1699794532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1891
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d2187d45b3a0f408674a97073ef7c8
+      internalID: 369022910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1891
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757c8cd44be159e4ab2f14bb65aad5d6
+      internalID: 733619971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1835
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e195929917e712f4cb8b3fe3751e5c39
+      internalID: 105106076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1835
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7379972b5627c7c44a87d93eab63c638
+      internalID: 1489894128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1835
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b033c8571b257947a6ed739329cf350
+      internalID: -1455610633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1835
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5c8cb91aa51c74286ae9333e67d8ea
+      internalID: -51680340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1834
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830bcbde5c1caa24fb2d9077438d496b
+      internalID: -511580742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1835
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6117b39629db19b4c951a084ee8e1551
+      internalID: 1987361902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 1835
+        width: 71
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8daf60548f423d4b928b8ac4782a4c5
+      internalID: -921363405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 1835
+        width: 90
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed68ee0cf23b9df429ea0b824d7667a7
+      internalID: -1305476913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1737
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce50e6bf86ec03459972ecd41816d06
+      internalID: -27435693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1679
+        width: 68
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 686f872fc019a744c9f0e1e9866a7f17
+      internalID: -1047203354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1679
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5008f8ccf5f9504290385c2da61ab50
+      internalID: 2146422327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 1679
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f869b0bb78d4c744489b40ab6d547824
+      internalID: 1392614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1679
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a8b1e9507f6d842ba19e34a4b7cdaa
+      internalID: 1997240287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1752
+        width: 74
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19be6e5eee91a6c4bb1477fb3f870d11
+      internalID: 1995472463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1755
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa04775d4f67c74885e74695d4d0088
+      internalID: -2041394318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1753
+        width: 73
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e72cbd14e3778bd41b43d0a4b261e69b
+      internalID: -1669141602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1755
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5fca81abecf8d34890e86e10643a216
+      internalID: -1629437369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1787
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0709d2ef20d9b443b16d4ccb1d0e308
+      internalID: -1481214875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1737
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cc356675902be40a62b9ef1f1e1429
+      internalID: 231432063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1737
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3538847cdb531554c8f967905914d9ca
+      internalID: -1965325789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1736
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b9b4773fb86f840ac19f89f52de8a2
+      internalID: 1913067419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1735
+        width: 20
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 565bb16768f07f74fbd94501a7054c64
+      internalID: -324047218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1760
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a26dd8a62f2fa4389129473e5e00d7
+      internalID: -218629065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1760
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397ee43aad4bf8044aa10609f1e6eb68
+      internalID: -1441240042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1760
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 995a0e4703d524646925536b1ae76442
+      internalID: 536621722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1760
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a41d27d06eb27b949b33d08cbf4135ed
+      internalID: -513337870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1760
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6c755af8c785f4480fa835808d4e94
+      internalID: -906781303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1760
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b4f656719005349a16cd8c2cab54d6
+      internalID: 312766951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1760
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f31e556e9bb4e45b19a7e6b908f27d
+      internalID: -1480725696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1744
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba4d35b5d6dfb443baa45820231ca39
+      internalID: -364151435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1744
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a569ff12b79e1479b327c91d54e7a8
+      internalID: -720820902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1744
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6abdf041ef3a554fb105acbcf886ab4
+      internalID: 660642909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1744
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7cf8d3a20e9284486330a6cb5f7143
+      internalID: -169732374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1744
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8083105aec646f24ebbdc2f6cad3dc4b
+      internalID: -440099012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 1744
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfee92f01ccb0a846bbbf53720eded47
+      internalID: -1668332108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1744
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19a69254b7f3bca4a9f550e4ea037575
+      internalID: -631862326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 1744
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d235971d1a6cbb4da771fec8a436bd4
+      internalID: 1072293945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1744
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f49b595c9ad0e640a12bcf5d7f45387
+      internalID: 564205278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1744
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f85bc2493ec2c42a4873aa7d119509
+      internalID: 1504699978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1744
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f060ec46508dcfa4e8766185adc2ec1b
+      internalID: -264349990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1744
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4007403ee101da34c89e5609564dc089
+      internalID: 1909018547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 1744
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec84913c76a00f4d8c77ba1d5454c1c
+      internalID: 134723705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1736
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c8001b68110a347bf6b7e0aa5faeb0
+      internalID: 248595862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 1739
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8bee6a637ab9b94f9afcd5a76a24762
+      internalID: -1331776159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1739
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe26e0650cc485c448bb145523ab4ea5
+      internalID: -1840175979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 1739
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5ddcaae412edd44ab05a5239661e0d
+      internalID: 1640984284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1739
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddbf79022f22c694c8d40c97225c9c13
+      internalID: -125092539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1739
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846d0e78e975e044c8e50feb5f89db42
+      internalID: 2068976767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1739
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52fde0937d94454bb2b86e0835e8d1f
+      internalID: -1165456272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1739
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46b7fb0e305f774a8564c9d44248d23
+      internalID: 1693594153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1739
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f41dcb73b602d498bc631200248633
+      internalID: -758090509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1680
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05fe5a2e9b2670a45b424eb5d0c41de1
+      internalID: 1261337389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1679
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d6070cbd261a947a5648de0ea37273
+      internalID: -53720412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1679
+        width: 20
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944cf4eb72fee7f4da76f12fcc2c0b5e
+      internalID: 57500375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1680
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1336427e21641a4c9a8f4359a8f8bf3
+      internalID: -1274957395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 1717
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7accd6d0791bc9499c5e060fe37f8b3
+      internalID: -17364812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1717
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6337c703ebab0cb43ac74219083ea424
+      internalID: 488069959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1717
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b7ada1d33e7bc4586ca4dc7d225986
+      internalID: 929211080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1688
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aea07847e708074088d212b8209876f
+      internalID: -46842006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1704
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c4df3a959ad6a40b4eca9ad3905216
+      internalID: 1976899363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4de238f2e797546a996e57fd5f04a1
+      internalID: 692343564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc40885ad6cb304aaa0f9e2f7fe74fc
+      internalID: -963143820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0817b37378a7ef478a89a1f76b5fd60
+      internalID: -2065405194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad26466bb4381744db6d34866742e183
+      internalID: 2063210542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca686f507ebcaea4497fa544c9b97f08
+      internalID: 1853240595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1696
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136fa61f64d1386459f9b09b621b18ce
+      internalID: 1881302852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1696
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9c6644d1bcc38549a3dc621d1105476
+      internalID: -1572334742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1695
+        width: 55
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0f27060a54d96b48b3a4cdc5a8c611f
+      internalID: -956416283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1680
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01078e257269aa4cab3286ed18657c1
+      internalID: -926081507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1681
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c156cabe7fe614889f59f2b1d968c8
+      internalID: -1398975062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1679
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153fc280916b563488d3a99309537446
+      internalID: -227071588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1691
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32eae5631196faa4eb2a5e56eaee99b6
+      internalID: 1747640782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1691
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb28e1a24ff747468d76e33f5dfc2b2
+      internalID: 1794555135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1691
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c02dea9f2ca5b94fa5c383b0c161f7b
+      internalID: -1660291578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1695
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a2192e4982373459ddcfe3cf81133a
+      internalID: 1452838491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 1696
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac9563b2e7bd154bb50bc686d4fad61
+      internalID: 1114353851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1695
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2246711ae64bde44b208aa82e34f5bb
+      internalID: -74441163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1663
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd3eaf08b27c3744bd56c2aa2e79450
+      internalID: 456412398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1663
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7368fc8b9d91347b85f85ace191c15
+      internalID: -2076479306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1663
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bedca415eee22c649bb4ca741118a73d
+      internalID: -1018826187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1663
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0766e332626b023409eec2c7fef65113
+      internalID: 764954457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1663
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b980212256f76134ab83b5c03add8968
+      internalID: 1000388107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1663
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a05d3586c12bc343bcea79fda9e0cec
+      internalID: 2146818841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1663
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ce2ce2c4b4d1e4794a94968487683c
+      internalID: 247526703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1663
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429264d25f5a5f943822d3e6f802e31c
+      internalID: -1796337831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1638
+        width: 73
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d45130a97004b04995b4ec04747d163
+      internalID: -1940471131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1645
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6966c695af6b5bd459c7513165d60683
+      internalID: 364121691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1645
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8109171e8ea983f4e91132fa2fc1ed5e
+      internalID: -1655675580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1645
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42e4ad57d0a515c41a806817bd64eaa0
+      internalID: -2044844017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1645
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd6da44394a56b846a5b15fadbc739f3
+      internalID: -1787140317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 789d67a8d11c1dd4cae815afec47fbd3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      new_master_prop_sheet_0: -468824290
+      new_master_prop_sheet_1: 1066248807
+      new_master_prop_sheet_10: 1451995903
+      new_master_prop_sheet_100: -1940471131
+      new_master_prop_sheet_101: 364121691
+      new_master_prop_sheet_102: -1655675580
+      new_master_prop_sheet_103: -2044844017
+      new_master_prop_sheet_104: -1787140317
+      new_master_prop_sheet_11: 1699794532
+      new_master_prop_sheet_12: 369022910
+      new_master_prop_sheet_13: 733619971
+      new_master_prop_sheet_14: 1000530868
+      new_master_prop_sheet_15: 105106076
+      new_master_prop_sheet_16: 1489894128
+      new_master_prop_sheet_17: -1455610633
+      new_master_prop_sheet_18: -51680340
+      new_master_prop_sheet_19: -511580742
+      new_master_prop_sheet_2: -1097773005
+      new_master_prop_sheet_20: 1987361902
+      new_master_prop_sheet_21: -921363405
+      new_master_prop_sheet_22: -1305476913
+      new_master_prop_sheet_23: -27435693
+      new_master_prop_sheet_24: -1047203354
+      new_master_prop_sheet_25: 2146422327
+      new_master_prop_sheet_26: 1392614
+      new_master_prop_sheet_27: 1997240287
+      new_master_prop_sheet_28: 1995472463
+      new_master_prop_sheet_29: -2041394318
+      new_master_prop_sheet_3: -1479748758
+      new_master_prop_sheet_30: -1669141602
+      new_master_prop_sheet_31: -1629437369
+      new_master_prop_sheet_32: -1481214875
+      new_master_prop_sheet_33: 231432063
+      new_master_prop_sheet_34: -1965325789
+      new_master_prop_sheet_35: 1913067419
+      new_master_prop_sheet_36: -324047218
+      new_master_prop_sheet_37: -218629065
+      new_master_prop_sheet_38: -1441240042
+      new_master_prop_sheet_39: 536621722
+      new_master_prop_sheet_4: 63298315
+      new_master_prop_sheet_40: -513337870
+      new_master_prop_sheet_41: -906781303
+      new_master_prop_sheet_42: 312766951
+      new_master_prop_sheet_43: -1480725696
+      new_master_prop_sheet_44: -364151435
+      new_master_prop_sheet_45: -720820902
+      new_master_prop_sheet_46: 660642909
+      new_master_prop_sheet_47: -169732374
+      new_master_prop_sheet_48: -440099012
+      new_master_prop_sheet_49: -1668332108
+      new_master_prop_sheet_5: -190316377
+      new_master_prop_sheet_50: -631862326
+      new_master_prop_sheet_51: 1072293945
+      new_master_prop_sheet_52: 564205278
+      new_master_prop_sheet_53: 1504699978
+      new_master_prop_sheet_54: -264349990
+      new_master_prop_sheet_55: 1909018547
+      new_master_prop_sheet_56: 134723705
+      new_master_prop_sheet_57: 248595862
+      new_master_prop_sheet_58: -1331776159
+      new_master_prop_sheet_59: -1840175979
+      new_master_prop_sheet_6: -1806657123
+      new_master_prop_sheet_60: 1640984284
+      new_master_prop_sheet_61: -125092539
+      new_master_prop_sheet_62: 2068976767
+      new_master_prop_sheet_63: -1165456272
+      new_master_prop_sheet_64: 1693594153
+      new_master_prop_sheet_65: -758090509
+      new_master_prop_sheet_66: 1261337389
+      new_master_prop_sheet_67: -53720412
+      new_master_prop_sheet_68: 57500375
+      new_master_prop_sheet_69: -1274957395
+      new_master_prop_sheet_7: 2115522159
+      new_master_prop_sheet_70: -17364812
+      new_master_prop_sheet_71: 488069959
+      new_master_prop_sheet_72: 929211080
+      new_master_prop_sheet_73: -46842006
+      new_master_prop_sheet_74: 1976899363
+      new_master_prop_sheet_75: 692343564
+      new_master_prop_sheet_76: -963143820
+      new_master_prop_sheet_77: -2065405194
+      new_master_prop_sheet_78: 2063210542
+      new_master_prop_sheet_79: 1853240595
+      new_master_prop_sheet_8: 775758462
+      new_master_prop_sheet_80: 1881302852
+      new_master_prop_sheet_81: -1572334742
+      new_master_prop_sheet_82: -956416283
+      new_master_prop_sheet_83: -926081507
+      new_master_prop_sheet_84: -1398975062
+      new_master_prop_sheet_85: -227071588
+      new_master_prop_sheet_86: 1747640782
+      new_master_prop_sheet_87: 1794555135
+      new_master_prop_sheet_88: -1660291578
+      new_master_prop_sheet_89: 1452838491
+      new_master_prop_sheet_9: -391046684
+      new_master_prop_sheet_90: 1114353851
+      new_master_prop_sheet_91: -74441163
+      new_master_prop_sheet_92: 456412398
+      new_master_prop_sheet_93: -2076479306
+      new_master_prop_sheet_94: -1018826187
+      new_master_prop_sheet_95: 764954457
+      new_master_prop_sheet_96: 1000388107
+      new_master_prop_sheet_97: 2146818841
+      new_master_prop_sheet_98: 247526703
+      new_master_prop_sheet_99: -1796337831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
