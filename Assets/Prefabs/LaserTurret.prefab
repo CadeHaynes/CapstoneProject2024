@@ -60,7 +60,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: fb87fb3e9f85b4f7293ccc65873918cb, type: 2}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -137,8 +137,8 @@ LineRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Positions:
-  - {x: 109.986435, y: 21.788078, z: 0}
-  - {x: 105.72896, y: 17.68599, z: 0}
+  - {x: 126.7277, y: -6.5397477, z: 0}
+  - {x: 124.800705, y: -2.0000215, z: 0}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 2
