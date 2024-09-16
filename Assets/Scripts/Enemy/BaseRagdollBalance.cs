@@ -28,6 +28,15 @@ namespace Enemy
         protected float _frontLegRotation = 0;
         protected float _backLegRotation = 0;
 
+        void Start()
+        {
+            //This allows the Enemy and Scientist to be flipped in editor and still work as expected
+            if (gameObject.transform.localScale.x == -1)
+            {
+                flipped = true;
+            }
+        }
+
         void Update()
         {
             foreach (Muscle muscle in muscles)
