@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -15,7 +16,8 @@ public class LoadDemoScene : MonoBehaviour
 
     private void Update()
     {
-        if (Input.anyKeyDown)
+        Gamepad gamepad = Gamepad.current;
+        if (Input.GetMouseButtonDown(0) || gamepad.buttonSouth.wasPressedThisFrame)
         {
             loadNextScene = true;
         }

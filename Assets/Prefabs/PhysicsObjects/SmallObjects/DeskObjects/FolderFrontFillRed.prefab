@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7018773349613293894}
   - component: {fileID: 2094899411659553117}
   - component: {fileID: 6071532699888289114}
-  - component: {fileID: 8148651280086457246}
+  - component: {fileID: 4172880891586104604}
   m_Layer: 12
   m_Name: FolderFrontFillRed
   m_TagString: Untagged
@@ -113,10 +113,10 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
---- !u!60 &8148651280086457246
-PolygonCollider2D:
+--- !u!61 &4172880891586104604
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -149,7 +149,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0004005432, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -159,14 +159,5 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.115364194, y: 0.117789224}
-      - {x: -0.1328125, y: 0.11658628}
-      - {x: -0.13190247, y: -0.18028873}
-      - {x: 0.1328125, y: -0.17937869}
-      - {x: 0.132894, y: 0.007933222}
-      - {x: 0.11656488, y: 0.0073676184}
-      - {x: 0.11660566, y: 0.1795945}
-      - {x: -0.11664395, y: 0.18028872}
-  m_UseDelaunayMesh: 0
+  m_Size: {x: 0.23745728, y: 0.359375}
+  m_EdgeRadius: 0
