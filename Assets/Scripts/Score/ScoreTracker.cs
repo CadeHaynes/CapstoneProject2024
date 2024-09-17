@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Serialization;
 using FMODUnity;
+using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
@@ -35,6 +36,9 @@ namespace Score
         private float scoreTimer = 0;
         private float streakTimer;
 
+        [SerializeField] GameObject testScoreObj;
+        [SerializeField] ScorePopUp test2;
+
 
         public float Score
         {
@@ -62,22 +66,17 @@ namespace Score
             {
                 bonusText.CrossFadeAlpha(0.0f, 0, true); 
             }
+
+            if (test2)
+            {
+                test2.SetUp(Mathf.FloorToInt(score));
+            }
         }
 
         void Update()
         {
             if (text && bonusText)
             {
-                /*
-                scoreTimer += Time.deltaTime;
-
-                if (scoreTimer >= timeIncrement)
-                {
-                    scoreTimer -= timeIncrement;
-                    UpdateScore(-scoreLoss);
-                }
-                */
-
                 if (streakTimer > 0)
                 {
                     streakTimer -= Time.deltaTime;
@@ -110,6 +109,10 @@ namespace Score
             finalScore += newScore;
             bonusScore += newScore;
             scoreTimer = 0;
+            if (test2)
+            {
+                test2.SetUp(Mathf.FloorToInt(finalScore));
+            }
         }
 
         /*
@@ -134,6 +137,13 @@ namespace Score
                 var enemyScoreDupe = Instantiate(enemyScoreText, this.transform);
                 var enemyScoreDupeDisplay = enemyScoreDupe.GetComponent<EnemyScoreDisplay>();
                 enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
+            }
+
+            if (testScoreObj)
+            {
+                var testScoreDupe = Instantiate(testScoreObj, scorePos.position, Quaternion.identity);
+                var dupeDisplay = testScoreDupe.GetComponent<ScorePopUp>();
+                dupeDisplay.SetUp(Mathf.FloorToInt(streakScore));
             }
 
             UpdateScore(streakScore);
