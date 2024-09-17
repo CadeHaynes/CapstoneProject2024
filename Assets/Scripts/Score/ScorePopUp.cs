@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Globalization;
 using Microsoft.Unity.VisualStudio.Editor;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -8,16 +9,21 @@ using UnityEngine.UIElements;
 
 public class ScorePopUp : MonoBehaviour
 {
+    [SerializeField] float lifeTime;
+    [SerializeField] float fadeTime;
     [SerializeField] Rigidbody2D rb;
     [SerializeField] Vector2 force;
     [SerializeField] List<Sprite> numbers = new List<Sprite>();
     [SerializeField] List<GameObject> digits = new List<GameObject>();
     
     private int storedValue;
+    private bool alive;
+    private float fadeDur;
 
     public void SetUp(int score)
     {
         storedValue = score;
+        alive = true;
 
         if (rb)
         {
@@ -65,6 +71,34 @@ public class ScorePopUp : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (alive && lifeTime > 0)
+        {
+            lifeTime -= Time.deltaTime;
+            
+            if (lifeTime <= 0)
+            {
+                alive = false;
+            }
+        }
+        else if (!alive && fadeTime > 0)
+        {
+            fadeDur += Time.deltaTime;
+
+            foreach (GameObject digit in digits)
+            {
+                var display = digit.GetComponent<SpriteRenderer>();
+                
+                if (display)
+                {
+                    display.color = new Color(display.color.r, display.color.g, display.color.b, 1 - (fadeDur/fadeTime));
+                }
+            }
+
+            if (fadeDur >= 3)
+            {
+                fadeTime = 0;
+                fadeDur = 0;
+            }
+        }
     }
 }

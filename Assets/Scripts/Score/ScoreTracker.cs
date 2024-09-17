@@ -109,10 +109,6 @@ namespace Score
             finalScore += newScore;
             bonusScore += newScore;
             scoreTimer = 0;
-            if (test2)
-            {
-                test2.SetUp(Mathf.FloorToInt(finalScore));
-            }
         }
 
         /*
@@ -196,6 +192,11 @@ namespace Score
                     score = finalScore;
                     scoreTimer = 0;
                     isIncrementing = false;
+                }
+
+                if (test2)
+                {
+                    test2.SetUp(Mathf.FloorToInt(score));
                 }
             }
             else
