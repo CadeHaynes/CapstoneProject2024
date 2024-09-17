@@ -165,7 +165,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.25396827, y: 0.984127}
+    oldSize: {x: 0.25, y: 0.96875}
     newSize: {x: 1.0666667, y: 4.133333}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

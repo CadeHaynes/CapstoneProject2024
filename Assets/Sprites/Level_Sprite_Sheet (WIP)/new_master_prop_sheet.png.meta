@@ -100,10 +100,10 @@ TextureImporter:
       name: ShelfSlimTall
       rect:
         serializedVersion: 2
-        x: 66
-        y: 1835
-        width: 42
-        height: 134
+        x: 65
+        y: 1834
+        width: 44
+        height: 136
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,10 +121,10 @@ TextureImporter:
       name: ShelfSlimSmall
       rect:
         serializedVersion: 2
-        x: 132
-        y: 1834
-        width: 42
-        height: 106
+        x: 131
+        y: 1833
+        width: 44
+        height: 108
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -142,10 +142,10 @@ TextureImporter:
       name: ShelfWideTall
       rect:
         serializedVersion: 2
-        x: 202
-        y: 1834
-        width: 108
-        height: 138
+        x: 201
+        y: 1833
+        width: 110
+        height: 140
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -163,10 +163,10 @@ TextureImporter:
       name: CargoShort
       rect:
         serializedVersion: 2
-        x: 541
-        y: 1941
-        width: 46
-        height: 28
+        x: 540
+        y: 1940
+        width: 48
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -331,10 +331,10 @@ TextureImporter:
       name: ShelfWideSmall
       rect:
         serializedVersion: 2
-        x: 315
-        y: 1834
-        width: 108
-        height: 106
+        x: 314
+        y: 1833
+        width: 110
+        height: 108
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1507,10 +1507,10 @@ TextureImporter:
       name: WetFloorSign
       rect:
         serializedVersion: 2
-        x: 1332
-        y: 1638
-        width: 26
-        height: 32
+        x: 1331
+        y: 1637
+        width: 28
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
