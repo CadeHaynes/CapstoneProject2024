@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4714228012586860672}
   - component: {fileID: 2773488223041477735}
   - component: {fileID: 52251126802569480}
-  - component: {fileID: 7923167386754684413}
+  - component: {fileID: 2987038223030100005}
   m_Layer: 12
   m_Name: Mug
   m_TagString: Untagged
@@ -127,8 +127,8 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
---- !u!60 &7923167386754684413
-PolygonCollider2D:
+--- !u!61 &2987038223030100005
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -161,7 +161,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.020641327, y: 0.0040432215}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -171,15 +171,5 @@ PolygonCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 0.077727795, y: 0.031002045}
-      - {x: 0.048270226, y: 0.030807495}
-      - {x: 0.044116855, y: 0.063286364}
-      - {x: -0.09389937, y: 0.06227985}
-      - {x: -0.09283644, y: -0.02860871}
-      - {x: -0.059334695, y: -0.061676413}
-      - {x: 0.015304267, y: -0.061519474}
-      - {x: 0.03510827, y: -0.02885288}
-      - {x: 0.07596484, y: -0.013784289}
-  m_UseDelaunayMesh: 0
+  m_Size: {x: 0.13259125, y: 0.11691356}
+  m_EdgeRadius: 0
