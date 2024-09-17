@@ -126,5 +126,10 @@ namespace PlayerHealth
 			_inSlomo = true;
 			_timeStartedSlowmo = Time.time;
 		}
+
+		public void CancelEffects()
+		{
+			Time.timeScale = 1.0f;
+		}
 	}
 }

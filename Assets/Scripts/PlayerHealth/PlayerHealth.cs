@@ -57,6 +57,12 @@ namespace PlayerHealth
 				_recentDamage = 0.0f;
 		}
 
+		private void _die()
+		{
+			_healthEffects.CancelEffects();
+			SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+		}
+
 		/*
 		 * Applies the given damage (type and severity).
 		 * 
@@ -69,12 +75,10 @@ namespace PlayerHealth
 				return;
 
 			_health -= damage.Severity;
+			if (_health < 0) _health = 0.0f;
 
 			_recentDamage += damage.Severity;
 			_recentDamageResetTime = Time.time + RECENT_DAMAGE_BUFFER_TIME;
-			
-			if (_health <= 0.0f)
-				SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
 			if (_uiRagdoll != null)
 				_uiRagdoll.Damage(damage);
@@ -86,7 +90,8 @@ namespace PlayerHealth
 			float bloodSplatThreshold = BLOOD_SPLAT_THRESHOLD_MIN + ((BLOOD_SPLAT_THRESHOLD_MAX - BLOOD_SPLAT_THRESHOLD_MIN) * (_health / MAX_HEALTH));
 			if (_recentDamage > (bloodSplatThreshold))
 			{
-				_healthEffects.BloodSplat((int)(_recentDamage / bloodSplatThreshold));
+				int splatNumber = (int)(_recentDamage / bloodSplatThreshold);
+				_healthEffects.BloodSplat(splatNumber);
 			}
 
 			// Blood particles
@@ -139,6 +144,12 @@ namespace PlayerHealth
 			
 			if (_health / MAX_HEALTH < 0.7f)
 				_healthEffects.SetBloodTrickle((MAX_HEALTH - _health) / MAX_HEALTH);
+
+			// Death
+			if (_health <= 0.0f)
+			{
+				_die();
+			}
 		}
 
 		// Apply effects of the hazard for when the hazard first comes in contact
