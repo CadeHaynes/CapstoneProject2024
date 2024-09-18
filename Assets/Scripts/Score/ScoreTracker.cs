@@ -5,6 +5,7 @@ using FMODUnity;
 using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEditor;
+using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -36,8 +37,9 @@ namespace Score
         private float scoreTimer = 0;
         private float streakTimer;
 
-        [SerializeField] GameObject testScoreObj;
-        [SerializeField] ScorePopUp test2;
+        [SerializeField] GameObject scorePopUpDisplay;
+        [SerializeField] ScorePopUp scoreFontDisplay;
+        [SerializeField] Animator anim;
 
 
         public float Score
@@ -67,9 +69,9 @@ namespace Score
                 bonusText.CrossFadeAlpha(0.0f, 0, true); 
             }
 
-            if (test2)
+            if (scoreFontDisplay)
             {
-                test2.SetUp(Mathf.FloorToInt(score));
+                scoreFontDisplay.SetUp(Mathf.FloorToInt(score));
             }
         }
 
@@ -109,6 +111,22 @@ namespace Score
             finalScore += newScore;
             bonusScore += newScore;
             scoreTimer = 0;
+
+            AnimatorStateInfo stateInfo = anim.GetCurrentAnimatorStateInfo(0);
+
+            if (anim)
+            {
+                if (stateInfo.IsName("ScorePulse"))
+                {
+                    Debug.Log("layer 1");
+                    anim.Play("ScorePulse", 1);
+                }
+                else
+                {
+                    Debug.Log("layer 0");
+                    anim.Play("ScorePulse", 0);
+                }
+            }
         }
 
         /*
@@ -135,9 +153,10 @@ namespace Score
                 enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
             }
 
-            if (testScoreObj)
+            if (scorePopUpDisplay
+)
             {
-                var testScoreDupe = Instantiate(testScoreObj, scorePos.position, Quaternion.identity);
+                var testScoreDupe = Instantiate(scorePopUpDisplay, scorePos.position, Quaternion.identity);
                 var dupeDisplay = testScoreDupe.GetComponent<ScorePopUp>();
                 dupeDisplay.SetUp(Mathf.FloorToInt(streakScore));
             }
@@ -194,9 +213,9 @@ namespace Score
                     isIncrementing = false;
                 }
 
-                if (test2)
+                if (scoreFontDisplay)
                 {
-                    test2.SetUp(Mathf.FloorToInt(score));
+                    scoreFontDisplay.SetUp(Mathf.FloorToInt(score));
                 }
             }
             else

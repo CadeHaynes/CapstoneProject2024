@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ScorePopUp Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 6647468189321465398, guid: 6f541004c41758448affd27525ee813c, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7545329810284908935, guid: 6f541004c41758448affd27525ee813c, type: 3}
       propertyPath: rb
       value: 
