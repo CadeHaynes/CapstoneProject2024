@@ -24,9 +24,13 @@ public class Chunk : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         Transform target = collision.transform;
-        while (target.parent == null || target.parent.name != "Contents")
+
+        if (target.parent != null)
         {
-            target = target.parent;
+            while (target.parent.name != "Contents")
+            {
+                target = target.parent;
+            }
         }
 
         target.parent = _contents;
