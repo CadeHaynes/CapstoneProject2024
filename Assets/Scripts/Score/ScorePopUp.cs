@@ -15,7 +15,8 @@ public class ScorePopUp : MonoBehaviour
     [SerializeField] Vector2 force;
     [SerializeField] List<Sprite> numbers = new List<Sprite>();
     [SerializeField] List<GameObject> digits = new List<GameObject>();
-    
+    [SerializeField] bool shouldDestroy;
+
     private int storedValue;
     private bool alive;
     private float fadeDur;
@@ -98,6 +99,10 @@ public class ScorePopUp : MonoBehaviour
             {
                 fadeTime = 0;
                 fadeDur = 0;
+                if (shouldDestroy)
+                {
+                    Destroy(gameObject);
+                }
             }
         }
     }

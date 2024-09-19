@@ -1063,6 +1063,7 @@ RectTransform:
   m_Children:
   - {fileID: 5233646393303741204}
   - {fileID: 5989927457513202572}
+  - {fileID: 4643371101507691308}
   m_Father: {fileID: 851583778169328039}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1661,6 +1662,9 @@ MonoBehaviour:
   enemyScoreText: {fileID: 0}
   streakMultiplier: 0
   streakIncrement: 0
+  scorePopUpDisplay: {fileID: 4174052333110049197, guid: 6f541004c41758448affd27525ee813c, type: 3}
+  scoreFontDisplay: {fileID: 2276757990477488178}
+  anim: {fileID: 3129512669388013443}
 --- !u!1 &6338569875639333889
 GameObject:
   m_ObjectHideFlags: 0
@@ -2200,6 +2204,84 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1001 &1293703468320528073
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8987507448259125394}
+    m_Modifications:
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 141.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -72.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.17229043
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6861181395189259985, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: m_Name
+      value: ScorePopUp
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+--- !u!114 &2276757990477488178 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1039349819222456059, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+  m_PrefabInstance: {fileID: 1293703468320528073}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 773f06acb0142f746b6c43376999226f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!95 &3129512669388013443 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4222805532280056138, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+  m_PrefabInstance: {fileID: 1293703468320528073}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4643371101507691308 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+  m_PrefabInstance: {fileID: 1293703468320528073}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3338041261710879457
 PrefabInstance:
   m_ObjectHideFlags: 0
