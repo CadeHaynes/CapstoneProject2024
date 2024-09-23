@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using Microsoft.Unity.VisualStudio.Editor;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
@@ -9,12 +10,19 @@ using UnityEngine.UIElements;
 
 public class ScorePopUp : MonoBehaviour
 {
+    [Header("Display Variables")]
     [SerializeField] float lifeTime;
     [SerializeField] float fadeTime;
+
+    [Header("Animation Variables")]
     [SerializeField] Rigidbody2D rb;
-    [SerializeField] Vector2 force;
+    [SerializeField] float totalForce;
+    
+    [Header("Font Variables")]
     [SerializeField] List<Sprite> numbers = new List<Sprite>();
     [SerializeField] List<GameObject> digits = new List<GameObject>();
+    
+    [Header("Other Variables")]
     [SerializeField] bool shouldDestroy;
 
     private int storedValue;
@@ -28,7 +36,19 @@ public class ScorePopUp : MonoBehaviour
 
         if (rb)
         {
-            rb.AddForce(force, ForceMode2D.Impulse);
+            float randomizedForceX = Random.Range(0, totalForce);
+            float randomizedForceY = totalForce - randomizedForceX;
+
+            //This if statement is to provide a 50% chance that the X force is negative
+            int coinFlip = Mathf.RoundToInt(Random.Range(0,2));
+            if (coinFlip == 1)
+            {
+                randomizedForceX *= -1;
+            }
+
+            var randomizedVector = new Vector2(randomizedForceX, randomizedForceY);
+
+            rb.AddForce(randomizedVector, ForceMode2D.Impulse);
         }
 
         SetValues();

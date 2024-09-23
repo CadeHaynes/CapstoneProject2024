@@ -118,12 +118,10 @@ namespace Score
             {
                 if (stateInfo.IsName("ScorePulse"))
                 {
-                    Debug.Log("layer 1");
                     anim.Play("ScorePulse", 1);
                 }
                 else
                 {
-                    Debug.Log("layer 0");
                     anim.Play("ScorePulse", 0);
                 }
             }
@@ -153,8 +151,7 @@ namespace Score
                 enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
             }
 
-            if (scorePopUpDisplay
-)
+            if (scorePopUpDisplay)
             {
                 var testScoreDupe = Instantiate(scorePopUpDisplay, scorePos.position, Quaternion.identity);
                 var dupeDisplay = testScoreDupe.GetComponent<ScorePopUp>();

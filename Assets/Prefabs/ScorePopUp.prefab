@@ -404,6 +404,8 @@ MonoBehaviour:
   fadeTime: 0.25
   rb: {fileID: 8780026483745246076}
   force: {x: 0, y: 3}
+  totalForce: 3
+  randomDegree: 0
   numbers:
   - {fileID: 602552460, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
   - {fileID: 1605992430, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}

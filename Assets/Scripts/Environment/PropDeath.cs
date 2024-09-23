@@ -43,7 +43,9 @@ namespace Environment
                 {
                     //death logic here
                     Instantiate(explosion, transform.position, Quaternion.identity);
-                    Destroy(gameObject);
+                    
+                    gameObject.SetActive(false);
+
                     isDead = true;
                 }
             }
