@@ -1,0 +1,244 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using PlayerHealth;
+using Enemy;
+using FMODUnity;
+using Unity.VisualScripting;
+
+namespace Player
+{
+    public class GrabController : MonoBehaviour
+    {
+        /*
+         * This class will handle the behaviour when the player wants to grab an object
+         * It will move objects
+         * It will throw objects and it will calcualte the relative forces to be applied
+         */
+
+        /*
+         * _statManager is a reference to the player's stats
+         * _connectionPoint is used to determine where to grab onto objects
+         * _tentacle is a used to draw the tentacle from the player to the end point
+         * _crosshair is a reference to the crosshair indicating aim
+         */
+        [SerializeField] private StatManager _statManager;
+        [SerializeField] private Transform _connectionPoint;
+        [SerializeField] private TentacleDrawer _tentacle;
+        [SerializeField] private Crosshair _crosshair;
+
+        /*
+         * _inputReader is a reference to the player's inputs
+         * _playerState is a reference to determines the player's current state
+         */
+        private InputReader _inputReader;
+        private PlayerState _playerState;
+
+        /*
+         * _rb is the player's rigidbody
+         */
+        private Rigidbody2D _rb;
+
+        //Fmod sounds
+        [SerializeField] private EventReference _tentGrabSound, _tentShootSound;
+
+        /*
+         * _connectedMass determines the mass of a grabbed object
+         * _connectedObject is a reference to the grabbed object
+         */
+        private float _connectedMass;
+        private GameObject _connectedObject;
+        private Rigidbody2D _connectedRB;
+        private ConstantForce2D _connectedCF;
+
+        private Transform _connectionPointCopy;
+
+        private void Awake()
+        {
+            _playerState = GetComponent<PlayerState>();
+
+            _rb = GetComponent<Rigidbody2D>();
+            _connectionPointCopy = Instantiate(_connectionPoint);
+        }
+
+        private void Start()
+        {
+            _inputReader = InputReader.Instance;
+
+            if (_inputReader == null)
+            {
+                Debug.LogError("There is not inputReader in the scene");
+            }
+        }
+
+        private void Update()
+        {
+            if (_connectionPoint == null && (_playerState.GrabTentacleState == TentacleState.Connected || _playerState.GrabTentacleState == TentacleState.Awaiting))
+            {
+                DeactivateHook();
+            }
+            _crosshair.SetPosition(transform.position, _inputReader.GrabAimDirection, _statManager.GrabCrosshairDistance);
+
+            if (_inputReader.GrabShootPressed && _playerState.GrabTentacleState != TentacleState.Connected)
+            {
+                DetectSurface();
+            }
+
+            if (_playerState.Grabbing)
+            {
+                if (MenuState.ToggleGrab)
+                {
+                    if (_inputReader.GrabShootPressed && _playerState.GrabTentacleState == TentacleState.Connected)
+                    {
+                        DeactivateHook();
+                    }
+                }
+                else if (!_inputReader.GrabShootPressed && !_inputReader.GrabShootHeld)
+                {
+                    DeactivateHook();
+                }
+
+                if (_playerState.GrabTentacleState == TentacleState.Awaiting)
+                {
+                    bool connected = _tentacle.FireTentacle(transform.position, _connectionPoint.position);
+
+                    if (connected)
+                    {
+                        _playerState.GrabTentacleState = TentacleState.Connected;
+                        //Play Sound
+                        AudioManager.instance.PlayOneShot(_tentGrabSound, this.transform.position);
+                    }
+                }
+
+                if (_playerState.GrabTentacleState == TentacleState.Connected)
+                {
+                    _tentacle.DrawHook(transform.position, _connectionPoint.position);
+                    ApplyMovementForce();
+                    ManageHeldGun();
+                }
+            }
+        }
+
+        /*
+         * updates the position of the connectionPoint
+         */
+        private void UpdateConnectionPoint(Vector2 position)
+        {
+            _connectionPoint.position = position;
+        }
+
+        /*
+         * Shoots a raycast and returns a valid object
+         * On successful hit, a hingejoint is active
+         */
+        private void DetectSurface()
+        {
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, _inputReader.GrabAimDirection, _statManager.MaximumGrabReach, _statManager.DetectableGrabLayers);
+
+            if (hit.collider != null && UnityExtensions.IsInLayerMask(_statManager.ValidGrabConnectionLayers, hit.collider.gameObject.layer))
+            {
+                if (_connectionPoint == null)
+                {
+                    _connectionPoint = Instantiate(_connectionPointCopy);
+                }
+
+                UpdateConnectionPoint(hit.point);
+                _connectionPoint.parent = hit.collider.transform;
+                
+                _connectedObject = hit.collider.gameObject;
+                _connectedRB = hit.collider.gameObject.GetComponent<Rigidbody2D>();
+                _connectedCF = hit.collider.gameObject.GetComponent<ConstantForce2D>();
+
+                if (_connectedCF  == null)
+                {
+                    _connectedCF = hit.collider.AddComponent<ConstantForce2D>();
+                }
+                
+                _playerState.Grabbing = true;
+                _playerState.GrabTentacleState = TentacleState.Awaiting;
+
+                _tentacle.ToggleRenderer(true);
+
+                //Play Sound
+                AudioManager.instance.PlayOneShot(_tentShootSound, this.transform.position);
+            }
+        }
+
+        /*
+         * Handles the release of the object
+         * Launches the object and resets the player state and tentacle renderer
+         */
+        private void DeactivateHook()
+        {
+            if (_playerState.GrabTentacleState == TentacleState.Connected)
+            {
+                LaunchObject();
+            }
+
+            _playerState.Grabbing = false;
+
+            _playerState.GrabTentacleState = TentacleState.Free;
+
+            _tentacle.ToggleRenderer(false);
+        }
+
+        /*
+         * moves the connectionPoint around
+         */
+        private void ApplyMovementForce()
+        {
+            float massDifference = _playerState.Locked ? _statManager.LockedInStrength * _connectedMass : _statManager.PlayerMass - _connectedMass;
+
+            float forceScaler = Mathf.Clamp(_inputReader.GrabForceDirection.magnitude, 0, 1);
+
+            Vector2 velocity = forceScaler * _inputReader.GrabAimDirection * _statManager.MaximumGrabForce;
+
+            if (_inputReader.GrabForceDirection.magnitude < 0.01f)
+            {
+                Vector2 slowDownVelocity = velocity;
+                slowDownVelocity -= velocity.normalized * _statManager.SlowDownRate * Time.fixedDeltaTime;
+
+                if (slowDownVelocity.magnitude > velocity.magnitude)
+                {
+                    velocity = Vector2.zero;
+                }
+                else
+                {
+                    velocity = slowDownVelocity;
+                }
+            }
+
+            _connectedRB.velocity = velocity;
+        }
+
+        /*
+         * Adds an impulse force the object and disconnects the hingejoint
+         */
+        private void LaunchObject()
+        {
+            float massDifference = _playerState.Locked ? _statManager.LockedInStrength * _connectedMass : _statManager.PlayerMass - _connectedMass;
+
+            float forceScaler = Mathf.Clamp(_inputReader.GrabForceDirection.magnitude, 0, 1);
+
+            Vector2 appliedForce = forceScaler * _inputReader.GrabAimDirection * _statManager.MaximumThrowForce * _connectedMass;
+
+            _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
+        }
+
+        /*
+         * How the game handles if the player grabs a gun
+         */
+        private void ManageHeldGun()
+        {
+            var gunCheck = _connectedObject.GetComponent<GunFire>();
+
+            if (gunCheck)
+            {
+                Vector2 pos = transform.position;
+                Vector2 dir = (Vector2)_connectionPoint.position - pos;
+                _connectedObject.transform.rotation = Quaternion.FromToRotation(Vector3.down, dir);
+                gunCheck.AutoFire(pos); //As long as the player cannot pick up and fire grenades, the actual value of the parameter here doesn't matter
+            }
+        }
+    }
+}

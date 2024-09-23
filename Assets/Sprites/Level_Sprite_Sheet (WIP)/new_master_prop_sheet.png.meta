@@ -100,10 +100,10 @@ TextureImporter:
       name: ShelfSlimTall
       rect:
         serializedVersion: 2
-        x: 65
-        y: 1834
-        width: 44
-        height: 136
+        x: 63
+        y: 1831
+        width: 48
+        height: 140
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,10 +121,10 @@ TextureImporter:
       name: ShelfSlimSmall
       rect:
         serializedVersion: 2
-        x: 131
-        y: 1833
-        width: 44
-        height: 108
+        x: 129
+        y: 1831
+        width: 48
+        height: 112
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -142,9 +142,9 @@ TextureImporter:
       name: ShelfWideTall
       rect:
         serializedVersion: 2
-        x: 201
-        y: 1833
-        width: 110
+        x: 199
+        y: 1831
+        width: 114
         height: 140
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -163,10 +163,10 @@ TextureImporter:
       name: CargoShort
       rect:
         serializedVersion: 2
-        x: 540
-        y: 1940
-        width: 48
-        height: 30
+        x: 538
+        y: 1937
+        width: 52
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,10 +184,10 @@ TextureImporter:
       name: ForkliftYellow
       rect:
         serializedVersion: 2
-        x: 692
-        y: 1835
-        width: 166
-        height: 110
+        x: 689
+        y: 1832
+        width: 172
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -205,10 +205,10 @@ TextureImporter:
       name: ForkliftOrange
       rect:
         serializedVersion: 2
-        x: 869
-        y: 1832
-        width: 166
-        height: 110
+        x: 866
+        y: 1829
+        width: 172
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -226,10 +226,10 @@ TextureImporter:
       name: Door1
       rect:
         serializedVersion: 2
-        x: 1058
-        y: 1832
-        width: 16
-        height: 112
+        x: 1055
+        y: 1828
+        width: 22
+        height: 118
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -247,10 +247,10 @@ TextureImporter:
       name: Door2
       rect:
         serializedVersion: 2
-        x: 1099
-        y: 1832
-        width: 16
-        height: 112
+        x: 1096
+        y: 1828
+        width: 22
+        height: 118
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,10 +268,10 @@ TextureImporter:
       name: Door3
       rect:
         serializedVersion: 2
-        x: 1135
-        y: 1832
-        width: 16
-        height: 112
+        x: 1132
+        y: 1828
+        width: 22
+        height: 118
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -289,10 +289,10 @@ TextureImporter:
       name: Door4
       rect:
         serializedVersion: 2
-        x: 1173
-        y: 1832
-        width: 16
-        height: 112
+        x: 1170
+        y: 1828
+        width: 22
+        height: 118
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -310,10 +310,10 @@ TextureImporter:
       name: SandbagPile
       rect:
         serializedVersion: 2
-        x: 1212
-        y: 1899
-        width: 48
-        height: 42
+        x: 1209
+        y: 1895
+        width: 54
+        height: 48
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -331,10 +331,10 @@ TextureImporter:
       name: ShelfWideSmall
       rect:
         serializedVersion: 2
-        x: 314
-        y: 1833
-        width: 110
-        height: 108
+        x: 312
+        y: 1831
+        width: 114
+        height: 112
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -352,10 +352,10 @@ TextureImporter:
       name: CargoBlood
       rect:
         serializedVersion: 2
-        x: 455
-        y: 1891
-        width: 80
-        height: 46
+        x: 452
+        y: 1887
+        width: 86
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -373,10 +373,10 @@ TextureImporter:
       name: Cargo
       rect:
         serializedVersion: 2
-        x: 541
-        y: 1891
-        width: 46
-        height: 46
+        x: 538
+        y: 1887
+        width: 52
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -394,10 +394,10 @@ TextureImporter:
       name: CargoWide
       rect:
         serializedVersion: 2
-        x: 455
-        y: 1835
-        width: 80
-        height: 46
+        x: 452
+        y: 1831
+        width: 86
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -415,10 +415,10 @@ TextureImporter:
       name: CargoNarco
       rect:
         serializedVersion: 2
-        x: 541
-        y: 1835
-        width: 46
-        height: 46
+        x: 538
+        y: 1831
+        width: 52
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -436,10 +436,10 @@ TextureImporter:
       name: Crate
       rect:
         serializedVersion: 2
-        x: 599
-        y: 1834
-        width: 36
-        height: 20
+        x: 596
+        y: 1831
+        width: 42
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -457,10 +457,10 @@ TextureImporter:
       name: CrateSide
       rect:
         serializedVersion: 2
-        x: 644
-        y: 1834
-        width: 22
-        height: 20
+        x: 641
+        y: 1831
+        width: 28
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -478,10 +478,10 @@ TextureImporter:
       name: SandbagStack
       rect:
         serializedVersion: 2
-        x: 1216
-        y: 1834
-        width: 34
-        height: 50
+        x: 1213
+        y: 1830
+        width: 40
+        height: 56
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -499,10 +499,10 @@ TextureImporter:
       name: Sandbag
       rect:
         serializedVersion: 2
-        x: 1257
-        y: 1835
-        width: 32
-        height: 10
+        x: 1254
+        y: 1831
+        width: 38
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -520,10 +520,10 @@ TextureImporter:
       name: Trolley
       rect:
         serializedVersion: 2
-        x: 1297
-        y: 1835
-        width: 72
-        height: 52
+        x: 1294
+        y: 1831
+        width: 78
+        height: 58
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -541,10 +541,10 @@ TextureImporter:
       name: TrolleyWide
       rect:
         serializedVersion: 2
-        x: 1381
-        y: 1835
-        width: 90
-        height: 52
+        x: 1378
+        y: 1831
+        width: 96
+        height: 58
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1528,10 +1528,10 @@ TextureImporter:
       name: Toilet
       rect:
         serializedVersion: 2
-        x: 299
-        y: 1679
-        width: 28
-        height: 56
+        x: 296
+        y: 1676
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1861,27 +1861,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SUS
-      rect:
-        serializedVersion: 2
-        x: 1470
-        y: 1637
-        width: 18
-        height: 28
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 153fc280916b563488d3a99309537446
-      internalID: -227071588
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: BoxFullYellow
       rect:
         serializedVersion: 2
@@ -2150,27 +2129,6 @@ TextureImporter:
       bones: []
       spriteID: 88ce2ce2c4b4d1e4794a94968487683c
       internalID: 247526703
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Craft
-      rect:
-        serializedVersion: 2
-        x: 1497
-        y: 1638
-        width: 28
-        height: 20
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9d45130a97004b04995b4ec04747d163
-      internalID: -1940471131
       vertices: []
       indices: 
       edges: []

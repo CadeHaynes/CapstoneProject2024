@@ -1,51 +1,80 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static Unity.Collections.AllocatorManager;
 
 namespace Player
 {
     public class InputReader : MonoBehaviour
     {
         /*
-         * This class handles reading the player's inputs.
+         * This class reads the player inputs and stores them for other classes to access
+         * There should not really be a need for more than one of these at any time
          */
+
         public static InputReader Instance;
 
         /*
-         * _pi is a reference to the PlayerInputs script.
-         * 
-         * _aim determines the direction the player is aiming.
-         * _move determines which direction the player wants to move an object.
-         * _force determines which direction the player wants to add forces to the player.
-         * _shoot records whether or not the shoot button is pressed/held.
-         * _lock records whether or not the lock button is pressed/held.
-         * _extend records whether or not the extend button is pressed/held.
-         * _retract records whether or not the retract button is pressed/held.
+         * _pi is a reference to the PlayerInputs script
+         * _swingShootInput is used to determine when the player wants to shoot the swinging tentacle
+         * _swingAimInput is used to determine where the player is aiming the swinging tentacle
+         * _swingForceInput is the swing force the player is trying to apply
+         * _grabShootInput is used to determine when the player wants to shoot the grabbing tentacle
+         * _grabAimInput is used to determine where the player is aiming the grabbing tentacle
+         * _grabForceInput is the grab force the player is trying to apply
+         * _lockInput is used to dtermine when the payer wants to lock in place
+         * _extendInput is an alternative button to extend the swing tentacle
+         * _retractInput is an alternative button to retract the swing tentacle
          */
         private PlayerInputs _pi;
-        private InputAction _swingShoot;
-        private InputAction _swingAim;
-        private InputAction _swingForce;
-        private InputAction _grabShoot;
-        private InputAction _grabAim;
-        private InputAction _grabForce;
-        private InputAction _lock;
-        private InputAction _extend;
-        private InputAction _retract;
+        private InputAction _swingShootInput;
+        private InputAction _swingAimInput;
+        private InputAction _swingForceInput;
+        private InputAction _grabShootInput;
+        private InputAction _grabAimInput;
+        private InputAction _grabForceInput;
+        private InputAction _lockInput;
+        private InputAction _extendInput;
+        private InputAction _retractInput;
 
         /*
-         * InputData is a public struct that holds all the current player input values.
-         * It is to be called by other classes to determine the player input data.
-         * It has the current mouse position and left click states.
+         * _swingShootPressed is active the frame that the player presses the swinging tentacle shoot button
+         * _swingShootHeld is active while the player holds the swinging tentacle shoot button
+         * _swingAimDirection is the aim direction for the swinging tentacle
+         * _swingForceDirection is the direction to apply swinging forces
+         * 
+         * _grabShootPressed is active the frame that the player presses the grabbing tentacle shoot button
+         * _grabShootHeld is active while the player holds the grabbing tentacle shoot button
+         * _grabAimDirection is the aim direction for the grabbing tentacle
+         * _grabForceDirection is the direction to apply grabbing forces
+         * 
+         * _lockPressed is active the frame that the player presses the lock button
+         * _lockHeld is active while the player holds the lock button
+         * 
+         * _extendPressed is active the frame that the player presses the extend button
+         * _extendHeld is active while the player holds the extend button
+         * _retractPressed is active the frame that the player presses the retract button
+         * _retractHels is active while the player holds the retract button
          */
-        public Inputs InputData;
+        private bool _swingShootPressed;
+        private bool _swingShootHeld;
+        private Vector2 _swingAimDirection;
+        private Vector2 _swingForceDirection;
 
-        /*
-         * Called when the script is initalised
-         * Creates a new PlayerInputs script.
-         */
+        private bool _grabShootPressed;
+        private bool _grabShootHeld;
+        private Vector2 _grabAimDirection;
+        private Vector2 _grabForceDirection;
+
+        private bool _lockPressed;
+        private bool _lockHeld;
+
+        private bool _extendPressed;
+        private bool _extendHeld;
+        private bool _retractPressed;
+        private bool _retractHeld;
+
         private void Awake()
         {
             _pi = new PlayerInputs();
@@ -56,129 +85,113 @@ namespace Player
             }
         }
 
+        private void OnEnable()
+        {
+            _swingShootInput = _pi.Controller.SwingShoot;
+            _swingShootInput.Enable();
+
+            _swingAimInput = _pi.Controller.SwingAim;
+            _swingAimInput.Enable();
+
+            _swingForceInput = _pi.Controller.SwingForce;
+            _swingForceInput.Enable();
+
+            _grabShootInput = _pi.Controller.GrabShoot;
+            _grabShootInput.Enable();
+
+            _grabAimInput = _pi.Controller.GrabAim;
+            _grabAimInput.Enable();
+
+            _grabForceInput = _pi.Controller.GrabForce;
+            _grabForceInput.Enable();
+
+            _lockInput = _pi.Controller.Lock;
+            _lockInput.Enable();
+
+            _extendInput = _pi.Controller.Extend;
+            _extendInput.Enable();
+
+            _retractInput = _pi.Controller.Retract;
+            _retractInput.Enable();
+        }
+
+        private void OnDisable()
+        {
+            _swingShootInput.Disable();
+            _swingAimInput.Disable();
+            _swingForceInput.Disable();
+            _grabShootInput.Disable();
+            _grabAimInput.Disable();
+            _grabForceInput.Disable();
+            _lockInput.Disable();
+            _extendInput.Disable();
+            _retractInput.Disable();
+        }
+
+        private void Update()
+        {
+            GetPlayerInputs();
+        }
+
         public static InputReader GetInstance()
         {
             return Instance;
         }
 
         /*
-         * Called when the script is activated.
-         * Initialises and activates all the input actions
+         * This function is called to update the variables storing the player inputs
          */
-        private void OnEnable()
+        private void GetPlayerInputs()
         {
-            _swingShoot = _pi.Controller.SwingShoot;
-            _swingShoot.Enable();
+            _swingShootPressed = _swingShootInput.triggered;
+            _swingShootHeld = _swingShootInput.IsPressed();
+            _swingAimDirection = _swingAimInput.ReadValue<Vector2>();
+            _swingForceDirection = _swingForceInput.ReadValue<Vector2>();
 
-            _swingAim = _pi.Controller.SwingAim;
-            _swingAim.Enable();
+            _grabShootPressed = _grabShootInput.triggered;
+            _grabShootHeld = _grabShootInput.IsPressed();
+            _grabAimDirection = _grabAimInput.ReadValue<Vector2>();
+            _grabForceDirection = _grabForceInput.ReadValue<Vector2>();
 
-            _swingForce = _pi.Controller.SwingForce;
-            _swingForce.Enable();
+            _lockPressed = _lockInput.triggered;
+            _lockHeld = _lockInput.IsPressed();
 
-            _grabShoot = _pi.Controller.GrabShoot;
-            _grabShoot.Enable();
-
-            _grabAim = _pi.Controller.GrabAim;
-            _grabAim.Enable();
-
-            _grabForce = _pi.Controller.GrabForce;
-            _grabForce.Enable();
-
-            _lock = _pi.Controller.Lock;
-            _lock.Enable();
-
-            _extend = _pi.Controller.Extend;
-            _extend.Enable();
-
-            _retract = _pi.Controller.Retract;
-            _retract.Enable();
+            _extendPressed = _extendInput.triggered;
+            _extendHeld = _extendInput.IsPressed();
+            _retractPressed = _retractInput.triggered;
+            _retractHeld = _retractInput.IsPressed();
         }
 
         /*
-        * Called when the script is deactivated.
-        * deactivates all the input actions
-        */
-        private void OnDisable()
-        {
-            _swingShoot.Disable();
-            _swingAim.Disable();
-            _swingForce.Disable();
-            _grabShoot.Disable();
-            _grabAim.Disable();
-            _grabForce.Disable();
-            _lock.Disable();
-            _extend.Disable();
-            _retract.Disable();
-        }
-
-        /*
-         * Called every frame
-         * Updates the Inputs struct to the current player input data.
+         * This method is called to override the default player bindings
+         * action refers to the name of the action to override
+         * json is the new input source
          */
-        private void Update()
-        {
-            GetInputs();
-        }
-
-        /*
-         * Called to update the player data struct
-         * 
-         * Converts the mouse position from psoition relative to the screen to be relative to the world co-ordinates.
-         * Applies these values to the struct.
-         */
-        private void GetInputs()
-        {
-            InputData = new Inputs
-            {
-                SwingShootPressed = _swingShoot.triggered,
-                SwingShootHeld = _swingShoot.IsPressed(),
-                SwingAim = _swingAim.ReadValue<Vector2>(),
-                SwingForce = _swingForce.ReadValue<Vector2>(),
-
-                GrabShootPressed = _grabShoot.triggered,
-                GrabShootHeld = _grabShoot.IsPressed(),
-                GrabAim = _grabAim.ReadValue<Vector2>(),
-                GrabForce = _grabForce.ReadValue<Vector2>(),
-
-                LockPressed = _lock.triggered,
-                LockHeld = _lock.IsPressed(),
-
-                ExtendPressed = _extend.triggered,
-                ExtendHeld = _extend.IsPressed(),
-                RetractPressed = _retract.triggered,
-                RetractHeld = _retract.IsPressed(),
-            };
-        }
-
         public void UpdateBindings(string action, string json)
         {
             _pi.FindAction(action).LoadBindingOverridesFromJson(json);
         }
 
         /*
-         * The struct that stores the input data
-         * 
+         * These are the public getters for the player inputs
+         * Call these from classes that need to read the player's inputs
          */
-        public struct Inputs
-        {
-            public bool SwingShootPressed;
-            public bool SwingShootHeld;
-            public Vector2 SwingAim;
-            public Vector2 SwingForce;
+        public bool SwingShootPressed { get { return _swingShootPressed; } }
+        public bool SwingShootHeld { get { return _swingShootHeld; } }
+        public Vector2 SwingAimDirection { get { return _swingAimDirection; } }
+        public Vector2 SwingForceDirection { get { return _swingForceDirection; } }
 
-            public bool GrabShootPressed;
-            public bool GrabShootHeld;
-            public Vector2 GrabAim;
-            public Vector2 GrabForce;
+        public bool GrabShootPressed { get { return _grabShootPressed; } }
+        public bool GrabShootHeld { get { return _grabShootHeld; } }
+        public Vector2 GrabAimDirection { get { return _grabAimDirection; } }
+        public Vector2 GrabForceDirection { get { return _grabForceDirection; } }
 
-            public bool LockPressed;
-            public bool LockHeld;
-
-            public bool ExtendPressed;
-            public bool ExtendHeld;
-            public bool RetractPressed;
-            public bool RetractHeld;
-        }
+        public bool LockPressed {  get { return _lockPressed; } }
+        public bool LockHeld {  get { return _lockHeld; } }
+        
+        public bool ExtendPressed {  get { return _extendPressed; } }
+        public bool ExtendHeld {  get { return _extendHeld; } }
+        public bool RetractPressed {  get { return _retractPressed; } }
+        public bool RetractHeld { get { return _retractHeld; } }
     }
 }

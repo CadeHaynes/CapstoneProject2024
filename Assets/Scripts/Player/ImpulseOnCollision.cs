@@ -1,24 +1,43 @@
+using NUnit.Framework.Constraints;
+using Player;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class ImpulseOnCollision : MonoBehaviour
+namespace Giantist
 {
-    [SerializeField] private float power;
-    private Rigidbody2D _rb;
-
-    private void Awake()
+    public class ImpulseOnCollision : MonoBehaviour
     {
-        _rb = GetComponent<Rigidbody2D>();
-    }
+        [SerializeField] private float power;
+        [SerializeField] private Rigidbody2D _rb;
+        [SerializeField] private int _ignoreLayer;
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        Rigidbody2D rb = collision.gameObject.GetComponent<Rigidbody2D>();
-
-        if ( rb != null)
+        private void OnCollisionEnter2D(Collision2D collision)
         {
-            rb.AddForce(_rb.velocity * power);
+            Rigidbody2D rb = collision.gameObject.GetComponent<Rigidbody2D>();
+
+            float colliderMass = 0;
+
+            if (collision.transform.tag == "Player" || collision.transform.tag == "Enemy")
+            {
+                colliderMass = 14;
+            }
+            else
+            {
+                colliderMass = collision.gameObject.GetComponent<Rigidbody2D>().mass;
+            }
+
+            Vector2 dir = new Vector2(1, Mathf.Clamp((collision.otherCollider.bounds.center.y - collision.transform.position.y), -1, 1));
+
+            if (rb != null)
+            {
+                rb.AddForce(dir * power * colliderMass);
+            }
+
+            if (collision.gameObject.tag != "Player")
+            {
+                collision.gameObject.layer = _ignoreLayer;
+            }
         }
     }
 }
