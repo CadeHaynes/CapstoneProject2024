@@ -3663,12 +3663,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e344f24b36610eb4b87f32f52b4933e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  logMessages: 0
+  logMessages: 1
   balancer: {fileID: 4341529536776981604}
   rb: {fileID: 5412398695532755930}
   enemyDamageSensor: {fileID: 6270586908659933834}
   enemyHealthEffects: {fileID: 1393590018007467794}
-  maxSeverity: 15
+  maxSeverity: 5
   minSpeed: 5
   enemyScore: {fileID: 3160982208841739697}
   killScore: 5000

@@ -42,7 +42,8 @@ namespace Score
         [SerializeField] ScorePopUp scoreFontDisplay;
         [SerializeField] Animator anim;
 
-        private Vector3 scoreFontDefaultSize;
+        private Vector3 scoreFontLocalScale;
+        private Vector3 scoreFontStreakScale;
 
 
         public float Score
@@ -75,7 +76,8 @@ namespace Score
             if (scoreFontDisplay)
             {
                 scoreFontDisplay.SetUp(Mathf.FloorToInt(score));
-                scoreFontDefaultSize = scoreFontDisplay.gameObject.transform.localScale;
+                scoreFontLocalScale = scoreFontDisplay.transform.localScale;
+                scoreFontStreakScale = scoreFontLocalScale;
             }
         }
 
@@ -94,6 +96,11 @@ namespace Score
                     }
                 }
 
+                if (scoreFontDisplay)
+                {
+                    //scoreFontDisplay.transform.localScale = scoreFontLocalScale;
+                }
+
                 if (bonusScore > 0)
                 {
                     scoreTimer += Time.deltaTime;
@@ -108,6 +115,11 @@ namespace Score
                 //Displays the current value of displayScore
                 text.text = "Score: " + (int)score;
             }
+        }
+
+        void LateUpdate()
+        {
+            scoreFontDisplay.transform.localScale *= currentStreak;
         }
 
         public void UpdateScore(float newScore)

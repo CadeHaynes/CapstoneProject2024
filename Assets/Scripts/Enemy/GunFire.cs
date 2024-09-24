@@ -80,17 +80,19 @@ namespace Enemy
 
                     Vector2 bulletDirection = rotation * Vector2.down;
 
-                    //if (previousBulletDirection != Vector2.zero) bulletDirection = previousBulletDirection;
-
                     //Fires bullet gameobject at aimed position
                     GameObject bulletClone = Instantiate(bullet, barrelPos.position, barrelPos.rotation);
-                    //bulletClone.SetActive(true);
                     Rigidbody2D bulletRb = bulletClone.GetComponent<Rigidbody2D>();
                     
                     //play sound
-                     AudioManager.instance.PlayOneShot(gunshotSound, this.transform.position);
+                    AudioManager.instance.PlayOneShot(gunshotSound, this.transform.position);
 
-                    if (isPlayer) bulletClone.layer = LayerMask.NameToLayer("PlayerProjectile");
+                    if (isPlayer)
+                    {
+                        bulletClone.layer = LayerMask.NameToLayer("PlayerProjectile");
+                        //bulletClone.GetComponent<BoxCollider2D>().excludeLayers &= ~(1 << LayerMask.NameToLayer("Enemy"));
+                        //bulletClone.GetComponent<BoxCollider2D>().includeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
+                    }
                     else bulletClone.layer = LayerMask.NameToLayer("Enemy");
 
                     //randomizes the bullet spread by 10% if randBulletSpread is enabled
@@ -111,7 +113,6 @@ namespace Enemy
         public IEnumerator FireAll(Vector3 aimPos) //Calls Fire() for each wave of bullets shot
         {
             isFiring = true;
-            //previousBulletDirection = Vector2.zero;
 
             Fire(aimPos);
 
