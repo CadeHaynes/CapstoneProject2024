@@ -100,8 +100,8 @@ TextureImporter:
       name: ShelfSlimTall
       rect:
         serializedVersion: 2
-        x: 63
-        y: 1831
+        x: 91
+        y: 1828
         width: 48
         height: 140
       alignment: 0
@@ -121,8 +121,8 @@ TextureImporter:
       name: ShelfSlimSmall
       rect:
         serializedVersion: 2
-        x: 129
-        y: 1831
+        x: 157
+        y: 1828
         width: 48
         height: 112
       alignment: 0
@@ -142,8 +142,8 @@ TextureImporter:
       name: ShelfWideTall
       rect:
         serializedVersion: 2
-        x: 199
-        y: 1831
+        x: 227
+        y: 1828
         width: 114
         height: 140
       alignment: 0
@@ -163,8 +163,8 @@ TextureImporter:
       name: CargoShort
       rect:
         serializedVersion: 2
-        x: 538
-        y: 1937
+        x: 566
+        y: 1934
         width: 52
         height: 34
       alignment: 0
@@ -184,8 +184,8 @@ TextureImporter:
       name: ForkliftYellow
       rect:
         serializedVersion: 2
-        x: 689
-        y: 1832
+        x: 716
+        y: 1829
         width: 172
         height: 116
       alignment: 0
@@ -205,8 +205,8 @@ TextureImporter:
       name: ForkliftOrange
       rect:
         serializedVersion: 2
-        x: 866
-        y: 1829
+        x: 894
+        y: 1826
         width: 172
         height: 116
       alignment: 0
@@ -226,8 +226,8 @@ TextureImporter:
       name: Door1
       rect:
         serializedVersion: 2
-        x: 1055
-        y: 1828
+        x: 1083
+        y: 1825
         width: 22
         height: 118
       alignment: 0
@@ -247,8 +247,8 @@ TextureImporter:
       name: Door2
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 1828
+        x: 1124
+        y: 1825
         width: 22
         height: 118
       alignment: 0
@@ -268,8 +268,8 @@ TextureImporter:
       name: Door3
       rect:
         serializedVersion: 2
-        x: 1132
-        y: 1828
+        x: 1160
+        y: 1825
         width: 22
         height: 118
       alignment: 0
@@ -289,8 +289,8 @@ TextureImporter:
       name: Door4
       rect:
         serializedVersion: 2
-        x: 1170
-        y: 1828
+        x: 1198
+        y: 1825
         width: 22
         height: 118
       alignment: 0
@@ -310,8 +310,8 @@ TextureImporter:
       name: SandbagPile
       rect:
         serializedVersion: 2
-        x: 1209
-        y: 1895
+        x: 1237
+        y: 1892
         width: 54
         height: 48
       alignment: 0
@@ -331,8 +331,8 @@ TextureImporter:
       name: ShelfWideSmall
       rect:
         serializedVersion: 2
-        x: 312
-        y: 1831
+        x: 339
+        y: 1828
         width: 114
         height: 112
       alignment: 0
@@ -352,8 +352,8 @@ TextureImporter:
       name: CargoBlood
       rect:
         serializedVersion: 2
-        x: 452
-        y: 1887
+        x: 480
+        y: 1884
         width: 86
         height: 52
       alignment: 0
@@ -373,8 +373,8 @@ TextureImporter:
       name: Cargo
       rect:
         serializedVersion: 2
-        x: 538
-        y: 1887
+        x: 566
+        y: 1884
         width: 52
         height: 52
       alignment: 0
@@ -394,8 +394,8 @@ TextureImporter:
       name: CargoWide
       rect:
         serializedVersion: 2
-        x: 452
-        y: 1831
+        x: 480
+        y: 1828
         width: 86
         height: 52
       alignment: 0
@@ -415,8 +415,8 @@ TextureImporter:
       name: CargoNarco
       rect:
         serializedVersion: 2
-        x: 538
-        y: 1831
+        x: 566
+        y: 1828
         width: 52
         height: 52
       alignment: 0
@@ -436,8 +436,8 @@ TextureImporter:
       name: Crate
       rect:
         serializedVersion: 2
-        x: 596
-        y: 1831
+        x: 624
+        y: 1828
         width: 42
         height: 26
       alignment: 0
@@ -457,8 +457,8 @@ TextureImporter:
       name: CrateSide
       rect:
         serializedVersion: 2
-        x: 641
-        y: 1831
+        x: 669
+        y: 1828
         width: 28
         height: 26
       alignment: 0
@@ -478,8 +478,8 @@ TextureImporter:
       name: SandbagStack
       rect:
         serializedVersion: 2
-        x: 1213
-        y: 1830
+        x: 1242
+        y: 1827
         width: 40
         height: 56
       alignment: 0
@@ -499,8 +499,8 @@ TextureImporter:
       name: Sandbag
       rect:
         serializedVersion: 2
-        x: 1254
-        y: 1831
+        x: 1282
+        y: 1828
         width: 38
         height: 16
       alignment: 0
@@ -520,8 +520,8 @@ TextureImporter:
       name: Trolley
       rect:
         serializedVersion: 2
-        x: 1294
-        y: 1831
+        x: 1322
+        y: 1828
         width: 78
         height: 58
       alignment: 0
@@ -541,8 +541,8 @@ TextureImporter:
       name: TrolleyWide
       rect:
         serializedVersion: 2
-        x: 1378
-        y: 1831
+        x: 1406
+        y: 1828
         width: 96
         height: 58
       alignment: 0
@@ -562,10 +562,10 @@ TextureImporter:
       name: Syringe
       rect:
         serializedVersion: 2
-        x: 1169
-        y: 1635
-        width: 30
-        height: 8
+        x: 1194
+        y: 1628
+        width: 36
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -583,10 +583,10 @@ TextureImporter:
       name: StallOccupied
       rect:
         serializedVersion: 2
-        x: 356
-        y: 1679
-        width: 68
-        height: 110
+        x: 381
+        y: 1672
+        width: 74
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -604,10 +604,10 @@ TextureImporter:
       name: StallOpen
       rect:
         serializedVersion: 2
-        x: 428
-        y: 1679
-        width: 68
-        height: 110
+        x: 453
+        y: 1672
+        width: 74
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -625,10 +625,10 @@ TextureImporter:
       name: StallUnoccupied
       rect:
         serializedVersion: 2
-        x: 499
-        y: 1679
-        width: 68
-        height: 110
+        x: 524
+        y: 1672
+        width: 74
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -646,10 +646,10 @@ TextureImporter:
       name: StallAlien
       rect:
         serializedVersion: 2
-        x: 570
-        y: 1679
-        width: 68
-        height: 110
+        x: 595
+        y: 1672
+        width: 74
+        height: 116
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -667,10 +667,10 @@ TextureImporter:
       name: LightWide
       rect:
         serializedVersion: 2
-        x: 683
-        y: 1752
-        width: 74
-        height: 10
+        x: 708
+        y: 1746
+        width: 80
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -688,10 +688,10 @@ TextureImporter:
       name: LightSmall
       rect:
         serializedVersion: 2
-        x: 777
-        y: 1754
-        width: 12
-        height: 8
+        x: 802
+        y: 1748
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -709,10 +709,10 @@ TextureImporter:
       name: LightWideOff
       rect:
         serializedVersion: 2
-        x: 823
-        y: 1752
-        width: 74
-        height: 10
+        x: 848
+        y: 1746
+        width: 80
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -730,10 +730,10 @@ TextureImporter:
       name: LightSmallOff
       rect:
         serializedVersion: 2
-        x: 920
-        y: 1754
-        width: 12
-        height: 8
+        x: 945
+        y: 1748
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -751,10 +751,10 @@ TextureImporter:
       name: BoxSide
       rect:
         serializedVersion: 2
-        x: 971
-        y: 1787
-        width: 18
-        height: 22
+        x: 996
+        y: 1780
+        width: 24
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -772,10 +772,10 @@ TextureImporter:
       name: Eraser
       rect:
         serializedVersion: 2
-        x: 1210
-        y: 1650
-        width: 8
-        height: 4
+        x: 1235
+        y: 1643
+        width: 14
+        height: 10
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -793,10 +793,10 @@ TextureImporter:
       name: Ruler
       rect:
         serializedVersion: 2
-        x: 1210
-        y: 1643
-        width: 26
-        height: 4
+        x: 1235
+        y: 1636
+        width: 32
+        height: 10
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -814,10 +814,10 @@ TextureImporter:
       name: Pencil
       rect:
         serializedVersion: 2
-        x: 1210
-        y: 1637
-        width: 14
-        height: 2
+        x: 1235
+        y: 1630
+        width: 20
+        height: 8
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -835,10 +835,10 @@ TextureImporter:
       name: Teacup
       rect:
         serializedVersion: 2
-        x: 1244
-        y: 1638
-        width: 12
-        height: 8
+        x: 1269
+        y: 1631
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -856,10 +856,10 @@ TextureImporter:
       name: BoxMetalGreen
       rect:
         serializedVersion: 2
-        x: 963
-        y: 1760
-        width: 38
-        height: 22
+        x: 988
+        y: 1753
+        width: 44
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -877,10 +877,10 @@ TextureImporter:
       name: BoxMetalRed
       rect:
         serializedVersion: 2
-        x: 1007
-        y: 1760
-        width: 38
-        height: 22
+        x: 1032
+        y: 1753
+        width: 44
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -898,10 +898,10 @@ TextureImporter:
       name: GlobeSmall
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 1759
-        width: 8
-        height: 14
+        x: 1079
+        y: 1753
+        width: 14
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -919,10 +919,10 @@ TextureImporter:
       name: Globe
       rect:
         serializedVersion: 2
-        x: 1070
-        y: 1760
-        width: 14
-        height: 24
+        x: 1095
+        y: 1753
+        width: 20
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -940,10 +940,10 @@ TextureImporter:
       name: Toolbox
       rect:
         serializedVersion: 2
-        x: 1097
-        y: 1760
-        width: 24
-        height: 14
+        x: 1122
+        y: 1753
+        width: 30
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -961,10 +961,10 @@ TextureImporter:
       name: BoxHazardous
       rect:
         serializedVersion: 2
-        x: 1125
-        y: 1760
-        width: 16
-        height: 14
+        x: 1150
+        y: 1753
+        width: 22
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -982,10 +982,10 @@ TextureImporter:
       name: PPlant
       rect:
         serializedVersion: 2
-        x: 1154
-        y: 1759
-        width: 12
-        height: 24
+        x: 1179
+        y: 1753
+        width: 18
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1003,10 +1003,10 @@ TextureImporter:
       name: FolderBlue
       rect:
         serializedVersion: 2
-        x: 1182
-        y: 1744
-        width: 17
-        height: 19
+        x: 1207
+        y: 1737
+        width: 24
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1024,10 +1024,10 @@ TextureImporter:
       name: FolderRed
       rect:
         serializedVersion: 2
-        x: 1205
-        y: 1744
-        width: 17
-        height: 19
+        x: 1230
+        y: 1737
+        width: 24
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1045,10 +1045,10 @@ TextureImporter:
       name: FolderGreen
       rect:
         serializedVersion: 2
-        x: 1228
-        y: 1744
-        width: 17
-        height: 19
+        x: 1253
+        y: 1737
+        width: 24
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1066,10 +1066,10 @@ TextureImporter:
       name: Paper
       rect:
         serializedVersion: 2
-        x: 1251
-        y: 1744
-        width: 15
-        height: 23
+        x: 1276
+        y: 1737
+        width: 22
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1087,10 +1087,10 @@ TextureImporter:
       name: FolderFullBlue
       rect:
         serializedVersion: 2
-        x: 1286
-        y: 1744
-        width: 17
-        height: 23
+        x: 1311
+        y: 1737
+        width: 24
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1108,10 +1108,10 @@ TextureImporter:
       name: FolderFullRed
       rect:
         serializedVersion: 2
-        x: 1307
-        y: 1744
-        width: 17
-        height: 23
+        x: 1332
+        y: 1737
+        width: 24
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1129,10 +1129,10 @@ TextureImporter:
       name: FolderFullGreen
       rect:
         serializedVersion: 2
-        x: 1328
-        y: 1744
-        width: 17
-        height: 23
+        x: 1353
+        y: 1737
+        width: 24
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1150,10 +1150,10 @@ TextureImporter:
       name: FolderFullBlueSide
       rect:
         serializedVersion: 2
-        x: 1355
-        y: 1744
-        width: 6
-        height: 23
+        x: 1380
+        y: 1737
+        width: 12
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1171,10 +1171,10 @@ TextureImporter:
       name: FolderFullRedSide
       rect:
         serializedVersion: 2
-        x: 1364
-        y: 1744
-        width: 6
-        height: 23
+        x: 1389
+        y: 1737
+        width: 12
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1192,10 +1192,10 @@ TextureImporter:
       name: FolderFullGreenSide
       rect:
         serializedVersion: 2
-        x: 1373
-        y: 1744
-        width: 6
-        height: 23
+        x: 1398
+        y: 1737
+        width: 12
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1213,10 +1213,10 @@ TextureImporter:
       name: FolderBlueSide
       rect:
         serializedVersion: 2
-        x: 1386
-        y: 1744
-        width: 6
-        height: 19
+        x: 1411
+        y: 1737
+        width: 12
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1234,10 +1234,10 @@ TextureImporter:
       name: FolderRedSide
       rect:
         serializedVersion: 2
-        x: 1395
-        y: 1744
-        width: 6
-        height: 19
+        x: 1420
+        y: 1737
+        width: 12
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1255,10 +1255,10 @@ TextureImporter:
       name: FolderGreenSide
       rect:
         serializedVersion: 2
-        x: 1404
-        y: 1744
-        width: 6
-        height: 19
+        x: 1429
+        y: 1737
+        width: 12
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1276,10 +1276,10 @@ TextureImporter:
       name: Can
       rect:
         serializedVersion: 2
-        x: 1261
-        y: 1638
-        width: 6
-        height: 12
+        x: 1286
+        y: 1631
+        width: 12
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1297,10 +1297,10 @@ TextureImporter:
       name: BarbedWireSmall
       rect:
         serializedVersion: 2
-        x: 69
-        y: 1581
-        width: 84
-        height: 44
+        x: 94
+        y: 1574
+        width: 90
+        height: 50
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1318,10 +1318,10 @@ TextureImporter:
       name: BarbedWireTall
       rect:
         serializedVersion: 2
-        x: 173
-        y: 1533
-        width: 84
-        height: 92
+        x: 198
+        y: 1526
+        width: 90
+        height: 98
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1339,10 +1339,10 @@ TextureImporter:
       name: CargoUnnamedWide
       rect:
         serializedVersion: 2
-        x: 314
-        y: 1534
-        width: 80
-        height: 46
+        x: 340
+        y: 1527
+        width: 86
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1360,10 +1360,10 @@ TextureImporter:
       name: CargoSmall
       rect:
         serializedVersion: 2
-        x: 400
-        y: 1534
-        width: 46
-        height: 46
+        x: 426
+        y: 1527
+        width: 52
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1381,10 +1381,10 @@ TextureImporter:
       name: Computer
       rect:
         serializedVersion: 2
-        x: 551
-        y: 1533
-        width: 62
-        height: 50
+        x: 577
+        y: 1526
+        width: 68
+        height: 56
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1402,10 +1402,10 @@ TextureImporter:
       name: ComputerSide
       rect:
         serializedVersion: 2
-        x: 472
-        y: 1533
-        width: 64
-        height: 48
+        x: 498
+        y: 1526
+        width: 70
+        height: 54
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1423,10 +1423,10 @@ TextureImporter:
       name: StoolRed
       rect:
         serializedVersion: 2
-        x: 68
-        y: 1433
-        width: 28
-        height: 30
+        x: 94
+        y: 1426
+        width: 34
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1444,10 +1444,10 @@ TextureImporter:
       name: ChairRed
       rect:
         serializedVersion: 2
-        x: 105
-        y: 1433
-        width: 28
-        height: 64
+        x: 131
+        y: 1426
+        width: 34
+        height: 70
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1465,10 +1465,10 @@ TextureImporter:
       name: Cup
       rect:
         serializedVersion: 2
-        x: 1274
-        y: 1638
-        width: 8
-        height: 14
+        x: 1299
+        y: 1631
+        width: 14
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1486,10 +1486,10 @@ TextureImporter:
       name: RubbishBin
       rect:
         serializedVersion: 2
-        x: 1293
-        y: 1638
-        width: 26
-        height: 46
+        x: 1318
+        y: 1631
+        width: 32
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1507,10 +1507,10 @@ TextureImporter:
       name: WetFloorSign
       rect:
         serializedVersion: 2
-        x: 1331
-        y: 1637
-        width: 28
-        height: 34
+        x: 1357
+        y: 1631
+        width: 34
+        height: 40
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1528,8 +1528,8 @@ TextureImporter:
       name: Toilet
       rect:
         serializedVersion: 2
-        x: 296
-        y: 1676
+        x: 324
+        y: 1673
         width: 34
         height: 62
       alignment: 0
@@ -1549,10 +1549,10 @@ TextureImporter:
       name: BoxYellow
       rect:
         serializedVersion: 2
-        x: 964
-        y: 1716
-        width: 22
-        height: 14
+        x: 989
+        y: 1710
+        width: 28
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1570,10 +1570,10 @@ TextureImporter:
       name: BoxRed
       rect:
         serializedVersion: 2
-        x: 992
-        y: 1716
-        width: 22
-        height: 14
+        x: 1017
+        y: 1710
+        width: 28
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1591,10 +1591,10 @@ TextureImporter:
       name: BoxGreen
       rect:
         serializedVersion: 2
-        x: 1021
-        y: 1716
-        width: 22
-        height: 14
+        x: 1046
+        y: 1710
+        width: 28
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1612,10 +1612,10 @@ TextureImporter:
       name: WetFloorSignBlood
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 1638
-        width: 26
-        height: 32
+        x: 1393
+        y: 1631
+        width: 32
+        height: 38
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1633,10 +1633,10 @@ TextureImporter:
       name: Hammer
       rect:
         serializedVersion: 2
-        x: 1129
-        y: 1704
-        width: 22
-        height: 8
+        x: 1154
+        y: 1697
+        width: 28
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1654,10 +1654,10 @@ TextureImporter:
       name: Flask
       rect:
         serializedVersion: 2
-        x: 1158
-        y: 1696
-        width: 14
-        height: 22
+        x: 1183
+        y: 1689
+        width: 18
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1675,10 +1675,10 @@ TextureImporter:
       name: FlaskGreen
       rect:
         serializedVersion: 2
-        x: 1174
-        y: 1696
-        width: 14
-        height: 22
+        x: 1199
+        y: 1689
+        width: 18
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1696,10 +1696,10 @@ TextureImporter:
       name: FlaskRed
       rect:
         serializedVersion: 2
-        x: 1189
-        y: 1696
-        width: 14
-        height: 22
+        x: 1216
+        y: 1689
+        width: 16
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1717,10 +1717,10 @@ TextureImporter:
       name: FlaskPurple
       rect:
         serializedVersion: 2
-        x: 1204
-        y: 1696
-        width: 14
-        height: 22
+        x: 1230
+        y: 1689
+        width: 18
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1738,10 +1738,10 @@ TextureImporter:
       name: FlaskBlue
       rect:
         serializedVersion: 2
-        x: 1220
-        y: 1696
-        width: 14
-        height: 22
+        x: 1245
+        y: 1689
+        width: 18
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1759,10 +1759,10 @@ TextureImporter:
       name: FlaskCyan
       rect:
         serializedVersion: 2
-        x: 1236
-        y: 1696
-        width: 14
-        height: 22
+        x: 1261
+        y: 1689
+        width: 20
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1780,10 +1780,10 @@ TextureImporter:
       name: MeasuringCylinder
       rect:
         serializedVersion: 2
-        x: 1253
-        y: 1696
-        width: 8
-        height: 22
+        x: 1278
+        y: 1689
+        width: 14
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1798,34 +1798,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TestTubeRack
-      rect:
-        serializedVersion: 2
-        x: 1284
-        y: 1695
-        width: 56
-        height: 28
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a0f27060a54d96b48b3a4cdc5a8c611f
-      internalID: -956416283
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Ooze
       rect:
         serializedVersion: 2
-        x: 1408
-        y: 1637
-        width: 12
-        height: 18
+        x: 1433
+        y: 1630
+        width: 18
+        height: 24
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1843,10 +1822,10 @@ TextureImporter:
       name: Microscope
       rect:
         serializedVersion: 2
-        x: 1433
-        y: 1637
-        width: 20
-        height: 26
+        x: 1458
+        y: 1630
+        width: 26
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1864,10 +1843,10 @@ TextureImporter:
       name: BoxFullYellow
       rect:
         serializedVersion: 2
-        x: 962
-        y: 1691
-        width: 24
-        height: 18
+        x: 987
+        y: 1684
+        width: 30
+        height: 24
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1885,10 +1864,10 @@ TextureImporter:
       name: BoxFullRed
       rect:
         serializedVersion: 2
-        x: 991
-        y: 1691
-        width: 24
-        height: 18
+        x: 1016
+        y: 1684
+        width: 30
+        height: 24
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1906,10 +1885,10 @@ TextureImporter:
       name: BoxFullGreen
       rect:
         serializedVersion: 2
-        x: 1020
-        y: 1691
-        width: 26
-        height: 22
+        x: 1045
+        y: 1684
+        width: 32
+        height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1927,10 +1906,10 @@ TextureImporter:
       name: Wrench
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 1695
-        width: 26
-        height: 6
+        x: 1153
+        y: 1688
+        width: 32
+        height: 12
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1948,10 +1927,10 @@ TextureImporter:
       name: Beaker
       rect:
         serializedVersion: 2
-        x: 1265
-        y: 1696
-        width: 12
-        height: 14
+        x: 1290
+        y: 1689
+        width: 18
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1969,10 +1948,10 @@ TextureImporter:
       name: TestTubeRackSmall
       rect:
         serializedVersion: 2
-        x: 1347
-        y: 1695
-        width: 40
-        height: 20
+        x: 1372
+        y: 1688
+        width: 46
+        height: 26
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1990,10 +1969,10 @@ TextureImporter:
       name: BookDarkRed
       rect:
         serializedVersion: 2
-        x: 963
-        y: 1663
-        width: 6
-        height: 16
+        x: 988
+        y: 1657
+        width: 12
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2011,10 +1990,10 @@ TextureImporter:
       name: BookGreen
       rect:
         serializedVersion: 2
-        x: 975
-        y: 1663
-        width: 6
-        height: 10
+        x: 1000
+        y: 1657
+        width: 12
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2032,10 +2011,10 @@ TextureImporter:
       name: BookPurple
       rect:
         serializedVersion: 2
-        x: 987
-        y: 1663
-        width: 4
-        height: 14
+        x: 1012
+        y: 1656
+        width: 10
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2053,10 +2032,10 @@ TextureImporter:
       name: BookGrey
       rect:
         serializedVersion: 2
-        x: 995
-        y: 1663
-        width: 4
-        height: 12
+        x: 1020
+        y: 1656
+        width: 10
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2074,10 +2053,10 @@ TextureImporter:
       name: BookLime
       rect:
         serializedVersion: 2
-        x: 1007
-        y: 1663
-        width: 6
-        height: 16
+        x: 1032
+        y: 1656
+        width: 12
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2095,10 +2074,10 @@ TextureImporter:
       name: BookBlue
       rect:
         serializedVersion: 2
-        x: 1018
-        y: 1663
-        width: 8
-        height: 10
+        x: 1043
+        y: 1656
+        width: 14
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2116,10 +2095,10 @@ TextureImporter:
       name: BookRed
       rect:
         serializedVersion: 2
-        x: 1030
-        y: 1663
-        width: 4
-        height: 14
+        x: 1055
+        y: 1656
+        width: 10
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2137,10 +2116,10 @@ TextureImporter:
       name: BookDarkRedFront
       rect:
         serializedVersion: 2
-        x: 962
-        y: 1645
-        width: 14
-        height: 16
+        x: 987
+        y: 1638
+        width: 20
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2158,10 +2137,10 @@ TextureImporter:
       name: BookGreenFront
       rect:
         serializedVersion: 2
-        x: 983
-        y: 1645
-        width: 10
-        height: 10
+        x: 1008
+        y: 1638
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2179,10 +2158,10 @@ TextureImporter:
       name: BookPurpleFront
       rect:
         serializedVersion: 2
-        x: 997
-        y: 1645
-        width: 12
-        height: 14
+        x: 1022
+        y: 1638
+        width: 18
+        height: 20
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2200,10 +2179,10 @@ TextureImporter:
       name: BookGreyFront
       rect:
         serializedVersion: 2
-        x: 1013
-        y: 1645
-        width: 10
-        height: 12
+        x: 1038
+        y: 1638
+        width: 16
+        height: 18
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2221,10 +2200,10 @@ TextureImporter:
       name: Screwdriver
       rect:
         serializedVersion: 2
-        x: 1131
-        y: 1715
-        width: 20
-        height: 4
+        x: 1156
+        y: 1708
+        width: 26
+        height: 10
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2242,10 +2221,10 @@ TextureImporter:
       name: ChairSwivelWheelRed
       rect:
         serializedVersion: 2
-        x: 148
-        y: 1433
-        width: 28
-        height: 56
+        x: 174
+        y: 1426
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2263,10 +2242,10 @@ TextureImporter:
       name: StoolSwivelWheelRed
       rect:
         serializedVersion: 2
-        x: 182
-        y: 1433
-        width: 24
-        height: 30
+        x: 208
+        y: 1426
+        width: 30
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2284,10 +2263,10 @@ TextureImporter:
       name: ChairSwivelRed
       rect:
         serializedVersion: 2
-        x: 218
-        y: 1432
-        width: 28
-        height: 60
+        x: 244
+        y: 1425
+        width: 34
+        height: 66
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2305,10 +2284,10 @@ TextureImporter:
       name: StoolSwivelRed
       rect:
         serializedVersion: 2
-        x: 252
-        y: 1432
-        width: 24
-        height: 32
+        x: 278
+        y: 1425
+        width: 30
+        height: 38
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2326,10 +2305,10 @@ TextureImporter:
       name: StoolMetalRed
       rect:
         serializedVersion: 2
-        x: 286
-        y: 1434
-        width: 28
-        height: 30
+        x: 312
+        y: 1427
+        width: 34
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2347,10 +2326,10 @@ TextureImporter:
       name: ChairMetalRed
       rect:
         serializedVersion: 2
-        x: 323
-        y: 1434
-        width: 28
-        height: 64
+        x: 349
+        y: 1427
+        width: 34
+        height: 70
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2368,10 +2347,10 @@ TextureImporter:
       name: StooGreen
       rect:
         serializedVersion: 2
-        x: 68
-        y: 1359
-        width: 28
-        height: 30
+        x: 94
+        y: 1352
+        width: 34
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2389,10 +2368,10 @@ TextureImporter:
       name: ChairGreen
       rect:
         serializedVersion: 2
-        x: 105
-        y: 1359
-        width: 28
-        height: 64
+        x: 131
+        y: 1352
+        width: 34
+        height: 70
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2410,10 +2389,10 @@ TextureImporter:
       name: ChairSwivelWheelGreen
       rect:
         serializedVersion: 2
-        x: 150
-        y: 1361
-        width: 28
-        height: 56
+        x: 176
+        y: 1354
+        width: 34
+        height: 62
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2431,10 +2410,10 @@ TextureImporter:
       name: StoolSwivelWheelGreen
       rect:
         serializedVersion: 2
-        x: 187
-        y: 1361
-        width: 26
-        height: 30
+        x: 213
+        y: 1354
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2452,10 +2431,10 @@ TextureImporter:
       name: ChairSwivelGreen
       rect:
         serializedVersion: 2
-        x: 217
-        y: 1361
-        width: 28
-        height: 58
+        x: 243
+        y: 1354
+        width: 34
+        height: 64
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2473,10 +2452,10 @@ TextureImporter:
       name: StoolSwivelGreen
       rect:
         serializedVersion: 2
-        x: 251
-        y: 1361
-        width: 24
-        height: 32
+        x: 277
+        y: 1354
+        width: 30
+        height: 38
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2494,10 +2473,10 @@ TextureImporter:
       name: StoolMetalGreen
       rect:
         serializedVersion: 2
-        x: 286
-        y: 1360
-        width: 28
-        height: 30
+        x: 312
+        y: 1353
+        width: 34
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2515,10 +2494,10 @@ TextureImporter:
       name: ChairMetalGreen
       rect:
         serializedVersion: 2
-        x: 323
-        y: 1360
-        width: 28
-        height: 64
+        x: 349
+        y: 1353
+        width: 34
+        height: 70
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2536,10 +2515,10 @@ TextureImporter:
       name: VendingMachine
       rect:
         serializedVersion: 2
-        x: 413
-        y: 1361
-        width: 68
-        height: 98
+        x: 439
+        y: 1354
+        width: 74
+        height: 104
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2549,6 +2528,993 @@ TextureImporter:
       bones: []
       spriteID: d681c04be762be74d94c4b83fa0ef557
       internalID: 246328753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendingMachine2
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1354
+        width: 74
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b7bcdef3a562a43bc57a795ea3fd24
+      internalID: 615257706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendingMachine3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1354
+        width: 74
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924ab1c421e093e4798e50f535cab521
+      internalID: -1090594289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendingMachine4
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1354
+        width: 74
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442fedba5ccfada4eab43d86b8873361
+      internalID: 1481242044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1568
+        width: 74
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d159d99488b2aaf41914bd55db86aa1b
+      internalID: 44518913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1568
+        width: 74
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669fd947268681e4f87e952e3c2480c4
+      internalID: 647308660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1568
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748c7e3e4612cf343aa847653bcc60e6
+      internalID: 847507875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1568
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d9791e69cce5b49bc12140bde06099
+      internalID: -1508489293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1526
+        width: 74
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477b760d5acdd24428ec24cd294bfedc
+      internalID: 1525693969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1526
+        width: 74
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 406bbc7dc8d594a4ba384a95cb4ef15d
+      internalID: 2088829291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1523
+        width: 146
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e06216455ae5e4a91ff5e9de76091b
+      internalID: -965084629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1523
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11fa41bd4914b534aa2e35e5c1fcf607
+      internalID: 245699087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1523
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383ac5a910ae525439c26bc2a776ed48
+      internalID: 645546147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1523
+        width: 146
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83329090eb3917b49b2cd25d87f34503
+      internalID: 1300150099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 1521
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996e9079e87c41946947c388ca89cde0
+      internalID: -1726255959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1521
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a8a20ef7599b743ba5192cbfeb194a
+      internalID: -1182942970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1395
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57163dcb5a992f41a7eb20161f2c374
+      internalID: -1198220364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1395
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1268acf521da6784089729d7ab33a83d
+      internalID: 1758351533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1351
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fafb95dcc402545a96d887fd836031
+      internalID: 574292879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1351
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea21970b57279ad4a858d6903fa991a0
+      internalID: -917088870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1410
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13414f8119a44be4eaba478844d85ba4
+      internalID: 404693486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1410
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bb9502fc101c54dbf92744c2746c18
+      internalID: 491882685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1410
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13b786c1d0fd584988e0a7e1f6c2887
+      internalID: -742216638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1351
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6463aa1c8701124dba10968fd587bd5
+      internalID: -473313895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1351
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db8a4c0c2a3a494b801d1c361b88fa5
+      internalID: -1526051493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1351
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 774af6543c428bf46a3165d1ac3ba4c6
+      internalID: -698115460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1353
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a4a9c5fa81b1d4a9357671a916e71c
+      internalID: 29631299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 1353
+        width: 80
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59b138dbaae3894a87687cce51d63e7
+      internalID: 396760500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 1356
+        width: 92
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418c40c9089de344eb018d7499b4e95a
+      internalID: -158883301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1356
+        width: 92
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8e87f30e3733b4d910f5a31818336c
+      internalID: 516806869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1226
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc74b81c603ed464c8ef404539719df1
+      internalID: -2074272656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1227
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb54ba5ac683134481dc3fddae8cf3e
+      internalID: 1984638354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1227
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca6b39f825fc3d4bbd73f5ef06fe41a
+      internalID: 788672011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1227
+        width: 36
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fdda48555feaf845ac3f7a18b7e0e73
+      internalID: -642421207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1227
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c9cf655c7a65440a704b07ac7e1871
+      internalID: -517359626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1291
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0500421f6e1f9cb41b1fcab55988c378
+      internalID: -1127275370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1290
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea9a397679a854a449200c91c69ce03b
+      internalID: -1948882583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1181
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b655efa9681d8ce4f9c1d0e208e653db
+      internalID: -838004414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1181
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a45e4351f48524b941bf99d4b76a1c
+      internalID: -1585700935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1183
+        width: 146
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b06ebfc29dc6944893a2d7e710ddad7
+      internalID: -1027907859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1183
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f51a6e8761cd544a864ed02f92a334
+      internalID: -266364346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1183
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65bb848f77a2a93498f403e56d2df7e2
+      internalID: -1617006662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1183
+        width: 146
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aac1a196d6ea75428e25f90dfe80cb3
+      internalID: -56859451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1146
+        width: 110
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a5b5fba73459640afcf98ab20763ca
+      internalID: 1765776457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1146
+        width: 110
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130551ac238d4c04a9d567445e2a0887
+      internalID: -2032223072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 1029
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4cacc01663435c4bbc277afb25ed54a
+      internalID: 1840488606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1029
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18ed7ad3ba80904cb5a8a13eef788d0
+      internalID: 713679752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: new_master_prop_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1031
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d14a36988ec8748b247e82cd713361
+      internalID: -101917117
       vertices: []
       indices: 
       edges: []
@@ -2680,9 +3646,57 @@ TextureImporter:
       Trolley: -921363405
       TrolleyWide: -1305476913
       VendingMachine: 246328753
+      VendingMachine2: 615257706
+      VendingMachine3: -1090594289
+      VendingMachine4: 1481242044
       WetFloorSign: 57500375
       WetFloorSignBlood: -46842006
       Wrench: 1452838491
+      new_master_prop_sheet_0: 1547264297
+      new_master_prop_sheet_1: -1127275370
+      new_master_prop_sheet_10: -965084629
+      new_master_prop_sheet_11: 245699087
+      new_master_prop_sheet_12: 645546147
+      new_master_prop_sheet_13: 1300150099
+      new_master_prop_sheet_14: -1726255959
+      new_master_prop_sheet_15: -1182942970
+      new_master_prop_sheet_16: -1198220364
+      new_master_prop_sheet_17: 1758351533
+      new_master_prop_sheet_18: 574292879
+      new_master_prop_sheet_19: -917088870
+      new_master_prop_sheet_2: -1948882583
+      new_master_prop_sheet_20: 404693486
+      new_master_prop_sheet_21: 491882685
+      new_master_prop_sheet_22: -742216638
+      new_master_prop_sheet_23: -473313895
+      new_master_prop_sheet_24: -1526051493
+      new_master_prop_sheet_25: -698115460
+      new_master_prop_sheet_26: 29631299
+      new_master_prop_sheet_27: 396760500
+      new_master_prop_sheet_28: -158883301
+      new_master_prop_sheet_29: 516806869
+      new_master_prop_sheet_3: 1481242044
+      new_master_prop_sheet_30: -2074272656
+      new_master_prop_sheet_31: 1984638354
+      new_master_prop_sheet_32: 788672011
+      new_master_prop_sheet_33: -642421207
+      new_master_prop_sheet_34: -838004414
+      new_master_prop_sheet_35: -1585700935
+      new_master_prop_sheet_36: -1027907859
+      new_master_prop_sheet_37: -266364346
+      new_master_prop_sheet_38: -1617006662
+      new_master_prop_sheet_39: -56859451
+      new_master_prop_sheet_4: 44518913
+      new_master_prop_sheet_40: 1765776457
+      new_master_prop_sheet_41: -2032223072
+      new_master_prop_sheet_42: 1840488606
+      new_master_prop_sheet_43: 713679752
+      new_master_prop_sheet_44: -101917117
+      new_master_prop_sheet_5: 647308660
+      new_master_prop_sheet_6: 847507875
+      new_master_prop_sheet_7: -1508489293
+      new_master_prop_sheet_8: 1525693969
+      new_master_prop_sheet_9: 2088829291
       new_master_prop_sheet_99: -1796337831
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

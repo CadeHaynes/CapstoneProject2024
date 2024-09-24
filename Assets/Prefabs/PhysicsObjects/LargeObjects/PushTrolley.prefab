@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5822407348829431916}
   - component: {fileID: 6453763991996672577}
   - component: {fileID: 367445028273257673}
+  - component: {fileID: 4972421767939273490}
   m_Layer: 12
   m_Name: PushTrolley
   m_TagString: Untagged
@@ -173,32 +174,63 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.5570238, y: 0.43156433}
-      - {x: 0.5655542, y: 0.27588344}
-      - {x: 0.16709661, y: 0.26917934}
-      - {x: 0.17285538, y: 0.42176342}
-      - {x: 0.28453207, y: 0.45275497}
-      - {x: 0.28588253, y: 0.5007057}
-      - {x: 0.121166125, y: 0.43732643}
-      - {x: 0.12345505, y: -0.29030895}
-      - {x: -0.7330398, y: -0.30124992}
-      - {x: -0.73592037, y: -0.36818504}
-      - {x: -0.6335654, y: -0.3681507}
-      - {x: -0.63665485, y: -0.46277237}
-      - {x: -0.5413461, y: -0.46481514}
-      - {x: -0.532742, y: -0.37153625}
-      - {x: -0.2301116, y: -0.36979198}
-      - {x: -0.22577858, y: -0.4626398}
-      - {x: -0.12346172, y: -0.46423817}
-      - {x: -0.12083244, y: -0.3744831}
-      - {x: 0.13169289, y: -0.3633499}
-      - {x: 0.13158035, y: -0.45950413}
-      - {x: 0.22774887, y: -0.45723438}
-      - {x: 0.2233653, y: -0.36490726}
-      - {x: 0.5070615, y: -0.36855602}
-      - {x: 0.5090499, y: -0.46365547}
-      - {x: 0.6091613, y: -0.46613598}
-      - {x: 0.61204195, y: 0.41740894}
-      - {x: 0.7301588, y: 0.4433365}
-      - {x: 0.73015875, y: 0.49206352}
+    - - {x: 0.609375, y: 0.46875}
+      - {x: 0.609375, y: -0.484375}
+      - {x: -0.703125, y: -0.484375}
+      - {x: -0.7178192, y: -0.2881317}
+      - {x: 0.12213135, y: -0.29341125}
+      - {x: 0.1875, y: 0.484375}
   m_UseDelaunayMesh: 0
+--- !u!114 &4972421767939273490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2388718600661600065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 0
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 0000000023fdb36c
+  m_ShapePath:
+  - {x: -0.71875, y: -0.484375, z: 0}
+  - {x: -0.71875, y: 0.484375, z: 0}
+  - {x: 0.71875, y: 0.484375, z: 0}
+  - {x: 0.71875, y: -0.484375, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 4262881330968114263}
+  m_ShadowShape2DProvider:
+    rid: 2277412365919846606
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.6787567, y: 0.4443817, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.04
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.04
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0
+  m_PreviousEdgeProcessing: -1
+  m_PreviousShadowCastingSource: -1
+  m_PreviousShadowShape2DSource: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 2277412365919846606
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5737530501861319838}
   - component: {fileID: 2929425194943792638}
   - component: {fileID: 5387155962542694629}
-  - component: {fileID: -6558079369937819620}
+  - component: {fileID: 6449153007762280364}
   m_Layer: 12
   m_Name: ForkliftOrange
   m_TagString: Untagged
@@ -154,7 +154,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.59375, y: 1.71875}
+    oldSize: {x: 2.6875, y: 1.8125}
     newSize: {x: 2.578125, y: 1.703125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -166,11 +166,12 @@ PolygonCollider2D:
       - {x: 0.1875, y: -0.859375}
       - {x: -1.3125, y: -0.859375}
       - {x: -1.2919159, y: 0.005554199}
-      - {x: -1.2361298, y: 0.09712219}
+      - {x: -0.84745026, y: 0.033519983}
       - {x: -0.89356995, y: 0.65934753}
-      - {x: 0.265625, y: 0.859375}
+      - {x: -0.087459564, y: 0.6675143}
+      - {x: 0.23028946, y: 0.85230803}
   m_UseDelaunayMesh: 0
---- !u!114 &-6558079369937819620
+--- !u!114 &6449153007762280364
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -190,36 +191,36 @@ MonoBehaviour:
   m_CastsShadows: 1
   m_SelfShadows: 0
   m_AlphaCutoff: 0.1
-  m_ApplyToSortingLayers: 0000000023fdb36c01f0bdbd878b3add75500dc4754fae6f
+  m_ApplyToSortingLayers: 0000000023fdb36c
   m_ShapePath:
-  - {x: -1.296875, y: -0.859375, z: 0}
-  - {x: -1.296875, y: 0.859375, z: 0}
-  - {x: 1.296875, y: 0.859375, z: 0}
-  - {x: 1.296875, y: -0.859375, z: 0}
+  - {x: -1.34375, y: -0.90625, z: 0}
+  - {x: -1.34375, y: 0.90625, z: 0}
+  - {x: 1.34375, y: 0.90625, z: 0}
+  - {x: 1.34375, y: -0.90625, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 5737530501861319838}
   m_ShadowShape2DProvider:
-    rid: 2277412362071048365
+    rid: 2277412365919846610
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 1.2168732, y: 0.77937317, z: 0}
+      m_Center: {x: -0.032218933, y: -0.0078125, z: 0}
+      m_Extent: {x: 1.2059097, y: 0.79281616, z: 0}
     m_EdgeProcessing: 1
-    m_TrimEdge: 0.08
+    m_TrimEdge: 0.09
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.08
+    m_InitialTrim: 0.09
   m_CastingOption: 1
-  m_PreviousTrimEdge: 0.08
+  m_PreviousTrimEdge: 0.09
   m_PreviousEdgeProcessing: 1
   m_PreviousShadowCastingSource: 2
   m_PreviousShadowShape2DSource: {fileID: 5737530501861319838}
   references:
     version: 2
     RefIds:
-    - rid: 2277412362071048365
+    - rid: 2277412365919846610
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

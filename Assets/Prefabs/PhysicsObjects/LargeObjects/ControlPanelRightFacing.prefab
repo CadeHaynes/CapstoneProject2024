@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8049988714104163912}
   - component: {fileID: 2362993163226118372}
   - component: {fileID: 2045038457985022592}
+  - component: {fileID: -8766790436324561470}
   m_Layer: 0
   m_Name: ControlPanelRightFacing
   m_TagString: Untagged
@@ -180,3 +181,56 @@ PolygonCollider2D:
       - {x: 0.7177944, y: 0.18148088}
       - {x: 0.52065897, y: 0.52380955}
   m_UseDelaunayMesh: 0
+--- !u!114 &-8766790436324561470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226890029893004147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 0
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 0000000023fdb36c
+  m_ShapePath:
+  - {x: -0.921875, y: -0.515625, z: 0}
+  - {x: -0.921875, y: 0.515625, z: 0}
+  - {x: 0.921875, y: 0.515625, z: 0}
+  - {x: 0.921875, y: -0.515625, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 3748219266163928656}
+  m_ShadowShape2DProvider:
+    rid: 2277412365919846604
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.87187195, y: 0.46562195, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.05
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.05
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0
+  m_PreviousEdgeProcessing: -1
+  m_PreviousShadowCastingSource: -1
+  m_PreviousShadowShape2DSource: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 2277412365919846604
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 

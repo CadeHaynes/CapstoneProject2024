@@ -835,10 +835,10 @@ TextureImporter:
       name: Lab_Biome_1_Tile_35
       rect:
         serializedVersion: 2
-        x: 8
-        y: 84
-        width: 19
-        height: 46
+        x: 5
+        y: 81
+        width: 26
+        height: 52
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -856,10 +856,10 @@ TextureImporter:
       name: Lab_Biome_1_Tile_36
       rect:
         serializedVersion: 2
-        x: 37
-        y: 84
-        width: 19
-        height: 28
+        x: 34
+        y: 81
+        width: 26
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -877,10 +877,10 @@ TextureImporter:
       name: Lab_Biome_1_Tile_37
       rect:
         serializedVersion: 2
-        x: 62
-        y: 84
-        width: 59
-        height: 33
+        x: 59
+        y: 81
+        width: 65
+        height: 40
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -898,10 +898,10 @@ TextureImporter:
       name: Lab_Biome_1_Tile_38
       rect:
         serializedVersion: 2
-        x: 130
-        y: 84
-        width: 46
-        height: 33
+        x: 127
+        y: 81
+        width: 52
+        height: 40
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -919,10 +919,10 @@ TextureImporter:
       name: Lab_Biome_1_Tile_39
       rect:
         serializedVersion: 2
-        x: 189
-        y: 84
-        width: 59
-        height: 33
+        x: 186
+        y: 83
+        width: 64
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
