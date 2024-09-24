@@ -10,9 +10,11 @@ namespace Enemy
     {
         public Muscle[] muscles;
 
+        /*
         [Header("Score Variables")]
         [SerializeField] protected EnemyScore enemyScore;
         [SerializeField] protected int killScore;
+        */
 
 
         [Header("Other Variables - Testing Only")]
@@ -106,10 +108,12 @@ namespace Enemy
 
                 if (muscle == muscles[muscles.Length - 1])
                 {
+                    /*
                     if (enemyScore)
                     {
                         enemyScore.AddScore(killScore);
                     }
+                    */
 
                     initialAlive = false;
                 }

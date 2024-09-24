@@ -22,6 +22,10 @@ namespace Enemy
         [SerializeField] float maxSeverity;
         [SerializeField] float minSpeed;
 
+        [Header("Score Variables")]
+        [SerializeField] EnemyScore enemyScore;
+        [SerializeField] int killScore;
+
         void Start()
         {
             rb = gameObject.GetComponent<Rigidbody2D>();
@@ -87,6 +91,7 @@ namespace Enemy
         {
             balancer.alive = false;
             enemyHealthEffects.DeathEffects();
+            enemyScore.AddScore(killScore);
         }
 
         void CollisionDamage(Collision2D col)

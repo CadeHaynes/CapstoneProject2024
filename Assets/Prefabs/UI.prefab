@@ -1660,8 +1660,8 @@ MonoBehaviour:
   increaseIncrement: 10
   displayBonusScore: 0
   enemyScoreText: {fileID: 0}
-  streakMultiplier: 0
-  streakIncrement: 0
+  streakMultiplier: 0.1
+  streakDuration: 5
   scorePopUpDisplay: {fileID: 4174052333110049197, guid: 6f541004c41758448affd27525ee813c, type: 3}
   scoreFontDisplay: {fileID: 2276757990477488178}
   anim: {fileID: 3129512669388013443}
