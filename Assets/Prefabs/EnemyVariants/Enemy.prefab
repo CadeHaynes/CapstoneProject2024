@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3191593406310380900}
   - component: {fileID: 1861371846921967074}
   - component: {fileID: 5226456461763536598}
+  - component: {fileID: 6366713630014741456}
   m_Layer: 3
   m_Name: FrontFoot
   m_TagString: Untagged
@@ -124,7 +125,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.050510406, y: 0.03894806}
-  m_ConnectedAnchor: {x: -0.0036315918, y: -0.14855194}
+  m_ConnectedAnchor: {x: -0.0036354065, y: -0.14855194}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -134,6 +135,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -45
     m_UpperAngle: 45
+--- !u!114 &6366713630014741456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588350648568342336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &601043306493184704
 GameObject:
   m_ObjectHideFlags: 0
@@ -146,6 +163,7 @@ GameObject:
   - component: {fileID: 5463870689327440133}
   - component: {fileID: 4076359962035503898}
   - component: {fileID: 7984624074633498207}
+  - component: {fileID: 7334242069618171036}
   m_Layer: 3
   m_Name: FrontLowerLeg
   m_TagString: Untagged
@@ -259,7 +277,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.01292038, y: 0.1126709}
-  m_ConnectedAnchor: {x: 0.012924194, y: -0.1685791}
+  m_ConnectedAnchor: {x: 0.01292038, y: -0.1685791}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -269,6 +287,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &7334242069618171036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601043306493184704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &680359363440294077
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,6 +315,7 @@ GameObject:
   - component: {fileID: 4080948760103729292}
   - component: {fileID: 8283882232462459261}
   - component: {fileID: 584109066548657230}
+  - component: {fileID: 57588233878127382}
   m_Layer: 3
   m_Name: FrontHand
   m_TagString: Untagged
@@ -403,6 +438,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &57588233878127382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 680359363440294077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &721232586080465397
 GameObject:
   m_ObjectHideFlags: 0
@@ -942,8 +993,9 @@ GameObject:
   - component: {fileID: 1386303835182518613}
   - component: {fileID: 1777767852485249990}
   - component: {fileID: 2749150037018990220}
+  - component: {fileID: 5330951488309129691}
   m_Layer: 3
-  m_Name: BackFootSprite
+  m_Name: BackFoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1054,7 +1106,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.04729271, y: 0.050964355}
-  m_ConnectedAnchor: {x: -0.0004119873, y: -0.13653564}
+  m_ConnectedAnchor: {x: -0.00041770935, y: -0.13653564}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1064,6 +1116,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -45
     m_UpperAngle: 45
+--- !u!114 &5330951488309129691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1869111617565587528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &1874638799275374021
 GameObject:
   m_ObjectHideFlags: 0
@@ -1181,7 +1249,6 @@ GameObject:
   - component: {fileID: 4341529536776981604}
   - component: {fileID: 1959858934228390106}
   - component: {fileID: 3160982208841739697}
-  - component: {fileID: 8126885371688254990}
   m_Layer: 3
   m_Name: Enemy
   m_TagString: Untagged
@@ -1309,35 +1376,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreTracker: {fileID: 0}
   scorePos: {fileID: 4513350774711114049}
---- !u!114 &8126885371688254990
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3080802848762483049}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3e93806da33b2489790f6fa9ecb2bb81, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _bodySprites:
-  - {fileID: 6064114064652998082}
-  - {fileID: 57636526487780147}
-  - {fileID: 7987488415535810264}
-  - {fileID: 4293852767602488940}
-  - {fileID: 2664297148469604405}
-  - {fileID: 1712859486052182746}
-  - {fileID: 7843042370971971678}
-  - {fileID: 1017086222767687793}
-  - {fileID: 6150179349453736936}
-  - {fileID: 144752848987273019}
-  - {fileID: 8106416795759631335}
-  - {fileID: 5830156671706464561}
-  - {fileID: 8827590601762646734}
-  - {fileID: 6703909776119556412}
-  - {fileID: 2070487682960368573}
-  _injureButton: 0
 --- !u!1 &3182468428569149868
 GameObject:
   m_ObjectHideFlags: 0
@@ -1350,6 +1388,7 @@ GameObject:
   - component: {fileID: 5764963491710488314}
   - component: {fileID: 1121755551411133980}
   - component: {fileID: 6083100076634771235}
+  - component: {fileID: 4034355019472124775}
   m_Layer: 3
   m_Name: Head
   m_TagString: Untagged
@@ -1462,7 +1501,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.0062618256, y: -0.12313843}
-  m_ConnectedAnchor: {x: -0.0062561035, y: 0.25186157}
+  m_ConnectedAnchor: {x: -0.0062618256, y: 0.25186157}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1472,6 +1511,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &4034355019472124775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182468428569149868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &3216969267212046109
 GameObject:
   m_ObjectHideFlags: 0
@@ -1484,6 +1539,7 @@ GameObject:
   - component: {fileID: 5150086794134183612}
   - component: {fileID: 1171912446738818824}
   - component: {fileID: 5081505859557174650}
+  - component: {fileID: 9056482965529221614}
   m_Layer: 3
   m_Name: FrontLowerArm
   m_TagString: Untagged
@@ -1597,7 +1653,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.0046463013, y: 0.09329224}
-  m_ConnectedAnchor: {x: -0.004638672, y: -0.12545776}
+  m_ConnectedAnchor: {x: -0.0046463013, y: -0.12545776}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1607,6 +1663,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &9056482965529221614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3216969267212046109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &3551844798799232912
 GameObject:
   m_ObjectHideFlags: 0
@@ -1619,6 +1691,7 @@ GameObject:
   - component: {fileID: 3275025021568582275}
   - component: {fileID: 4303102780352872052}
   - component: {fileID: 4207771965698119450}
+  - component: {fileID: 7867724647294701833}
   m_Layer: 3
   m_Name: BackLowerLeg
   m_TagString: Untagged
@@ -1732,7 +1805,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.007007599, y: 0.10852051}
-  m_ConnectedAnchor: {x: 0.007003784, y: -0.17272949}
+  m_ConnectedAnchor: {x: 0.007007599, y: -0.17272949}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1742,6 +1815,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &7867724647294701833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3551844798799232912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &3907328817307874613
 GameObject:
   m_ObjectHideFlags: 0
@@ -2073,6 +2162,7 @@ GameObject:
   - component: {fileID: 2025423800190600190}
   - component: {fileID: 5293654997098769611}
   - component: {fileID: 275641748875301186}
+  - component: {fileID: 2142871138523788922}
   m_Layer: 3
   m_Name: BackUpperLeg
   m_TagString: Untagged
@@ -2186,7 +2276,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.005176544, y: 0.14011383}
-  m_ConnectedAnchor: {x: -0.0051727295, y: -0.18801117}
+  m_ConnectedAnchor: {x: -0.005176544, y: -0.18801117}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2196,6 +2286,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &2142871138523788922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4305775420600250417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &4325165034993724554
 GameObject:
   m_ObjectHideFlags: 0
@@ -2208,6 +2314,7 @@ GameObject:
   - component: {fileID: 5650021216820678536}
   - component: {fileID: 4402187198192816680}
   - component: {fileID: 6786127069175957215}
+  - component: {fileID: 5425536627064916137}
   m_Layer: 3
   m_Name: BackHand
   m_TagString: Untagged
@@ -2320,7 +2427,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.0035915375, y: 0.042755127}
-  m_ConnectedAnchor: {x: 0.019210815, y: -0.097896576}
+  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789488}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2330,6 +2437,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &5425536627064916137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4325165034993724554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &4564331423295468473
 GameObject:
   m_ObjectHideFlags: 0
@@ -2449,6 +2572,7 @@ GameObject:
   - component: {fileID: 4211244180630589306}
   - component: {fileID: 7456211949858023307}
   - component: {fileID: 3552412768057638107}
+  - component: {fileID: 7331961452354612976}
   m_Layer: 3
   m_Name: BackUpperArm
   m_TagString: Untagged
@@ -2572,6 +2696,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &7331961452354612976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140454439853263171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &5674824590553500429
 GameObject:
   m_ObjectHideFlags: 0
@@ -2691,6 +2831,7 @@ GameObject:
   - component: {fileID: 3856713864555208619}
   - component: {fileID: 4173174632429471422}
   - component: {fileID: 2655407224618646458}
+  - component: {fileID: 5212398689618174436}
   m_Layer: 3
   m_Name: FrontUpperArm
   m_TagString: Untagged
@@ -2814,6 +2955,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &5212398689618174436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6151474682047502616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &7017953048321452982
 GameObject:
   m_ObjectHideFlags: 0
@@ -3145,6 +3302,7 @@ GameObject:
   - component: {fileID: 397698496401772609}
   - component: {fileID: 5522444872868364042}
   - component: {fileID: 7538391847327401019}
+  - component: {fileID: 5449447152167853251}
   m_Layer: 3
   m_Name: BackLowerArm
   m_TagString: Untagged
@@ -3258,7 +3416,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.0037670135, y: 0.05962372}
-  m_ConnectedAnchor: {x: -0.003768921, y: -0.15912628}
+  m_ConnectedAnchor: {x: -0.0037670135, y: -0.15912628}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3268,6 +3426,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &5449447152167853251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7402184671929341918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &7988600860691523209
 GameObject:
   m_ObjectHideFlags: 0
@@ -3280,6 +3454,7 @@ GameObject:
   - component: {fileID: 9171809718129985449}
   - component: {fileID: 2311645608709157925}
   - component: {fileID: 4629895421541238453}
+  - component: {fileID: 653438257532930420}
   m_Layer: 3
   m_Name: FrontUpperLeg
   m_TagString: Untagged
@@ -3393,7 +3568,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.005531311, y: 0.13562012}
-  m_ConnectedAnchor: {x: -0.0055236816, y: -0.22375488}
+  m_ConnectedAnchor: {x: -0.005531311, y: -0.22375488}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3403,6 +3578,22 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -90
     m_UpperAngle: 90
+--- !u!114 &653438257532930420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7988600860691523209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 3425709107671118402}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 6464
 --- !u!1 &8709150779342350424
 GameObject:
   m_ObjectHideFlags: 0
@@ -3522,10 +3713,12 @@ GameObject:
   - component: {fileID: 8926535654557289230}
   - component: {fileID: 5412398695532755930}
   - component: {fileID: 1041068757849539391}
-  - component: {fileID: 6074322732358250415}
-  - component: {fileID: 1393590018007467794}
-  - component: {fileID: 6270586908659933834}
   - component: {fileID: 1390060280602990488}
+  - component: {fileID: 3425709107671118402}
+  - component: {fileID: 367000623690841302}
+  - component: {fileID: 1215628134727813615}
+  - component: {fileID: 1012532119962491725}
+  - component: {fileID: 8978554917234019364}
   m_Layer: 3
   m_Name: Body
   m_TagString: Enemy
@@ -3653,64 +3846,6 @@ MonoBehaviour:
   layerMaskTarget:
     serializedVersion: 2
     m_Bits: 64
---- !u!114 &6074322732358250415
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8712162830812418602}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e344f24b36610eb4b87f32f52b4933e3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  logMessages: 0
-  balancer: {fileID: 4341529536776981604}
-  rb: {fileID: 5412398695532755930}
-  enemyDamageSensor: {fileID: 6270586908659933834}
-  enemyHealthEffects: {fileID: 1393590018007467794}
-  maxSeverity: 15
-  minSpeed: 5
---- !u!114 &1393590018007467794
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8712162830812418602}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4af37cb1aca878f428e5a48cd3c32346, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  bloodParticles: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
-  bloodInjuryParticles: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
-  bodyInjuries: {fileID: 8126885371688254990}
-  _bloodSplatPrefabs:
-  - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
-  - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
-  - {fileID: 35273300046720531, guid: 2390aefdd81614d8cb02cae5b87c66df, type: 3}
-  - {fileID: 1765419920006499318, guid: f8777db830bc147ef8a08eb9b754d622, type: 3}
-  - {fileID: 1324863480011455432, guid: f4e840801024c4ed8bc8cab5ed62ac24, type: 3}
-  - {fileID: 2759895586568850487, guid: 3f3b5cba06bdd4ccf8a3688ee3c1f9a7, type: 3}
-  - {fileID: 8004907575545867753, guid: d0d17ff0da3304aec8ab426a845774c6, type: 3}
-  - {fileID: 5248627084805038720, guid: 54ab56001f27a4076bd0bec578d891cf, type: 3}
-  - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
-  - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
---- !u!114 &6270586908659933834
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8712162830812418602}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 10f3e66a509fc0d49a8ad5b7c6856887, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  immuneTimer: 1
 --- !u!247 &1390060280602990488
 ConstantForce2D:
   m_ObjectHideFlags: 0
@@ -3722,3 +3857,118 @@ ConstantForce2D:
   m_Force: {x: 0, y: 0}
   m_RelativeForce: {x: 0, y: 0}
   m_Torque: 0
+--- !u!114 &3425709107671118402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8712162830812418602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b88aa1d253016468e97bf33f4e00b2ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PrintDamageInformation: 0
+  MAX_HEALTH: 1
+  HEALTH_INJURY_STEP: 5
+  BLOOD_SPLAT_THRESHOLD_MIN: 15
+  BLOOD_SPLAT_THRESHOLD_MAX: 15
+  BLOOD_HOSE_THRESHOLD: 1000
+  RECENT_DAMAGE_BUFFER_TIME: 0.8
+  BLOOD_SPRAY_MULTIPLIER: 200
+  MAX_BLOOD_SPRAY: 300
+  LIMB_LOSS_BLOOD_AMOUNT: 500
+  GENERIC_DAMAGE_MULTIPLIER: 1
+  GENERIC_DAMAGE_MINIMUM_VELOCITY: 10
+  MAX_BLOOD_TRICKLE: 5
+  _bodyInjuries: {fileID: 367000623690841302}
+  _balancer: {fileID: 4341529536776981604}
+--- !u!114 &367000623690841302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8712162830812418602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e93806da33b2489790f6fa9ecb2bb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bodySprites:
+  - {fileID: 6064114064652998082}
+  - {fileID: 57636526487780147}
+  - {fileID: 7987488415535810264}
+  - {fileID: 4293852767602488940}
+  - {fileID: 2664297148469604405}
+  - {fileID: 1712859486052182746}
+  - {fileID: 7843042370971971678}
+  - {fileID: 1017086222767687793}
+  - {fileID: 6150179349453736936}
+  - {fileID: 144752848987273019}
+  - {fileID: 8106416795759631335}
+  - {fileID: 5830156671706464561}
+  - {fileID: 8827590601762646734}
+  - {fileID: 6703909776119556412}
+  - {fileID: 2070487682960368573}
+  _injureButton: 0
+--- !u!114 &1215628134727813615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8712162830812418602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06b8eddc40bea4125a4a08ea235dd92b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bloodStandardPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  _bloodContinuousPrefab: {fileID: 3111506339504481769, guid: d9f1d9748b2bc436f9b6130536ed8732, type: 3}
+  _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
+  _bloodHosePrefab: {fileID: 3111506339504481769, guid: c4d6cd267f9794db3b620182543832c0, type: 3}
+  _bloodSplatPrefabs:
+  - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
+  - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
+  - {fileID: 35273300046720531, guid: 2390aefdd81614d8cb02cae5b87c66df, type: 3}
+  - {fileID: 1765419920006499318, guid: f8777db830bc147ef8a08eb9b754d622, type: 3}
+  - {fileID: 1324863480011455432, guid: f4e840801024c4ed8bc8cab5ed62ac24, type: 3}
+  - {fileID: 2759895586568850487, guid: 3f3b5cba06bdd4ccf8a3688ee3c1f9a7, type: 3}
+  - {fileID: 8004907575545867753, guid: d0d17ff0da3304aec8ab426a845774c6, type: 3}
+  - {fileID: 5248627084805038720, guid: 54ab56001f27a4076bd0bec578d891cf, type: 3}
+  - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
+  - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
+  BLOOD_SPLAT_SPREAD_DISTANCE: 0.5
+--- !u!114 &1012532119962491725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8712162830812418602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2f12eef94794474880554185f12e14b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!255 &8978554917234019364
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8712162830812418602}
+  m_Enabled: 0
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: -34.048, y: 38.861}
+  m_DampingRatio: 0
+  m_Frequency: 0

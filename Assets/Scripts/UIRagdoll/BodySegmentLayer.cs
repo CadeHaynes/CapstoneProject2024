@@ -69,7 +69,7 @@ namespace UI
 		 * Then it is instantiated. If successful, a location is chosen and the
 		 * instance is moved to that location, with this layer as the parent.
 		 */
-		public void AddInjury(PlayerHealth.Damage damage)
+		public void AddInjury(Health.Damage damage)
 		{
 			if (_uiRagdoll == null)
 			{

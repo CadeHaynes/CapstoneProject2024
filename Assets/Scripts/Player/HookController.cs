@@ -1,4 +1,3 @@
-using PlayerHealth;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -28,7 +27,7 @@ namespace Player
         private InputReader _inputReader;
         private StateManager _playerState;
         private ForceCalculator _forceCalculator;
-        private PlayerHealth.PlayerHazardController _playerHazardController;
+        private Health.EnvironmentalPhysicsAffector _playerEnvironmentalPhysicsAffector;
 
         private Rigidbody2D _rb;
         private DistanceJoint2D _distanceJoint;
@@ -45,7 +44,7 @@ namespace Player
             _inputReader = GetComponent<InputReader>();
             _playerState = GetComponent<StateManager>();
             _forceCalculator = GetComponent<ForceCalculator>();
-            _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
+            _playerEnvironmentalPhysicsAffector = GetComponent<Health.EnvironmentalPhysicsAffector>();
 
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
@@ -100,7 +99,7 @@ namespace Player
 
                     if (_appliedForce.magnitude > 0.0f)
                     {
-                        _playerHazardController.Detach();
+                        _playerEnvironmentalPhysicsAffector.Detach();
                     }
                 }
 

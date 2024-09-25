@@ -4,7 +4,7 @@ using UnityEngine;
 using Score;
 using BodyInjuries;
 
-namespace PlayerHealth
+namespace UI
 {
     public class PlayerScore : MonoBehaviour
     {

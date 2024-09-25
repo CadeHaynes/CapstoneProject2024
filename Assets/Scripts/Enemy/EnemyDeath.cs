@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
-using PlayerHealth;
 
 namespace Enemy
 {
@@ -91,7 +90,7 @@ namespace Enemy
 
         void CollisionDamage(Collision2D col)
         {
-            var hazard = col.gameObject.GetComponentInChildren<Hazard>();
+            var hazard = col.gameObject.GetComponentInChildren<Health.Hazard>();
 
             if (rb && balancer && enemyDamageSensor && enemyHealthEffects)
             {

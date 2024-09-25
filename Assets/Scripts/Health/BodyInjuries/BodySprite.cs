@@ -24,13 +24,8 @@ namespace BodyInjuries
             foreach (BodySprite part in _connectedSprites)
             {
                 if (part.Disconnected == false)
-                {
                     if (part.Disconnect())
-                    {
-                        //part.gameObject.AddComponent<ConstantForce2D>();
                         anySpritesWereDisconnected = true;
-                    }
-                }
             }
 
             return anySpritesWereDisconnected;
@@ -134,9 +129,6 @@ namespace BodyInjuries
 
             // Mark as disconnected
             Disconnected = true;
-
-            // Change to maximum injury level
-            //InjureAtMaximum();
 
             // Add velocity
             Rigidbody2D rbParent = _bodyPartParent.GetComponent<Rigidbody2D>();

@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 3852739175545004197}
   - component: {fileID: 4968630369156844685}
   - component: {fileID: 4733765840941158399}
-  - component: {fileID: 4884987272152412506}
   - component: {fileID: 2033590297206023446}
   m_Layer: 11
   m_Name: BarbedWire
@@ -49,9 +48,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _isContinuous: 0
-  _isSharp: 1
+  _isSticky: 1
   _isDisposable: 0
-  _damageType: projectile
+  _damageType: sharp
   _velocityMultiplier: 0
   _minimumDamage: 20
   _velocityThreshold: 0
@@ -92,7 +91,7 @@ BoxCollider2D:
   m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.05538559, y: -0.36484814}
+  m_Offset: {x: 0.18446445, y: -0.48618984}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -102,28 +101,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.8902321, y: 1.0843449}
+  m_Size: {x: 0.47122955, y: 0.28373098}
   m_EdgeRadius: 0
---- !u!250 &4884987272152412506
-PointEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 806011137153714019}
-  m_Enabled: 0
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceMagnitude: 0
-  m_ForceVariation: 0
-  m_DistanceScale: 1
-  m_ForceSource: 1
-  m_ForceTarget: 0
-  m_ForceMode: 0
-  m_Drag: 20
-  m_AngularDrag: 0
 --- !u!50 &2033590297206023446
 Rigidbody2D:
   serializedVersion: 4

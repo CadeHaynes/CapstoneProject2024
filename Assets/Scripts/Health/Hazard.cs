@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PlayerHealth
+namespace Health
 {
 	public struct Damage
 	{

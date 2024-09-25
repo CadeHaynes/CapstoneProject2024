@@ -47,7 +47,7 @@ namespace UI
 		 * 	segment.
 		 * Currently, only the first option is implemented.
 		 */
-		public void Injure(PlayerHealth.Damage damage)
+		public void Injure(Health.Damage damage)
 		{
 			if (_uiRagdoll == null)
 			{

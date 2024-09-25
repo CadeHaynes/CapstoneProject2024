@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace PlayerHealth
+namespace UI
 {
 	public class HealthBar : MonoBehaviour
 	{

@@ -1,5 +1,4 @@
 using Enemy;
-using PlayerHealth;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -35,7 +34,7 @@ namespace Player
         private InputReader _inputReader;
         private StateManager _playerState;
         private ForceCalculator _forceCalculator;
-        private PlayerHealth.PlayerHazardController _playerHazardController;
+        private Health.EnvironmentalPhysicsAffector _playerEnvironmentalPhysicsAffector;
 
         private Rigidbody2D _rb;
         private ConstantForce2D _constantForce;
@@ -53,7 +52,7 @@ namespace Player
             _inputReader = GetComponent<InputReader>();
             _playerState = GetComponent<StateManager>();
             _forceCalculator = GetComponent<ForceCalculator>();
-            _playerHazardController = GetComponent<PlayerHealth.PlayerHazardController>();
+            _playerEnvironmentalPhysicsAffector = GetComponent<Health.EnvironmentalPhysicsAffector>();
 
             _rb = GetComponent<Rigidbody2D>();
             _constantForce = GetComponent<ConstantForce2D>();
@@ -145,7 +144,7 @@ namespace Player
 
                     if (_constantForce.force.magnitude > 0.0f)
                     {
-                        _playerHazardController.Detach();
+                        _playerEnvironmentalPhysicsAffector.Detach();
                     }
                 }
             }

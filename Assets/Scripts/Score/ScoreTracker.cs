@@ -41,6 +41,8 @@ namespace Score
         [SerializeField] ScorePopUp scoreFontDisplay;
         [SerializeField] Animator anim;
 
+        private bool _debugLogs = false;
+
 
         public float Score
         {
@@ -107,6 +109,8 @@ namespace Score
 
         public void UpdateScore(float newScore)
         {
+            if (anim == null) return;
+            
             InterruptIncrement();
             finalScore += newScore;
             bonusScore += newScore;
@@ -118,12 +122,12 @@ namespace Score
             {
                 if (stateInfo.IsName("ScorePulse"))
                 {
-                    Debug.Log("layer 1");
+                    if (_debugLogs) Debug.Log("layer 1");
                     anim.Play("ScorePulse", 1);
                 }
                 else
                 {
-                    Debug.Log("layer 0");
+                    if (_debugLogs) Debug.Log("layer 0");
                     anim.Play("ScorePulse", 0);
                 }
             }

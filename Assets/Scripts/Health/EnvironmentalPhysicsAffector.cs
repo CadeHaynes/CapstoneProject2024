@@ -2,15 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PlayerHealth
+// This class applies forces and attaches characters to joints for the effects of hazards
+
+namespace Health
 {
-	public class PlayerHazardController : MonoBehaviour
+	public class EnvironmentalPhysicsAffector : MonoBehaviour
 	{
 		private FixedJoint2D _joint;
 		private Rigidbody2D _rigidbody;
-		private Rigidbody2D[] _rigidbodies;
-		private Vector2 _currentForce = Vector2.zero;
-		private Vector2 _previousForce = Vector2.zero;
 
 		public void Awake()
 		{
@@ -28,23 +27,12 @@ namespace PlayerHealth
 				Debug.LogError("Could not find Rigidbody2D in PlayerHazardController!");
 				return;
 			}
-
-			_rigidbodies = GetComponentsInChildren<Rigidbody2D>();
-			if (_rigidbodies.Length <= 0)
-			{
-				Debug.LogError("No Rigidbody2D's found in PlayerHazardController!");
-				return;
-			}
 		}
 
-		public void FixedUpdate()
+		public void Attach(Collider2D collider)
 		{
-			_previousForce = _currentForce;
-			_currentForce = Vector2.zero;
-		}
-
-		public void Attach(Vector2 pos)
-		{
+			Vector2 pos = collider.ClosestPoint(_rigidbody.transform.position);
+			
 			_joint.enabled = true;
 			_joint.connectedAnchor = pos;
 		}
@@ -57,12 +45,6 @@ namespace PlayerHealth
 		public void Push(Vector2 force)
 		{
 			_rigidbody.AddForce(force);
-			_currentForce += force;
-		}
-
-		public Vector2 GetForce()
-		{
-			return _previousForce;
 		}
 	}
 }
