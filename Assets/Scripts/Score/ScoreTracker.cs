@@ -40,6 +40,7 @@ namespace Score
 
         [SerializeField] GameObject scorePopUpDisplay;
         [SerializeField] ScorePopUp scoreFontDisplay;
+        [SerializeField] ScorePopUp scoreStreakDisplay;
         [SerializeField] Animator anim;
 
         private Vector3 scoreFontLocalScale;
@@ -79,6 +80,11 @@ namespace Score
                 scoreFontLocalScale = scoreFontDisplay.transform.localScale;
                 scoreFontStreakScale = scoreFontLocalScale;
             }
+
+            if (scoreStreakDisplay)
+            {
+                scoreStreakDisplay.SetUp(1);
+            }
         }
 
         void Update()
@@ -93,6 +99,11 @@ namespace Score
                     {
                         streakTimer = 0;
                         currentStreak = 1;
+
+                        if (scoreFontDisplay)
+                        {
+                            scoreStreakDisplay.SetUp(1);
+                        }
                     }
                 }
 
@@ -155,6 +166,12 @@ namespace Score
             }
             streakTimer = streakDuration;
             currentStreak += streakMultiplier;
+
+            if (scoreStreakDisplay)
+            {
+                int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
+                scoreStreakDisplay.SetUp(streakNum);
+            }
 
             //Text display here
             if (enemyScoreText)

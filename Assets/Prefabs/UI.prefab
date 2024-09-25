@@ -1664,6 +1664,7 @@ MonoBehaviour:
   streakDuration: 5
   scorePopUpDisplay: {fileID: 4174052333110049197, guid: 6f541004c41758448affd27525ee813c, type: 3}
   scoreFontDisplay: {fileID: 2276757990477488178}
+  scoreStreakDisplay: {fileID: 0}
   anim: {fileID: 3129512669388013443}
 --- !u!1 &6338569875639333889
 GameObject:
