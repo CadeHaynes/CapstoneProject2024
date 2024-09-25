@@ -13,8 +13,8 @@ public class PlayerCamera : MonoBehaviour
     [SerializeField] private float TIME_SLOW_SCALE = 0.1f;
     [SerializeField] private float TIME_SLOW_PERIOD = 2.5f;
     private Camera _camera;
-    private float _timeStartedZoom = 0.0f;
-    private float _timeStartedSlowmo = 0.0f;
+    private float _timeStartedZoom = -1.0f;
+    private float _timeStartedSlowmo = -1.0f;
     private bool _inSlomo = false;
 
     private Vector3 velocity;
@@ -45,10 +45,9 @@ public class PlayerCamera : MonoBehaviour
     public void Update()
     {
         // Checks if zoom should end yet
-        if (Time.time > _timeStartedZoom && Time.time - _timeStartedZoom < ZOOM_PERIOD)
-        {
-            _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - _timeStartedZoom);
-        }
+        if (_timeStartedZoom > 0.0f)
+            if (Time.time > _timeStartedZoom && Time.time - _timeStartedZoom < ZOOM_PERIOD)
+                _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - _timeStartedZoom);
 
         // Check if slomo should end yet
         if (_inSlomo && Time.time > _timeStartedSlowmo + TIME_SLOW_PERIOD)

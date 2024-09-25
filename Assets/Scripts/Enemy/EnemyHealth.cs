@@ -11,7 +11,6 @@ namespace Health
         {
             base.Start();
             
-            _health = 1.0f;
             _balancer = gameObject.GetComponentInParent<BaseRagdollBalance>();
         }
 
@@ -23,6 +22,9 @@ namespace Health
         protected override void _damageExtraEffects(Damage damage)
         {
             _applyBloodEffects(new Damage(damage.Severity * 10.0f, damage.Type));
+
+            for (int i = 0; i < (int)(damage.Severity / 2.0f); i++)
+                _injure();
         }
     }
 }

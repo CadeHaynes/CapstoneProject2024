@@ -18,11 +18,12 @@ namespace Health
 		[SerializeField] private float BLOOD_SPRAY_MULTIPLIER;
 		[SerializeField] private float MAX_BLOOD_SPRAY;
 		[SerializeField] private float LIMB_LOSS_BLOOD_AMOUNT;
-		[SerializeField] private float GENERIC_DAMAGE_MULTIPLIER;
-		[SerializeField] private float GENERIC_DAMAGE_MINIMUM_VELOCITY;
 		[SerializeField] private float MAX_BLOOD_TRICKLE;
 		
 		[SerializeField] private BodyInjuries.BodyInjuries _bodyInjuries;
+
+		// Set to true in the inspector to display information about damage taken in the console.
+		public bool PrintDamageInformation = false;
 
 		private BloodSpawner _bloodSpawner;
 		private EnvironmentalPhysicsAffector _environmentalPhysicsAffector;
@@ -59,7 +60,9 @@ namespace Health
 		protected override void _damageEnter(Damage damage, Hazard hazard, Collider2D collider)
 		{
 			_damage(damage);
-			_applyHazardInitialEffects(hazard, collider);
+			
+			if (hazard != null)
+				_applyHazardInitialEffects(hazard, collider);
 		}
 
 		protected override void _damageStay(Damage damage, Hazard hazard)
@@ -73,15 +76,6 @@ namespace Health
 			_damage(damage);
 		}
 
-		protected override void _damageNoHazard(Collider2D collider, Vector2 velocity)
-		{
-			if (velocity.magnitude < GENERIC_DAMAGE_MINIMUM_VELOCITY)
-				return;
-			
-			float severity = velocity.magnitude * GENERIC_DAMAGE_MULTIPLIER;
-			_damage(new Damage(severity, "blunt"));
-		}
-
 		protected abstract void _die();
 		protected virtual void _damageExtraEffects(Damage damage) {return;}
 		protected virtual void _limbLossEffects() {return;}
@@ -91,6 +85,9 @@ namespace Health
 		{
 			if (damage.Severity <= 0.0f)
 				return;
+
+			if (PrintDamageInformation)
+				Debug.Log("Collision with hazard:" + damage.Severity + " " + damage.Type + " damage.");
 
 			_health -= damage.Severity;
 			if (_health < 0) _health = 0.0f;
@@ -134,6 +131,31 @@ namespace Health
 			_bloodSpawner.SetBloodTrickle(((MAX_HEALTH - _health) / MAX_HEALTH) * MAX_BLOOD_TRICKLE);
 		}
 
+		protected void _injure()
+		{
+			int injuryEffect = _bodyInjuries.Injure();
+					
+			switch (injuryEffect)
+			{
+				// Was injured normally
+				case 1:
+					_injuryEffects();
+					break;
+				
+				// Was injured, and lost a limb
+				case 2:
+					_bloodSpawner.SprayBlood(LIMB_LOSS_BLOOD_AMOUNT);
+					_bloodSpawner.BloodSplat(4);
+					_limbLossEffects();
+					break;
+
+				// No injury possible
+				default:
+					break;
+			}
+			_lastInjuryHealthValue = _health;
+		}
+
 		private void _applyInjuries()
 		{
 			// Apply injuries
@@ -141,27 +163,7 @@ namespace Health
 			{
 				if (_health <= _lastInjuryHealthValue - HEALTH_INJURY_STEP)
 				{
-					int injuryEffect = _bodyInjuries.Injure();
-					
-					switch (injuryEffect)
-					{
-						// Was injured normally
-						case 1:
-							_injuryEffects();
-							break;
-						
-						// Was injured, and lost a limb
-						case 2:
-							_bloodSpawner.SprayBlood(LIMB_LOSS_BLOOD_AMOUNT);
-							_bloodSpawner.BloodSplat(4);
-							_limbLossEffects();
-							break;
-
-						// No injury possible
-						default:
-							break;
-					}
-					_lastInjuryHealthValue = _health;
+					_injure();
 				}
 			}
 		}
