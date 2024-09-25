@@ -89,7 +89,7 @@ namespace Health
 					
 					break;
 				case "projectile":
-					if (hazard != null)
+					if (hazard == null)
 						return;
 
 					if (_hazardsDetectedThisFrame.Contains(hazard))
@@ -103,7 +103,7 @@ namespace Health
 
 					break;
 				case "sharp":
-					if (hazard != null)
+					if (hazard == null)
 							return;
 
 					if (_sharpTimer < 0.0f)
