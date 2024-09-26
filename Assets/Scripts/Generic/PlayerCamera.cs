@@ -7,14 +7,15 @@ public class PlayerCamera : MonoBehaviour
     [SerializeField] private Transform target;
     [SerializeField] private float smoothingSpeed = 0.125f;
     [SerializeField] private Vector3 offset;
-    [SerializeField] private float SIZE = 5.0f;
-    [SerializeField] private float ZOOM_SCALE = 3.0f;
-    [SerializeField] private float ZOOM_PERIOD = 2.5f;
-    [SerializeField] private float TIME_SLOW_SCALE = 0.1f;
-    [SerializeField] private float TIME_SLOW_PERIOD = 2.5f;
+    [SerializeField] private float SIZE; // 5.0f
+    [SerializeField] private float ZOOM_SCALE; // 3.0f
+    [SerializeField] private float ZOOM_PERIOD; // 2.5f
+    [SerializeField] private float TIME_SLOW_SCALE; // 0.1f
+    [SerializeField] private float TIME_SLOW_PERIOD; // 2.5f
     private Camera _camera;
-    private float _timeStartedZoom = -1.0f;
-    private float _timeStartedSlowmo = -1.0f;
+    private float _zoomEndTime = 0.0f;
+    private bool _inZoom = false;
+    private float _slowmoEndTime = 0.0f;
     private bool _inSlomo = false;
 
     private Vector3 velocity;
@@ -45,12 +46,20 @@ public class PlayerCamera : MonoBehaviour
     public void Update()
     {
         // Checks if zoom should end yet
-        if (_timeStartedZoom > 0.0f)
-            if (Time.time > _timeStartedZoom && Time.time - _timeStartedZoom < ZOOM_PERIOD)
-                _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - _timeStartedZoom);
+        if (_inZoom && Time.time > _zoomEndTime)
+        {
+            _inZoom = false;
+            _camera.orthographicSize = SIZE;
+        }
 
-        // Check if slomo should end yet
-        if (_inSlomo && Time.time > _timeStartedSlowmo + TIME_SLOW_PERIOD)
+        // Updates zoom level
+        if (_inZoom)
+        {
+            _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - (_zoomEndTime - ZOOM_PERIOD));
+        }
+
+        // Check if slowmo should end yet
+        if (_inSlomo && Time.time > _slowmoEndTime)
         {
             _inSlomo = false;
             Time.timeScale = 1.0f;
@@ -69,14 +78,15 @@ public class PlayerCamera : MonoBehaviour
             Debug.LogError("Zoom max denominator must be at least 1! Tried to zoom with value of " + ZOOM_SCALE + "!");
             return;
         }
-        _timeStartedZoom = Time.time;
+        _inZoom = true;
+        _zoomEndTime = Time.time + ZOOM_PERIOD;
     }
 
     public void SlowTime()
     {
-        Time.timeScale = TIME_SLOW_SCALE;
         _inSlomo = true;
-        _timeStartedSlowmo = Time.time;
+        _slowmoEndTime = Time.time + TIME_SLOW_PERIOD;
+        Time.timeScale = TIME_SLOW_SCALE;
     }
 
     public void CancelSlomo()
@@ -89,7 +99,7 @@ public class PlayerCamera : MonoBehaviour
     {
         /*
          * Returns the value that the camera size should be divided by, based on the time since the zoom effect started.
-         * Assumes that we the zoom has started and that it is before the zoom is supposed to finish.
+         * Assumes that the zoom has started and that it is before the zoom is supposed to finish.
          * 
          * Return value is a quartic function in the form f(x)=-((b-1)/a^4)*(x-a)^4+b
          *   Where:
