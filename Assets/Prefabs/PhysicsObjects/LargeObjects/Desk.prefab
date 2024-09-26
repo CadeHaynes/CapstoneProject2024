@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 229769652768346777}
   - component: {fileID: 6292336166999716553}
   - component: {fileID: 6349835388565200100}
-  - component: {fileID: 6548157259006085026}
+  - component: {fileID: -7642551306442538042}
   m_Layer: 12
   m_Name: Desk
   m_TagString: Untagged
@@ -79,7 +79,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 94941084, guid: 567bd5f541ebe4b4d9cbd9cfe0562372, type: 3}
+  m_Sprite: {fileID: -158883301, guid: b352f45ec148bd9488e9d545e5b1fb8e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -166,7 +166,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2, y: 0.75}
+    oldSize: {x: 1.4375, y: 0.84375}
     newSize: {x: 8.533334, y: 3.2}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -174,16 +174,17 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.9506227, y: 0.3533463}
-      - {x: -0.96066105, y: -0.38848144}
-      - {x: -0.84599495, y: -0.38800645}
-      - {x: -0.8485031, y: -0.096660376}
-      - {x: 0.8551922, y: -0.09769964}
-      - {x: 0.8563671, y: -0.38968587}
-      - {x: 0.958151, y: -0.38848144}
-      - {x: 0.95313084, y: 0.3533464}
+    - - {x: 0.65374756, y: 0.37483692}
+      - {x: -0.67171097, y: 0.37387133}
+      - {x: -0.6298294, y: -0.37483692}
+      - {x: -0.5748215, y: -0.36965704}
+      - {x: -0.5749855, y: 0.31034946}
+      - {x: 0.23011017, y: 0.30677986}
+      - {x: 0.22999954, y: -0.37274313}
+      - {x: 0.62257767, y: -0.3729062}
+      - {x: 0.6414261, y: -0.067037106}
   m_UseDelaunayMesh: 0
---- !u!114 &6548157259006085026
+--- !u!114 &-7642551306442538042
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -198,12 +199,12 @@ MonoBehaviour:
   m_ShadowGroup: 0
   m_Priority: 0
   m_ComponentVersion: 5
-  m_HasRenderer: 1
+  m_HasRenderer: 0
   m_UseRendererSilhouette: 1
   m_CastsShadows: 1
   m_SelfShadows: 0
   m_AlphaCutoff: 0.1
-  m_ApplyToSortingLayers: 0000000023fdb36c878b3add75500dc4754fae6f
+  m_ApplyToSortingLayers: 0000000023fdb36c
   m_ShapePath:
   - {x: -1, y: -0.375, z: 0}
   - {x: -1, y: 0.375, z: 0}
@@ -213,7 +214,7 @@ MonoBehaviour:
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 2569933431873156706}
   m_ShadowShape2DProvider:
-    rid: 2277412136486175009
+    rid: 2277412365919846600
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
@@ -226,13 +227,13 @@ MonoBehaviour:
     m_FlipY: 0
     m_InitialTrim: 0.03
   m_CastingOption: 1
-  m_PreviousTrimEdge: 0.03
-  m_PreviousEdgeProcessing: 1
-  m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: 2569933431873156706}
+  m_PreviousTrimEdge: 0
+  m_PreviousEdgeProcessing: -1
+  m_PreviousShadowCastingSource: -1
+  m_PreviousShadowShape2DSource: {fileID: 0}
   references:
     version: 2
     RefIds:
-    - rid: 2277412136486175009
+    - rid: 2277412365919846600
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

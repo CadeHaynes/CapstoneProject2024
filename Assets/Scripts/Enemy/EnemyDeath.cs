@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using PlayerHealth;
 
 namespace Enemy
 {
@@ -20,6 +21,10 @@ namespace Enemy
         [Header("Damage Variables")]
         [SerializeField] float maxSeverity;
         [SerializeField] float minSpeed;
+
+        [Header("Score Variables")]
+        [SerializeField] EnemyScore enemyScore;
+        [SerializeField] int killScore;
 
         void Start()
         {
@@ -86,15 +91,18 @@ namespace Enemy
         {
             balancer.alive = false;
             enemyHealthEffects.DeathEffects();
+            enemyScore.AddScore(killScore);
         }
 
-        void CollisionDamage(Collision2D col)
+        public void CollisionDamage(Collision2D col)
         {
-            var hazard = col.gameObject.GetComponentInChildren<Health.Hazard>();
+            var hazard = col.gameObject.GetComponentInChildren<Hazard>();
+            if (logMessages) print(hazard);
 
             if (rb && balancer && enemyDamageSensor && enemyHealthEffects)
             {
                 var colRb = col.gameObject.GetComponent<Rigidbody2D>();
+                if (logMessages) print(colRb);
 
                 /*
                 *   Player collision & damage determination
@@ -108,10 +116,9 @@ namespace Enemy
                             Debug.Log(col.gameObject + " speed: " + colRb.velocity.magnitude);
                         }
 
-                        if (colRb.velocity.magnitude >= minSpeed && !enemyDamageSensor.CheckColliderInMemory(col.collider))
+                        if (colRb.velocity.magnitude >= minSpeed)
                         {
                             Kill();
-                            enemyDamageSensor.SetColliderMemory(col.collider); //this actually isnt relevant right now, but would make it so that the enemy can't be hurt multiple times quickly by the same collider
                         }
                     } 
                 }
@@ -123,7 +130,7 @@ namespace Enemy
                     if (colRb && balancer.alive)
                     {
                         if (logMessages)
-                            Debug.Log(hazard.GetDamage(colRb.velocity.magnitude).Severity);
+                            Debug.Log(colRb.velocity.magnitude + " + " + hazard.GetDamage(colRb.velocity.magnitude).Severity);
 
                         enemyDamageSensor.AddHazards(hazard.GetDamage(colRb.velocity.magnitude).Severity);
                         

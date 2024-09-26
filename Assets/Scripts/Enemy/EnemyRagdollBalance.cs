@@ -71,13 +71,16 @@ namespace Enemy
                 }
 
                 muscle.bone.mass = 1;
+                muscle.bone.gravityScale = 1;
 
                 if (muscle == muscles[muscles.Length - 1])
                 {
+                    /*
                     if (enemyScore)
                     {
                         enemyScore.AddScore(killScore);
                     }
+                    */
 
                     initialAlive = false;
                 }

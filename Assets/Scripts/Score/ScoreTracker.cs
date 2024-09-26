@@ -32,16 +32,19 @@ namespace Score
 
         [Header("Score Streak Variables")]
         [SerializeField] float streakMultiplier;
-        [SerializeField] float streakIncrement;
+        [SerializeField] float streakDuration;
 
         private float scoreTimer = 0;
         private float streakTimer;
+        private float currentStreak = 1;
 
         [SerializeField] GameObject scorePopUpDisplay;
         [SerializeField] ScorePopUp scoreFontDisplay;
+        [SerializeField] ScorePopUp scoreStreakDisplay;
         [SerializeField] Animator anim;
 
-        private bool _debugLogs = false;
+        private Vector3 scoreFontLocalScale;
+        private Vector3 scoreFontStreakScale;
 
 
         public float Score
@@ -74,6 +77,13 @@ namespace Score
             if (scoreFontDisplay)
             {
                 scoreFontDisplay.SetUp(Mathf.FloorToInt(score));
+                scoreFontLocalScale = scoreFontDisplay.transform.localScale;
+                scoreFontStreakScale = scoreFontLocalScale;
+            }
+
+            if (scoreStreakDisplay)
+            {
+                scoreStreakDisplay.SetUp(1);
             }
         }
 
@@ -88,7 +98,18 @@ namespace Score
                     if (streakTimer < 0)
                     {
                         streakTimer = 0;
+                        currentStreak = 1;
+
+                        if (scoreFontDisplay)
+                        {
+                            scoreStreakDisplay.SetUp(1);
+                        }
                     }
+                }
+
+                if (scoreFontDisplay)
+                {
+                    //scoreFontDisplay.transform.localScale = scoreFontLocalScale;
                 }
 
                 if (bonusScore > 0)
@@ -107,10 +128,13 @@ namespace Score
             }
         }
 
+        void LateUpdate()
+        {
+            scoreFontDisplay.transform.localScale *= currentStreak;
+        }
+
         public void UpdateScore(float newScore)
         {
-            if (anim == null) return;
-            
             InterruptIncrement();
             finalScore += newScore;
             bonusScore += newScore;
@@ -122,32 +146,32 @@ namespace Score
             {
                 if (stateInfo.IsName("ScorePulse"))
                 {
-                    if (_debugLogs) Debug.Log("layer 1");
                     anim.Play("ScorePulse", 1);
                 }
                 else
                 {
-                    if (_debugLogs) Debug.Log("layer 0");
                     anim.Play("ScorePulse", 0);
                 }
             }
         }
 
-        /*
-        * Pending update to UpdateScoreEnemy functionality
-        * - Will need to take a Transform as a parameter
-        * - Uses that Transform to print the score the player would receive above the enemy
-        * - 
-        */
         public void UpdateScoreEnemy(float newScore, Transform scorePos)
         {
             float streakScore = newScore;
 
             if (streakTimer != 0)
             {
-                streakScore *= streakMultiplier;
+                streakScore *= currentStreak;
+                print(streakScore);
             }
-            streakTimer = streakIncrement;
+            streakTimer = streakDuration;
+            currentStreak += streakMultiplier;
+
+            if (scoreStreakDisplay)
+            {
+                int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
+                scoreStreakDisplay.SetUp(streakNum);
+            }
 
             //Text display here
             if (enemyScoreText)
@@ -157,8 +181,7 @@ namespace Score
                 enemyScoreDupeDisplay.ActivateDisplay(scorePos, cam, streakScore);
             }
 
-            if (scorePopUpDisplay
-)
+            if (scorePopUpDisplay)
             {
                 var testScoreDupe = Instantiate(scorePopUpDisplay, scorePos.position, Quaternion.identity);
                 var dupeDisplay = testScoreDupe.GetComponent<ScorePopUp>();
@@ -168,7 +191,7 @@ namespace Score
             UpdateScore(streakScore);
         }
 
-        //This is the same as UpdateScoreEnemy without Transform stuff
+        //This is the same as UpdateScoreEnemy without Transform stuff, currently unused
         public void UpdateScoreStreak(float newScore)
         {
             float streakScore = newScore;
@@ -177,7 +200,7 @@ namespace Score
             {
                 streakScore *= streakMultiplier;
             }
-            streakTimer = streakIncrement;
+            streakTimer = streakDuration;
 
             UpdateScore(streakScore);
         }
@@ -227,32 +250,5 @@ namespace Score
                 isIncrementing = false;
             }
         }
-
-        /*
-        void UpdateDisplayScore()
-        {
-            float value = score - displayScore;
-            float increment = value/increaseIncrement;
-            increment *= Time.deltaTime;
-            
-            /*
-            if (increment <= 1 && increment > 0)
-            {
-                increment = 1;
-            }
-            else if (increment < 0 && increment >= -1)
-            {
-                increment = -1;
-            }
-            
-
-            displayScore += increment;
-
-            if ((displayScore > score && increment > 0) || (displayScore < score && increment < 0))
-            {
-                displayScore = score;
-            }
-        }
-        */
     }
 }

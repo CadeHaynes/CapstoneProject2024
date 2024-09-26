@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2214640216839201963}
   m_Layer: 6
   m_Name: LowerArmSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -122,7 +122,7 @@ GameObject:
   - component: {fileID: 3886997468066062416}
   m_Layer: 6
   m_Name: FrontUpperArm
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -255,10 +255,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &911184316373924053
 GameObject:
   m_ObjectHideFlags: 0
@@ -274,7 +271,7 @@ GameObject:
   - component: {fileID: 4442824728880528243}
   m_Layer: 6
   m_Name: Body
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -400,10 +397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &1149847916142128027
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,7 +411,7 @@ GameObject:
   - component: {fileID: 3260019016529404278}
   m_Layer: 6
   m_Name: FrontHand
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -521,9 +515,10 @@ GameObject:
   - component: {fileID: 2708784586073276491}
   - component: {fileID: 7354300168719952997}
   - component: {fileID: 8206251225679544749}
+  - component: {fileID: 7403391693489717901}
   m_Layer: 0
   m_Name: GrabCrosshair
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -624,6 +619,18 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &7403391693489717901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227446922383359312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5c56c9ff8efbac4b965e52d94d57b47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1345473643178367618
 GameObject:
   m_ObjectHideFlags: 0
@@ -639,7 +646,7 @@ GameObject:
   - component: {fileID: 7195473850794733100}
   m_Layer: 6
   m_Name: BackUpperLeg
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -772,10 +779,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &1780589013795175309
 GameObject:
   m_ObjectHideFlags: 0
@@ -789,7 +793,7 @@ GameObject:
   - component: {fileID: 3549072274190681309}
   m_Layer: 6
   m_Name: LoweLegSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -896,7 +900,7 @@ GameObject:
   - component: {fileID: 2130859099502127415}
   m_Layer: 6
   m_Name: BackFoot
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1000,7 +1004,7 @@ GameObject:
   - component: {fileID: 2158427120677163352}
   m_Layer: 0
   m_Name: GrabConnectionPoint
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1033,7 +1037,7 @@ GameObject:
   - component: {fileID: 2372541747663622832}
   m_Layer: 6
   m_Name: UpperArmSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1142,7 +1146,7 @@ GameObject:
   - component: {fileID: 7271255446577222638}
   m_Layer: 6
   m_Name: BackLowerArm
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1275,10 +1279,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &2312522001860848466
 GameObject:
   m_ObjectHideFlags: 0
@@ -1294,7 +1295,7 @@ GameObject:
   - component: {fileID: 8521034015578699811}
   m_Layer: 6
   m_Name: BackUpperArm
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1427,10 +1428,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &2352428474259953311
 GameObject:
   m_ObjectHideFlags: 0
@@ -1442,7 +1440,7 @@ GameObject:
   - component: {fileID: 7901411132595999349}
   m_Layer: 0
   m_Name: ConnectionPoint
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1474,7 +1472,7 @@ GameObject:
   - component: {fileID: 2807666292098769097}
   m_Layer: 6
   m_Name: Tentacle
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1563,7 +1561,7 @@ GameObject:
   - component: {fileID: 1604190135610111384}
   m_Layer: 6
   m_Name: FrontLowerArm
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1696,10 +1694,73 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
+--- !u!1 &3447607312722519518
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3781434954441564280}
+  - component: {fileID: 159621403209830367}
+  m_Layer: 7
+  m_Name: HealthEffects
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3781434954441564280
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3447607312722519518}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1760207215989550201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &159621403209830367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3447607312722519518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dcea95afddd24fec99c37ecd34cbc6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bloodStandardPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  _bloodContinuousPrefab: {fileID: 3111506339504481769, guid: d9f1d9748b2bc436f9b6130536ed8732, type: 3}
+  _bloodInjuryPrefab: {fileID: 3111506339504481769, guid: 8540c9d11ee47408b8f9d22e94deb32c, type: 3}
+  _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
+  _bloodHosePrefab: {fileID: 3111506339504481769, guid: c4d6cd267f9794db3b620182543832c0, type: 3}
+  _bloodSplatPrefabs:
+  - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
+  - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
+  - {fileID: 35273300046720531, guid: 2390aefdd81614d8cb02cae5b87c66df, type: 3}
+  - {fileID: 1765419920006499318, guid: f8777db830bc147ef8a08eb9b754d622, type: 3}
+  - {fileID: 1324863480011455432, guid: f4e840801024c4ed8bc8cab5ed62ac24, type: 3}
+  - {fileID: 2759895586568850487, guid: 3f3b5cba06bdd4ccf8a3688ee3c1f9a7, type: 3}
+  - {fileID: 8004907575545867753, guid: d0d17ff0da3304aec8ab426a845774c6, type: 3}
+  - {fileID: 5248627084805038720, guid: 54ab56001f27a4076bd0bec578d891cf, type: 3}
+  - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
+  - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
+  _camera: {fileID: 0}
+  ZOOM_SCALE: 3
+  ZOOM_PERIOD: 2.5
+  TIME_SLOW_SCALE: 0.1
+  TIME_SLOW_PERIOD: 2.5
+  BLOOD_SPLAT_SPREAD_DISTANCE: 1
 --- !u!1 &3766034400104914821
 GameObject:
   m_ObjectHideFlags: 0
@@ -1713,7 +1774,7 @@ GameObject:
   - component: {fileID: 3079464634091214995}
   m_Layer: 6
   m_Name: BodySprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1806,6 +1867,52 @@ MonoBehaviour:
   _connectedSprites: []
   _bodyPartParent: {fileID: 0}
   Disconnected: 0
+--- !u!1 &3798618647601383166
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2035210181033576683}
+  - component: {fileID: 7754525520625327131}
+  m_Layer: 17
+  m_Name: PlayerDamageSensor
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2035210181033576683
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3798618647601383166}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1760207215989550201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7754525520625327131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3798618647601383166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e136b18d2824a218afef1f9f4c7aae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _playerHealth: {fileID: 7482138531313505484}
+  PrintDamageInformation: 0
 --- !u!1 &4303114858225274369
 GameObject:
   m_ObjectHideFlags: 0
@@ -1819,7 +1926,7 @@ GameObject:
   - component: {fileID: 1269062205777857839}
   m_Layer: 6
   m_Name: LowerArmSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1926,7 +2033,7 @@ GameObject:
   - component: {fileID: 5552616056135230189}
   m_Layer: 6
   m_Name: FrontFoot
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2034,7 +2141,7 @@ GameObject:
   - component: {fileID: 5736592015156464013}
   m_Layer: 6
   m_Name: FrontLowerLeg
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2167,10 +2274,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &5364982010625236671
 GameObject:
   m_ObjectHideFlags: 0
@@ -2186,7 +2290,7 @@ GameObject:
   - component: {fileID: 2401732326874711714}
   m_Layer: 6
   m_Name: Head
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2319,10 +2423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &5438455995834431705
 GameObject:
   m_ObjectHideFlags: 0
@@ -2332,24 +2433,21 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1760207215989550201}
-  - component: {fileID: 7263944398238267629}
-  - component: {fileID: 6384633862768384018}
-  - component: {fileID: 4515033051296793387}
-  - component: {fileID: 2736652260182346109}
-  - component: {fileID: 2116045648316742640}
-  - component: {fileID: 303400551034571717}
+  - component: {fileID: 1137970031979476292}
+  - component: {fileID: 647570984427229483}
+  - component: {fileID: 4989157642435991175}
+  - component: {fileID: 4670469169021594638}
+  - component: {fileID: 7206304511879424876}
+  - component: {fileID: 2017385342372801642}
   - component: {fileID: 2177310401739524969}
   - component: {fileID: 6582997969095750490}
   - component: {fileID: 158664153059879592}
   - component: {fileID: 3945269323656360868}
   - component: {fileID: 4712640428081584558}
-  - component: {fileID: 4840672900143210388}
-  - component: {fileID: 1898207657195593939}
+  - component: {fileID: 6892978736088263632}
   - component: {fileID: 6043441333946791326}
   - component: {fileID: 7482138531313505484}
   - component: {fileID: 1324856757405558327}
-  - component: {fileID: 6758400547310076499}
-  - component: {fileID: 5173213472344719996}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -2376,8 +2474,10 @@ Transform:
   - {fileID: 7562934653937507654}
   - {fileID: 4087058314496851667}
   - {fileID: 7297435924611713728}
+  - {fileID: 2035210181033576683}
   - {fileID: 5891745408963682020}
   - {fileID: 2243642093874546734}
+  - {fileID: 3781434954441564280}
   - {fileID: 1964055153863267201}
   - {fileID: 7901411132595999349}
   - {fileID: 2158427120677163352}
@@ -2386,7 +2486,7 @@ Transform:
   - {fileID: 2708784586073276491}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7263944398238267629
+--- !u!114 &1137970031979476292
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2395,166 +2495,95 @@ MonoBehaviour:
   m_GameObject: {fileID: 5438455995834431705}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17ba2d7043dcc63488167c130a590930, type: 3}
+  m_Script: {fileID: 11500000, guid: 317bf9ac83ed843478ac3aa9f76fb44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CrosshairDistance: 1
-  MinimumThreshold: 0.5
-  ValidSwingingLayers:
-    serializedVersion: 2
-    m_Bits: 256
-  ValidGrabbingLayers:
-    serializedVersion: 2
-    m_Bits: 69704
-  StabiliserLayers:
-    serializedVersion: 2
-    m_Bits: 256
-  SwingingDetectableLayers:
+  _swingCrosshairDistance: 1
+  _grabCrosshairDistance: 1
+  _validSwingConnectionLayers:
     serializedVersion: 2
     m_Bits: 33024
-  GrabbingDetectableLayers:
+  _detectableSwingLayers:
+    serializedVersion: 2
+    m_Bits: 33024
+  _maximumSwingReach: 15
+  _maximumSwingForce: 12
+  _extensionRetractionZone: 50
+  _extensionRetractionSpeed: 6
+  _launchForce: 9
+  _speedCap: 500
+  _validGrabConnectionLayers:
+    serializedVersion: 2
+    m_Bits: 69640
+  _detectableGrabLayers:
     serializedVersion: 2
     m_Bits: 102664
-  MaximumDistance: 40
-  MaximumSwingForce: 12
-  ExtensionRetractionZone: 80
-  ExtensionRetractionSpeed: 6
-  PerpendicularLaunchForce: 10
-  ParallelLaunchForce: 10
-  MaximumMoveForce: 2.5
-  MaximumLaunchForce: 10
-  SlowDownRate: 12.5
-  LockedInStrength: 2
-  MinimumFrequency: 2
-  MaximumFrequency: 5
-  FrequencyRateOfChange: 10
-  ChecksPerSegment: 5
-  Resolution: 0
-  StraightenSpeed: 0
-  HookShape:
-    serializedVersion: 2
-    m_Curve: []
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  StartingSize: 0
-  ProgressionCurve:
-    serializedVersion: 2
-    m_Curve: []
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  ProgressionSpeed: 0
---- !u!114 &6384633862768384018
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9ce2bbf5c5b268f448b80c567511fab1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &4515033051296793387
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d93729e975101bf46ab2352c85b1c14a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _validConnectionLayers:
+  _maximumGrabReach: 15
+  _maximumGrabForce: 7
+  _maximumThrowForce: 14
+  _lockedInStrength: 2
+  _slowDownRate: 12.5
+  _stabiliserConnectionLayers:
     serializedVersion: 2
     m_Bits: 256
-  _detectableLayers:
-    serializedVersion: 2
-    m_Bits: 4360
-  _connectionPoint: {fileID: 7901411132595999349}
-  _drawer: {fileID: 231114491347817262}
-  _stats: {fileID: 7263944398238267629}
-  _crosshairController: {fileID: 2116045648316742640}
-  _maximumDistance: 100
-  _maximumSwingForce: 10
-  _extensionRetractionZone: 30
-  _extensionRetractionSpeed: 10
-  _perpendicularLaunchForce: 25
-  _parallelLaunchForce: 25
-  tentGrabSound:
-    Guid:
-      Data1: -1304982225
-      Data2: 1145533613
-      Data3: 1582959750
-      Data4: 1888091660
-    Path: event:/Tentacle-Grab
-  tentShootSound:
-    Guid:
-      Data1: 1521205172
-      Data2: 1137001521
-      Data3: 1566627755
-      Data4: 1932227842
-    Path: event:/Tentacle-Shoot
---- !u!114 &2736652260182346109
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 539d1283141ae084392af2ef311f15c3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _validObjectLayers:
-    serializedVersion: 2
-    m_Bits: 4104
-  _detectableLayers:
-    serializedVersion: 2
-    m_Bits: 4360
-  _stabilisierLayers:
-    serializedVersion: 2
-    m_Bits: 256
-  _connectionPoint: {fileID: 2158427120677163352}
-  _drawer: {fileID: 5608598663470990820}
-  _stabilisers:
-  - {fileID: 4082359818738766331}
-  - {fileID: 8055010208343300241}
-  - {fileID: 3606007726907457373}
-  - {fileID: 5888609913188004096}
-  _stats: {fileID: 7263944398238267629}
-  _maximumDistance: 100
   _minimumFrequency: 2
   _maximumFrequency: 5
   _frequencyRateOfChange: 10
-  _maximumMoveForce: 10
-  _maximumLaunchForce: 50
   _checksPerSegment: 5
-  _slowDownRate: 25
-  _lockedInStrength: 2
-  _velocityCap: 0
-  _stabilised: 0
-  _crosshairController: {fileID: 303400551034571717}
-  tentGrabSound:
+  _bodyParts:
+  - {fileID: 6507140355305790269}
+  - {fileID: 6666796512936363278}
+  - {fileID: 6338361201539385254}
+  - {fileID: 4110104441523140060}
+  - {fileID: 2180309520012148148}
+  - {fileID: 5226986846436505888}
+  - {fileID: 5758444721770652907}
+  - {fileID: 6949836664021924452}
+  - {fileID: 5450298933017918813}
+  - {fileID: 7988051036770158318}
+--- !u!114 &647570984427229483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5438455995834431705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a301f4e7b6e42646b09840f58aa7c0c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4989157642435991175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5438455995834431705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f07bcf03de1fef4c818b67ee1dddff7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _statManager: {fileID: 1137970031979476292}
+  _connectionPoint: {fileID: 7901411132595999349}
+  _tentacle: {fileID: 8510549617791077284}
+  _crosshair: {fileID: 1037237093760630194}
+  _tentGrabSound:
     Guid:
       Data1: -1304982225
       Data2: 1145533613
       Data3: 1582959750
       Data4: 1888091660
     Path: event:/Tentacle-Grab
-  tentShootSound:
+  _tentShootSound:
     Guid:
       Data1: 1521205172
       Data2: 1137001521
       Data3: 1566627755
       Data4: 1932227842
     Path: event:/Tentacle-Shoot
---- !u!114 &2116045648316742640
+--- !u!114 &4670469169021594638
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2563,15 +2592,28 @@ MonoBehaviour:
   m_GameObject: {fileID: 5438455995834431705}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad1ddfaf2572a314eaae46002a7bfe7d, type: 3}
+  m_Script: {fileID: 11500000, guid: 85c202dfd11655d4aa8924cfbfd0bab4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _crosshairDistance: 10
-  _minimumInputThreshold: 0.5
-  _useGrabAim: 0
-  _crosshair: {fileID: 5469569387019564383}
-  _stats: {fileID: 7263944398238267629}
---- !u!114 &303400551034571717
+  _statManager: {fileID: 1137970031979476292}
+  _connectionPoint: {fileID: 2158427120677163352}
+  _tentacle: {fileID: 4105911126310919534}
+  _crosshair: {fileID: 7403391693489717901}
+  _tentGrabSound:
+    Guid:
+      Data1: -1304982225
+      Data2: 1145533613
+      Data3: 1582959750
+      Data4: 1888091660
+    Path: event:/Tentacle-Grab
+  _tentShootSound:
+    Guid:
+      Data1: 1521205172
+      Data2: 1137001521
+      Data3: 1566627755
+      Data4: 1932227842
+    Path: event:/Tentacle-Shoot
+--- !u!114 &7206304511879424876
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2580,14 +2622,41 @@ MonoBehaviour:
   m_GameObject: {fileID: 5438455995834431705}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad1ddfaf2572a314eaae46002a7bfe7d, type: 3}
+  m_Script: {fileID: 11500000, guid: 0af26bf630732354c806fc2dbc6903bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _crosshairDistance: 10
-  _minimumInputThreshold: 0.5
-  _useGrabAim: 1
-  _crosshair: {fileID: 2708784586073276491}
-  _stats: {fileID: 7263944398238267629}
+  _statManager: {fileID: 1137970031979476292}
+  _stabilisers:
+  - {fileID: 5587254161360931185}
+  - {fileID: 1938724554672160795}
+  - {fileID: 5126646973215844311}
+  - {fileID: 2636317905437288842}
+  _tentGrabSound:
+    Guid:
+      Data1: -1304982225
+      Data2: 1145533613
+      Data3: 1582959750
+      Data4: 1888091660
+    Path: event:/Tentacle-Grab
+  _tentShootSound:
+    Guid:
+      Data1: 1521205172
+      Data2: 1137001521
+      Data3: 1566627755
+      Data4: 1932227842
+    Path: event:/Tentacle-Shoot
+--- !u!114 &2017385342372801642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5438455995834431705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0017aebdebb96e84c9c45177f1d2bc4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!50 &2177310401739524969
 Rigidbody2D:
   serializedVersion: 4
@@ -2713,7 +2782,7 @@ SpringJoint2D:
   m_Distance: 0.005
   m_DampingRatio: 0
   m_Frequency: 1
---- !u!114 &4840672900143210388
+--- !u!114 &6892978736088263632
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2722,33 +2791,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 5438455995834431705}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5915716d70a304f49a3aabcb4d6f98b7, type: 3}
+  m_Script: {fileID: 11500000, guid: b9dc8883ecf954533ba7e67af88c99d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1898207657195593939
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 690769ea74fa69a4ea1ed527784a4852, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _ragdollRigidbodies:
-  - {fileID: 2177310401739524969}
-  - {fileID: 6507140355305790269}
-  - {fileID: 6666796512936363278}
-  - {fileID: 6338361201539385254}
-  - {fileID: 4110104441523140060}
-  - {fileID: 2180309520012148148}
-  - {fileID: 5226986846436505888}
-  - {fileID: 5758444721770652907}
-  - {fileID: 6949836664021924452}
-  - {fileID: 5450298933017918813}
-  - {fileID: 7988051036770158318}
 --- !u!255 &6043441333946791326
 FixedJoint2D:
   m_ObjectHideFlags: 0
@@ -2763,7 +2808,7 @@ FixedJoint2D:
   m_BreakForce: Infinity
   m_BreakTorque: Infinity
   m_BreakAction: 3
-  m_AutoConfigureConnectedAnchor: 0
+  m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: -34.048, y: 38.861}
   m_DampingRatio: 0
@@ -2780,24 +2825,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: accb5cf2ec6264f00a074db0f02f8951, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 10
-  GENERIC_DAMAGE_MULTIPLIER: 0.7
   MAX_HEALTH: 2000
   HEALTH_INJURY_STEP: 20
   BLOOD_SPLAT_THRESHOLD_MIN: 6
   BLOOD_SPLAT_THRESHOLD_MAX: 20
+  SLOWMO_THRESHOLD: 50
   BLOOD_HOSE_THRESHOLD: 35
   RECENT_DAMAGE_BUFFER_TIME: 0.8
-  BLOOD_SPRAY_MULTIPLIER: 200
-  MAX_BLOOD_SPRAY: 200
-  LIMB_LOSS_BLOOD_AMOUNT: 500
-  MAX_BLOOD_TRICKLE: 30
-  _bodyInjuries: {fileID: 1324856757405558327}
-  PrintDamageInformation: 0
-  SLOWMO_THRESHOLD: 50
   INJURY_SCORE: 0
-  _camera: {fileID: 0}
+  _healthEffects: {fileID: 159621403209830367}
+  _playerHazardController: {fileID: 6892978736088263632}
+  _rigidbody: {fileID: 2177310401739524969}
   _healthBar: {fileID: 0}
+  _bodyInjuries: {fileID: 1324856757405558327}
   _playerScore: {fileID: 0}
   _uiRagdoll: {fileID: 0}
 --- !u!114 &1324856757405558327
@@ -2828,46 +2868,6 @@ MonoBehaviour:
   - {fileID: 2214640216839201963}
   - {fileID: 2143401586414349530}
   _injureButton: 0
---- !u!114 &6758400547310076499
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c2f12eef94794474880554185f12e14b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &5173213472344719996
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5438455995834431705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06b8eddc40bea4125a4a08ea235dd92b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _bloodStandardPrefab: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
-  _bloodContinuousPrefab: {fileID: 3111506339504481769, guid: d9f1d9748b2bc436f9b6130536ed8732, type: 3}
-  _bloodTricklePrefab: {fileID: 3111506339504481769, guid: 01f211c2436f74ab0b9dc8746a85868c, type: 3}
-  _bloodHosePrefab: {fileID: 3111506339504481769, guid: c4d6cd267f9794db3b620182543832c0, type: 3}
-  _bloodSplatPrefabs:
-  - {fileID: 744348886056018187, guid: bb72933a43ba647d7aecd2e5eacc6ca0, type: 3}
-  - {fileID: 8897229280444506446, guid: a0760c426a46248a8bbf3fbf8cacaaa1, type: 3}
-  - {fileID: 35273300046720531, guid: 2390aefdd81614d8cb02cae5b87c66df, type: 3}
-  - {fileID: 1765419920006499318, guid: f8777db830bc147ef8a08eb9b754d622, type: 3}
-  - {fileID: 1324863480011455432, guid: f4e840801024c4ed8bc8cab5ed62ac24, type: 3}
-  - {fileID: 2759895586568850487, guid: 3f3b5cba06bdd4ccf8a3688ee3c1f9a7, type: 3}
-  - {fileID: 8004907575545867753, guid: d0d17ff0da3304aec8ab426a845774c6, type: 3}
-  - {fileID: 5248627084805038720, guid: 54ab56001f27a4076bd0bec578d891cf, type: 3}
-  - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
-  - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
-  BLOOD_SPLAT_SPREAD_DISTANCE: 0.5
 --- !u!1 &5672122709867165778
 GameObject:
   m_ObjectHideFlags: 0
@@ -2881,7 +2881,7 @@ GameObject:
   - component: {fileID: 8744573545062425769}
   m_Layer: 6
   m_Name: HeadSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2987,7 +2987,7 @@ GameObject:
   - component: {fileID: 5850092783468666679}
   m_Layer: 6
   m_Name: UpperLegSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3096,7 +3096,7 @@ GameObject:
   - component: {fileID: 3141754596245894892}
   m_Layer: 6
   m_Name: BackLowerLeg
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3229,10 +3229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &6329967932153302315
 GameObject:
   m_ObjectHideFlags: 0
@@ -3246,7 +3243,7 @@ GameObject:
   - component: {fileID: 398449970755795282}
   m_Layer: 6
   m_Name: UpperLegSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3353,7 +3350,7 @@ GameObject:
   - component: {fileID: 2143401586414349530}
   m_Layer: 6
   m_Name: BackHand
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3461,7 +3458,7 @@ GameObject:
   - component: {fileID: 3894354504004924585}
   m_Layer: 6
   m_Name: FrontUpperLeg
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3594,10 +3591,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageAggregator: {fileID: 7482138531313505484}
-  _collidableLayers:
-    serializedVersion: 2
-    m_Bits: 6400
+  _damageSensor: {fileID: 7754525520625327131}
 --- !u!1 &7060651475084297805
 GameObject:
   m_ObjectHideFlags: 0
@@ -3610,7 +3604,7 @@ GameObject:
   - component: {fileID: 5360961163451388426}
   m_Layer: 0
   m_Name: Debug
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3653,7 +3647,7 @@ GameObject:
   - component: {fileID: 1964055153863267201}
   m_Layer: 0
   m_Name: AttackTentacles
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3689,7 +3683,7 @@ GameObject:
   - component: {fileID: 5526659262864633908}
   m_Layer: 6
   m_Name: Hat
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3776,7 +3770,7 @@ GameObject:
   - component: {fileID: 8486284808524245375}
   m_Layer: 6
   m_Name: LowerLegSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3883,7 +3877,7 @@ GameObject:
   - component: {fileID: 3127900751796277104}
   m_Layer: 6
   m_Name: UpperArmSprite
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3988,9 +3982,10 @@ GameObject:
   - component: {fileID: 5469569387019564383}
   - component: {fileID: 6194604241846802778}
   - component: {fileID: 5472995655022997613}
+  - component: {fileID: 1037237093760630194}
   m_Layer: 0
   m_Name: Crosshair
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4091,6 +4086,18 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &1037237093760630194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8704469332861012142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5c56c9ff8efbac4b965e52d94d57b47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &468238234598860389
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4143,27 +4150,31 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tentacle (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
---- !u!4 &4413421288833963355 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
-  m_PrefabInstance: {fileID: 468238234598860389}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &8055010208343300241 stripped
+--- !u!114 &1938724554672160795 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 468238234598860389}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!4 &4413421288833963355 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_PrefabInstance: {fileID: 468238234598860389}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2621974516030290704
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4216,6 +4227,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GrabTentacle
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4226,15 +4241,15 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 2621974516030290704}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5608598663470990820 stripped
+--- !u!114 &4105911126310919534 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 2621974516030290704}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &4039212845456281588
@@ -4289,6 +4304,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tentacle (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4299,15 +4318,15 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 4039212845456281588}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5888609913188004096 stripped
+--- !u!114 &2636317905437288842 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 4039212845456281588}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &5841684983591694095
@@ -4362,20 +4381,24 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tentacle (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
---- !u!114 &4082359818738766331 stripped
+--- !u!114 &5587254161360931185 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 5841684983591694095}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!4 &7661132023635532849 stripped
@@ -4435,20 +4458,24 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tentacle (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
---- !u!114 &3606007726907457373 stripped
+--- !u!114 &5126646973215844311 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 6610648490082435497}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!4 &6988925471673758359 stripped
@@ -4508,24 +4535,28 @@ PrefabInstance:
       propertyPath: m_Name
       value: SwingTentacle
       objectReference: {fileID: 0}
+    - target: {fileID: 8898650806198156727, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
---- !u!114 &231114491347817262 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7617453025698250484, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
-  m_PrefabInstance: {fileID: 7675176433828539866}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf9c10ed9abdab4ba6827384e508362, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &5891745408963682020 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
   m_PrefabInstance: {fileID: 7675176433828539866}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8510549617791077284 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2060466667385431678, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+  m_PrefabInstance: {fileID: 7675176433828539866}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1db10bef38b14164e8f1b7375335b85f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

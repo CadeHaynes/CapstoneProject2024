@@ -32,9 +32,9 @@ TagManager:
   - Breakable
   - Researcher
   - PlayerDamageSensor
-  - 
-  - 
-  - 
+  - DestructibleTiles
+  - Giantist
+  - InteractableGiantistIgnore
   - 
   - 
   - 

@@ -30,8 +30,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.4004111, y: 13.682937, z: 0}
-  m_LocalScale: {x: 2.302486, y: 2.302486, z: 2.302486}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -78,7 +78,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 199695088, guid: 6092fa9807b9ffd4b8dd7e5e5b5b13b5, type: 3}
+  m_Sprite: {fileID: 29631299, guid: b352f45ec148bd9488e9d545e5b1fb8e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -165,7 +165,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.203125, y: 0.3125}
+    oldSize: {x: 0.53125, y: 0.8125}
     newSize: {x: 0.8125, y: 1.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -173,8 +173,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.03763318, y: 0.14007473}
-      - {x: -0.1015625, y: -0.15625}
-      - {x: 0.1015625, y: -0.15625}
-      - {x: 0.03840351, y: 0.13930416}
+    - - {x: 0.18666077, y: -0.35671043}
+      - {x: 0.09421158, y: 0.31358004}
+      - {x: -0.0068130493, y: 0.3135805}
+      - {x: -0.1100235, y: 0.312716}
+      - {x: -0.2015953, y: -0.3579378}
   m_UseDelaunayMesh: 0

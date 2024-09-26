@@ -254,7 +254,7 @@ BoxCollider2D:
     m_Bits: 4352
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 2147610367
+    m_Bits: 2147610359
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -452,5 +452,5 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0

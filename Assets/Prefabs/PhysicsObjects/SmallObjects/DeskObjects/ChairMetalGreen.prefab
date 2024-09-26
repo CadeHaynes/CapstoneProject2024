@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2285999278814285186}
   - component: {fileID: 3927198500979929705}
   - component: {fileID: 5287030170843238077}
-  - component: {fileID: 5680116678977205788}
+  - component: {fileID: 8126309759498427861}
   m_Layer: 12
   m_Name: ChairMetalGreen
   m_TagString: Untagged
@@ -77,7 +77,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 1913067419, guid: b352f45ec148bd9488e9d545e5b1fb8e, type: 3}
+  m_Sprite: {fileID: -759187715, guid: b352f45ec148bd9488e9d545e5b1fb8e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -115,8 +115,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!61 &5680116678977205788
-BoxCollider2D:
+--- !u!60 &8126309759498427861
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -153,11 +153,22 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.21875, y: 0.03125}
+    oldSize: {x: 0.53125, y: 1.09375}
     newSize: {x: 0.34375, y: 0.78125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.21875, y: 0.03125}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: -0.1881556, y: -0.50556266}
+      - {x: -0.14238703, y: -0.5024341}
+      - {x: -0.12939093, y: -0.29850814}
+      - {x: 0.1212437, y: -0.29905587}
+      - {x: 0.118558735, y: -0.5023872}
+      - {x: 0.17424908, y: -0.50278133}
+      - {x: 0.18072216, y: -0.060836494}
+      - {x: -0.13447604, y: -0.06428772}
+      - {x: -0.14053543, y: 0.5055626}
+      - {x: -0.19649954, y: 0.50278133}
+  m_UseDelaunayMesh: 0

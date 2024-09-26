@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2243495993402565188}
   - component: {fileID: 1854801344024376026}
   - component: {fileID: 5453307412070614657}
-  - component: {fileID: 7121810261311973799}
+  - component: {fileID: 440831414904325473}
   m_Layer: 12
   m_Name: Vending Machine
   m_TagString: Untagged
@@ -166,7 +166,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.0625, y: 1.53125}
+    oldSize: {x: 1.15625, y: 1.625}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -174,7 +174,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.0625, y: 1.53125}
   m_EdgeRadius: 0
---- !u!114 &7121810261311973799
+--- !u!114 &440831414904325473
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -189,41 +189,41 @@ MonoBehaviour:
   m_ShadowGroup: 0
   m_Priority: 0
   m_ComponentVersion: 5
-  m_HasRenderer: 1
+  m_HasRenderer: 0
   m_UseRendererSilhouette: 1
   m_CastsShadows: 1
   m_SelfShadows: 0
   m_AlphaCutoff: 0.1
-  m_ApplyToSortingLayers: 0000000023fdb36c878b3add75500dc4754fae6f
+  m_ApplyToSortingLayers: 0000000023fdb36c
   m_ShapePath:
-  - {x: -0.203125, y: -0.265625, z: 0}
-  - {x: -0.203125, y: 0.265625, z: 0}
-  - {x: 0.203125, y: 0.265625, z: 0}
-  - {x: 0.203125, y: -0.265625, z: 0}
+  - {x: -0.578125, y: -0.8125, z: 0}
+  - {x: -0.578125, y: 0.8125, z: 0}
+  - {x: 0.578125, y: 0.8125, z: 0}
+  - {x: 0.578125, y: -0.8125, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 5264611731664635119}
   m_ShadowShape2DProvider:
-    rid: 2277412136486175004
+    rid: 2277412365919846611
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
       m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0.45124817, y: 0.68562317, z: 0}
+      m_Extent: {x: 0.51249695, y: 0.74687195, z: 0}
     m_EdgeProcessing: 1
-    m_TrimEdge: 0.08
+    m_TrimEdge: 0.05
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0
+    m_InitialTrim: 0.05
   m_CastingOption: 1
-  m_PreviousTrimEdge: 0.08
-  m_PreviousEdgeProcessing: 1
-  m_PreviousShadowCastingSource: 2
-  m_PreviousShadowShape2DSource: {fileID: 5264611731664635119}
+  m_PreviousTrimEdge: 0
+  m_PreviousEdgeProcessing: -1
+  m_PreviousShadowCastingSource: -1
+  m_PreviousShadowShape2DSource: {fileID: 0}
   references:
     version: 2
     RefIds:
-    - rid: 2277412136486175004
+    - rid: 2277412365919846611
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7141148975074569020}
   - component: {fileID: 7936358673118669672}
   - component: {fileID: 4956527710845951724}
-  - component: {fileID: 1815966482725628055}
+  - component: {fileID: 1666082191956617556}
   m_Layer: 0
   m_Name: ConsolePanelLeftFacing
   m_TagString: Untagged
@@ -181,7 +181,7 @@ PolygonCollider2D:
       - {x: 0.936508, y: -0.52380955}
       - {x: 0.936508, y: 0.52380955}
   m_UseDelaunayMesh: 0
---- !u!114 &1815966482725628055
+--- !u!114 &1666082191956617556
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -201,7 +201,7 @@ MonoBehaviour:
   m_CastsShadows: 1
   m_SelfShadows: 0
   m_AlphaCutoff: 0.1
-  m_ApplyToSortingLayers: 0000000023fdb36c878b3add75500dc4754fae6f
+  m_ApplyToSortingLayers: 0000000023fdb36c
   m_ShapePath:
   - {x: -0.921875, y: -0.515625, z: 0}
   - {x: -0.921875, y: 0.51562506, z: 0}
@@ -211,7 +211,7 @@ MonoBehaviour:
   m_InstanceId: 0
   m_ShadowShape2DComponent: {fileID: 4072307902258913796}
   m_ShadowShape2DProvider:
-    rid: 2277412136486175007
+    rid: 2277412365919846602
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
@@ -231,6 +231,6 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 2277412136486175007
+    - rid: 2277412365919846602
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

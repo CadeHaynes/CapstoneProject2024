@@ -1024,6 +1024,8 @@ MonoBehaviour:
   enemyHealthEffects: {fileID: 4965075076447584022}
   maxSeverity: 15
   minSpeed: 5
+  enemyScore: {fileID: 2024316800297832961}
+  killScore: 5000
 --- !u!114 &1529517979754668313
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3528,8 +3530,6 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
-  enemyScore: {fileID: 2024316800297832961}
-  killScore: 5000
   alive: 1
   flipped: 0
 --- !u!114 &2024316800297832961
