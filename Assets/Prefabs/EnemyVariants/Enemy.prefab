@@ -1341,8 +1341,6 @@ MonoBehaviour:
     restRotation: 0
     force: 300
     limbGroup: 5
-  enemyScore: {fileID: 3160982208841739697}
-  killScore: 5000
   alive: 1
   flipped: 0
   gunAssign: {fileID: 1959858934228390106}
@@ -3884,6 +3882,8 @@ MonoBehaviour:
   _bodyInjuries: {fileID: 367000623690841302}
   PrintDamageInformation: 0
   _balancer: {fileID: 4341529536776981604}
+  _enemyScore: {fileID: 3160982208841739697}
+  _killScore: 5000
 --- !u!114 &367000623690841302
 MonoBehaviour:
   m_ObjectHideFlags: 0

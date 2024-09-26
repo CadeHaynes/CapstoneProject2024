@@ -5,7 +5,11 @@ namespace Health
 {
     public class EnemyHealth : CharacterHealth
     {
-        [SerializeField] BaseRagdollBalance _balancer;
+        [SerializeField] private BaseRagdollBalance _balancer;
+        [SerializeField] private EnemyScore _enemyScore;
+        [SerializeField] private int _killScore;
+
+        private bool _dead = false;
 
         public override void Start()
         {
@@ -16,7 +20,12 @@ namespace Health
 
         protected override void _die()
         {
-            _balancer.alive = false;
+            if (!_dead)
+            {
+                _balancer.alive = false;
+                _enemyScore.AddScore(_killScore);
+                _dead = true;
+            }
         }
 
         protected override void _damageExtraEffects(Damage damage)

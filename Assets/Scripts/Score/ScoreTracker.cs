@@ -102,7 +102,7 @@ namespace Score
 
                         if (scoreFontDisplay)
                         {
-                            scoreStreakDisplay.SetUp(1);
+                            //scoreStreakDisplay.SetUp(1);
                         }
                     }
                 }
@@ -162,7 +162,7 @@ namespace Score
             if (streakTimer != 0)
             {
                 streakScore *= currentStreak;
-                print(streakScore);
+                //print(streakScore);
             }
             streakTimer = streakDuration;
             currentStreak += streakMultiplier;
