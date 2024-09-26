@@ -7,11 +7,16 @@ public class PlayerCamera : MonoBehaviour
     [SerializeField] private Transform target;
     [SerializeField] private float smoothingSpeed = 0.125f;
     [SerializeField] private Vector3 offset;
-    [SerializeField] private float SIZE = 5.0f;
+    [SerializeField] private float SIZE; // 5.0f
+    [SerializeField] private float ZOOM_SCALE; // 3.0f
+    [SerializeField] private float ZOOM_PERIOD; // 2.5f
+    [SerializeField] private float TIME_SLOW_SCALE; // 0.1f
+    [SerializeField] private float TIME_SLOW_PERIOD; // 2.5f
     private Camera _camera;
-    private float _timeStartedZoom = 0.0f;
-    private float _zoomPeriod = 0.0f;
-    private float _zoomMaxDenominator = 2.0f;
+    private float _zoomEndTime = 0.0f;
+    private bool _inZoom = false;
+    private float _slowmoEndTime = 0.0f;
+    private bool _inSlomo = false;
 
     private Vector3 velocity;
 
@@ -23,6 +28,10 @@ public class PlayerCamera : MonoBehaviour
             Debug.LogError("Could not find Camera component in PlayerCamera!");
             return;
         }
+
+        // Adjusts zoom and time slow periods by the time slow scale
+        ZOOM_PERIOD *= TIME_SLOW_SCALE;
+        TIME_SLOW_PERIOD *= TIME_SLOW_SCALE;
     }
 
     private void LateUpdate()
@@ -36,53 +45,79 @@ public class PlayerCamera : MonoBehaviour
 
     public void Update()
     {
-        if (Time.time > _timeStartedZoom && Time.time - _timeStartedZoom < _zoomPeriod)
+        // Checks if zoom should end yet
+        if (_inZoom && Time.time > _zoomEndTime)
         {
-            _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - _timeStartedZoom);
+            _inZoom = false;
+            _camera.orthographicSize = SIZE;
+        }
+
+        // Updates zoom level
+        if (_inZoom)
+        {
+            _camera.orthographicSize = SIZE / _zoomDenominator(Time.time - (_zoomEndTime - ZOOM_PERIOD));
+        }
+
+        // Check if slowmo should end yet
+        if (_inSlomo && Time.time > _slowmoEndTime)
+        {
+            _inSlomo = false;
+            Time.timeScale = 1.0f;
         }
     }
 
-    public void Zoom(float zoomPeriod, float zoomMaxDenominator)
+    public void Zoom()
     {
-        if (zoomPeriod < 0.0f)
+        if (ZOOM_PERIOD < 0.0f)
         {
-            Debug.LogError("Cannot zoom for less than 0 seconds! Tried to zoom for " + zoomPeriod + " seconds!");
+            Debug.LogError("Cannot zoom for less than 0 seconds! Tried to zoom for " + ZOOM_PERIOD + " seconds!");
             return;
         }
-        if (zoomMaxDenominator < 1.0f)
+        if (ZOOM_SCALE < 1.0f)
         {
-            Debug.LogError("Zoom max denominator must be at least 1! Tried to zoom with value of " + zoomMaxDenominator + "!");
+            Debug.LogError("Zoom max denominator must be at least 1! Tried to zoom with value of " + ZOOM_SCALE + "!");
             return;
         }
-        _timeStartedZoom = Time.time;
-        
-        _zoomPeriod = zoomPeriod;
-        _zoomMaxDenominator = zoomMaxDenominator;
+        _inZoom = true;
+        _zoomEndTime = Time.time + ZOOM_PERIOD;
+    }
+
+    public void SlowTime()
+    {
+        _inSlomo = true;
+        _slowmoEndTime = Time.time + TIME_SLOW_PERIOD;
+        Time.timeScale = TIME_SLOW_SCALE;
+    }
+
+    public void CancelSlomo()
+    {
+        Time.timeScale = 1.0f;
+        _inSlomo = false;
     }
 
     private float _zoomDenominator(float timeOffset)
     {
         /*
          * Returns the value that the camera size should be divided by, based on the time since the zoom effect started.
-         * Assumes that we the zoom has started and that it is before the zoom is supposed to finish.
+         * Assumes that the zoom has started and that it is before the zoom is supposed to finish.
          * 
          * Return value is a quartic function in the form f(x)=-((b-1)/a^4)*(x-a)^4+b
          *   Where:
          *     x = timeOffset
          *     f(x) = Return value. Camera size will be: defaultZoom / f(x)
-         *     a = _zoomPeriod / 2, which is the turning point x of the graph
-         *     b = _zoomMaxDenominator, which is the turning point y of the graph
+         *     a = ZOOM_PERIOD / 2, which is the turning point x of the graph
+         *     b = ZOOM_SCALE, which is the turning point y of the graph
          *   The turning point is (a, b)
          *   The graph intersects at (0, 1)
-         *   The graph is symmetrical and returns to f(x)=1 at x=_zoomPeriod
+         *   The graph is symmetrical and returns to f(x)=1 at x=ZOOM_PERIOD
          * 
-         * The purpose of this function is to increase from 1 to _zoomMaxDenominator, decrease back to 1, over the
-         * domain [0,_zoomPeriod]. A quartic function was used over a parabola because it's a sharper increase and
+         * The purpose of this function is to increase from 1 to ZOOM_SCALE, decrease back to 1, over the
+         * domain [0,ZOOM_PERIOD]. A quartic function was used over a parabola because it's a sharper increase and
          * decrease.
          */
 
-        float turningPointX = _zoomPeriod / 2.0f;
-        float turningPointY = _zoomMaxDenominator;
+        float turningPointX = ZOOM_PERIOD / 2.0f;
+        float turningPointY = ZOOM_SCALE;
         float a = -(turningPointY - 1) / Mathf.Pow(turningPointX, 4.0f);
         
         return a * Mathf.Pow(timeOffset - turningPointX, 4.0f) + turningPointY;

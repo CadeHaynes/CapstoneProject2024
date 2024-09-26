@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using PlayerHealth;
+using Health;
 using FMODUnity;
 
 namespace Player
@@ -38,11 +38,11 @@ namespace Player
         /*
          * _inputReader is a reference to the script that determines the player inputs
          * _playerState is a reference to the script that determines the current player state
-         * _playerhazardController is a reference to the playerHazardController script
+         * _environmentalPhysicsAffector is a reference to the EnvironmentalPhysicsAffector script
          */
         private InputReader _inputReader;
         private PlayerState _playerState;
-        private PlayerHazardController _playerHazardController;
+        private EnvironmentalPhysicsAffector _environmentalPhysicsAffector;
 
         /*
          * _rb is a reference to the player's rigidbody component
@@ -69,7 +69,7 @@ namespace Player
         private void Awake()
         {
             _playerState = GetComponent<PlayerState>();
-            _playerHazardController = GetComponent<PlayerHazardController>();
+            _environmentalPhysicsAffector = GetComponent<EnvironmentalPhysicsAffector>();
 
             _rb = GetComponent<Rigidbody2D>();
             _distanceJoint = GetComponent<DistanceJoint2D>();
@@ -133,7 +133,7 @@ namespace Player
 
                     if (_appliedForce.magnitude > 0.0f)
                     {
-                        _playerHazardController.Detach();
+                        _environmentalPhysicsAffector.Detach();
                     }
                 }
 
@@ -254,7 +254,7 @@ namespace Player
 
 
             //Not sure about this if statement
-            Debug.Log(angle);
+            //Debug.Log(angle);
             if (angle > _statManager.ExtensionRetractionZone / 2 && angle < (180 - _statManager.ExtensionRetractionZone))
             {
                 //We are not in the allowed zone for retraction/extension

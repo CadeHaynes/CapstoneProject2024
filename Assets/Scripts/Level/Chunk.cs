@@ -25,12 +25,10 @@ public class Chunk : MonoBehaviour
     {
         Transform target = collision.transform;
 
-        if (target.parent != null)
+
+        while (target.parent != null && target.parent.name != "Contents")
         {
-            while (target.parent.name != "Contents")
-            {
-                target = target.parent;
-            }
+            target = target.parent;
         }
 
         target.parent = _contents;

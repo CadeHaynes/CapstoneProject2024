@@ -7,7 +7,7 @@ namespace Enemy
 	public class Bullet : MonoBehaviour
 	{
 		[SerializeField] private float _knockbackForce;
-		[SerializeField] private PlayerHealth.Hazard _hazard;
+		[SerializeField] private Health.Hazard _hazard;
 
 		private Rigidbody2D _rigidbody;
 

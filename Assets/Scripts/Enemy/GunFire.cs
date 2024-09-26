@@ -89,11 +89,14 @@ namespace Enemy
 
                     if (isPlayer)
                     {
-                        bulletClone.layer = LayerMask.NameToLayer("PlayerProjectile");
+                        //bulletClone.layer = LayerMask.NameToLayer("PlayerProjectile");
                         //bulletClone.GetComponent<BoxCollider2D>().excludeLayers &= ~(1 << LayerMask.NameToLayer("Enemy"));
                         //bulletClone.GetComponent<BoxCollider2D>().includeLayers |= (1 << LayerMask.NameToLayer("Enemy"));
                     }
-                    else bulletClone.layer = LayerMask.NameToLayer("Enemy");
+                    else
+                    {
+                        //bulletClone.layer = LayerMask.NameToLayer("Enemy");
+                    }
 
                     //randomizes the bullet spread by 10% if randBulletSpread is enabled
                     float finalBulletSpeed;

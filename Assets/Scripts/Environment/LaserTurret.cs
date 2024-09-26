@@ -12,7 +12,7 @@ namespace Environment {
 		private EdgeCollider2D _edgeCollider;
 		private List<GameObject> _midParticleObjects;
 		private GameObject _endParticleObject = null;
-		private PlayerHealth.Hazard _hazard;
+		private Health.Hazard _hazard;
 
 		public new void Awake()
 		{
@@ -23,7 +23,7 @@ namespace Environment {
 			if (_edgeCollider == null)
 				Debug.LogError("EdgeCollider2D missing in " + _name + "!");
 
-			_hazard = GetComponent<PlayerHealth.Hazard>();
+			_hazard = GetComponent<Health.Hazard>();
 			if (_hazard == null)
 				Debug.LogError("Hazard missing in " + _name + "!");
 		}
