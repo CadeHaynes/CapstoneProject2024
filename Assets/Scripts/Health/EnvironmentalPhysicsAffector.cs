@@ -16,7 +16,7 @@ namespace Health
 			_joint = GetComponent<FixedJoint2D>();
 			if (_joint == null)
 			{
-				Debug.LogError("Could not find FixedJoint2D in PlayerHazardController!");
+				Debug.LogError("Could not find FixedJoint2D in EnvironmentalPhysicsAffector!");
 				return;
 			}
 			_joint.enabled = false;
@@ -24,7 +24,7 @@ namespace Health
 			_rigidbody = GetComponent<Rigidbody2D>();
 			if (_rigidbody == null)
 			{
-				Debug.LogError("Could not find Rigidbody2D in PlayerHazardController!");
+				Debug.LogError("Could not find Rigidbody2D in EnvironmentalPhysicsAffector!");
 				return;
 			}
 		}
