@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 511266691729547689}
   - component: {fileID: 2842190937009786687}
   - component: {fileID: 289127357889383628}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: Portal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -97,7 +97,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4868662796469533043}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -179,7 +179,7 @@ GameObject:
   - component: {fileID: 7859176880609364021}
   - component: {fileID: 8190936674152361356}
   - component: {fileID: 2186675305467210948}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: FrontFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -263,7 +263,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8784621110167695918}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
