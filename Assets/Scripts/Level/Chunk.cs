@@ -1,37 +1,60 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class Chunk : MonoBehaviour
 {
-    [SerializeField] private Transform _contents;
     [SerializeField] private Transform _player;
 
     [SerializeField] private float _distanceThreshold;
+    [SerializeField] private LayerMask _layers;
+
+    private List<GameObject> _disabledObjects = new List<GameObject>();
+    private bool _active = true;
 
     private void Update()
     {
-        if (DistanceFromPlayer() > _distanceThreshold && _contents.gameObject.activeInHierarchy)
+        float distance = DistanceFromPlayer();
+
+        if (distance < _distanceThreshold && !_active)
         {
-            _contents.gameObject.SetActive(false);
+            EnableObjects();
         }
-        else if (DistanceFromPlayer() < _distanceThreshold && !_contents.gameObject.activeInHierarchy)
+        else if (distance > _distanceThreshold && _active)
         {
-            _contents.gameObject.SetActive(true);
+            DisableObjects();
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void DisableObjects()
     {
-        Transform target = collision.transform;
+         Collider2D[] hit = Physics2D.OverlapBoxAll(transform.position, new Vector2(20, 20), 0, _layers);
 
-
-        while (target.parent != null && target.parent.name != "Contents")
+        foreach (var obj in hit)
         {
-            target = target.parent;
+            GameObject target = obj.gameObject;
+
+            if (target != null)
+            {
+                _disabledObjects.Add(target);
+                target.SetActive(false);
+            }
         }
 
-        target.parent = _contents;
+        _active = false;
+    }
+
+    private void EnableObjects()
+    {
+        foreach (var obj in _disabledObjects)
+        {
+            obj.SetActive(true);
+        }
+
+        _disabledObjects.Clear();
+
+        _active = true;
     }
 
     private float DistanceFromPlayer()

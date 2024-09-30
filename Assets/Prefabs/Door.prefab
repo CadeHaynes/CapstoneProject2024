@@ -264,3 +264,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _enemies:
   - {fileID: 0}
+  _endGameOnComplete: 0
+  _scoreTracker: {fileID: 0}
