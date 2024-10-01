@@ -100,7 +100,12 @@ namespace Score
 
                         if (scoreFontDisplay)
                         {
-                            //scoreStreakDisplay.SetUp(1);
+                            scoreFontDisplay.ResetRotate();
+                        }
+
+                        if (scoreStreakDisplay)
+                        {
+                            scoreStreakDisplay.SetUp(1);
                         }
                     }
                 }
@@ -108,6 +113,8 @@ namespace Score
                 if (scoreFontDisplay)
                 {
                     //scoreFontDisplay.transform.localScale = scoreFontLocalScale;
+                    int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
+                    scoreFontDisplay.AddRed(streakNum);
                 }
 
                 if (bonusScore > 0)

@@ -186,7 +186,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -272,7 +272,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 409165255174683997}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -2300,7 +2300,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -913.99994
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2308,7 +2308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.17229041
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_LocalRotation.w

@@ -415,6 +415,16 @@ MonoBehaviour:
   - {fileID: 1432826009, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
   - {fileID: -2061933117, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
   - {fileID: 499896809, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
+  - {fileID: -872028177, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -2047266555, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -1293755453, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -331947982, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -86239195, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -1610048559, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: 1564042563, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: -71114299, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: 56373252, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
+  - {fileID: 1760716355, guid: 9f20af2320b540e4a8fa8777a0ceb565, type: 3}
   digits:
   - {fileID: 1064926895002355486}
   - {fileID: 4942475735061903672}
@@ -427,6 +437,8 @@ MonoBehaviour:
   - {fileID: 8770621781099510297}
   - {fileID: 7214678222303357870}
   shouldDestroy: 1
+  rotationDegree: 0
+  bloodInterval: 30000
 --- !u!50 &8780026483745246076
 Rigidbody2D:
   serializedVersion: 4
