@@ -20,12 +20,12 @@ namespace Player
          * _statManager is a reference to the player's stats
          * _connectionPoint is used to determine where to grab onto objects
          * _tentacle is a used to draw the tentacle from the player to the end point
-         * _crosshair is a reference to the crosshair indicating aim
+         * _objectReticle is a reference to the reticle which indicates where the player is aiming towards
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
-        [SerializeField] private Crosshair _crosshair;
+        [SerializeField] private ObjectReticle _objectReticle;
 
         /*
          * _inputReader is a reference to the player's inputs
@@ -71,18 +71,36 @@ namespace Player
             }
         }
 
+        private void UpdateReticle()
+        {
+            if (_playerState.GrabTentacleState == TentacleState.Free)
+            {
+                bool targeted = false;
+                RaycastHit2D hit = new RaycastHit2D();
+                if (FindObjectToGrab(ref hit))
+                    targeted = true;
+
+                _objectReticle.SetAppearance(_inputReader.GrabAimDirection, targeted);
+            }
+            else
+            {
+                _objectReticle.SetAppearance(new Vector2(0.0f, 0.0f), false);
+            }
+        }
+
         private void Update()
         {
             if (_connectionPoint == null && (_playerState.GrabTentacleState == TentacleState.Connected || _playerState.GrabTentacleState == TentacleState.Awaiting))
             {
                 DeactivateHook();
             }
-            _crosshair.SetPosition(transform.position, _inputReader.GrabAimDirection, _statManager.GrabCrosshairDistance);
 
             if (_inputReader.GrabShootPressed && _playerState.GrabTentacleState != TentacleState.Connected)
             {
                 DetectSurface();
             }
+
+            UpdateReticle();
 
             if (_playerState.Grabbing)
             {
@@ -127,15 +145,32 @@ namespace Player
             _connectionPoint.position = position;
         }
 
+        private bool FindObjectToGrab(ref RaycastHit2D hit)
+        {
+            hit = Physics2D.Raycast(
+                transform.position,
+                _inputReader.GrabAimDirection,
+                _statManager.MaximumGrabReach,
+                _statManager.DetectableGrabLayers
+            );
+
+            if (hit.collider == null)
+                return false;
+
+            if (!UnityExtensions.IsInLayerMask(_statManager.ValidGrabConnectionLayers, hit.collider.gameObject.layer))
+                return false;
+
+            return true;
+        }
+
         /*
          * Shoots a raycast and returns a valid object
          * On successful hit, a hingejoint is active
          */
         private void DetectSurface()
         {
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, _inputReader.GrabAimDirection, _statManager.MaximumGrabReach, _statManager.DetectableGrabLayers);
-
-            if (hit.collider != null && UnityExtensions.IsInLayerMask(_statManager.ValidGrabConnectionLayers, hit.collider.gameObject.layer))
+            RaycastHit2D hit = new RaycastHit2D();
+            if (FindObjectToGrab(ref hit))
             {
                 if (_connectionPoint == null)
                 {
