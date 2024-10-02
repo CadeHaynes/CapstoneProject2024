@@ -26,14 +26,17 @@ public class CombatRoom : MonoBehaviour
 
     private void Update()
     {
-        if (GetAliveCount() == 0)
+        if (_enemies.Count > 0)
         {
-            _anim.SetBool("Open", true);
-            _col.enabled = false;
-            if (_endGameOnComplete)
+            if (GetAliveCount() == 0)
             {
-                PlayerPrefs.SetFloat("lastScore", _scoreTracker.Score);
-                SceneManager.LoadScene("SplashScreen");
+                _anim.SetBool("Open", true);
+                _col.enabled = false;
+                if (_endGameOnComplete)
+                {
+                    PlayerPrefs.SetFloat("lastScore", _scoreTracker.Score);
+                    SceneManager.LoadScene("SplashScreen");
+                }
             }
         }
     }

@@ -5,8 +5,10 @@ using UnityEngine;
 public class PlayerCamera : MonoBehaviour
 {
     [SerializeField] private Transform target;
+    [SerializeField] private Transform giantist;
     [SerializeField] private float smoothingSpeed = 0.125f;
     [SerializeField] private Vector3 offset;
+    [SerializeField] private Vector3 giantistOffset;
     [SerializeField] private float SIZE; // 5.0f
     [SerializeField] private float ZOOM_SCALE; // 3.0f
     [SerializeField] private float ZOOM_PERIOD; // 2.5f
@@ -19,6 +21,8 @@ public class PlayerCamera : MonoBehaviour
     private bool _inSlomo = false;
 
     private Vector3 velocity;
+
+    private bool followGiantist = false;
 
     public void Start()
     {
@@ -36,7 +40,11 @@ public class PlayerCamera : MonoBehaviour
 
     private void LateUpdate()
     {
-        Vector3 desiredPosition = target.position + offset;
+        Vector3 targetPos = followGiantist ? giantist.position : target.position;
+
+        Vector3 targetOffset = followGiantist ? giantistOffset : offset;
+
+        Vector3 desiredPosition = targetPos + targetOffset;
 
         Vector3 smoothedPosition = Vector3.SmoothDamp(transform.position, desiredPosition, ref velocity, smoothingSpeed);
 
@@ -93,6 +101,16 @@ public class PlayerCamera : MonoBehaviour
     {
         Time.timeScale = 1.0f;
         _inSlomo = false;
+    }
+    
+    public void FollowGiantist()
+    {
+        followGiantist = true;
+    }
+
+    public void StopFollowGiantist()
+    {
+        followGiantist = false;
     }
 
     private float _zoomDenominator(float timeOffset)
