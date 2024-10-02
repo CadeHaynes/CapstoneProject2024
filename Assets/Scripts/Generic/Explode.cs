@@ -21,7 +21,6 @@ public class Explode : MonoBehaviour
         foreach (Collider2D col in cols)
         {
             Rigidbody2D rb = col.GetComponent<Rigidbody2D>();
-            Debug.Log(rb);
 
             if (rb)
             {
