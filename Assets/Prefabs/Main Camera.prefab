@@ -102,6 +102,11 @@ MonoBehaviour:
   target: {fileID: 0}
   smoothingSpeed: 0.125
   offset: {x: 0, y: 0, z: -10}
+  SIZE: 5
+  ZOOM_SCALE: 3
+  ZOOM_PERIOD: 2.5
+  TIME_SLOW_SCALE: 0.1
+  TIME_SLOW_PERIOD: 2.5
 --- !u!114 &2691163357293326751
 MonoBehaviour:
   m_ObjectHideFlags: 0
