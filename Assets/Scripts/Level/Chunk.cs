@@ -49,7 +49,7 @@ public class Chunk : MonoBehaviour
     {
         foreach (var obj in _disabledObjects)
         {
-            obj.SetActive(true);
+            if (obj != null) obj.SetActive(true);
         }
 
         _disabledObjects.Clear();
