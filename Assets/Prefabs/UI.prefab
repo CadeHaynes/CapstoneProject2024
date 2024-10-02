@@ -1658,6 +1658,9 @@ MonoBehaviour:
   score: 0
   timeIncrement: 0
   increaseIncrement: 10
+  bloodParticle: {fileID: 3111506339504481769, guid: bd3e83d968a5a42cd8dd04f6929333e5, type: 3}
+  bloodParticleSize: 2
+  bloodPos: {x: 0.525, y: 0.8, z: 0}
   displayBonusScore: 0
   enemyScoreText: {fileID: 0}
   streakMultiplier: 0.1
@@ -2235,7 +2238,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6570076663027664344, guid: 5feed76043885694389ed9576e32d77c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -100
+      value: -75
       objectReference: {fileID: 0}
     - target: {fileID: 6570076663027664344, guid: 5feed76043885694389ed9576e32d77c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2298,6 +2301,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 851583778169328039}
     m_Modifications:
+    - target: {fileID: 1039349819222456059, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: rotationDegree
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 5874023332906644965, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

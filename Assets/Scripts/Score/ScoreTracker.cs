@@ -21,6 +21,9 @@ namespace Score
         private float finalScore;
         private float currentIncreaseIncrement;
         private bool isIncrementing = false;
+        [SerializeField] GameObject bloodParticle;
+        [SerializeField] float bloodParticleSize;
+        [SerializeField] Vector3 bloodPos;
 
         [Header("HUD Variables")]
         private Text text;
@@ -158,6 +161,23 @@ namespace Score
                     anim.Play("ScorePulse", 0);
                 }
             }
+
+            if (bloodParticle)
+            {
+                var canvas = GetComponentInParent<Canvas>();
+                int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
+
+                if (canvas)
+                {
+                    for (int i = 0; i < streakNum * 1.5; i++)
+                    {
+                        var particleClone = Instantiate(bloodParticle);
+                        particleClone.transform.localScale *= bloodParticleSize;
+                        particleClone.transform.position = cam.ScreenToWorldPoint(new Vector3(Screen.width * bloodPos.x, Screen.height * bloodPos.y));
+                        particleClone.AddComponent<BloodFollowCam>().SetFollow(cam, new Vector3(Screen.width * bloodPos.x, Screen.height * bloodPos.y));
+                    }
+                }
+            }
         }
 
         public void UpdateScoreEnemy(float newScore, Transform scorePos)
@@ -190,7 +210,7 @@ namespace Score
             {
                 var testScoreDupe = Instantiate(scorePopUpDisplay, scorePos.position, Quaternion.identity);
                 var dupeDisplay = testScoreDupe.GetComponent<ScorePopUp>();
-                dupeDisplay.SetUp(Mathf.FloorToInt(streakScore));
+                dupeDisplay.SetUp(Mathf.RoundToInt(streakScore));
             }
 
             UpdateScore(streakScore);

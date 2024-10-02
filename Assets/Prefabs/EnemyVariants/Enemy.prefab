@@ -3883,7 +3883,8 @@ MonoBehaviour:
   PrintDamageInformation: 0
   _balancer: {fileID: 4341529536776981604}
   _enemyScore: {fileID: 3160982208841739697}
-  _killScore: 5000
+  _baseKillScore: 5000
+  _injuryScoreIncrement: 500
 --- !u!114 &367000623690841302
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -1235,7 +1235,8 @@ MonoBehaviour:
   PrintDamageInformation: 0
   _balancer: {fileID: 1662570116665958719}
   _enemyScore: {fileID: 2024316800297832961}
-  _killScore: 5000
+  _baseKillScore: 5000
+  _injuryScoreIncrement: 500
 --- !u!255 &7081289020036281083
 FixedJoint2D:
   m_ObjectHideFlags: 0
@@ -4075,7 +4076,8 @@ MonoBehaviour:
   balancer: {fileID: 1662570116665958719}
   anim: {fileID: 3838413767441350106}
   rb: {fileID: 2254837327425858409}
-  speed: 250
+  speed: 200
+  flipYForce: 0.5
   activeRadius: 5
   radiusLayerMask:
     serializedVersion: 2

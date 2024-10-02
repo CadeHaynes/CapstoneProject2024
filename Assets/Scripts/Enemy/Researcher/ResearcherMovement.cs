@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 namespace Enemy
@@ -10,6 +11,7 @@ namespace Enemy
         [SerializeField] Animator anim; //will be used for transitioning between idle and running, currently not implemented.
         [SerializeField] Rigidbody2D rb;
         [SerializeField] float speed;
+        [SerializeField] float flipYForce; //This is for finetuning/removing the small "hop" the scientist does when flipping to reduce foot clipping into ground
 
         [Header("Active Trigger Variables")]
         [SerializeField] float activeRadius;
@@ -39,10 +41,12 @@ namespace Enemy
 
         void FixedUpdate()
         {
+            /*
             if (activeTriggered)
             {
                 activeTriggered = false;
             }
+            */
 
             Collider2D[] cols = Physics2D.OverlapCircleAll(rb.transform.position, activeRadius);
 
@@ -82,11 +86,10 @@ namespace Enemy
                 This if statement checks for whether the researcher should change directions while running.
                 The conditions are controlled by his moving direction, whether or not he is currently flipped, and if the triggerbox is overlapping with a hookable surface.
                 */
-                if (groundTrigger.overlap && (((!floorTrigger.overlap || wallTrigger.overlap || interactableTrigger.overlap) && !balancer.flipped && speed > 0) //This line is if he is moving to the right & hasn't been flipped (so he would be currently facing right)
-                    || ((!floorTrigger.overlap || wallTrigger.overlap || interactableTrigger.overlap) && balancer.flipped && speed < 0))) //This line is the opposite of above (moving left and has been flipped, making him currently face to the left) 
+                if (groundTrigger.overlap && TriggerCheck())
                 {
                     speed *= -1;
-                    rb.gameObject.transform.position += new Vector3(0, 1 * gameObject.transform.lossyScale.x, 0); //this is to minimise his foot from clipping into the ground upon flipping.
+                    rb.gameObject.transform.position += new Vector3(0, flipYForce * gameObject.transform.lossyScale.x, 0); //this is to minimise his foot from clipping into the ground upon flipping.
                     floorTrigger.offset.x *= -1;
                     wallTrigger.offset.x *= -1;
                     interactableTrigger.offset.x *= -1;
@@ -120,6 +123,14 @@ namespace Enemy
                 frontFootRb.sharedMaterial = null;
                 backFootRb.sharedMaterial = null;
             }
+        }
+
+        bool TriggerCheck()
+        {
+            return
+            ((!floorTrigger.overlap || wallTrigger.overlap || interactableTrigger.overlap) && !balancer.flipped && speed > 0) //This line is if he is moving to the right & hasn't been flipped (so he would be currently facing right)
+            || 
+            ((!floorTrigger.overlap || wallTrigger.overlap || interactableTrigger.overlap) && balancer.flipped && speed < 0); //This line is the opposite of above (moving left and has been flipped, making him currently face to the left) 
         }
 
         /*
