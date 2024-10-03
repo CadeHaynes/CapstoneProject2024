@@ -56,7 +56,10 @@ namespace PlayerUI
             }
             _spriteRenderer.enabled = true;
             
-            //direction.Normalize();
+            if (direction.magnitude > 0.5f)
+                direction.Normalize();
+            else
+                direction = direction * 2.0f;
             
             Vector3 pos = direction * _radius;
             transform.position = RotatingCentre.position + pos;
