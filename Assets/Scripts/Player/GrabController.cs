@@ -21,11 +21,14 @@ namespace Player
          * _connectionPoint is used to determine where to grab onto objects
          * _tentacle is a used to draw the tentacle from the player to the end point
          * _objectReticle is a reference to the reticle which indicates where the player is aiming towards
+         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a
+         *     grabbed object in the direction the player is aiming
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
         [SerializeField] private PlayerUI.ObjectReticle _objectReticle;
+        [SerializeField] private GameObject _forceIndicatorPrefab;
 
         /*
          * _inputReader is a reference to the player's inputs
@@ -45,11 +48,13 @@ namespace Player
         /*
          * _connectedMass determines the mass of a grabbed object
          * _connectedObject is a reference to the grabbed object
+         * _forceIndicator refers to the sprite which points in the aim direction, centred around the currently held object
          */
         private float _connectedMass;
         private GameObject _connectedObject;
         private Rigidbody2D _connectedRB;
         private ConstantForce2D _connectedCF;
+        private PlayerUI.ForceIndicator _forceIndicator;
 
         private Transform _connectionPointCopy;
 
@@ -88,6 +93,28 @@ namespace Player
             }
         }
 
+        private void ClearForceIndicator()
+        {
+            if (_forceIndicator != null)
+            {
+                Destroy(_forceIndicator.gameObject);
+            }
+        }
+
+        private void CreateForceIndicator()
+        {
+            ClearForceIndicator();
+            
+            GameObject obj = Instantiate(_forceIndicatorPrefab);
+            _forceIndicator = obj.GetComponent<PlayerUI.ForceIndicator>();
+            if (_forceIndicator == null)
+            {
+                Debug.LogError("Force indicator created does not have a ForceIndicator script attached!");
+                return;
+            }
+            _forceIndicator.RotatingCentre = _connectedObject.transform;
+        }
+
         private void Update()
         {
             if (_connectionPoint == null && (_playerState.GrabTentacleState == TentacleState.Connected || _playerState.GrabTentacleState == TentacleState.Awaiting))
@@ -123,6 +150,7 @@ namespace Player
                     if (connected)
                     {
                         _playerState.GrabTentacleState = TentacleState.Connected;
+                        CreateForceIndicator();
                         //Play Sound
                         AudioManager.instance.PlayOneShot(_tentGrabSound, this.transform.position);
                     }
@@ -133,6 +161,7 @@ namespace Player
                     _tentacle.DrawHook(transform.position, _connectionPoint.position);
                     ApplyMovementForce();
                     ManageHeldGun();
+                    _forceIndicator.UpdatePosition(_inputReader.GrabAimDirection);
                 }
             }
         }

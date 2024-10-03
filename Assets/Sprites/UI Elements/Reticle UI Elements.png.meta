@@ -159,6 +159,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: ForceIndicator
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c237fcafcb8441f98f54b425661510c
+      internalID: 399991784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -172,6 +193,7 @@ TextureImporter:
     nameFileIdTable:
       Aiming Reticle: -522577192
       Claw UI Icon: 1387773607
+      ForceIndicator: 399991784
       Reticle UI Line: -2120142250
       Targetted Reticle: -1976613560
   mipmapLimitGroupName: 
