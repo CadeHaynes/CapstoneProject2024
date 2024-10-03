@@ -99,6 +99,8 @@ namespace Player
             {
                 Destroy(_forceIndicator.gameObject);
             }
+
+            _forceIndicator = null;
         }
 
         private void CreateForceIndicator()
@@ -240,6 +242,8 @@ namespace Player
             }
 
             _playerState.Grabbing = false;
+
+            ClearForceIndicator();
 
             _playerState.GrabTentacleState = TentacleState.Free;
 

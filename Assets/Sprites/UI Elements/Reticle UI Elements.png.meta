@@ -100,7 +100,7 @@ TextureImporter:
       name: Targetted Reticle
       rect:
         serializedVersion: 2
-        x: 240
+        x: 193
         y: 85
         width: 21
         height: 21
@@ -121,7 +121,7 @@ TextureImporter:
       name: Aiming Reticle
       rect:
         serializedVersion: 2
-        x: 240
+        x: 193
         y: 60
         width: 21
         height: 21
@@ -168,7 +168,7 @@ TextureImporter:
         width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []

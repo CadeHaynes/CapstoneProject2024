@@ -20,11 +20,27 @@ namespace PlayerUI
 
                 _radius = _radiusConstant;
 
+                Bounds bounds;
                 SpriteRenderer spriteRenderer = _rotatingCentre.GetComponent<SpriteRenderer>();
-                if (spriteRenderer == null) return;
+                if (spriteRenderer != null)
+                {
+                    bounds = spriteRenderer.sprite.bounds;
+                }
+                else
+                {
+                    MeshRenderer meshRenderer = _rotatingCentre.GetComponent<MeshRenderer>();
+                    if (meshRenderer != null)
+                    {
+                        bounds = meshRenderer.bounds;
+                    }
+                    else
+                    {
+                        return;
+                    }
+                }
 
-                float w = spriteRenderer.sprite.bounds.extents.x;
-                float h = spriteRenderer.sprite.bounds.extents.y;
+                float w = bounds.extents.x;
+                float h = bounds.extents.y;
 
                 _radius = Mathf.Sqrt(w * w + h * h) + _radiusConstant;
             }
