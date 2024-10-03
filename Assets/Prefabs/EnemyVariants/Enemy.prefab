@@ -2425,7 +2425,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.0035915375, y: 0.042755127}
-  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789276}
+  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789488}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3867,7 +3867,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88aa1d253016468e97bf33f4e00b2ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 5
+  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 10
   GENERIC_DAMAGE_MULTIPLIER: 1
   MAX_HEALTH: 1
   HEALTH_INJURY_STEP: 3

@@ -31,7 +31,7 @@ namespace Giantist
 
             if (rb != null)
             {
-                rb.AddForce(dir * power * colliderMass);
+                rb.AddForce(dir * power * colliderMass, ForceMode2D.Impulse);
             }
 
             if (collision.gameObject.tag != "Player")
