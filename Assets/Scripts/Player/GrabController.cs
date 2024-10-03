@@ -25,7 +25,7 @@ namespace Player
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
-        [SerializeField] private ObjectReticle _objectReticle;
+        [SerializeField] private PlayerUI.ObjectReticle _objectReticle;
 
         /*
          * _inputReader is a reference to the player's inputs
