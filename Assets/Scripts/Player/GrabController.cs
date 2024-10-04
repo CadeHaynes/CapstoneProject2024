@@ -85,11 +85,11 @@ namespace Player
                 if (FindObjectToGrab(ref hit))
                     targeted = true;
 
-                _objectReticle.SetAppearance(_inputReader.GrabAimDirection, targeted);
+                _objectReticle.SetAppearance(_inputReader.GrabAimDirection, targeted, hit.distance);
             }
             else
             {
-                _objectReticle.SetAppearance(new Vector2(0.0f, 0.0f), false);
+                _objectReticle.SetAppearance(new Vector2(0.0f, 0.0f), false, 0.0f);
             }
         }
 
@@ -176,6 +176,11 @@ namespace Player
             _connectionPoint.position = position;
         }
 
+        /*
+         * Sends a raycast to find a grabbable object
+         * Returns true if a valid object was found
+         * Returns RaycastHit2D through hit ref argument
+         */
         private bool FindObjectToGrab(ref RaycastHit2D hit)
         {
             hit = Physics2D.Raycast(

@@ -1813,7 +1813,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54f416f12d9c74871bc894bb6742f1b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _radiusToPlayer: 1.5
+  _radiusToPlayerMin: 0.5
+  _radiusToPlayerRatio: 0.5
+  _radiusToPlayerMax: 1.5
   _playerTransform: {fileID: 1760207215989550201}
   _aimedSprite: {fileID: -522577192, guid: 7ac1ebf96aa9849d7859322fa8d5f536, type: 3}
   _targetedSprite: {fileID: -1976613560, guid: 7ac1ebf96aa9849d7859322fa8d5f536, type: 3}
