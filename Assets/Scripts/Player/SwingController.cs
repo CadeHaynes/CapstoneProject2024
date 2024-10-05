@@ -28,12 +28,12 @@ namespace Player
          * 
          * _connectionPoint is a reference to the invisible object that guides the tentacle
          * _tentacle is a reference to the script that will draw the swinging tentacle
-         * _crosshair is a reference to the script that will display the crosshair
+         * _movementReticle is a reference to the reticle which indicates where the player is aiming their movement tenticle towards
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
-        [SerializeField] private Crosshair _crosshair;
+        [SerializeField] private PlayerUI.MovementReticle _movementReticle;
 
         /*
          * _inputReader is a reference to the script that determines the player inputs
@@ -88,14 +88,29 @@ namespace Player
             }    
         }
 
+        private void UpdateMovementReticle()
+        {
+            if (_playerState.SwingTentacleState == TentacleState.Free)
+            {
+                RaycastHit2D hit = new RaycastHit2D();
+                if (FindSurfacePoint(ref hit))
+                {
+                    _movementReticle.SetPoint(hit.point, hit.normal, true);
+                    return;
+                }
+            }
+
+            _movementReticle.SetPoint(new Vector2(0.0f, 0.0f), new Vector2(0.0f, 0.0f), false);
+        }
+
         private void Update()
         {
             if (_connectionPoint == null && (_playerState.SwingTentacleState == TentacleState.Connected || _playerState.SwingTentacleState == TentacleState.Awaiting))
             {
                 DeactivateDistanceJoint();
             }
-
-            _crosshair.SetPosition(transform.position, _inputReader.SwingAimDirection, _statManager.SwingCrosshairDistance);
+            
+            UpdateMovementReticle();
 
             if (_inputReader.SwingShootPressed)
             {
@@ -191,6 +206,29 @@ namespace Player
         }
 
         /*
+         * Sends a raycast to find a connectable surface
+         * Returns true if a valid surface was found within range
+         * Returns RaycastHit2D through hit ref argument
+         */
+        private bool FindSurfacePoint(ref RaycastHit2D hit)
+        {
+            hit = Physics2D.Raycast(
+                transform.position,
+                _inputReader.SwingAimDirection.normalized,
+                _statManager.MaximumSwingReach,
+                _statManager.DetectableSwingLayers
+            );
+
+            if (hit.collider == null)
+                return false;
+
+            if (!UnityExtensions.IsInLayerMask(_statManager.ValidSwingConnectionLayers, hit.collider.gameObject.layer))
+                return false;
+
+            return true;
+        }
+
+        /*
          * Shoots a raycast based on the detectable layers
          * upon a hit in the valid connection layers, a tentacle is fired
          */
@@ -201,9 +239,8 @@ namespace Player
                 _connectionPoint = Instantiate(_connectionPointCopy);
             }
 
-            RaycastHit2D hit = Physics2D.Raycast(transform.position, _inputReader.SwingAimDirection.normalized, _statManager.MaximumSwingReach, _statManager.DetectableSwingLayers);
-            
-            if (hit.collider != null && UnityExtensions.IsInLayerMask(_statManager.ValidSwingConnectionLayers, hit.collider.gameObject.layer))
+            RaycastHit2D hit = new RaycastHit2D();
+            if (FindSurfacePoint(ref hit))
             {
                 UpdateConnectionPoint(hit.point);
                 _connectionPoint.parent = hit.collider.transform;

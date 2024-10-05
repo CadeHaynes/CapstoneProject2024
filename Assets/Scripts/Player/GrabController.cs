@@ -20,7 +20,7 @@ namespace Player
          * _statManager is a reference to the player's stats
          * _connectionPoint is used to determine where to grab onto objects
          * _tentacle is a used to draw the tentacle from the player to the end point
-         * _objectReticle is a reference to the reticle which indicates where the player is aiming towards
+         * _objectReticle is a reference to the reticle which indicates where the player is aiming their object tenticle towards
          * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a
          *     grabbed object in the direction the player is aiming
          */
@@ -76,7 +76,7 @@ namespace Player
             }
         }
 
-        private void UpdateReticle()
+        private void UpdateObjectReticle()
         {
             if (_playerState.GrabTentacleState == TentacleState.Free)
             {
@@ -129,7 +129,7 @@ namespace Player
                 DetectSurface();
             }
 
-            UpdateReticle();
+            UpdateObjectReticle();
 
             if (_playerState.Grabbing)
             {

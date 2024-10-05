@@ -112,11 +112,11 @@ namespace PlayerUI
             float y = radius * direction.y;
             Vector3 pos = new Vector3(x, y, 0.0f);
 
-            transform.position = pos + transform.parent.position;
+            transform.position = pos + _playerTransform.position;
             transform.rotation = Quaternion.identity;
 
             Vector3[] linePoints = new Vector3[2];
-            linePoints[0] = transform.parent.position;
+            linePoints[0] = _playerTransform.position;
             linePoints[1] = transform.position;
             _lineRenderer.positionCount = 2;
             _lineRenderer.SetPositions(linePoints);
