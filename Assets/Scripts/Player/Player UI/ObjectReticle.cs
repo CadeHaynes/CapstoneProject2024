@@ -13,7 +13,9 @@ namespace PlayerUI
             Targeted
         }
 
-        [SerializeField] private float _radiusToPlayer;
+        [SerializeField] private float _radiusToPlayerMin;
+        [SerializeField] private float _radiusToPlayerRatio;
+        [SerializeField] private float _radiusToPlayerMax;
         [SerializeField] private Transform _playerTransform;
         [SerializeField] private Sprite _aimedSprite;
         [SerializeField] private Sprite _targetedSprite;
@@ -88,8 +90,7 @@ namespace PlayerUI
             }
         }
 
-        // Takes the angle in radians
-        public void SetAppearance(Vector2 direction, bool targeted)
+        public void SetAppearance(Vector2 direction, bool targeted, float distance)
         {
             if (direction.x == 0.0f && direction.y == 0.0f)
             {
@@ -98,16 +99,24 @@ namespace PlayerUI
             }
 
             direction.Normalize();
+
+            float radius = _radiusToPlayerMax;
+            if (targeted)
+            {
+                radius = _radiusToPlayerRatio * distance;
+                if (radius < _radiusToPlayerMin) radius = _radiusToPlayerMin;
+                if (radius > _radiusToPlayerMax) radius = _radiusToPlayerMax;
+            }
             
-            float x = _radiusToPlayer * direction.x;
-            float y = _radiusToPlayer * direction.y;
+            float x = radius * direction.x;
+            float y = radius * direction.y;
             Vector3 pos = new Vector3(x, y, 0.0f);
 
-            transform.position = pos + transform.parent.position;
+            transform.position = pos + _playerTransform.position;
             transform.rotation = Quaternion.identity;
 
             Vector3[] linePoints = new Vector3[2];
-            linePoints[0] = transform.parent.position;
+            linePoints[0] = _playerTransform.position;
             linePoints[1] = transform.position;
             _lineRenderer.positionCount = 2;
             _lineRenderer.SetPositions(linePoints);

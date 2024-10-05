@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4229647025472428701}
   - component: {fileID: 772751796481565723}
   m_Layer: 0
-  m_Name: ForceIndicator
+  m_Name: ObjectForceIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

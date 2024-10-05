@@ -6,43 +6,19 @@ namespace PlayerUI
 {
     public class ForceIndicator : MonoBehaviour
     {
-        [SerializeField] private float _radiusConstant;
+        [SerializeField] protected float _radiusConstant;
         
-        private SpriteRenderer _spriteRenderer;
-        private float _radius;
-        private Transform _rotatingCentre;
+        protected Transform _rotatingCentre;
+        protected float _radius;
 
-        public Transform RotatingCentre
+        private SpriteRenderer _spriteRenderer;
+
+        public virtual Transform RotatingCentre
         {
             set
             {
                 _rotatingCentre = value;
-
                 _radius = _radiusConstant;
-
-                Bounds bounds;
-                SpriteRenderer spriteRenderer = _rotatingCentre.GetComponent<SpriteRenderer>();
-                if (spriteRenderer != null)
-                {
-                    bounds = spriteRenderer.sprite.bounds;
-                }
-                else
-                {
-                    MeshRenderer meshRenderer = _rotatingCentre.GetComponent<MeshRenderer>();
-                    if (meshRenderer != null)
-                    {
-                        bounds = meshRenderer.bounds;
-                    }
-                    else
-                    {
-                        return;
-                    }
-                }
-
-                float w = bounds.extents.x;
-                float h = bounds.extents.y;
-
-                _radius = Mathf.Sqrt(w * w + h * h) + _radiusConstant;
             }
 
             get

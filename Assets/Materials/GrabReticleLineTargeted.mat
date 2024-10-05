@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: GrabReticleLineTargeted
-  m_Shader: {fileID: -6465566751694194690, guid: 893b766d8edeb45a08b4c260e75da0d5, type: 3}
+  m_Shader: {fileID: 4800000, guid: 4d93d2a179de14dad9171913338c2194, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -75,7 +75,7 @@ Material:
     - _EnableExternalAlpha: 0
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _ScrollSpeed: 4
+    - _ScrollSpeed: 40
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0

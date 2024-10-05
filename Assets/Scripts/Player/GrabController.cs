@@ -20,15 +20,16 @@ namespace Player
          * _statManager is a reference to the player's stats
          * _connectionPoint is used to determine where to grab onto objects
          * _tentacle is a used to draw the tentacle from the player to the end point
-         * _objectReticle is a reference to the reticle which indicates where the player is aiming towards
-         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a
-         *     grabbed object in the direction the player is aiming
+         * _objectReticle is a reference to the reticle which indicates where the player is aiming their object tenticle towards
+         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a grabbed object in the direction the player is aiming
+         * _highlightMaterial is the material to use on highlighted objects when pointing the object reticle
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
         [SerializeField] private PlayerUI.ObjectReticle _objectReticle;
         [SerializeField] private GameObject _forceIndicatorPrefab;
+        [SerializeField] private Material _highlightMaterial;
 
         /*
          * _inputReader is a reference to the player's inputs
@@ -49,12 +50,16 @@ namespace Player
          * _connectedMass determines the mass of a grabbed object
          * _connectedObject is a reference to the grabbed object
          * _forceIndicator refers to the sprite which points in the aim direction, centred around the currently held object
+         * _highlightedObject is the object currently highlighted
+         * _originalMaterial is the material of _highlightedObject before it was highlighted
          */
         private float _connectedMass;
         private GameObject _connectedObject;
         private Rigidbody2D _connectedRB;
         private ConstantForce2D _connectedCF;
         private PlayerUI.ForceIndicator _forceIndicator;
+        private GameObject _highlightedObject;
+        private Material _originalMaterial;
 
         private Transform _connectionPointCopy;
 
@@ -76,20 +81,51 @@ namespace Player
             }
         }
 
-        private void UpdateReticle()
+        private void ClearHighlightedObject()
+        {
+            if (_highlightedObject != null)
+            {
+                _highlightedObject.GetComponent<Renderer>().material = _originalMaterial;
+                _originalMaterial = null;
+                _highlightedObject = null;
+            }
+        }
+
+        private void HighlightObject(GameObject obj)
+        {
+            ClearHighlightedObject();
+            
+            Renderer renderer = obj.GetComponent<Renderer>();
+            if (renderer != null)
+            {
+                _highlightedObject = obj;
+                _originalMaterial = renderer.material;
+                renderer.material = _highlightMaterial;
+            }
+        }
+
+        private void UpdateObjectReticle()
         {
             if (_playerState.GrabTentacleState == TentacleState.Free)
             {
-                bool targeted = false;
                 RaycastHit2D hit = new RaycastHit2D();
                 if (FindObjectToGrab(ref hit))
-                    targeted = true;
-
-                _objectReticle.SetAppearance(_inputReader.GrabAimDirection, targeted);
+                {
+                    // Object is targeted
+                    _objectReticle.SetAppearance(_inputReader.GrabAimDirection, true, hit.distance);
+                    HighlightObject(hit.transform.gameObject);
+                }
+                else
+                {
+                    // No objects in sight
+                    _objectReticle.SetAppearance(_inputReader.GrabAimDirection, false, hit.distance);
+                    ClearHighlightedObject();
+                }
             }
             else
             {
-                _objectReticle.SetAppearance(new Vector2(0.0f, 0.0f), false);
+                _objectReticle.SetAppearance(new Vector2(0.0f, 0.0f), false, 0.0f);
+                ClearHighlightedObject();
             }
         }
 
@@ -129,7 +165,7 @@ namespace Player
                 DetectSurface();
             }
 
-            UpdateReticle();
+            UpdateObjectReticle();
 
             if (_playerState.Grabbing)
             {
@@ -176,6 +212,11 @@ namespace Player
             _connectionPoint.position = position;
         }
 
+        /*
+         * Sends a raycast to find a grabbable object
+         * Returns true if a valid object was found
+         * Returns RaycastHit2D through hit ref argument
+         */
         private bool FindObjectToGrab(ref RaycastHit2D hit)
         {
             hit = Physics2D.Raycast(
