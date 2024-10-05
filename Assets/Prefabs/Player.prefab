@@ -2727,6 +2727,7 @@ MonoBehaviour:
   _tentacle: {fileID: 4105911126310919534}
   _objectReticle: {fileID: 3053111083760604884}
   _forceIndicatorPrefab: {fileID: 7710141866628579556, guid: a03d733ecf49547c2bc495157daf23e9, type: 3}
+  _highlightMaterial: {fileID: 2100000, guid: 15cb3cc46bd2b2649b754f35424cb87e, type: 2}
   _tentGrabSound:
     Guid:
       Data1: -1304982225
