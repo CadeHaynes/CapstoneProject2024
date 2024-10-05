@@ -43,9 +43,11 @@ namespace Score
         [SerializeField] ScorePopUp scoreFontDisplay;
         [SerializeField] ScorePopUp scoreStreakDisplay;
         [SerializeField] Animator anim;
+        [SerializeField] float scoreStreakScaleCap;
 
         private Vector3 scoreFontLocalScale;
         private Vector3 scoreFontStreakScale;
+        private Vector3 scoreFontStartPos;
 
 
         public float Score
@@ -80,6 +82,7 @@ namespace Score
                 scoreFontDisplay.SetUp(Mathf.FloorToInt(score));
                 scoreFontLocalScale = scoreFontDisplay.transform.localScale;
                 scoreFontStreakScale = scoreFontLocalScale;
+                scoreFontStartPos = scoreFontDisplay.transform.localPosition;
             }
 
             if (scoreStreakDisplay)
@@ -138,7 +141,16 @@ namespace Score
 
         void LateUpdate()
         {
-            scoreFontDisplay.transform.localScale *= currentStreak;
+            if (currentStreak < scoreStreakScaleCap)
+            {
+                scoreFontDisplay.transform.localScale *= currentStreak;
+                //scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y * scoreFontStartPos.y / currentStreak, scoreFontStartPos.z);
+            }
+            else
+            {
+                scoreFontDisplay.transform.localScale *= scoreStreakScaleCap;
+                //scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y * scoreFontStartPos.y / scoreStreakScaleCap, scoreFontStartPos.z);
+            }
         }
 
         public void UpdateScore(float newScore)

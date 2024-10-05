@@ -32,6 +32,9 @@ namespace Score
         private int storedValue;
         private bool alive;
         private float fadeDur;
+        private float storedFloat;
+        private string xString = "x";
+        private string periodString = ".";
 
         public void SetUp(int score)
         {
@@ -61,36 +64,64 @@ namespace Score
                 digit.SetActive(false);
             }
 
-            SetValues();
+            SetValues(true);
         }
 
-        void SetValues()
+        //This is the SetUp function specifically for the Score streak - as it requires a float to display correctly
+        public void SetUp(float mult)
         {
-            var numberString = storedValue.ToString();
-            int[] digitArray = new int[numberString.Length];
+            storedFloat = mult;
+            alive = true;
+
+            foreach (GameObject digit in digits)
+            {
+                digit.SetActive(false);
+            }
+
+            SetValues(false);
+        }
+
+        void SetValues(bool intCheck)
+        {
+            string numberString = storedValue.ToString();
+
+            if (!intCheck)
+            {
+                numberString = storedFloat.ToString();
+            }
+
+            string[] digitArray = new string[numberString.Length];
 
             for (int i = 0; i < numberString.Length; i++)
             {
-                digitArray[i] = int.Parse(numberString[i].ToString()); //you definitely dont need an array here, but its here.
+                digitArray[i] = numberString[i].ToString();
 
                 if (!digits[i].activeSelf)
                 {
                     digits[i].SetActive(true);
                 }
 
-                if (i < digits.Count)
+                if (i < digits.Count && digitArray[i] != null)
                 {
                     SpriteRenderer renderer = digits[i].GetComponent<SpriteRenderer>();
                     
                     if (renderer)
                     {
-                        if (i < storedValue/bloodInterval)
+                        if (digitArray[i] == ".")
                         {
-                            renderer.sprite = numbers[digitArray[i]+10];
+                            //this will use the period from the font in the future.
+                        }
+                        else if (digitArray[i] == "x")
+                        {
+                            //this will use the x from the font in the future.
+                        }
+                        else if (i < storedValue/bloodInterval)
+                        {
+                            renderer.sprite = numbers[int.Parse(digitArray[i])+10];
                         }
                         else
                         {
-                            renderer.sprite = numbers[digitArray[i]];
+                            renderer.sprite = numbers[int.Parse(digitArray[i])];
                         }
                     }
                     else
@@ -101,11 +132,11 @@ namespace Score
                         {
                             if (i < storedValue/bloodInterval)
                             {
-                                image.sprite = numbers[digitArray[i]+10];
+                                image.sprite = numbers[int.Parse(digitArray[i])+10];
                             }
                             else
                             {
-                                image.sprite = numbers[digitArray[i]];
+                                image.sprite = numbers[int.Parse(digitArray[i])];
                             }
                         }
                     }
@@ -200,6 +231,26 @@ namespace Score
                         digitImage.color = new Color(digitImage.color.r, 1 - (streak / 20f), 1 - (streak / 20f), digitImage.color.a);
                     }
                 }
+            }
+        }
+
+        bool IsNum(string test)
+        {
+            switch (test)
+            {
+                case "0":
+                case "1":
+                case "2":
+                case "3":
+                case "4":
+                case "5":
+                case "6":
+                case "7":
+                case "8":
+                case "9":
+                    return true;
+                default:
+                    return false;
             }
         }
     }

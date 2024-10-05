@@ -1669,6 +1669,7 @@ MonoBehaviour:
   scoreFontDisplay: {fileID: 2276757990477488178}
   scoreStreakDisplay: {fileID: 1004525379062326440}
   anim: {fileID: 3129512669388013443}
+  scoreStreakScaleCap: 2
 --- !u!1 &6338569875639333889
 GameObject:
   m_ObjectHideFlags: 0
