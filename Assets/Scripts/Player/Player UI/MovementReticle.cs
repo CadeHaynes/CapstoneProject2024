@@ -7,6 +7,7 @@ namespace PlayerUI
     public class MovementReticle : MonoBehaviour
     {
         [SerializeField] private Transform _playerTransform;
+        [SerializeField] private GameObject _particles;
         [SerializeField] private float _surfaceEndpointOffset;
         [SerializeField] private float _lineFadeStart;
         [SerializeField] private float _lineFadeEnd;
@@ -26,6 +27,12 @@ namespace PlayerUI
                 return;
             }
 
+            if (_particles == null)
+            {
+                Debug.LogError("Could not find particle child in ObjectReticle!");
+                return;
+            }
+
             _lineRenderer = GetComponent<LineRenderer>();
             if (_lineRenderer == null)
             {
@@ -39,6 +46,7 @@ namespace PlayerUI
             if (!visible)
             {
                 _sprite.enabled = false;
+                _particles.SetActive(false);
                 _lineRenderer.enabled = false;
                 return;
             }
@@ -51,6 +59,10 @@ namespace PlayerUI
             // Sets the sprite position
             _sprite.enabled = true;
             transform.position = point;
+
+            // Sets the particle effect position to ignore the sprite position
+            _particles.SetActive(true);
+            _particles.transform.position = point - oscillation;
 
             // Sets the sprite rotation based on the normal
             float angle = Mathf.Atan2(normal.y, normal.x);

@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: MovementReticleLine
-  m_Shader: {fileID: -6465566751694194690, guid: 893b766d8edeb45a08b4c260e75da0d5, type: 3}
+  m_Shader: {fileID: 4800000, guid: 59a4e109b19b54d979dc96f624c816e9, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -42,7 +42,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: a624ad3bcb08a4ad9b05a19b29ae723c, type: 3}
+        m_Texture: {fileID: 2800000, guid: 9b01a2b1edc0f439b83de5f0a718bb1e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTexture:
