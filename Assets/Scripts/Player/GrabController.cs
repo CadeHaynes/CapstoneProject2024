@@ -21,8 +21,7 @@ namespace Player
          * _connectionPoint is used to determine where to grab onto objects
          * _tentacle is a used to draw the tentacle from the player to the end point
          * _objectReticle is a reference to the reticle which indicates where the player is aiming their object tenticle towards
-         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a
-         *     grabbed object in the direction the player is aiming
+         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a grabbed object in the direction the player is aiming
          * _highlightMaterial is the material to use on highlighted objects when pointing the object reticle
          */
         [SerializeField] private StatManager _statManager;

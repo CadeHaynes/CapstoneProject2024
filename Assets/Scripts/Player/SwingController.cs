@@ -29,20 +29,24 @@ namespace Player
          * _connectionPoint is a reference to the invisible object that guides the tentacle
          * _tentacle is a reference to the script that will draw the swinging tentacle
          * _movementReticle is a reference to the reticle which indicates where the player is aiming their movement tenticle towards
+         * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow in the direction the player is applying forces on themself
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
         [SerializeField] private PlayerUI.MovementReticle _movementReticle;
+        [SerializeField] private GameObject _forceIndicatorPrefab;
 
         /*
          * _inputReader is a reference to the script that determines the player inputs
          * _playerState is a reference to the script that determines the current player state
          * _environmentalPhysicsAffector is a reference to the EnvironmentalPhysicsAffector script
+         * _forceIndicator refers to the sprite which points in the direction the player is applying forces on themself
          */
         private InputReader _inputReader;
         private PlayerState _playerState;
         private EnvironmentalPhysicsAffector _environmentalPhysicsAffector;
+        private PlayerUI.ForceIndicator _forceIndicator;
 
         /*
          * _rb is a reference to the player's rigidbody component
@@ -103,6 +107,30 @@ namespace Player
             _movementReticle.SetPoint(new Vector2(0.0f, 0.0f), new Vector2(0.0f, 0.0f), false);
         }
 
+        private void ClearForceIndicator()
+        {
+            if (_forceIndicator != null)
+            {
+                Destroy(_forceIndicator.gameObject);
+            }
+
+            _forceIndicator = null;
+        }
+
+        private void CreateForceIndicator()
+        {
+            ClearForceIndicator();
+            
+            GameObject obj = Instantiate(_forceIndicatorPrefab);
+            _forceIndicator = obj.GetComponent<PlayerUI.ForceIndicator>();
+            if (_forceIndicator == null)
+            {
+                Debug.LogError("Force indicator created does not have a ForceIndicator script attached!");
+                return;
+            }
+            _forceIndicator.RotatingCentre = transform;
+        }
+
         private void Update()
         {
             if (_connectionPoint == null && (_playerState.SwingTentacleState == TentacleState.Connected || _playerState.SwingTentacleState == TentacleState.Awaiting))
@@ -130,6 +158,7 @@ namespace Player
 
                     if (connected)
                     {
+                        CreateForceIndicator();
                         //Play Sound
                         AudioManager.instance.PlayOneShot(_tentGrabSound, this.transform.position);
                         ActivateDistanceJoint();
@@ -150,6 +179,8 @@ namespace Player
                     {
                         _environmentalPhysicsAffector.Detach();
                     }
+
+                    _forceIndicator.UpdatePosition(_appliedForce);
                 }
 
                 _constantForce.force = _appliedForce;
@@ -187,6 +218,8 @@ namespace Player
 
             _distanceJoint.enabled = false;
             _tentacle.ToggleRenderer(false);
+
+            ClearForceIndicator();
         }
 
         /*
@@ -263,7 +296,7 @@ namespace Player
 
         /*
         * This method adds forces to the player on the horizontal axis
-        * This allows the player to built momentum and swing
+        * This allows the player to build momentum and swing
         */
         private void UpdateSwingForce()
         {

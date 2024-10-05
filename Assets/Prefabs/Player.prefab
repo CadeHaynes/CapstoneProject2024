@@ -2696,6 +2696,7 @@ MonoBehaviour:
   _connectionPoint: {fileID: 7901411132595999349}
   _tentacle: {fileID: 8510549617791077284}
   _movementReticle: {fileID: 3292502723399150540}
+  _forceIndicatorPrefab: {fileID: 7710141866628579556, guid: f8929b05d287e4a8da47e9284790d13a, type: 3}
   _tentGrabSound:
     Guid:
       Data1: -1304982225
