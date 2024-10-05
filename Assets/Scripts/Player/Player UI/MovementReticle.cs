@@ -43,6 +43,11 @@ namespace PlayerUI
                 return;
             }
 
+            // Oscillates the sprite position with time
+            float oscillationDistance = Mathf.Sin(Time.time * 5.0f) * 0.05f + 0.05f;
+            Vector2 oscillation = oscillationDistance * normal;
+            point += oscillation;
+
             // Sets the sprite position
             _sprite.enabled = true;
             transform.position = point;
