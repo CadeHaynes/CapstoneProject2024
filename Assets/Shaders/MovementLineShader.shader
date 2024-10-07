@@ -14,7 +14,6 @@ Shader "Custom/MovementLineShader"
         Pass
         {
             CGPROGRAM
-            #pragma exclude_renderers d3d11
             #pragma vertex vert
             #pragma fragment frag
 
