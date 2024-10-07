@@ -120,6 +120,7 @@ GameObject:
   - component: {fileID: 8460210480462913859}
   - component: {fileID: 1008559382281008770}
   - component: {fileID: 3886997468066062416}
+  - component: {fileID: 4452075072404206263}
   m_Layer: 6
   m_Name: FrontUpperArm
   m_TagString: Player
@@ -233,7 +234,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
+  m_ConnectedAnchor: {x: -0.01562501, y: 0.21874996}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -259,6 +260,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &4452075072404206263
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 637657120180262662}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.109375}
+  m_Radius: 0.04
 --- !u!1 &911184316373924053
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,7 +422,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: -0}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!114 &4442824728880528243
@@ -650,6 +687,7 @@ GameObject:
   - component: {fileID: 2909159921429277480}
   - component: {fileID: 9120203005725835627}
   - component: {fileID: 7195473850794733100}
+  - component: {fileID: 8180432019614793292}
   m_Layer: 6
   m_Name: BackUpperLeg
   m_TagString: Player
@@ -763,7 +801,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.171875}
+  m_ConnectedAnchor: {x: 0.000000014838843, y: -0.17187496}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -789,6 +827,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &8180432019614793292
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1345473643178367618}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.15625}
+  m_Radius: 0.0666
 --- !u!1 &1780589013795175309
 GameObject:
   m_ObjectHideFlags: 0
@@ -1153,6 +1227,7 @@ GameObject:
   - component: {fileID: 7726757818236432892}
   - component: {fileID: 1608294227563107078}
   - component: {fileID: 7271255446577222638}
+  - component: {fileID: 2509032706927952289}
   m_Layer: 6
   m_Name: BackLowerArm
   m_TagString: Player
@@ -1266,7 +1341,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: 0.000000009437235, y: -0.12499997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1292,6 +1367,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &2509032706927952289
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2142031473189675109}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.09375}
+  m_Radius: 0.04
 --- !u!1 &2312522001860848466
 GameObject:
   m_ObjectHideFlags: 0
@@ -1418,7 +1529,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
+  m_ConnectedAnchor: {x: -0.015625007, y: 0.24999994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1788,6 +1899,7 @@ GameObject:
   - component: {fileID: 7945845948701784607}
   - component: {fileID: 7330218521314100001}
   - component: {fileID: 1604190135610111384}
+  - component: {fileID: 4441843172137483406}
   m_Layer: 6
   m_Name: FrontLowerArm
   m_TagString: Player
@@ -1901,7 +2013,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.125}
+  m_ConnectedAnchor: {x: 0.000000016887814, y: -0.12499997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1927,6 +2039,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &4441843172137483406
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3334558811748013097}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.09375}
+  m_Radius: 0.04
 --- !u!1 &3628915975110383216
 GameObject:
   m_ObjectHideFlags: 0
@@ -7307,6 +7455,7 @@ GameObject:
   - component: {fileID: 6935708934303320191}
   - component: {fileID: 4084620789621854763}
   - component: {fileID: 5736592015156464013}
+  - component: {fileID: 3300859912904526070}
   m_Layer: 6
   m_Name: FrontLowerLeg
   m_TagString: Player
@@ -7420,7 +7569,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0, y: -0.16874999}
+  m_ConnectedAnchor: {x: 0.00000001497545, y: -0.16874976}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7446,6 +7595,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &3300859912904526070
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5135806649274438353}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.1125}
+  m_Radius: 0.062034592
 --- !u!1 &5364982010625236671
 GameObject:
   m_ObjectHideFlags: 0
@@ -7459,6 +7644,7 @@ GameObject:
   - component: {fileID: 4706617385340456292}
   - component: {fileID: 7482340591861958740}
   - component: {fileID: 2401732326874711714}
+  - component: {fileID: 380632247340570092}
   m_Layer: 6
   m_Name: Head
   m_TagString: Player
@@ -7572,7 +7758,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28125}
+  m_ConnectedAnchor: {x: -0.000000039860225, y: 0.28124994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7598,6 +7784,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &380632247340570092
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5364982010625236671}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -0.09375}
+  m_Radius: 0.07743071
 --- !u!1 &5438455995834431705
 GameObject:
   m_ObjectHideFlags: 0
@@ -8307,6 +8529,7 @@ GameObject:
   - component: {fileID: 8742607743030896797}
   - component: {fileID: 999079417944806221}
   - component: {fileID: 3141754596245894892}
+  - component: {fileID: 3030421751239541241}
   m_Layer: 6
   m_Name: BackLowerLeg
   m_TagString: Player
@@ -8420,7 +8643,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0, y: -0.15625}
+  m_ConnectedAnchor: {x: 0.000000015521834, y: -0.15624997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -8446,6 +8669,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &3030421751239541241
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5809819795515385918}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.1125}
+  m_Radius: 0.062034592
 --- !u!1 &6329967932153302315
 GameObject:
   m_ObjectHideFlags: 0
@@ -8672,6 +8931,7 @@ GameObject:
   - component: {fileID: 1831714414053403910}
   - component: {fileID: 7555552907510714460}
   - component: {fileID: 3894354504004924585}
+  - component: {fileID: 8605133497429392761}
   m_Layer: 6
   m_Name: FrontUpperLeg
   m_TagString: Player
@@ -8785,7 +9045,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.203125}
+  m_ConnectedAnchor: {x: 0.000000013472863, y: -0.20312496}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -8811,6 +9071,42 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 39168
+--- !u!58 &8605133497429392761
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6752899626085696413}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.15625}
+  m_Radius: 0.0666
 --- !u!1 &7060651475084297805
 GameObject:
   m_ObjectHideFlags: 0
@@ -9325,6 +9621,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.b
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.g
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.r
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_ColorSpace
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9402,6 +9714,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1760207215989550201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].time
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].value
+      value: 0.21795498
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9479,6 +9799,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.b
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.g
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.r
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_ColorSpace
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9556,6 +9892,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.b
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.g
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.r
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_ColorSpace
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9695,6 +10047,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.b
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.g
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.r
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_ColorSpace
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9772,6 +10140,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1760207215989550201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.b
+      value: 0.31132078
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.r
+      value: 0.21465474
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_ColorSpace
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].value
+      value: 0.21993579
+      objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

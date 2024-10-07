@@ -351,7 +351,7 @@ namespace Player
          */
         private void Release()
         {
-            if (_playerState.Swinging && !_inputReader.SwingShootHeld)
+            if (_playerState.Swinging && !_inputReader.SwingShootHeld && _playerState.SwingTentacleState == TentacleState.Connected)
             {
                 float invert = MenuState.InvertLaunch ? -1 : 1;
 

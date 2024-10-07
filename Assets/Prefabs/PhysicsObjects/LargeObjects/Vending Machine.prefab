@@ -202,9 +202,9 @@ MonoBehaviour:
   - {x: 0.578125, y: -0.8125, z: 0}
   m_ShapePathHash: 0
   m_InstanceId: 0
-  m_ShadowShape2DComponent: {fileID: 5264611731664635119}
+  m_ShadowShape2DComponent: {fileID: 5453307412070614657}
   m_ShadowShape2DProvider:
-    rid: 2277412365919846611
+    rid: 1580208383240175812
   m_ShadowCastingSource: 2
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
@@ -224,6 +224,6 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 2277412365919846611
-      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+    - rid: 1580208383240175812
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 

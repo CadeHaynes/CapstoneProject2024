@@ -38,7 +38,7 @@ namespace Environment
             {
                 var colRb = col.gameObject.GetComponent<Rigidbody2D>();
 
-                if (colRb.velocity.magnitude >= minSpeed || rb.velocity.magnitude >= minSpeed)
+                if (col.relativeVelocity.magnitude >= minSpeed)
                 {
                     //death logic here
                     Instantiate(explosion, transform.position, Quaternion.identity);

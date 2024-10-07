@@ -22,9 +22,13 @@ namespace Giantist
             {
                 colliderMass = 14;
             }
+            else if (rb != null)
+            {
+                colliderMass = rb.mass;
+            }
             else
             {
-                colliderMass = collision.gameObject.GetComponent<Rigidbody2D>().mass;
+                return;
             }
 
             Vector2 dir = new Vector2(1, Mathf.Clamp((collision.otherCollider.bounds.center.y - collision.transform.position.y), -1, 1));

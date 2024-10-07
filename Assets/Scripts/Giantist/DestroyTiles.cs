@@ -9,6 +9,7 @@ public class DestroyTiles : MonoBehaviour
      * This class handles the destruction of tiles
      */
     [SerializeField] private LayerMask _targetLayer;
+    [SerializeField] private GameObject _destroyParticle;
     private Tilemap _tilemap;
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -22,6 +23,7 @@ public class DestroyTiles : MonoBehaviour
                 Vector2 pos = hit.point - hit.normal * 0.01f;
 
                 _tilemap.SetTile(_tilemap.WorldToCell(pos), null);
+                Instantiate(_destroyParticle, pos, Quaternion.identity);
             }
         }
     }
@@ -36,8 +38,6 @@ public class DestroyTiles : MonoBehaviour
             {
                 float posx = hit.point.x - hit.normal.x * 0.01f;
                 float posy = hit.point.y - 0.1f;
-
-                Debug.Log(hit.normal);
 
                 Vector2 pos = new Vector2(posx, posy);
                 _tilemap.SetTile(_tilemap.WorldToCell(pos), null);
