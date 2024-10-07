@@ -18,4 +18,4 @@ MonoBehaviour:
   - 40
   addRotation1: 0
   addRotation2: 0
-  force: 150
+  force: 100

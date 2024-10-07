@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3108073567449580514}
   - component: {fileID: 51697236680071485}
   - component: {fileID: 6914490359966121558}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: BarrierFront
   m_TagString: Untagged
   m_Icon: {fileID: 0}

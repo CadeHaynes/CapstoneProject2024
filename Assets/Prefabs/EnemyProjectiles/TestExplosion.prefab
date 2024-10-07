@@ -65,7 +65,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -83,8 +83,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0cf49429e02638408c1c15dffe90dce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  explosionForce: 1600
+  explosionForce: 30
   lifeTime: 0.5
+  ExplosionSounds:
+  - Guid:
+      Data1: 1239308831
+      Data2: 1228984730
+      Data3: 1950192300
+      Data4: -155243019
+    Path: event:/Explosion-1
+  - Guid:
+      Data1: 1898376427
+      Data2: 1160259861
+      Data3: 77108410
+      Data4: -726342603
+    Path: event:/Explosion-2
 --- !u!199 &6059121488160620357
 ParticleSystemRenderer:
   serializedVersion: 6

@@ -1219,7 +1219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88aa1d253016468e97bf33f4e00b2ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 10
+  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 15
   GENERIC_DAMAGE_MULTIPLIER: 1
   MAX_HEALTH: 1
   HEALTH_INJURY_STEP: 3
@@ -1235,8 +1235,8 @@ MonoBehaviour:
   PrintDamageInformation: 0
   _balancer: {fileID: 1662570116665958719}
   _enemyScore: {fileID: 2024316800297832961}
-  _baseKillScore: 5000
-  _injuryScoreIncrement: 500
+  _baseKillScore: 4000
+  _injuryScoreIncrement: 400
 --- !u!255 &7081289020036281083
 FixedJoint2D:
   m_ObjectHideFlags: 0
@@ -2581,7 +2581,7 @@ MonoBehaviour:
   layerMask:
     serializedVersion: 2
     m_Bits: 256
-  offset: {x: 6, y: -2, z: 0}
+  offset: {x: 2, y: -2, z: 0}
   overlap: 0
 --- !u!1 &4009550598475184599
 GameObject:
@@ -4239,7 +4239,7 @@ MonoBehaviour:
   layerMask:
     serializedVersion: 2
     m_Bits: 256
-  offset: {x: 7, y: 0, z: 0}
+  offset: {x: 3, y: 0, z: 0}
   overlap: 0
 --- !u!1 &7024734189488330823
 GameObject:
@@ -4604,7 +4604,7 @@ MonoBehaviour:
   layerMask:
     serializedVersion: 2
     m_Bits: 4296
-  offset: {x: 7, y: -2, z: 0}
+  offset: {x: 2, y: -2, z: 0}
   overlap: 0
 --- !u!1 &8194992357936573630
 GameObject:

@@ -1,14 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq.Expressions;
 using UnityEngine;
 
 public class PlayerCamera : MonoBehaviour
 {
-    [SerializeField] private Transform target;
-    [SerializeField] private Transform giantist;
-    [SerializeField] private float smoothingSpeed = 0.125f;
-    [SerializeField] private Vector3 offset;
-    [SerializeField] private Vector3 giantistOffset;
+    [SerializeField] private Transform _target;
+    [SerializeField] private float _smoothingSpeed = 0.125f;
+    [SerializeField] private Vector3 _offset;
+    [SerializeField] private float _distanceThresholdForTransition;
+    [SerializeField] private float _camSizeChangeRate;
     [SerializeField] private float SIZE; // 5.0f
     [SerializeField] private float ZOOM_SCALE; // 3.0f
     [SerializeField] private float ZOOM_PERIOD; // 2.5f
@@ -20,9 +21,18 @@ public class PlayerCamera : MonoBehaviour
     private float _slowmoEndTime = 0.0f;
     private bool _inSlomo = false;
 
+    private float _transitionSpeed;
+    private float _currentCamSize;
+    private bool _changeTarget;
+
     private Vector3 velocity;
 
-    private bool followGiantist = false;
+    private bool _disableSlowmo = false;
+
+    public void Awake()
+    {
+        _currentCamSize = Camera.main.orthographicSize;
+    }
 
     public void Start()
     {
@@ -40,15 +50,27 @@ public class PlayerCamera : MonoBehaviour
 
     private void LateUpdate()
     {
-        Vector3 targetPos = followGiantist ? giantist.position : target.position;
+        Vector3 targetPos = _target.position;
 
-        Vector3 targetOffset = followGiantist ? giantistOffset : offset;
+        Vector3 targetOffset = _offset;
 
         Vector3 desiredPosition = targetPos + targetOffset;
 
-        Vector3 smoothedPosition = Vector3.SmoothDamp(transform.position, desiredPosition, ref velocity, smoothingSpeed);
+        float speed = _changeTarget ? _transitionSpeed : _smoothingSpeed;
+
+        Vector3 smoothedPosition = Vector3.SmoothDamp(transform.position, desiredPosition, ref velocity, speed);
 
         transform.position = smoothedPosition;
+
+        if (Vector2.Distance(transform.position, desiredPosition) < _distanceThresholdForTransition)
+        {
+            _changeTarget = false;
+        }
+
+        if (Camera.main.orthographicSize != _currentCamSize)
+        {
+            Camera.main.orthographicSize = Mathf.Lerp(Camera.main.orthographicSize, _currentCamSize, _camSizeChangeRate * Time.deltaTime);
+        }
     }
 
     public void Update()
@@ -74,8 +96,26 @@ public class PlayerCamera : MonoBehaviour
         }
     }
 
+    public void ChangeTarget(Transform t, float camSize, float transitionSpeed, float smoothingSpeed)
+    {
+        _target = t;
+
+        _currentCamSize = camSize;
+
+        _transitionSpeed = transitionSpeed;
+
+        _smoothingSpeed = smoothingSpeed;
+
+        _changeTarget = true;
+    }
+
     public void Zoom()
     {
+        if (_disableSlowmo)
+        {
+            return;
+        }
+
         if (ZOOM_PERIOD < 0.0f)
         {
             Debug.LogError("Cannot zoom for less than 0 seconds! Tried to zoom for " + ZOOM_PERIOD + " seconds!");
@@ -92,6 +132,11 @@ public class PlayerCamera : MonoBehaviour
 
     public void SlowTime()
     {
+        if (_disableSlowmo)
+        {
+            return;
+        }
+
         _inSlomo = true;
         _slowmoEndTime = Time.time + TIME_SLOW_PERIOD;
         Time.timeScale = TIME_SLOW_SCALE;
@@ -103,14 +148,14 @@ public class PlayerCamera : MonoBehaviour
         _inSlomo = false;
     }
     
-    public void FollowGiantist()
+    public void DisableSlowMo()
     {
-        followGiantist = true;
+        _disableSlowmo = true;
     }
 
-    public void StopFollowGiantist()
+    public void EnableSlowMo()
     {
-        followGiantist = false;
+        _disableSlowmo = false;
     }
 
     private float _zoomDenominator(float timeOffset)

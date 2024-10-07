@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Serialization;
@@ -95,6 +96,8 @@ namespace Score
         {
             if (text && bonusText)
             {
+                finalScore = Mathf.RoundToInt(finalScore / 10) * 10;
+
                 if (streakTimer > 0)
                 {
                     streakTimer -= Time.deltaTime;
@@ -132,6 +135,7 @@ namespace Score
                 else
                 {
                     bonusText.text = "";
+                    score = finalScore;
                 }
 
                 //Displays the current value of displayScore
@@ -144,12 +148,12 @@ namespace Score
             if (currentStreak < scoreStreakScaleCap)
             {
                 scoreFontDisplay.transform.localScale *= currentStreak;
-                //scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y * scoreFontStartPos.y / currentStreak, scoreFontStartPos.z);
+                scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y - (100 * scoreFontDisplay.transform.localScale.y), scoreFontStartPos.z);
             }
             else
             {
                 scoreFontDisplay.transform.localScale *= scoreStreakScaleCap;
-                //scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y * scoreFontStartPos.y / scoreStreakScaleCap, scoreFontStartPos.z);
+                scoreFontDisplay.transform.localPosition = new Vector3(scoreFontStartPos.x, scoreFontStartPos.y - (100 * scoreFontDisplay.transform.localScale.y), scoreFontStartPos.z);
             }
         }
 
