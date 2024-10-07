@@ -38,6 +38,7 @@ namespace BodyInjuries
                     continue;
                 }
                 int injuryResult = spriteToInjure.Injure();
+                gameObject.GetComponentInChildren<InjuryAudio>().Injure(injuryResult);
                 switch (injuryResult)
                 {
                     case 0:

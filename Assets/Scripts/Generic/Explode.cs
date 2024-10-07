@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 public class Explode : MonoBehaviour
 {
     [SerializeField] float explosionForce;
     [SerializeField] float lifeTime;
+    [SerializeField] EventReference[] ExplosionSounds;
 
     // Start is called before the first frame update
     void Awake()
@@ -15,6 +17,7 @@ public class Explode : MonoBehaviour
 
     void Explosion()
     {
+        AudioManager.instance.PlayOneShot(ExplosionSounds[Random.Range(0,ExplosionSounds.Length)], this.transform.position);
         //Note: This may need to be adjusted when switching to a sprite, but for now works with explosion collider size
         Collider2D[] cols = Physics2D.OverlapCircleAll(gameObject.transform.position, gameObject.transform.lossyScale.x / 2);
 

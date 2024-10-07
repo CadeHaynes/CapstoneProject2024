@@ -85,6 +85,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   explosionForce: 1600
   lifeTime: 0.5
+  ExplosionSounds:
+  - Guid:
+      Data1: 1239308831
+      Data2: 1228984730
+      Data3: 1950192300
+      Data4: -155243019
+    Path: event:/Explosion-1
+  - Guid:
+      Data1: 1898376427
+      Data2: 1160259861
+      Data3: 77108410
+      Data4: -726342603
+    Path: event:/Explosion-2
 --- !u!199 &6059121488160620357
 ParticleSystemRenderer:
   serializedVersion: 6

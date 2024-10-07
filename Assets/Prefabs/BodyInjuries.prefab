@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4502115221414630193
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3768504327992157810}
+  - component: {fileID: 6418969507745496828}
+  m_Layer: 0
+  m_Name: BodyInjuries
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3768504327992157810
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4502115221414630193}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6418969507745496828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4502115221414630193}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e93806da33b2489790f6fa9ecb2bb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bodySprites: []
+  _injureButton: 0
+  InjurySounds:
+  - Guid:
+      Data1: 2075480742
+      Data2: 1217081185
+      Data3: 963563410
+      Data4: -2004364973
+    Path: event:/Injury-1
+  DismemberSounds:
+  - Guid:
+      Data1: -1721177748
+      Data2: 1249856576
+      Data3: 262358425
+      Data4: 1521494071
+    Path: event:/Dismember-1
+  - Guid:
+      Data1: 2094730645
+      Data2: 1294132298
+      Data3: -178873455
+      Data4: 481852354
+    Path: event:/Dismember-2
