@@ -26,7 +26,7 @@ namespace Enemy
         {
             if (scoreTracker)
             {
-                scoreTracker.UpdateScoreEnemy(newScore, scorePos);
+                scoreTracker.UpdateScoreEnemy(Mathf.RoundToInt(newScore / 10) * 10, scorePos);
             }
         }
     }
