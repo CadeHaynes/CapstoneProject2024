@@ -32,6 +32,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1039349819222456059, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: numbers.Array.size
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 1039349819222456059, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: 'numbers.Array.data[20]'
+      value: 
+      objectReference: {fileID: -401474885, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
+    - target: {fileID: 1039349819222456059, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
+      propertyPath: 'numbers.Array.data[21]'
+      value: 
+      objectReference: {fileID: 1894196738, guid: 631c00d9c78e68949802ffc9041c8849, type: 3}
     - target: {fileID: 2391079198283428012, guid: 6e6b8b83e8ed3074d8c0bcb41422d023, type: 3}
       propertyPath: m_Color.b
       value: 0

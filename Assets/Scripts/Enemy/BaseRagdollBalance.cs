@@ -184,15 +184,18 @@ namespace Enemy
             {
                 for (int i = 0; i < parameters.category.Count; i++)
                 {
-                    if (!flipped)
+                    if (parameters.category[i] == Muscle.Category.FrontLeg || parameters.category[i] == Muscle.Category.BackLeg)
                     {
-                        LimbRotation(parameters.category[i], parameters.rotation[i]);
+                        if (!flipped)
+                        {
+                            LimbRotation(parameters.category[i], parameters.rotation[i]);
+                        }
+                        else
+                        {
+                            LimbRotation(parameters.category[i], -parameters.rotation[i]);
+                        }
+                        AlterForce(parameters.category[i], parameters.force);
                     }
-                    else
-                    {
-                        LimbRotation(parameters.category[i], -parameters.rotation[i]);
-                    }
-                    AlterForce(parameters.category[i], parameters.force);
                 }
             }
         }

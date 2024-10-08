@@ -88,7 +88,7 @@ namespace Score
 
             if (scoreStreakDisplay)
             {
-                scoreStreakDisplay.SetUp(1);
+                scoreStreakDisplay.SetUp(currentStreak);
             }
         }
 
@@ -135,6 +135,10 @@ namespace Score
                 else
                 {
                     bonusText.text = "";
+                }
+
+                if (!isIncrementing)
+                {
                     score = finalScore;
                 }
 
@@ -210,8 +214,8 @@ namespace Score
 
             if (scoreStreakDisplay)
             {
-                int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
-                scoreStreakDisplay.SetUp(streakNum);
+                //int streakNum = Mathf.FloorToInt(1 + ((currentStreak - 1) / streakMultiplier)); 
+                scoreStreakDisplay.SetUp(currentStreak);
             }
 
             //Text display here
