@@ -87,7 +87,12 @@ namespace Score
 
             if (!intCheck)
             {
-                numberString = storedFloat.ToString();
+                numberString = "x" + storedFloat.ToString();
+
+                if (numberString.Length == 2)
+                {
+                    numberString += ".0";
+                }
             }
 
             string[] digitArray = new string[numberString.Length];
@@ -107,15 +112,7 @@ namespace Score
                     
                     if (renderer)
                     {
-                        if (digitArray[i] == ".")
-                        {
-                            //this will use the period from the font in the future.
-                        }
-                        else if (digitArray[i] == "x")
-                        {
-                            //this will use the x from the font in the future.
-                        }
-                        else if (i < storedValue/bloodInterval)
+                        if (i < storedValue/bloodInterval)
                         {
                             renderer.sprite = numbers[int.Parse(digitArray[i])+10];
                         }
@@ -130,7 +127,17 @@ namespace Score
 
                         if (image)
                         {
-                            if (i < storedValue/bloodInterval)
+                            if (digitArray[i] == ".")
+                            {
+                                image.sprite = numbers[20];
+                                //this will use the period from the font in the future.
+                            }
+                            else if (digitArray[i] == "x")
+                            {
+                                image.sprite = numbers[21];
+                                //this will use the x from the font in the future.
+                            }
+                            else if (i < storedValue/bloodInterval)
                             {
                                 image.sprite = numbers[int.Parse(digitArray[i])+10];
                             }

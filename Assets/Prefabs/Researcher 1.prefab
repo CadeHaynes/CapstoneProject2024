@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 722148873789903459}
   m_Layer: 16
   m_Name: Researcher_Foot
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -150,7 +150,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &286766600843510601
 GameObject:
   m_ObjectHideFlags: 0
@@ -164,7 +164,7 @@ GameObject:
   - component: {fileID: 3950277602534747166}
   m_Layer: 16
   m_Name: LowerLegSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -270,7 +270,7 @@ GameObject:
   - component: {fileID: 1214916345190362717}
   m_Layer: 16
   m_Name: HeadSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -376,7 +376,7 @@ GameObject:
   - component: {fileID: 4442239694267728905}
   m_Layer: 16
   m_Name: UpperArmSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -482,7 +482,7 @@ GameObject:
   - component: {fileID: 5965999181023994078}
   m_Layer: 16
   m_Name: Researcher_Glasses
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -569,7 +569,7 @@ GameObject:
   - component: {fileID: 4122802450726802030}
   m_Layer: 16
   m_Name: LowerArmSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -677,7 +677,7 @@ GameObject:
   - component: {fileID: 1136074614925177204}
   m_Layer: 16
   m_Name: Researcher_LowerArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -829,7 +829,7 @@ GameObject:
   - component: {fileID: 6994810227930051285}
   m_Layer: 16
   m_Name: Researcher_Head
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -985,7 +985,7 @@ GameObject:
   - component: {fileID: 7081289020036281083}
   m_Layer: 16
   m_Name: Researcher_Body
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1219,7 +1219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88aa1d253016468e97bf33f4e00b2ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 15
+  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 10
   GENERIC_DAMAGE_MULTIPLIER: 1
   MAX_HEALTH: 1
   HEALTH_INJURY_STEP: 3
@@ -1272,7 +1272,7 @@ GameObject:
   - component: {fileID: 4995933158231559580}
   m_Layer: 16
   m_Name: Researcher_Hand
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1475,7 +1475,7 @@ GameObject:
   - component: {fileID: 2381685320147545724}
   m_Layer: 16
   m_Name: HandSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1583,7 +1583,7 @@ GameObject:
   - component: {fileID: 5532694273752647003}
   m_Layer: 16
   m_Name: Researcher_LowerArm1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1732,7 +1732,7 @@ GameObject:
   - component: {fileID: 8979760513290946611}
   m_Layer: 16
   m_Name: Researcher_Coat
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1821,7 +1821,7 @@ GameObject:
   - component: {fileID: 2659352164299692966}
   m_Layer: 16
   m_Name: Researcher_Foot1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1956,7 +1956,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &3273805132208121424
 GameObject:
   m_ObjectHideFlags: 0
@@ -1970,7 +1970,7 @@ GameObject:
   - component: {fileID: 4244070211227452553}
   m_Layer: 16
   m_Name: UpperLegSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2077,7 +2077,7 @@ GameObject:
   - component: {fileID: 5478059745613101876}
   m_Layer: 16
   m_Name: HandSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2183,7 +2183,7 @@ GameObject:
   - component: {fileID: 2180370262606701360}
   m_Layer: 16
   m_Name: UpperLegSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2291,7 +2291,7 @@ GameObject:
   - component: {fileID: 9173204120204123683}
   m_Layer: 0
   m_Name: GroundTrigger
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2444,7 +2444,7 @@ GameObject:
   - component: {fileID: 367498971622839502}
   m_Layer: 0
   m_Name: FloorTrigger
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2598,7 +2598,7 @@ GameObject:
   - component: {fileID: 6438747798678244141}
   m_Layer: 16
   m_Name: Researcher_LowerLeg1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2734,7 +2734,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &4213550577381829313
 GameObject:
   m_ObjectHideFlags: 0
@@ -2751,7 +2751,7 @@ GameObject:
   - component: {fileID: 1306473991999228967}
   m_Layer: 16
   m_Name: Researcher_Hand1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2954,7 +2954,7 @@ GameObject:
   - component: {fileID: 7291693191560988802}
   m_Layer: 16
   m_Name: UpperArmSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3063,7 +3063,7 @@ GameObject:
   - component: {fileID: 8916800050283655679}
   m_Layer: 16
   m_Name: Researcher_UpperArm1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3213,7 +3213,7 @@ GameObject:
   - component: {fileID: 9220529020336618022}
   m_Layer: 16
   m_Name: LowerLegSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3321,7 +3321,7 @@ GameObject:
   - component: {fileID: 2998639486558368811}
   m_Layer: 16
   m_Name: Researcher_UpperArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3473,7 +3473,7 @@ GameObject:
   - component: {fileID: 8968554937691784051}
   m_Layer: 16
   m_Name: Researcher_LowerLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3609,7 +3609,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &5359389578096190884
 GameObject:
   m_ObjectHideFlags: 0
@@ -3625,7 +3625,7 @@ GameObject:
   - component: {fileID: 5708911210832550239}
   m_Layer: 16
   m_Name: Researcher_UpperLeg1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3761,7 +3761,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &5415446745216542700
 GameObject:
   m_ObjectHideFlags: 0
@@ -3777,7 +3777,7 @@ GameObject:
   - component: {fileID: 3806845713714933733}
   m_Layer: 16
   m_Name: Researcher_UpperLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3791,7 +3791,7 @@ Transform:
   m_GameObject: {fileID: 5415446745216542700}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.2212, z: 0}
+  m_LocalPosition: {x: 0, y: -1.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3913,7 +3913,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2112
 --- !u!1 &6023608221996756757
 GameObject:
   m_ObjectHideFlags: 0
@@ -3929,7 +3929,7 @@ GameObject:
   - component: {fileID: 1272953204898665585}
   m_Layer: 16
   m_Name: Researcher 1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4077,7 +4077,7 @@ MonoBehaviour:
   anim: {fileID: 3838413767441350106}
   rb: {fileID: 2254837327425858409}
   speed: 200
-  flipYForce: 0.5
+  flipYForce: -0.1
   activeRadius: 5
   radiusLayerMask:
     serializedVersion: 2
@@ -4102,7 +4102,7 @@ GameObject:
   - component: {fileID: 7523603824079918829}
   m_Layer: 0
   m_Name: WallTrigger
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4254,7 +4254,7 @@ GameObject:
   - component: {fileID: 8600534445142755574}
   m_Layer: 16
   m_Name: LowerArmSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4360,7 +4360,7 @@ GameObject:
   - component: {fileID: 6423041337978766461}
   m_Layer: 16
   m_Name: TorsoSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4467,7 +4467,7 @@ GameObject:
   - component: {fileID: 4920210570092014153}
   m_Layer: 0
   m_Name: InteractableTrigger
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4619,7 +4619,7 @@ GameObject:
   - component: {fileID: 8812835160226348032}
   m_Layer: 16
   m_Name: FootSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4725,7 +4725,7 @@ GameObject:
   - component: {fileID: 3662752641308593946}
   m_Layer: 16
   m_Name: FootSprite
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
