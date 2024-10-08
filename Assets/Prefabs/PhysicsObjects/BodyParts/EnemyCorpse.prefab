@@ -28,15 +28,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 60498442455823881}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.015625, y: 0.109375, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0.074, y: 0.18, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1736071512586901757}
   - {fileID: 9195253289762314820}
   m_Father: {fileID: 2016609505365501061}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!61 &3173537250636233638
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -126,7 +126,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.07727814}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.18665314}
+  m_ConnectedAnchor: {x: -0.0032781512, y: 0.18}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -594,7 +594,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.0046463013, y: 0.09329224}
-  m_ConnectedAnchor: {x: -0.0046463013, y: -0.12545776}
+  m_ConnectedAnchor: {x: -0.004646276, y: -0.12545773}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -739,6 +739,7 @@ GameObject:
   - component: {fileID: 8699529821844288726}
   - component: {fileID: 9198259451531529904}
   - component: {fileID: 3998472108934933391}
+  - component: {fileID: 8236705683691975680}
   m_Layer: 3
   m_Name: Head
   m_TagString: Enemy
@@ -877,6 +878,25 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!255 &8236705683691975680
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3318880713599744844}
+  m_Enabled: 0
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: -0.12}
+  m_ConnectedAnchor: {x: 0, y: 0.255}
+  m_DampingRatio: 0
+  m_Frequency: 0
 --- !u!1 &3417857868190230582
 GameObject:
   m_ObjectHideFlags: 0
@@ -1253,8 +1273,6 @@ GameObject:
   - component: {fileID: 3042895947563901788}
   - component: {fileID: 8044885649778363821}
   - component: {fileID: 838898645869596852}
-  - component: {fileID: 7752966605373962999}
-  - component: {fileID: 6711501529921726645}
   m_Layer: 3
   m_Name: EnemyCorpse
   m_TagString: Enemy
@@ -1270,7 +1288,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4259244433939863624}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1461,37 +1479,6 @@ MonoBehaviour:
   - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
   - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
   BLOOD_SPLAT_SPREAD_DISTANCE: 0.5
---- !u!114 &7752966605373962999
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4259244433939863624}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c2f12eef94794474880554185f12e14b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!255 &6711501529921726645
-FixedJoint2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4259244433939863624}
-  m_Enabled: 0
-  serializedVersion: 4
-  m_EnableCollision: 0
-  m_ConnectedRigidBody: {fileID: 0}
-  m_BreakForce: Infinity
-  m_BreakTorque: Infinity
-  m_BreakAction: 3
-  m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: 0.27}
-  m_ConnectedAnchor: {x: -0.5, y: -1.561}
-  m_DampingRatio: 0
-  m_Frequency: 0
 --- !u!1 &4493942660143532755
 GameObject:
   m_ObjectHideFlags: 0
@@ -2019,6 +2006,7 @@ GameObject:
   - component: {fileID: 4350667073113404426}
   - component: {fileID: 9105441898468769576}
   - component: {fileID: 4615337721928109275}
+  - component: {fileID: 3304345544369083340}
   m_Layer: 3
   m_Name: BackHand
   m_TagString: Enemy
@@ -2131,7 +2119,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.0035915375, y: 0.042755127}
-  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789488}
+  m_ConnectedAnchor: {x: 0.019216541, y: -0.097894914}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2157,6 +2145,25 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!255 &3304345544369083340
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5728705954085866650}
+  m_Enabled: 0
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0.03}
+  m_ConnectedAnchor: {x: 0.41722, y: 0.09783755}
+  m_DampingRatio: 0
+  m_Frequency: 0
 --- !u!1 &5941178675998986224
 GameObject:
   m_ObjectHideFlags: 0
@@ -2495,7 +2502,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: -0.0037670135, y: 0.05962372}
-  m_ConnectedAnchor: {x: -0.0037670135, y: -0.15912628}
+  m_ConnectedAnchor: {x: -0.0037670103, y: -0.1591263}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3271,15 +3278,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8560716904866553602}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.015625, y: 0.140625, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.60876137, w: 0.7933534}
+  m_LocalPosition: {x: 0.095, y: 0.168, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1034996745203636392}
   - {fileID: 7099725760866344466}
   m_Father: {fileID: 2016609505365501061}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 75}
 --- !u!61 &7433316737515080024
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3369,7 +3376,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.006134033, y: 0.10551453}
-  m_ConnectedAnchor: {x: -0.009490967, y: 0.24613953}
+  m_ConnectedAnchor: {x: -0.0053315833, y: 0.20123419}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3560,6 +3567,7 @@ GameObject:
   - component: {fileID: 1569587842359682478}
   - component: {fileID: 5998949234970471907}
   - component: {fileID: 8630441577927033888}
+  - component: {fileID: 3739413319930588788}
   m_Layer: 3
   m_Name: FrontHand
   m_TagString: Enemy
@@ -3672,7 +3680,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.005722046, y: 0.044792175}
-  m_ConnectedAnchor: {x: 0.021347046, y: -0.095832825}
+  m_ConnectedAnchor: {x: 0.021347037, y: -0.0958328}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3698,3 +3706,22 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!255 &3739413319930588788
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9046925155932286799}
+  m_Enabled: 0
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0.03}
+  m_ConnectedAnchor: {x: 0.40337503, y: 0.19562504}
+  m_DampingRatio: 0
+  m_Frequency: 0
