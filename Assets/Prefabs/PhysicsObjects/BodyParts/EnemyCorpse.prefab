@@ -1273,6 +1273,8 @@ GameObject:
   - component: {fileID: 3042895947563901788}
   - component: {fileID: 8044885649778363821}
   - component: {fileID: 838898645869596852}
+  - component: {fileID: 2123931468996191688}
+  - component: {fileID: 3360061052329524053}
   m_Layer: 3
   m_Name: EnemyCorpse
   m_TagString: Enemy
@@ -1479,6 +1481,37 @@ MonoBehaviour:
   - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
   - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
   BLOOD_SPLAT_SPREAD_DISTANCE: 0.5
+--- !u!114 &2123931468996191688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4259244433939863624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2f12eef94794474880554185f12e14b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!255 &3360061052329524053
+FixedJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4259244433939863624}
+  m_Enabled: 0
+  serializedVersion: 4
+  m_EnableCollision: 0
+  m_ConnectedRigidBody: {fileID: 0}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: 0}
+  m_DampingRatio: 0
+  m_Frequency: 0
 --- !u!1 &4493942660143532755
 GameObject:
   m_ObjectHideFlags: 0

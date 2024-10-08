@@ -3927,6 +3927,7 @@ GameObject:
   - component: {fileID: 2024316800297832961}
   - component: {fileID: 3838413767441350106}
   - component: {fileID: 1272953204898665585}
+  - component: {fileID: 7693930544012006488}
   m_Layer: 16
   m_Name: Researcher 1
   m_TagString: Enemy
@@ -4088,6 +4089,18 @@ MonoBehaviour:
   interactableTrigger: {fileID: 4920210570092014153}
   shouldMove: 0
   activeCD: 1
+--- !u!114 &7693930544012006488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6023608221996756757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e753afc7434986a4bb919918eb519ad0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &6143538209996810555
 GameObject:
   m_ObjectHideFlags: 0
