@@ -322,12 +322,8 @@ namespace Player
 
             float angle = Vector2.Angle(_inputReader.SwingForceDirection, axisVector);
 
-
-            //Not sure about this if statement
-            //Debug.Log(angle);
-            if (angle > _statManager.ExtensionRetractionZone / 2 && angle < (180 - _statManager.ExtensionRetractionZone))
+            if (angle > _statManager.ExtensionRetractionZone / 2 && angle < (180 - (_statManager.ExtensionRetractionZone/2)))
             {
-                //We are not in the allowed zone for retraction/extension
                 return;
             }
 
@@ -335,10 +331,10 @@ namespace Player
             {
                 float minDist = _distanceJoint.distance;
                 Vector2 dir = (_connectionPoint.position - transform.position).normalized;
-                _appliedForce += dir * Physics2D.gravity.magnitude * _statManager.PlayerMass * _rb.gravityScale;
+                _appliedForce += Vector2.Dot(dir, Vector2.up) * Vector2.up * Physics2D.gravity.magnitude * _statManager.PlayerMass * _rb.gravityScale;
                 _appliedForce += dir * forceScaler * _statManager.PlayerMass * _statManager.ExtensionRetractionSpeed;
 
-                _distanceJoint.distance = Mathf.Clamp(Vector2.Distance(transform.position, _connectionPoint.position), 0, minDist);
+                _distanceJoint.distance = Mathf.Clamp(Vector2.Distance(transform.TransformPoint(_distanceJoint.anchor), _connectionPoint.position), 0, minDist);
             }
             else
             {

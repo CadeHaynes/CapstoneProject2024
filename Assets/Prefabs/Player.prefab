@@ -8158,7 +8158,7 @@ DistanceJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0.625, y: 0.25}
+  m_Anchor: {x: 0.16956595, y: 0.07045394}
   m_ConnectedAnchor: {x: 0.625, y: 0.25}
   m_AutoConfigureDistance: 0
   m_Distance: 0.005
