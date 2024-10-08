@@ -179,6 +179,7 @@ MonoBehaviour:
   minSpeed: 4
   minSeverity: 0
   explosion: {fileID: 2402278961990260656, guid: 744de4781e54445449502f8b80341bd4, type: 3}
+  residualMark: {fileID: 1544235382390877804, guid: 6ea17341bfaf3494fb0fd86092749dfb, type: 3}
 --- !u!247 &3546601138015697789
 ConstantForce2D:
   m_ObjectHideFlags: 0

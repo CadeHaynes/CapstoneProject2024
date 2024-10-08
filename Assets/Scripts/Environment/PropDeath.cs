@@ -11,6 +11,7 @@ namespace Environment
         [SerializeField] float minSpeed;
         [SerializeField] float minSeverity;
         [SerializeField] GameObject explosion;
+        [SerializeField] GameObject residualMark;
 
         bool isDead = false;
 
@@ -46,6 +47,11 @@ namespace Environment
                     gameObject.SetActive(false);
 
                     isDead = true;
+
+                    if (residualMark != null)
+                    {
+                        Instantiate(residualMark, transform.position, Quaternion.identity);
+                    }
                 }
             }
         }
