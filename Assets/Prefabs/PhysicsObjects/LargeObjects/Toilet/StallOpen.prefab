@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -3711907613816014557}
   - component: {fileID: 3141841251188794129}
   - component: {fileID: 4068726843537790409}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: StallOpen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
