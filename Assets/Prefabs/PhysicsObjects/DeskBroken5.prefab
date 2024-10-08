@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2393935489981042055}
   - component: {fileID: 3445601950146549436}
   - component: {fileID: 3820071402191394017}
+  - component: {fileID: 1247611338239546467}
   m_Layer: 12
   m_Name: DeskBroken5
   m_TagString: Untagged
@@ -170,3 +171,56 @@ PolygonCollider2D:
       - {x: 0.34217453, y: 0.018395424}
       - {x: 0.6328125, y: 0.34924793}
   m_UseDelaunayMesh: 0
+--- !u!114 &1247611338239546467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4166738462189880649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 0000000023fdb36c01f0bdbd878b3add75500dc4754fae6f
+  m_ShapePath:
+  - {x: -0.6328125, y: -0.375, z: 0}
+  - {x: -0.6328125, y: 0.375, z: 0}
+  - {x: 0.6328125, y: 0.375, z: 0}
+  - {x: 0.6328125, y: -0.375, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 3820071402191394017}
+  m_ShadowShape2DProvider:
+    rid: 143168691653836872
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0.005050659, y: 0.02003479, z: 0}
+      m_Extent: {x: 0.5626221, y: 0.3234253, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.03
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.03
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.03
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 3820071402191394017}
+  references:
+    version: 2
+    RefIds:
+    - rid: 143168691653836872
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 

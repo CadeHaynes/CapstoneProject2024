@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8049369775193495797}
   - component: {fileID: 1197782761742245653}
   - component: {fileID: 1734074526806532959}
+  - component: {fileID: 2421427243758873501}
   m_Layer: 12
   m_Name: DeskBroken7
   m_TagString: Untagged
@@ -172,3 +173,56 @@ PolygonCollider2D:
       - {x: -1.0907211, y: -0.27012253}
       - {x: 0.79305077, y: -0.2706108}
   m_UseDelaunayMesh: 0
+--- !u!114 &2421427243758873501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7888674928190688406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 5
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 0000000023fdb36c01f0bdbd878b3add75500dc4754fae6f
+  m_ShapePath:
+  - {x: -1.2807617, y: -0.81288147, z: 0}
+  - {x: -1.2807617, y: 0.81288147, z: 0}
+  - {x: 1.2807617, y: 0.81288147, z: 0}
+  - {x: 1.2807617, y: -0.81288147, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 1734074526806532959}
+  m_ShadowShape2DProvider:
+    rid: 143168691653836870
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: -0.12644196, y: 0.04347992, z: 0}
+      m_Extent: {x: 0.9503555, y: 0.23409271, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.08
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0.08
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.08
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 1734074526806532959}
+  references:
+    version: 2
+    RefIds:
+    - rid: 143168691653836870
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
