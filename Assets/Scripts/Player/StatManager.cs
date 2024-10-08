@@ -37,6 +37,7 @@ namespace Player
         [SerializeField] private float _maximumThrowForce;
         [SerializeField] private float _lockedInStrength;
         [SerializeField] private float _slowDownRate;
+        [SerializeField] private float _distanceBeforeBreak;
 
         [Header("Lock Settings")]
         [SerializeField] private LayerMask _stabiliserConnectionLayers;
@@ -81,6 +82,7 @@ namespace Player
         public float MaximumThrowForce { get { return _maximumThrowForce; } }
         public float LockedInStrength { get { return _lockedInStrength; } }
         public float SlowDownRate { get { return _slowDownRate; } }
+        public float BreakDistance {  get { return _distanceBeforeBreak; } }
 
         public LayerMask StabiliserConnectionLayers { get { return _stabiliserConnectionLayers; } }
         public float MinimumFrequency { get { return _minimumFrequency; } }

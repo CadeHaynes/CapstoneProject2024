@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 6366713630014741456}
   m_Layer: 3
   m_Name: FrontFoot
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -166,7 +166,7 @@ GameObject:
   - component: {fileID: 7334242069618171036}
   m_Layer: 3
   m_Name: FrontLowerLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -318,7 +318,7 @@ GameObject:
   - component: {fileID: 57588233878127382}
   m_Layer: 3
   m_Name: FrontHand
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -996,7 +996,7 @@ GameObject:
   - component: {fileID: 5330951488309129691}
   m_Layer: 3
   m_Name: BackFoot
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1249,9 +1249,10 @@ GameObject:
   - component: {fileID: 4341529536776981604}
   - component: {fileID: 1959858934228390106}
   - component: {fileID: 3160982208841739697}
+  - component: {fileID: 1976788743092737466}
   m_Layer: 3
   m_Name: Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1374,6 +1375,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreTracker: {fileID: 0}
   scorePos: {fileID: 4513350774711114049}
+--- !u!114 &1976788743092737466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3080802848762483049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e753afc7434986a4bb919918eb519ad0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bodyParts:
+  - {fileID: 1121755551411133980}
+  - {fileID: 4173174632429471422}
+  - {fileID: 1171912446738818824}
+  - {fileID: 8283882232462459261}
+  - {fileID: 7456211949858023307}
+  - {fileID: 5522444872868364042}
+  - {fileID: 4402187198192816680}
+  - {fileID: 2311645608709157925}
+  - {fileID: 4076359962035503898}
+  - {fileID: 1861371846921967074}
+  - {fileID: 5293654997098769611}
+  - {fileID: 4303102780352872052}
+  - {fileID: 1777767852485249990}
 --- !u!1 &3182468428569149868
 GameObject:
   m_ObjectHideFlags: 0
@@ -1389,7 +1416,7 @@ GameObject:
   - component: {fileID: 4034355019472124775}
   m_Layer: 3
   m_Name: Head
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1540,7 +1567,7 @@ GameObject:
   - component: {fileID: 9056482965529221614}
   m_Layer: 3
   m_Name: FrontLowerArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1692,7 +1719,7 @@ GameObject:
   - component: {fileID: 7867724647294701833}
   m_Layer: 3
   m_Name: BackLowerLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2163,7 +2190,7 @@ GameObject:
   - component: {fileID: 2142871138523788922}
   m_Layer: 3
   m_Name: BackUpperLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2315,7 +2342,7 @@ GameObject:
   - component: {fileID: 5425536627064916137}
   m_Layer: 3
   m_Name: BackHand
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2425,7 +2452,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.0035915375, y: 0.042755127}
-  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789276}
+  m_ConnectedAnchor: {x: 0.019216537, y: -0.09789491}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2573,7 +2600,7 @@ GameObject:
   - component: {fileID: 7331961452354612976}
   m_Layer: 3
   m_Name: BackUpperArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2832,7 +2859,7 @@ GameObject:
   - component: {fileID: 5212398689618174436}
   m_Layer: 3
   m_Name: FrontUpperArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3303,7 +3330,7 @@ GameObject:
   - component: {fileID: 5449447152167853251}
   m_Layer: 3
   m_Name: BackLowerArm
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3455,7 +3482,7 @@ GameObject:
   - component: {fileID: 653438257532930420}
   m_Layer: 3
   m_Name: FrontUpperLeg
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

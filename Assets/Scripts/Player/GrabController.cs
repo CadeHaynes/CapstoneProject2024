@@ -200,6 +200,11 @@ namespace Player
                     ApplyMovementForce();
                     ManageHeldGun();
                     _forceIndicator.UpdatePosition(_inputReader.GrabAimDirection);
+
+                    if (Vector2.Distance(transform.position, _connectedObject.transform.position) > _statManager.BreakDistance)
+                    {
+                        DeactivateHook();
+                    }
                 }
             }
         }
@@ -317,6 +322,8 @@ namespace Player
                 }
             }
 
+            velocity += _rb.velocity;
+
             _connectedRB.velocity = velocity;
         }
 
@@ -325,13 +332,28 @@ namespace Player
          */
         private void LaunchObject()
         {
-            float massDifference = _playerState.Locked ? _statManager.LockedInStrength * _connectedMass : _statManager.PlayerMass - _connectedMass;
+            _connectedMass = _connectedObject.tag == "Enemy" ? GetRagdollMass() : _connectedRB.mass;
 
             float forceScaler = Mathf.Clamp(_inputReader.GrabForceDirection.magnitude, 0, 1);
 
             Vector2 appliedForce = forceScaler * _inputReader.GrabAimDirection * _statManager.MaximumThrowForce * _connectedMass;
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
+        }
+
+        private float GetRagdollMass()
+        {
+            RagdollMass mass = null;
+
+            Transform parent = _connectedObject.transform;
+
+            while (mass == null)
+            {
+                mass = parent.GetComponent<RagdollMass>();
+                parent = parent.parent;
+            }
+
+            return mass.Mass;
         }
 
         /*
