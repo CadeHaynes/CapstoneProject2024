@@ -325,7 +325,7 @@ MonoBehaviour:
   _camera: {fileID: 705421368}
   _cameraEndPosition: {x: 1.25, y: -5.14, z: -10}
   _cameraEndSize: 1.45
-  BUTTON_PROMPT_TIMER: 1
+  BUTTON_PROMPT_TIMER: 3
   _startSceneName: DemoScene
 --- !u!1 &597791804
 GameObject:

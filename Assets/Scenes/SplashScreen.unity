@@ -8889,7 +8889,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   fade: {fileID: 1051342674}
   fadeSpeed: 10
-  demoSceneName: DemoScene
+  demoSceneName: ComicScene
 --- !u!1 &1686997740
 GameObject:
   m_ObjectHideFlags: 0

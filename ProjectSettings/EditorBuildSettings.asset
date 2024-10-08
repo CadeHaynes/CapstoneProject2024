@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SplashScreen.unity
     guid: eb7acefac4e619246b5121fcd447fc53
   - enabled: 1
+    path: Assets/Scenes/ComicScene.unity
+    guid: c1596a9a8e0964c00a9aa53c379ee52b
+  - enabled: 1
     path: Assets/Scenes/DemoScene.unity
     guid: 48f52973fc2afa84aae0c2d3c0a0936d
   m_configObjects: {}
