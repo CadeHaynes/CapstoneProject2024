@@ -7901,10 +7901,10 @@ MonoBehaviour:
   _grabCrosshairDistance: 1
   _validSwingConnectionLayers:
     serializedVersion: 2
-    m_Bits: 33024
+    m_Bits: 295168
   _detectableSwingLayers:
     serializedVersion: 2
-    m_Bits: 33024
+    m_Bits: 295168
   _maximumSwingReach: 15
   _maximumSwingForce: 12
   _extensionRetractionZone: 50
@@ -7924,7 +7924,7 @@ MonoBehaviour:
   _slowDownRate: 12.5
   _stabiliserConnectionLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 262400
   _minimumFrequency: 2
   _maximumFrequency: 5
   _frequencyRateOfChange: 10
