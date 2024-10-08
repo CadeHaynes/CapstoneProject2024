@@ -4,23 +4,25 @@ using UnityEngine;
 
 public class RagdollMass : MonoBehaviour
 {
-    [SerializeField] private List<Rigidbody2D> _bodyParts;
+    private Rigidbody2D[] _bodyParts;
 
     private float _mass;
 
     private void Start()
     {
-        _mass = 0.0f;
         CalculateMass();
     }
 
-    private void CalculateMass()
+    public float CalculateMass()
     {
+        _bodyParts = GetComponentsInChildren<Rigidbody2D>();
+
+        _mass = 0;
         foreach (var part in _bodyParts)
         {
             _mass += part.mass;
         }
-    }
 
-    public float Mass { get { return _mass; } }
+        return _mass;
+    }
 }
