@@ -12,9 +12,6 @@ public class CombatRoom : MonoBehaviour
 {
     [SerializeField] private List<BaseRagdollBalance> _enemies;
 
-    [SerializeField] private bool _endGameOnComplete;
-    [SerializeField] private ScoreTracker _scoreTracker;
-
     private Animator _anim;
     private BoxCollider2D _col;
 
@@ -32,11 +29,6 @@ public class CombatRoom : MonoBehaviour
             {
                 _anim.SetBool("Open", true);
                 _col.enabled = false;
-                if (_endGameOnComplete)
-                {
-                    PlayerPrefs.SetFloat("lastScore", _scoreTracker.Score);
-                    SceneManager.LoadScene("SplashScreen");
-                }
             }
         }
     }

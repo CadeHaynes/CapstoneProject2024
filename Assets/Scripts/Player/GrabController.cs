@@ -265,6 +265,9 @@ namespace Player
                 {
                     _connectedCF = hit.collider.AddComponent<ConstantForce2D>();
                 }
+
+                _connectedMass = _connectedObject.tag == "Enemy" ? GetRagdollMass() : _connectedRB.mass;
+                _connectedCF.force = Vector2.up * -Physics2D.gravity * _connectedRB.gravityScale * _connectedMass;
                 
                 _playerState.Grabbing = true;
                 _playerState.GrabTentacleState = TentacleState.Awaiting;
@@ -315,6 +318,7 @@ namespace Player
                 if (slowDownVelocity.magnitude > velocity.magnitude)
                 {
                     velocity = Vector2.zero;
+                    _connectedRB.velocity = Vector2.zero;
                 }
                 else
                 {
@@ -325,6 +329,8 @@ namespace Player
             velocity += _rb.velocity;
 
             _connectedRB.velocity = velocity;
+
+            _connectedCF.force = Vector2.up * -Physics2D.gravity * _connectedRB.gravityScale * _connectedMass;
         }
 
         /*
@@ -339,6 +345,7 @@ namespace Player
             Vector2 appliedForce = forceScaler * _inputReader.GrabAimDirection * _statManager.MaximumThrowForce * _connectedMass;
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
+            _connectedCF.force = Vector2.zero;
         }
 
         private float GetRagdollMass()
@@ -349,11 +356,16 @@ namespace Player
 
             while (mass == null)
             {
+                if (parent == null)
+                {
+                    return _connectedRB.mass;
+                }
+
                 mass = parent.GetComponent<RagdollMass>();
                 parent = parent.parent;
             }
 
-            return mass.Mass;
+            return mass.CalculateMass();
         }
 
         /*
