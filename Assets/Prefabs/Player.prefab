@@ -234,7 +234,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
+  m_ConnectedAnchor: {x: -0.015624987, y: 0.21874996}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -422,7 +422,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: -0}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!114 &4442824728880528243
@@ -801,7 +801,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.17187488}
+  m_ConnectedAnchor: {x: -0.000000007512893, y: -0.17187496}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1341,7 +1341,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.12499988}
+  m_ConnectedAnchor: {x: -0.000000005463922, y: -0.12499997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1529,7 +1529,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
+  m_ConnectedAnchor: {x: -0.015624985, y: 0.24999994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2013,7 +2013,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: 0, y: -0.12499988}
+  m_ConnectedAnchor: {x: -0.000000005463922, y: -0.12499997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7569,7 +7569,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: 0, y: -0.16875005}
+  m_ConnectedAnchor: {x: -0.0000000073761615, y: -0.1687469}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7758,7 +7758,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0, y: 0.28125}
+  m_ConnectedAnchor: {x: 0.0000000122938255, y: 0.28124994}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -8644,7 +8644,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: 0, y: -0.15625}
+  m_ConnectedAnchor: {x: -0.000000006829903, y: -0.15624997}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -9046,7 +9046,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: 0, y: -0.20312488}
+  m_ConnectedAnchor: {x: -0.000000008878874, y: -0.20312496}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -9623,6 +9623,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4e80cd31788eab54a8005995b217dfa1, type: 2}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.b
       value: 0.7264151
       objectReference: {fileID: 0}
@@ -9721,7 +9725,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].value
-      value: 0.21795498
+      value: 0.3000778
       objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9800,6 +9804,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4e80cd31788eab54a8005995b217dfa1, type: 2}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.b
       value: 0.7264151
@@ -9893,6 +9901,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4e80cd31788eab54a8005995b217dfa1, type: 2}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.b
       value: 0.7264151
@@ -10049,6 +10061,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1964055153863267201}
     m_Modifications:
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4e80cd31788eab54a8005995b217dfa1, type: 2}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.b
       value: 0.7264151
       objectReference: {fileID: 0}
@@ -10142,16 +10158,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 1760207215989550201}
     m_Modifications:
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 828131bfe58b6404dbe53394789cbd29, type: 2}
+    - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.b
-      value: 0.31132078
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.g
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.key0.r
-      value: 0.21465474
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.colorGradient.m_ColorSpace
@@ -10159,7 +10179,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2680211780853059819, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].value
-      value: 0.21993579
+      value: 0.30205858
       objectReference: {fileID: 0}
     - target: {fileID: 4269442644370600766, guid: ce71eff9758f5e0468ca28e0562675cd, type: 3}
       propertyPath: m_LocalPosition.x
