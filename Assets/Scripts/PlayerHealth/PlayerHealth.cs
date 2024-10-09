@@ -31,8 +31,8 @@ namespace Health
 
 		protected override void _die()
 		{
-			_camera.CancelSlomo();
-			SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+			//There is no death
+			return;
 		}
 
 		protected override void _limbLossEffects()
