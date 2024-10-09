@@ -146,7 +146,7 @@ namespace Score
 
                 //Displays the current value of displayScore
                 text.text = "Score: " + (int)score;
-                print(score + ", " + bonusScore + ", IsIncrementing = " + isIncrementing);
+                //print(score + ", " + bonusScore + ", IsIncrementing = " + isIncrementing);
             }
         }
 
