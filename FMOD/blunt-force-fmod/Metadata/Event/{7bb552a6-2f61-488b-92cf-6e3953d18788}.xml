@@ -8,7 +8,7 @@
 			<value>Injury-1</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{5980618f-22ae-43cd-84ce-de67a39559f8}</destination>
@@ -162,6 +162,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{571e251d-1183-487e-a6f9-68f3addeeb46}">
 		<relationship name="effects">
+			<destination>{df757fd5-47a2-435c-9306-17c2e76794d9}</destination>
 			<destination>{e7fd148b-489d-45ce-ab4b-490fd29f6c16}</destination>
 		</relationship>
 	</object>
@@ -179,6 +180,20 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{942a9ba9-665d-48e1-bf88-93a912f2b75a}" />
+	<object class="SpatialiserEffect" id="{df757fd5-47a2-435c-9306-17c2e76794d9}">
+		<property name="distanceRolloffType">
+			<value>1</value>
+		</property>
+		<property name="maximumDistance">
+			<value>10</value>
+		</property>
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>40</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{e7fd148b-489d-45ce-ab4b-490fd29f6c16}" />
 	<object class="MixerBusFader" id="{3d7a2b63-bcbb-4675-8b4f-563362534c28}" />
 	<object class="MixerBusFader" id="{6ddf24be-e462-4c28-a866-1f29593f9847}" />

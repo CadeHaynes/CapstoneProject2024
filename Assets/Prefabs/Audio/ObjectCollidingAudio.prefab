@@ -44,3 +44,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 226b0e3c4d074b2428133014e3ec1b37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  objectType: 0
+  TestSound: 0
+  CanPlay: 0
+  SmallSounds:
+  - Guid:
+      Data1: -1321266795
+      Data2: 1132131946
+      Data3: -1981372540
+      Data4: 1232252576
+    Path: event:/Small-Item-Smash-1
+  MediumSounds:
+  - Guid:
+      Data1: -1836134181
+      Data2: 1193795514
+      Data3: 1217189782
+      Data4: -275873440
+    Path: event:/Med-Item-Smash-1
+  - Guid:
+      Data1: 1695411726
+      Data2: 1084571518
+      Data3: 1926563218
+      Data4: -2063978632
+    Path: event:/Med-Item-Smash-2
+  LargeSounds:
+  - Guid:
+      Data1: -1978150283
+      Data2: 1157172226
+      Data3: -200907897
+      Data4: 298016485
+    Path: event:/Large-Item-Smash-1

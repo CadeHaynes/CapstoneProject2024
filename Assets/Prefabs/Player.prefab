@@ -234,7 +234,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015624987, y: 0.21874996}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.21875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -422,7 +422,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: -0}
+  m_ConnectedAnchor: {x: 0, y: 0}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!114 &4442824728880528243
@@ -801,7 +801,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: -0.000000007512893, y: -0.17187496}
+  m_ConnectedAnchor: {x: 0, y: -0.171875}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1341,7 +1341,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: -0.000000005463922, y: -0.12499997}
+  m_ConnectedAnchor: {x: 0, y: -0.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1529,7 +1529,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.109375}
-  m_ConnectedAnchor: {x: -0.015624985, y: 0.24999994}
+  m_ConnectedAnchor: {x: -0.015625, y: 0.25}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2013,7 +2013,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.09375}
-  m_ConnectedAnchor: {x: -0.000000005463922, y: -0.12499997}
+  m_ConnectedAnchor: {x: 0, y: -0.125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7569,7 +7569,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.1125}
-  m_ConnectedAnchor: {x: -0.0000000073761615, y: -0.1687469}
+  m_ConnectedAnchor: {x: 0, y: -0.16874999}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7758,7 +7758,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: -0.09375}
-  m_ConnectedAnchor: {x: 0.0000000122938255, y: 0.28124994}
+  m_ConnectedAnchor: {x: 0, y: 0.28125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -7845,6 +7845,7 @@ GameObject:
   - component: {fileID: 7482138531313505484}
   - component: {fileID: 1324856757405558327}
   - component: {fileID: 8099811625319885349}
+  - component: {fileID: 1439973370205194429}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -8304,6 +8305,19 @@ MonoBehaviour:
   - {fileID: 8407512896009923857, guid: c5d063e91c11344db8e6a92bfb22c02c, type: 3}
   - {fileID: 435937051272839604, guid: 9a870d7cca41f4522aa2470448d26680, type: 3}
   BLOOD_SPLAT_SPREAD_DISTANCE: 0.5
+--- !u!114 &1439973370205194429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5438455995834431705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 5438455995834431705}
 --- !u!1 &5672122709867165778
 GameObject:
   m_ObjectHideFlags: 0
@@ -8644,7 +8658,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.125}
-  m_ConnectedAnchor: {x: -0.000000006829903, y: -0.15624997}
+  m_ConnectedAnchor: {x: 0, y: -0.15625}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -9046,7 +9060,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0.15625}
-  m_ConnectedAnchor: {x: -0.000000008878874, y: -0.20312496}
+  m_ConnectedAnchor: {x: 0, y: -0.203125}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

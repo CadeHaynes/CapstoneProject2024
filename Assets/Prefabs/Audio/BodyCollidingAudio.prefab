@@ -44,3 +44,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 699817bd61dbbb9438105690ac56a81e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  BaseCollisionSounds:
+  - Guid:
+      Data1: -169610962
+      Data2: 1141628073
+      Data3: -1370193768
+      Data4: -877731774
+    Path: event:/Body-Impact-1
+  - Guid:
+      Data1: -1971790586
+      Data2: 1076007269
+      Data3: -1152922233
+      Data4: 2087256964
+    Path: event:/Body-Impact-2
+  - Guid:
+      Data1: 1120946521
+      Data2: 1275701953
+      Data3: 1053169062
+      Data4: -2092753313
+    Path: event:/Body-Impact-3
+  ExtraCollisionSounds: []

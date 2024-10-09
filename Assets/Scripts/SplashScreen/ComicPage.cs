@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using UnityEngine.Playables;
+using FMODUnity;
 
 public class ComicPage : MonoBehaviour
 {
@@ -57,6 +58,7 @@ public class ComicPage : MonoBehaviour
 
 	private void startGame()
 	{
+		//RuntimeManager.MuteAllEvents(true);
 		SceneManager.LoadScene(_startSceneName);
 	}
 

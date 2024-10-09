@@ -19,20 +19,20 @@ public class ObjectCollidingAudio : MonoBehaviour
     {
         if (TestSound)
         {
-            SendSound();
+            SendSound(new Vector2(0,0));
             TestSound = false;
         }   
     }
 
-    void OnCollisionEnter2d()
+    void OnCollisionEnter2d(Collision2D collision)
     {
         if(CanPlay)
         {
-            SendSound();
+            SendSound(collision.relativeVelocity);
         }
     }
 
-    void SendSound()
+    void SendSound(Vector2 velocity)
     {
         ObjectType objType = objectType;
         switch (objType)

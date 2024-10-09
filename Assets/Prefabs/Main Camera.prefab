@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 3040166648257697110}
   - component: {fileID: 6880136149369592031}
   - component: {fileID: 2691163357293326751}
-  - component: {fileID: 1661207772151732154}
   - component: {fileID: 829772810162653878}
   - component: {fileID: 8200755092723091834}
   - component: {fileID: 7821604910403696976}
@@ -157,19 +156,6 @@ MonoBehaviour:
     mipBias: 0
     varianceClampScale: 0.9
     contrastAdaptiveSharpening: 0
---- !u!114 &1661207772151732154
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8268030526518073756}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  attenuationObject: {fileID: 5438455995834431705, guid: e03401e21f9f4ae42ae7d6b195025374, type: 3}
 --- !u!61 &829772810162653878
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -80,6 +80,7 @@ namespace Health
 					{
 						_bluntForceTimer = Time.time + _injuryBufferTimer;
 						_damageEnter(damage, hazard, collider);
+						gameObject.GetComponentInChildren<BodyCollidingAudio>().GetCollision(damage.Severity);
 					}
 					else
 					{

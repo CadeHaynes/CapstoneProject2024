@@ -5,15 +5,24 @@ using FMODUnity;
 
 public class BodyCollidingAudio : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+    //Audio Lists
+    [SerializeField] private EventReference[] BaseCollisionSounds, ExtraCollisionSounds;
 
-    // Update is called once per frame
-    void Update()
+    public void GetCollision(float severity)
     {
-        
+        if (severity < 2)
+        {
+            return;
+        }
+        if (severity <= 10)
+        {
+            AudioManager.instance.PlayOneShot(BaseCollisionSounds[Random.Range(0,BaseCollisionSounds.Length)], this.transform.position);
+            return;
+        }
+        if (severity > 10)
+        {
+            AudioManager.instance.PlayOneShot(BaseCollisionSounds[Random.Range(0,BaseCollisionSounds.Length)], this.transform.position);
+            return;
+        }
     }
 }

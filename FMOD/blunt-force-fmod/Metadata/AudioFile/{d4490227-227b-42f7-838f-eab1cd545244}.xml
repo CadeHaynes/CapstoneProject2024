@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.02.00">
-	<object class="AudioFile" id="{8c7a4051-8efa-4d32-a7c0-99c04dfb17ea}">
+	<object class="AudioFile" id="{d4490227-227b-42f7-838f-eab1cd545244}">
 		<property name="assetPath">
-			<value>BFE_Music_Main_Loop_WIP_3_011024.mp3</value>
+			<value>BFE_Music_Splash_Screen_Loop_1.0.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
@@ -14,7 +14,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>309.74400000000003</value>
+			<value>313.54839583333336</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{fdaeccfd-4354-4238-b8ce-eebafe91818b}</destination>

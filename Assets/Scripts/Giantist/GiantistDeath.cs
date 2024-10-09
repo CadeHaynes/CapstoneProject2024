@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 namespace Giantist
 {
@@ -11,6 +12,8 @@ namespace Giantist
         [SerializeField] private GameObject _bodyParts;
         [SerializeField] private Transform _spawnPoint;
         [SerializeField] private Transform _player;
+        [SerializeField] StudioEventEmitter Emitter;
+
         
         public void KillGiantist()
         {
@@ -30,6 +33,19 @@ namespace Giantist
 
             Camera.main.GetComponent<PlayerCamera>().ChangeTarget(_player, 5, 1, 1);
 
+            float volume;
+            Emitter.EventInstance.getVolume(out volume);
+            if (volume != 0f)
+            {
+                float i = 3;
+                while (i > 0)
+                {
+                    i -= Time.deltaTime;
+                    volume = i/3;
+                    Emitter.EventInstance.setVolume(volume);
+                }
+            }
+            Destroy(Emitter);
             Destroy(gameObject);
         }
     }

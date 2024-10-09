@@ -8,7 +8,7 @@
 			<value>Med-Item-Smash-2</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{5980618f-22ae-43cd-84ce-de67a39559f8}</destination>
@@ -67,9 +67,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{e123875a-6ff0-4693-8f56-08ec1123f287}">
-		<property name="volume">
-			<value>4.5</value>
-		</property>
 		<relationship name="effectChain">
 			<destination>{53cb2802-270d-4b53-a777-b178313b2eaf}</destination>
 		</relationship>
@@ -102,6 +99,7 @@
 	<object class="MixerBusPanner" id="{6f4b7af5-e312-4743-ab62-13724c6f885a}" />
 	<object class="MixerBusEffectChain" id="{53cb2802-270d-4b53-a777-b178313b2eaf}">
 		<relationship name="effects">
+			<destination>{cddab276-1e88-4f78-96f5-cdf786c265f0}</destination>
 			<destination>{fb658886-60b1-4ac4-804f-422aabf5891a}</destination>
 		</relationship>
 	</object>
@@ -115,6 +113,20 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{2f898f7b-6f0b-4ac8-99e2-e659a346eb79}" />
+	<object class="SpatialiserEffect" id="{cddab276-1e88-4f78-96f5-cdf786c265f0}">
+		<property name="distanceRolloffType">
+			<value>1</value>
+		</property>
+		<property name="maximumDistance">
+			<value>10</value>
+		</property>
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>40</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{fb658886-60b1-4ac4-804f-422aabf5891a}" />
 	<object class="AutomationPoint" id="{5279ebaa-f7f2-4aa5-812b-9d68a2fdff27}">
 		<property name="position">

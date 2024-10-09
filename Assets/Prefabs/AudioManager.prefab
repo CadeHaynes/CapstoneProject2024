@@ -60,10 +60,10 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1961162301
-      Data2: 1332455413
-      Data3: 1155106233
-      Data4: -595512796
+      Data1: -801803069
+      Data2: 1120575744
+      Data3: 1517462443
+      Data4: -1185945144
     Path: event:/Main-Theme
   Event: 
   PlayEvent: 1

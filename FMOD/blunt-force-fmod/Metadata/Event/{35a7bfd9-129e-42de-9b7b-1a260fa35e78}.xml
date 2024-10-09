@@ -8,7 +8,7 @@
 			<value>Gunshot</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{5980618f-22ae-43cd-84ce-de67a39559f8}</destination>
@@ -124,6 +124,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{2a4f1dbd-04b2-4a82-bcf2-7d5cc025359a}">
 		<relationship name="effects">
+			<destination>{c7b2ec18-f42c-416f-aa36-f54479dd7a79}</destination>
 			<destination>{4ab1305e-2841-498c-83a8-4970b0b0ceba}</destination>
 		</relationship>
 	</object>
@@ -143,6 +144,20 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{80607b00-3957-4509-852e-5b75e1b4e89b}" />
+	<object class="SpatialiserEffect" id="{c7b2ec18-f42c-416f-aa36-f54479dd7a79}">
+		<property name="distanceRolloffType">
+			<value>1</value>
+		</property>
+		<property name="maximumDistance">
+			<value>10</value>
+		</property>
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>40</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{4ab1305e-2841-498c-83a8-4970b0b0ceba}" />
 	<object class="AutomationPoint" id="{80057aff-be05-464f-bc7e-7ee6aa5902f9}">
 		<property name="position">
