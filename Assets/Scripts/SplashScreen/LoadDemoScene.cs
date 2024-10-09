@@ -7,9 +7,6 @@ using UnityEngine.UI;
 
 public class LoadDemoScene : MonoBehaviour
 {
-    [SerializeField] Image fade;
-    [SerializeField] private float fadeSpeed;
-
     [SerializeField] private string demoSceneName;
 
     private bool loadNextScene;
@@ -25,10 +22,6 @@ public class LoadDemoScene : MonoBehaviour
         if (loadNextScene)
         {
             SceneManager.LoadScene(demoSceneName);
-        }
-
-        if (fade.color.a >= 0.95)
-        {
         }
     }
 }
