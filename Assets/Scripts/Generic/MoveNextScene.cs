@@ -11,6 +11,9 @@ public class MoveNextScene : MonoBehaviour
 
     public void NextScene()
     {
+        _scoreTracker = GameObject.Find("ScoreDisplay").GetComponent<ScoreTracker>();
+
+
         SceneManager.LoadScene(nextScene, LoadSceneMode.Single);
 
         if (_scoreTracker != null)
