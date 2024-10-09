@@ -30,10 +30,10 @@ public class BeginChase : MonoBehaviour
             if (volume == 0f)
             {
                 float i = 0;
-                while (i < 2)
+                while (i < 5)
                 {
                     i += Time.deltaTime;
-                    volume = i/2;
+                    volume = i/5;
                     Emitter.EventInstance.setVolume(volume);
                 }
             }
