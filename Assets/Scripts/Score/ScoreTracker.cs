@@ -114,7 +114,7 @@ namespace Score
 
                         if (scoreStreakDisplay)
                         {
-                            scoreStreakDisplay.SetUp(1);
+                            scoreStreakDisplay.SetUp(1f);
                         }
                     }
                 }
@@ -134,16 +134,19 @@ namespace Score
                 }
                 else
                 {
+                    bonusScore = 0;
                     bonusText.text = "";
+                    score = finalScore;
                 }
 
                 if (!isIncrementing)
                 {
-                    score = finalScore;
+                    //score = finalScore;
                 }
 
                 //Displays the current value of displayScore
                 text.text = "Score: " + (int)score;
+                print(score + ", " + bonusScore + ", IsIncrementing = " + isIncrementing);
             }
         }
 
@@ -277,7 +280,7 @@ namespace Score
                 score += value;
                 bonusScore -= value;
 
-                if ((int)bonusScore == 0)
+                if ((int)bonusScore <= 0)
                 {
                     bonusScore = 0;
                     score = finalScore;

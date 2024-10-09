@@ -70,7 +70,7 @@ namespace Score
         //This is the SetUp function specifically for the Score streak - as it requires a float to display correctly
         public void SetUp(float mult)
         {
-            storedFloat = mult;
+            storedFloat = Mathf.Round(mult * 10f) * 0.1f;
             alive = true;
 
             foreach (GameObject digit in digits)

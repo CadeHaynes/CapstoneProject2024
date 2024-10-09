@@ -1219,7 +1219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88aa1d253016468e97bf33f4e00b2ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 10
+  GENERIC_DAMAGE_MINIMUM_MOMENTUM: 1
   GENERIC_DAMAGE_MULTIPLIER: 1
   MAX_HEALTH: 1
   HEALTH_INJURY_STEP: 3
@@ -3761,7 +3761,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 6464
 --- !u!1 &5415446745216542700
 GameObject:
   m_ObjectHideFlags: 0
@@ -3913,7 +3913,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 6464
 --- !u!1 &6023608221996756757
 GameObject:
   m_ObjectHideFlags: 0
