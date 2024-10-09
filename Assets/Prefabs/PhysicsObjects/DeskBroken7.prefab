@@ -101,7 +101,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 35
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -208,13 +208,13 @@ MonoBehaviour:
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: -0.12644196, y: 0.04347992, z: 0}
+      m_Center: {x: -0.12645721, y: 0.04347992, z: 0}
       m_Extent: {x: 0.9503555, y: 0.23409271, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.08
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.08
+    m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.08
   m_PreviousEdgeProcessing: 1

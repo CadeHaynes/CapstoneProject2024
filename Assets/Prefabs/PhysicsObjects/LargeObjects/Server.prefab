@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 3940916492282537136}
   - component: {fileID: 4337156585289476612}
   - component: {fileID: -3445574368126636987}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Server
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -215,7 +215,7 @@ MonoBehaviour:
     m_TrimEdge: 0.02
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.04
+    m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.02
   m_PreviousEdgeProcessing: 1
