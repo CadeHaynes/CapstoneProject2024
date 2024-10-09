@@ -104,7 +104,7 @@ namespace Enemy
                 }
 
                 muscle.bone.mass = 1;
-                muscle.bone.gravityScale = 4;
+                muscle.bone.gravityScale = 1;
 
                 if (muscle == muscles[muscles.Length - 1])
                 {

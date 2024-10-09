@@ -285,6 +285,8 @@ namespace Player
          */
         private void DeactivateHook()
         {
+            _connectedCF.force = Vector2.zero;
+
             if (_playerState.GrabTentacleState == TentacleState.Connected)
             {
                 LaunchObject();
@@ -330,7 +332,8 @@ namespace Player
 
             _connectedRB.velocity = velocity;
 
-            _connectedCF.force = Vector2.up * -Physics2D.gravity * _connectedRB.gravityScale * _connectedMass;
+            _connectedMass = _connectedObject.tag == "Enemy" ? GetRagdollMass() : _connectedRB.mass;
+            _connectedCF.force = Vector2.up * -Physics2D.gravity *  _connectedMass;
         }
 
         /*
@@ -345,7 +348,6 @@ namespace Player
             Vector2 appliedForce = forceScaler * _inputReader.GrabAimDirection * _statManager.MaximumThrowForce * _connectedMass;
 
             _connectedRB.AddForce(appliedForce, ForceMode2D.Impulse);
-            _connectedCF.force = Vector2.zero;
         }
 
         private float GetRagdollMass()

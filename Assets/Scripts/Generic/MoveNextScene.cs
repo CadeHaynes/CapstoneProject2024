@@ -12,6 +12,10 @@ public class MoveNextScene : MonoBehaviour
     public void NextScene()
     {
         SceneManager.LoadScene(nextScene, LoadSceneMode.Single);
-        PlayerPrefs.SetFloat("lastScore", _scoreTracker.Score);
+
+        if (_scoreTracker != null)
+        {
+            PlayerPrefs.SetFloat("lastScore", _scoreTracker.Score);
+        }
     }
 }

@@ -1,3 +1,4 @@
+using Enemy;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -20,7 +21,11 @@ public class RagdollMass : MonoBehaviour
         _mass = 0;
         foreach (var part in _bodyParts)
         {
-            _mass += part.mass;
+            if (part.GetComponent<GunFire>() != null)
+            {
+                continue;
+            }
+            _mass += part.mass * part.gravityScale;
         }
 
         return _mass;
