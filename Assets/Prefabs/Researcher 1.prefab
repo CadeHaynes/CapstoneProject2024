@@ -1026,6 +1026,7 @@ GameObject:
   - component: {fileID: 588041188186154351}
   - component: {fileID: 7081289020036281083}
   - component: {fileID: 3573718436442404390}
+  - component: {fileID: 7649076311793652394}
   m_Layer: 16
   m_Name: Researcher_Body
   m_TagString: Enemy
@@ -1314,6 +1315,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _layer: 16
+--- !u!114 &7649076311793652394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 588041188186154351}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 2103488
 --- !u!1 &1956648897900103799
 GameObject:
   m_ObjectHideFlags: 0
