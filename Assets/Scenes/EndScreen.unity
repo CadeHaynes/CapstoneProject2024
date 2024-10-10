@@ -10544,7 +10544,7 @@ MonoBehaviour:
   - 450000
   - 400000
   - 350000
-  - 300000
+  - 0
 --- !u!212 &2095648705
 SpriteRenderer:
   m_ObjectHideFlags: 0
