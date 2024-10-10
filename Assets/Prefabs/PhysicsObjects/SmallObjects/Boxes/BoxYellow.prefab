@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1839795080860475234}
   - component: {fileID: 7669397047567642241}
   - component: {fileID: 859073501143979231}
+  - component: {fileID: 6600791159645460720}
   m_Layer: 12
   m_Name: BoxYellow
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.32772046, y: 0.20272043}
   m_EdgeRadius: 0
+--- !u!114 &6600791159645460720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8374580754426147584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

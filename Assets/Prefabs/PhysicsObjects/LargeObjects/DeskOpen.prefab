@@ -14,7 +14,8 @@ GameObject:
   - component: {fileID: 7568475023226269861}
   - component: {fileID: 3138236492072123256}
   - component: {fileID: -8072764024047108058}
-  m_Layer: 0
+  - component: {fileID: 3708852835687580079}
+  m_Layer: 12
   m_Name: DeskOpen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -220,7 +221,7 @@ MonoBehaviour:
     m_TrimEdge: 0.03
     m_FlipX: 0
     m_FlipY: 0
-    m_InitialTrim: 0.04
+    m_InitialTrim: 0
   m_CastingOption: 1
   m_PreviousTrimEdge: 0.03
   m_PreviousEdgeProcessing: 1
@@ -232,3 +233,16 @@ MonoBehaviour:
     - rid: 2277412365919846613
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &3708852835687580079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2963542589493681975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

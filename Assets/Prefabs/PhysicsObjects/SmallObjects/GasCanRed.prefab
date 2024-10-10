@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3135093622334462157}
   - component: {fileID: 629990802524485302}
   - component: {fileID: 7418313193735012817}
+  - component: {fileID: 3833044005457840123}
   m_Layer: 12
   m_Name: GasCanRed
   m_TagString: Untagged
@@ -173,3 +174,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.26574707, y: 0.43593168}
   m_EdgeRadius: 0
+--- !u!114 &3833044005457840123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7599285681503810610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

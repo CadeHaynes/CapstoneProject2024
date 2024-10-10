@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6155810283349941521}
   - component: {fileID: 2179233461976935785}
   - component: {fileID: 2609573355254824225}
+  - component: {fileID: 3985567366922084754}
   m_Layer: 12
   m_Name: CaseRedClosed
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.98399734, y: 0.39212513}
   m_EdgeRadius: 0
+--- !u!114 &3985567366922084754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6662484057071238447}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

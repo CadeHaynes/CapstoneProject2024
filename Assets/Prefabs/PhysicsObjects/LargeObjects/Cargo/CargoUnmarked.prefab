@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1557108300809087323}
   - component: {fileID: 488165941095009847}
   - component: {fileID: 3342019951733855018}
+  - component: {fileID: 1515949563027599046}
   m_Layer: 12
   m_Name: CargoUnmarked
   m_TagString: Untagged
@@ -215,3 +216,16 @@ MonoBehaviour:
     - rid: 143168691653836883
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &1515949563027599046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823047188155638691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

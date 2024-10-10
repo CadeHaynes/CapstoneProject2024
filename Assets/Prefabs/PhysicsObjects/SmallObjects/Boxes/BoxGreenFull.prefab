@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7235703225304852921}
   - component: {fileID: -8445231074668939979}
   - component: {fileID: 3990083989751545442}
+  - component: {fileID: 598179748850563399}
   m_Layer: 12
   m_Name: BoxGreenFull
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: -0.1878138, y: -0.171875}
       - {x: 0.12639317, y: -0.17264056}
   m_UseDelaunayMesh: 0
+--- !u!114 &598179748850563399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8914222563589093276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

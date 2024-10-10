@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3851660410705088125}
   - component: {fileID: 3636117452737218610}
   - component: {fileID: 1127310763310283485}
+  - component: {fileID: -1449983657866956327}
   m_Layer: 12
   m_Name: FlaskPurple
   m_TagString: Untagged
@@ -174,3 +175,16 @@ PolygonCollider2D:
       - {x: 0.034034245, y: 0.1214297}
       - {x: 0.06323481, y: 0.15670943}
   m_UseDelaunayMesh: 0
+--- !u!114 &-1449983657866956327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8242028717578990325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

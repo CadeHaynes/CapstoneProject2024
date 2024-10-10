@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6298705004260800702}
   - component: {fileID: 3051692028333846045}
   - component: {fileID: 3186764033015075185}
+  - component: {fileID: 1502510780423359864}
   m_Layer: 3
   m_Name: FrontUpperArm
   m_TagString: Enemy
@@ -152,6 +153,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &1502510780423359864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60498442455823881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &644433318189890576
 GameObject:
   m_ObjectHideFlags: 0
@@ -481,6 +495,7 @@ GameObject:
   - component: {fileID: 486573701855315666}
   - component: {fileID: 6664173250463273946}
   - component: {fileID: 5765892398742771922}
+  - component: {fileID: 3382536953064095544}
   m_Layer: 3
   m_Name: FrontLowerArm
   m_TagString: Enemy
@@ -620,6 +635,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &3382536953064095544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2469853884254917299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &2493904292176828675
 GameObject:
   m_ObjectHideFlags: 0
@@ -740,6 +768,7 @@ GameObject:
   - component: {fileID: 9198259451531529904}
   - component: {fileID: 3998472108934933391}
   - component: {fileID: 8236705683691975680}
+  - component: {fileID: 8017091343586141995}
   m_Layer: 3
   m_Name: Head
   m_TagString: Enemy
@@ -897,6 +926,19 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: 0, y: 0.255}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &8017091343586141995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3318880713599744844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &3417857868190230582
 GameObject:
   m_ObjectHideFlags: 0
@@ -910,6 +952,7 @@ GameObject:
   - component: {fileID: 1693926788564741301}
   - component: {fileID: 1022171571596016116}
   - component: {fileID: 8626054660682920837}
+  - component: {fileID: 3058703583744921960}
   m_Layer: 3
   m_Name: FrontUpperLeg
   m_TagString: Enemy
@@ -1049,6 +1092,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &3058703583744921960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3417857868190230582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &3736529482614412554
 GameObject:
   m_ObjectHideFlags: 0
@@ -1275,6 +1331,7 @@ GameObject:
   - component: {fileID: 838898645869596852}
   - component: {fileID: 2123931468996191688}
   - component: {fileID: 3360061052329524053}
+  - component: {fileID: 615383364116508744}
   m_Layer: 3
   m_Name: EnemyCorpse
   m_TagString: Enemy
@@ -1512,6 +1569,19 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: 0, y: 0}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &615383364116508744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4259244433939863624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &4493942660143532755
 GameObject:
   m_ObjectHideFlags: 0
@@ -1525,6 +1595,7 @@ GameObject:
   - component: {fileID: 877398023410642436}
   - component: {fileID: 7954030787442693352}
   - component: {fileID: 532611709512326177}
+  - component: {fileID: 285008840168782664}
   m_Layer: 3
   m_Name: BackLowerLeg
   m_TagString: Enemy
@@ -1664,6 +1735,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &285008840168782664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4493942660143532755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &4649767161569328188
 GameObject:
   m_ObjectHideFlags: 0
@@ -1677,6 +1761,7 @@ GameObject:
   - component: {fileID: 3296759654639632816}
   - component: {fileID: 2105594761654023096}
   - component: {fileID: 1128746612362687060}
+  - component: {fileID: 7485146593821389154}
   m_Layer: 3
   m_Name: BackUpperLeg
   m_TagString: Enemy
@@ -1816,6 +1901,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &7485146593821389154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4649767161569328188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &5287059767193450281
 GameObject:
   m_ObjectHideFlags: 0
@@ -2040,6 +2138,7 @@ GameObject:
   - component: {fileID: 9105441898468769576}
   - component: {fileID: 4615337721928109275}
   - component: {fileID: 3304345544369083340}
+  - component: {fileID: 3959988565472975743}
   m_Layer: 3
   m_Name: BackHand
   m_TagString: Enemy
@@ -2197,6 +2296,19 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: 0.41722, y: 0.09783755}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &3959988565472975743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5728705954085866650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &5941178675998986224
 GameObject:
   m_ObjectHideFlags: 0
@@ -2422,6 +2534,7 @@ GameObject:
   - component: {fileID: 5981486271044716078}
   - component: {fileID: 1188491651973205245}
   - component: {fileID: 699259919164795999}
+  - component: {fileID: 2134034308382784970}
   m_Layer: 3
   m_Name: BackLowerArm
   m_TagString: Enemy
@@ -2561,6 +2674,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &2134034308382784970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6826465113049359332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &7428080758504246661
 GameObject:
   m_ObjectHideFlags: 0
@@ -2678,6 +2804,7 @@ GameObject:
   - component: {fileID: 7590042122261019145}
   - component: {fileID: 5138688707144468742}
   - component: {fileID: 8702393691992604439}
+  - component: {fileID: 7815277833065525395}
   m_Layer: 3
   m_Name: FrontFoot
   m_TagString: Enemy
@@ -2816,6 +2943,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &7815277833065525395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7649043497163523130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &7860571159963952169
 GameObject:
   m_ObjectHideFlags: 0
@@ -3145,6 +3285,7 @@ GameObject:
   - component: {fileID: 7289180664244328265}
   - component: {fileID: 3529430168375053049}
   - component: {fileID: 8249704661851177015}
+  - component: {fileID: 3198930408723848114}
   m_Layer: 3
   m_Name: BackFoot
   m_TagString: Enemy
@@ -3283,6 +3424,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &3198930408723848114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8411573987285792904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &8560716904866553602
 GameObject:
   m_ObjectHideFlags: 0
@@ -3296,6 +3450,7 @@ GameObject:
   - component: {fileID: 8687884023923045224}
   - component: {fileID: 7143888086851875560}
   - component: {fileID: 510338953589233450}
+  - component: {fileID: 5930173101514648070}
   m_Layer: 3
   m_Name: BackUpperArm
   m_TagString: Enemy
@@ -3435,6 +3590,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &5930173101514648070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8560716904866553602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &8999551784392603737
 GameObject:
   m_ObjectHideFlags: 0
@@ -3448,6 +3616,7 @@ GameObject:
   - component: {fileID: 8964765313290261345}
   - component: {fileID: 8658032780174922618}
   - component: {fileID: 5308441291016072885}
+  - component: {fileID: 9095200914460184395}
   m_Layer: 3
   m_Name: FrontLowerLeg
   m_TagString: Enemy
@@ -3587,6 +3756,19 @@ MonoBehaviour:
   _collidableLayers:
     serializedVersion: 2
     m_Bits: 6464
+--- !u!114 &9095200914460184395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8999551784392603737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3
 --- !u!1 &9046925155932286799
 GameObject:
   m_ObjectHideFlags: 0
@@ -3601,6 +3783,7 @@ GameObject:
   - component: {fileID: 5998949234970471907}
   - component: {fileID: 8630441577927033888}
   - component: {fileID: 3739413319930588788}
+  - component: {fileID: 1079256238629733117}
   m_Layer: 3
   m_Name: FrontHand
   m_TagString: Enemy
@@ -3758,3 +3941,16 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: 0.40337503, y: 0.19562504}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &1079256238629733117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9046925155932286799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 3

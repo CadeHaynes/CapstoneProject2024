@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7212376893091887387}
   - component: {fileID: 209808278543105529}
   - component: {fileID: 5846936025805206664}
+  - component: {fileID: 8219898758693685696}
   m_Layer: 12
   m_Name: WetFloorSignBlood
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: -0.20298004, y: -0.2490859}
       - {x: 0.18540573, y: -0.24790859}
   m_UseDelaunayMesh: 0
+--- !u!114 &8219898758693685696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827011027697704175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

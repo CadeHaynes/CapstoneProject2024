@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6383186320620524546}
   - component: {fileID: 1159758163221520496}
   - component: {fileID: 6150943937333009473}
+  - component: {fileID: -6018060518206342525}
   m_Layer: 12
   m_Name: RubbishBin
   m_TagString: Untagged
@@ -168,3 +169,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
+--- !u!114 &-6018060518206342525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118955466004971372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

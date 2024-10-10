@@ -176,7 +176,7 @@ namespace Player
                         DeactivateHook();
                     }
                 }
-                else if (!_inputReader.GrabShootPressed && !_inputReader.GrabShootHeld)
+                else if (!_inputReader.GrabShootPressed && !_inputReader.GrabShootHeld && _playerState.GrabTentacleState != TentacleState.Free)
                 {
                     DeactivateHook();
                 }
@@ -272,6 +272,8 @@ namespace Player
                 _playerState.Grabbing = true;
                 _playerState.GrabTentacleState = TentacleState.Awaiting;
 
+                _connectedObject.layer = 21;
+
                 _tentacle.ToggleRenderer(true);
 
                 //Play Sound
@@ -286,6 +288,13 @@ namespace Player
         private void DeactivateHook()
         {
             _connectedCF.force = Vector2.zero;
+
+            ResetLayer reset = _connectedObject.GetComponent<ResetLayer>();
+            if (reset == null)
+            {
+                reset = _connectedObject.AddComponent<ResetLayer>();
+            }
+            reset.ResetDefaultLayer(); 
 
             if (_playerState.GrabTentacleState == TentacleState.Connected)
             {

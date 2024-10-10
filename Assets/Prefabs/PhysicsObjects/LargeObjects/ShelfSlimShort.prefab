@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 4125182644023596712}
   - component: {fileID: 1676278697155194916}
   - component: {fileID: 4112428057863884924}
+  - component: {fileID: -2971406568381917356}
   m_Layer: 12
   m_Name: ShelfSlimShort
   m_TagString: Untagged
@@ -358,3 +359,16 @@ PolygonCollider2D:
       - {x: -0.31532234, y: -0.59296954}
       - {x: -0.3025197, y: -0.80678725}
   m_UseDelaunayMesh: 0
+--- !u!114 &-2971406568381917356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3777397552056914069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

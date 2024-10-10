@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6827600642452186275}
   - component: {fileID: 6479191831949619178}
   - component: {fileID: 2388047544598828788}
+  - component: {fileID: 461765461962518756}
   m_Layer: 12
   m_Name: BrokenCrate2
   m_TagString: Untagged
@@ -227,3 +228,16 @@ MonoBehaviour:
     - rid: 143168691653836889
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &461765461962518756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4528375170093276829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

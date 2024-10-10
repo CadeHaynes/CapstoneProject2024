@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6652590064509783214}
   - component: {fileID: -7319104010380995276}
   - component: {fileID: 452331569313165054}
+  - component: {fileID: 8690903533880825409}
   m_Layer: 12
   m_Name: BoxSealed
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.25, y: 0.21875}
   m_EdgeRadius: 0
+--- !u!114 &8690903533880825409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 840540173626959777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2967940358612698702}
   - component: {fileID: 3490544724922755933}
   - component: {fileID: 2975424833269330894}
+  - component: {fileID: -6795661417910848166}
   m_Layer: 12
   m_Name: BarrierSide
   m_TagString: Untagged
@@ -179,3 +180,16 @@ PolygonCollider2D:
       - {x: -0.1100235, y: 0.312716}
       - {x: -0.2015953, y: -0.3579378}
   m_UseDelaunayMesh: 0
+--- !u!114 &-6795661417910848166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3446614860196696188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

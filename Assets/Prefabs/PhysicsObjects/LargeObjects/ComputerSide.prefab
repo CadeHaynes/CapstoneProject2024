@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2641625243387720671}
   - component: {fileID: -3204184504069571064}
   - component: {fileID: 6623398236121864940}
+  - component: {fileID: 1114658798108758077}
   m_Layer: 12
   m_Name: ComputerSide
   m_TagString: Untagged
@@ -176,3 +177,16 @@ PolygonCollider2D:
       - {x: 0.08489302, y: -0.043293744}
       - {x: 0.094774485, y: 0.375}
   m_UseDelaunayMesh: 0
+--- !u!114 &1114658798108758077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2564566744638763673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

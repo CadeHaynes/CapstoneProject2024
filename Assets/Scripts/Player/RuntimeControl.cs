@@ -10,11 +10,13 @@ public class RuntimeControl : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
+            Camera.main.GetComponent<PlayerCamera>().CancelSlomo();
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
 
         if (Input.GetKeyDown(KeyCode.Q))
         {
+            Camera.main.GetComponent<PlayerCamera>().CancelSlomo();
             SceneManager.LoadScene("SplashScreen");
         }
     }

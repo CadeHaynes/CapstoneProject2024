@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3423618931853861659}
   - component: {fileID: -5761665555928294593}
   - component: {fileID: 6062502233731389951}
+  - component: {fileID: 2985891012578480573}
   m_Layer: 12
   m_Name: ChestSide
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.28125, y: 0.34375}
   m_EdgeRadius: 0
+--- !u!114 &2985891012578480573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6168729558250374625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

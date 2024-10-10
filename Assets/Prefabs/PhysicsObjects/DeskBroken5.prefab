@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3445601950146549436}
   - component: {fileID: 3820071402191394017}
   - component: {fileID: 1247611338239546467}
+  - component: {fileID: -4142718690171974771}
   m_Layer: 12
   m_Name: DeskBroken5
   m_TagString: Untagged
@@ -224,3 +225,16 @@ MonoBehaviour:
     - rid: 143168691653836872
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-4142718690171974771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4166738462189880649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

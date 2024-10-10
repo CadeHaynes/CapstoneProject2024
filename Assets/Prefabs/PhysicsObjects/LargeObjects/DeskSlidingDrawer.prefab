@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 1148233541777740166}
   - component: {fileID: 6040059608272201166}
   - component: {fileID: -5886406794043900213}
+  - component: {fileID: -6662182787311485292}
   m_Layer: 0
   m_Name: DeskSlidingDrawer
   m_TagString: Untagged
@@ -232,3 +233,16 @@ MonoBehaviour:
     - rid: 2277412365919846612
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-6662182787311485292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2259193905267269533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

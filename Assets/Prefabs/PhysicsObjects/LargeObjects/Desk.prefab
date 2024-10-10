@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 6292336166999716553}
   - component: {fileID: 6349835388565200100}
   - component: {fileID: -7642551306442538042}
+  - component: {fileID: -1230043333407845886}
   m_Layer: 12
   m_Name: Desk
   m_TagString: Untagged
@@ -237,3 +238,16 @@ MonoBehaviour:
     - rid: 1580208383240175800
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-1230043333407845886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4742910925193263971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

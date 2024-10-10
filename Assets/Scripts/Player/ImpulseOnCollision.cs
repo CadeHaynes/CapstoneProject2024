@@ -31,6 +31,11 @@ namespace Giantist
                 return;
             }
 
+            if (collision.transform.tag == "Player")
+            {
+                collision.gameObject.GetComponent<LockController>().ToggleJoint(false);
+            }
+
             Vector2 dir = new Vector2(1, Mathf.Clamp((collision.otherCollider.bounds.center.y - collision.transform.position.y), -1, 1));
 
             if (rb != null)

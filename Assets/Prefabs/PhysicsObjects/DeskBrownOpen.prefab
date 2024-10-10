@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5955410511549989335}
   - component: {fileID: 2868426230780195935}
   - component: {fileID: 7654746616842266068}
+  - component: {fileID: -5873363942538064682}
   m_Layer: 12
   m_Name: DeskBrownOpen
   m_TagString: Untagged
@@ -172,3 +173,16 @@ PolygonCollider2D:
       - {x: 0.59060097, y: 0.37500477}
       - {x: -0.60749245, y: 0.37344646}
   m_UseDelaunayMesh: 0
+--- !u!114 &-5873363942538064682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1119528947132230239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

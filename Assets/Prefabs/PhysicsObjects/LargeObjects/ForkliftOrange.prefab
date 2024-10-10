@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2929425194943792638}
   - component: {fileID: 5387155962542694629}
   - component: {fileID: 6449153007762280364}
+  - component: {fileID: -5955266402361781938}
   m_Layer: 12
   m_Name: ForkliftOrange
   m_TagString: Untagged
@@ -224,3 +225,16 @@ MonoBehaviour:
     - rid: 2277412365919846610
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-5955266402361781938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2507791341771465368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

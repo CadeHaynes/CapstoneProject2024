@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 523830799370858199}
   - component: {fileID: -8045067371165313540}
   - component: {fileID: 938979252095559218}
+  - component: {fileID: 7508448101122580032}
   m_Layer: 12
   m_Name: FlaskLightBlue
   m_TagString: Untagged
@@ -153,7 +154,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.21875, y: 0.34375}
+    oldSize: {x: 0.3125, y: 0.4375}
     newSize: {x: 0.203125, y: 0.328125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -174,3 +175,16 @@ PolygonCollider2D:
       - {x: 0.034034245, y: 0.1214297}
       - {x: 0.06323481, y: 0.15670943}
   m_UseDelaunayMesh: 0
+--- !u!114 &7508448101122580032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1259701773988142918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

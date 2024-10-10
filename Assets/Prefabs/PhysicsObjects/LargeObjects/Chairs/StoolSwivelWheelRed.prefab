@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3505456447274203879}
   - component: {fileID: 6363770169204835080}
   - component: {fileID: 1190152686156411898}
+  - component: {fileID: 4670122582843435491}
   m_Layer: 12
   m_Name: StoolSwivelWheelRed
   m_TagString: Untagged
@@ -174,3 +175,16 @@ PolygonCollider2D:
       - {x: 0.030384064, y: -0.12279415}
       - {x: 0.032634735, y: 0.14029801}
   m_UseDelaunayMesh: 0
+--- !u!114 &4670122582843435491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7830164716731646258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12
