@@ -114,7 +114,7 @@ namespace Player
 
         private void UpdateObjectReticle()
         {
-            if (_playerState.GrabTentacleState == TentacleState.Free)
+            if (_playerState.GrabTentacleState == TentacleState.Free && _inputReader.GrabAimDirection.sqrMagnitude > 0.0f)
             {
                 RaycastHit2D hit = new RaycastHit2D();
                 if (FindObjectToGrab(ref hit))
