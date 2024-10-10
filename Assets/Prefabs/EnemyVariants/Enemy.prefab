@@ -317,7 +317,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &4200117073314058618
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -482,7 +482,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &2774253205255015264
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1174,7 +1174,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &3341279588316392177
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1594,7 +1594,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &4099348894322325893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1760,7 +1760,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &1934334705349117221
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1926,7 +1926,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &4349371806193173688
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2411,7 +2411,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &6447732552258568972
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2576,7 +2576,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &2737208182202465350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2849,7 +2849,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &3110992557424323858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3122,7 +3122,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &5819057714975563704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3607,7 +3607,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &3101327134591910738
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3773,7 +3773,7 @@ MonoBehaviour:
   _damageAggregator: {fileID: 3425709107671118402}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103616
 --- !u!114 &1877031487880443185
 MonoBehaviour:
   m_ObjectHideFlags: 0
