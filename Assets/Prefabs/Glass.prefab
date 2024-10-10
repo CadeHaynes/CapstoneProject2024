@@ -215,7 +215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   breakingLayers:
     serializedVersion: 2
-    m_Bits: 28872
+    m_Bits: 2126024
   minimumBreakVelocity: 5
   breakSound:
     Guid:
