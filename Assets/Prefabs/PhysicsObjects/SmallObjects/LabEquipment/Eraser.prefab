@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2225499371646281606}
   - component: {fileID: 7472449247049590464}
   - component: {fileID: 6237968327754941095}
+  - component: {fileID: 7180137912853403616}
   m_Layer: 12
   m_Name: Eraser
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.12302399, y: 0.0611763}
   m_EdgeRadius: 0
+--- !u!114 &7180137912853403616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2755785293295818060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

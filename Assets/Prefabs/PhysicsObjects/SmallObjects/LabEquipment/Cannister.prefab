@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1692551600080161875}
   - component: {fileID: 6891460118239185634}
   - component: {fileID: 8457150624543662531}
+  - component: {fileID: -6212934501162328514}
   m_Layer: 12
   m_Name: Cannister
   m_TagString: Untagged
@@ -165,7 +166,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.1875, y: 0.28125}
+    oldSize: {x: 0.28125, y: 0.375}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -173,3 +174,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.13974094, y: 0.28125}
   m_EdgeRadius: 0
+--- !u!114 &-6212934501162328514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5351356718215112413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

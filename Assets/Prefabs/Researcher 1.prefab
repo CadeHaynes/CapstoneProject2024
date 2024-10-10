@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2625159177864065425}
   - component: {fileID: 2153048365032609316}
   - component: {fileID: 722148873789903459}
+  - component: {fileID: 222261265813945939}
   m_Layer: 16
   m_Name: Researcher_Foot
   m_TagString: Enemy
@@ -150,7 +151,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 1054912
+--- !u!114 &222261265813945939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 46103875832858993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &286766600843510601
 GameObject:
   m_ObjectHideFlags: 0
@@ -675,6 +689,7 @@ GameObject:
   - component: {fileID: 5605520185085672642}
   - component: {fileID: 3937041143264109227}
   - component: {fileID: 1136074614925177204}
+  - component: {fileID: 879678535527663921}
   m_Layer: 16
   m_Name: Researcher_LowerArm
   m_TagString: Enemy
@@ -813,7 +828,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &879678535527663921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1159607001249683016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &1365590537523257184
 GameObject:
   m_ObjectHideFlags: 0
@@ -827,6 +855,7 @@ GameObject:
   - component: {fileID: 2986498168882574769}
   - component: {fileID: 1840909909936387844}
   - component: {fileID: 6994810227930051285}
+  - component: {fileID: 7373747702302028884}
   m_Layer: 16
   m_Name: Researcher_Head
   m_TagString: Enemy
@@ -965,7 +994,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &7373747702302028884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365590537523257184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &1561482304695939013
 GameObject:
   m_ObjectHideFlags: 0
@@ -983,6 +1025,8 @@ GameObject:
   - component: {fileID: 1689153652164855098}
   - component: {fileID: 588041188186154351}
   - component: {fileID: 7081289020036281083}
+  - component: {fileID: 3573718436442404390}
+  - component: {fileID: 7649076311793652394}
   m_Layer: 16
   m_Name: Researcher_Body
   m_TagString: Enemy
@@ -1224,15 +1268,15 @@ MonoBehaviour:
   GENERIC_DAMAGE_MINIMUM_MOMENTUM: 3
   GENERIC_DAMAGE_MULTIPLIER: 1
   MAX_HEALTH: 1
-  HEALTH_INJURY_STEP: 3
-  BLOOD_SPLAT_THRESHOLD_MIN: 20
+  HEALTH_INJURY_STEP: 2
+  BLOOD_SPLAT_THRESHOLD_MIN: 10
   BLOOD_SPLAT_THRESHOLD_MAX: 20
-  BLOOD_HOSE_THRESHOLD: 1000
+  BLOOD_HOSE_THRESHOLD: 10
   RECENT_DAMAGE_BUFFER_TIME: 0.8
   BLOOD_SPRAY_MULTIPLIER: 150
   MAX_BLOOD_SPRAY: 200
   LIMB_LOSS_BLOOD_AMOUNT: 500
-  MAX_BLOOD_TRICKLE: 2
+  MAX_BLOOD_TRICKLE: 3
   _bodyInjuries: {fileID: 1689153652164855098}
   PrintDamageInformation: 0
   _balancer: {fileID: 1662570116665958719}
@@ -1258,6 +1302,35 @@ FixedJoint2D:
   m_ConnectedAnchor: {x: -169.395, y: 41.792503}
   m_DampingRatio: 0
   m_Frequency: 0
+--- !u!114 &3573718436442404390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
+--- !u!114 &7649076311793652394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561482304695939013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e544fcf6fb6584cf4a4946c087c95fa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageAggregator: {fileID: 588041188186154351}
+  _collidableLayers:
+    serializedVersion: 2
+    m_Bits: 2103488
 --- !u!1 &1956648897900103799
 GameObject:
   m_ObjectHideFlags: 0
@@ -1272,6 +1345,7 @@ GameObject:
   - component: {fileID: 2702566087789920754}
   - component: {fileID: 6733636140437781439}
   - component: {fileID: 4995933158231559580}
+  - component: {fileID: 3218490181075293013}
   m_Layer: 16
   m_Name: Researcher_Hand
   m_TagString: Enemy
@@ -1463,7 +1537,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &3218490181075293013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1956648897900103799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &1992167459109005544
 GameObject:
   m_ObjectHideFlags: 0
@@ -1583,6 +1670,7 @@ GameObject:
   - component: {fileID: 2345922308914532031}
   - component: {fileID: 511558259648145840}
   - component: {fileID: 5532694273752647003}
+  - component: {fileID: 4706489126549435496}
   m_Layer: 16
   m_Name: Researcher_LowerArm1
   m_TagString: Enemy
@@ -1721,7 +1809,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &4706489126549435496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023359803774881507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &2664924365376856686
 GameObject:
   m_ObjectHideFlags: 0
@@ -1821,6 +1922,7 @@ GameObject:
   - component: {fileID: 1481786015603440124}
   - component: {fileID: 7725533828695365078}
   - component: {fileID: 2659352164299692966}
+  - component: {fileID: 792646604455544622}
   m_Layer: 16
   m_Name: Researcher_Foot1
   m_TagString: Enemy
@@ -1958,7 +2060,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 1054912
+--- !u!114 &792646604455544622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3038401980263254773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &3273805132208121424
 GameObject:
   m_ObjectHideFlags: 0
@@ -2598,6 +2713,7 @@ GameObject:
   - component: {fileID: 1709994878223316893}
   - component: {fileID: 7935036481045060397}
   - component: {fileID: 6438747798678244141}
+  - component: {fileID: 5984635949334255396}
   m_Layer: 16
   m_Name: Researcher_LowerLeg1
   m_TagString: Enemy
@@ -2736,7 +2852,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 1054912
+--- !u!114 &5984635949334255396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4009550598475184599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &4213550577381829313
 GameObject:
   m_ObjectHideFlags: 0
@@ -2751,6 +2880,7 @@ GameObject:
   - component: {fileID: 6903193968075995695}
   - component: {fileID: 4574721331265533075}
   - component: {fileID: 1306473991999228967}
+  - component: {fileID: 6845384577401776068}
   m_Layer: 16
   m_Name: Researcher_Hand1
   m_TagString: Enemy
@@ -2942,7 +3072,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &6845384577401776068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4213550577381829313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &4453537146281435539
 GameObject:
   m_ObjectHideFlags: 0
@@ -3063,6 +3206,7 @@ GameObject:
   - component: {fileID: 3496294701080384076}
   - component: {fileID: 9100462502855126869}
   - component: {fileID: 8916800050283655679}
+  - component: {fileID: 5905373215365722792}
   m_Layer: 16
   m_Name: Researcher_UpperArm1
   m_TagString: Enemy
@@ -3201,7 +3345,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &5905373215365722792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4535707631964235496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &4992734739194622024
 GameObject:
   m_ObjectHideFlags: 0
@@ -3321,6 +3478,7 @@ GameObject:
   - component: {fileID: 3383706558792661993}
   - component: {fileID: 2454927619297552551}
   - component: {fileID: 2998639486558368811}
+  - component: {fileID: 4302828184801548412}
   m_Layer: 16
   m_Name: Researcher_UpperArm
   m_TagString: Enemy
@@ -3459,7 +3617,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 2103488
+--- !u!114 &4302828184801548412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5210161395752548612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &5335042078870834885
 GameObject:
   m_ObjectHideFlags: 0
@@ -3473,6 +3644,7 @@ GameObject:
   - component: {fileID: 8623935664363652183}
   - component: {fileID: 3836789078668119557}
   - component: {fileID: 8968554937691784051}
+  - component: {fileID: 4632590129812852135}
   m_Layer: 16
   m_Name: Researcher_LowerLeg
   m_TagString: Enemy
@@ -3611,7 +3783,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 2112
+    m_Bits: 1054912
+--- !u!114 &4632590129812852135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5335042078870834885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &5359389578096190884
 GameObject:
   m_ObjectHideFlags: 0
@@ -3625,6 +3810,7 @@ GameObject:
   - component: {fileID: 1453054795305377311}
   - component: {fileID: 1016477183759140895}
   - component: {fileID: 5708911210832550239}
+  - component: {fileID: 455545087728654927}
   m_Layer: 16
   m_Name: Researcher_UpperLeg1
   m_TagString: Enemy
@@ -3763,7 +3949,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 1054912
+--- !u!114 &455545087728654927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5359389578096190884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &5415446745216542700
 GameObject:
   m_ObjectHideFlags: 0
@@ -3777,6 +3976,7 @@ GameObject:
   - component: {fileID: 3499065212013535289}
   - component: {fileID: 5154846284649203876}
   - component: {fileID: 3806845713714933733}
+  - component: {fileID: 8149518998495467238}
   m_Layer: 16
   m_Name: Researcher_UpperLeg
   m_TagString: Enemy
@@ -3915,7 +4115,20 @@ MonoBehaviour:
   _damageAggregator: {fileID: 588041188186154351}
   _collidableLayers:
     serializedVersion: 2
-    m_Bits: 6464
+    m_Bits: 1054912
+--- !u!114 &8149518998495467238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5415446745216542700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 16
 --- !u!1 &6023608221996756757
 GameObject:
   m_ObjectHideFlags: 0

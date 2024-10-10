@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -8281874954742621412}
   - component: {fileID: -2343554787255523591}
   - component: {fileID: -4776605998747061306}
+  - component: {fileID: 3728579652787733440}
   m_Layer: 12
   m_Name: ForkliftYellow
   m_TagString: Untagged
@@ -224,3 +225,16 @@ MonoBehaviour:
     - rid: 2277412365919846608
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &3728579652787733440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1667948813528151446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

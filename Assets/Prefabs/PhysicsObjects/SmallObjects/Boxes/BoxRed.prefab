@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7027560094274983411}
   - component: {fileID: 709138110084238574}
   - component: {fileID: 8844807832092451738}
+  - component: {fileID: 2181716829479211142}
   m_Layer: 12
   m_Name: BoxRed
   m_TagString: Untagged
@@ -170,3 +171,16 @@ PolygonCollider2D:
       - {x: 0.15584546, y: -0.093345456}
       - {x: 0.15584546, y: 0.11021866}
   m_UseDelaunayMesh: 0
+--- !u!114 &2181716829479211142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2389491313629197841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

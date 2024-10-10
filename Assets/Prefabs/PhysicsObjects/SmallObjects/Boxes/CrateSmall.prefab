@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1887253195201032812}
   - component: {fileID: -1974779154860531857}
   - component: {fileID: 7126237636996570144}
+  - component: {fileID: 8483851564270529429}
   m_Layer: 12
   m_Name: CrateSmall
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.34375, y: 0.29557776}
   m_EdgeRadius: 0
+--- !u!114 &8483851564270529429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7852966127465889191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

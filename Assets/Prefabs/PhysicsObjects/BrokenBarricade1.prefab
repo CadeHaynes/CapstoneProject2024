@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 557623938281988964}
   - component: {fileID: 3012163341741372251}
   - component: {fileID: 5368447804895806114}
+  - component: {fileID: 8152691090767518126}
   m_Layer: 12
   m_Name: BrokenBarricade1
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: -0.36201477, y: 0.28115177}
       - {x: -0.46006012, y: -0.3757887}
   m_UseDelaunayMesh: 0
+--- !u!114 &8152691090767518126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5401592447152760624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

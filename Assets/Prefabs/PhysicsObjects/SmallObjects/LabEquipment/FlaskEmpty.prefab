@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3544309769077180051}
   - component: {fileID: 2979398514469670797}
   - component: {fileID: 8731098027346633212}
+  - component: {fileID: -6561338257374371818}
   m_Layer: 12
   m_Name: FlaskEmpty
   m_TagString: Untagged
@@ -174,3 +175,16 @@ PolygonCollider2D:
       - {x: 0.046819203, y: 0.12479378}
       - {x: 0.07870913, y: 0.1553638}
   m_UseDelaunayMesh: 0
+--- !u!114 &-6561338257374371818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8797411585850892795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

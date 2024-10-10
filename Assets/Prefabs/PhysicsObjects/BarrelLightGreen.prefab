@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6537850190813157032}
   - component: {fileID: 6498015566855920636}
   - component: {fileID: 7331403829280828665}
+  - component: {fileID: -3678739207957217336}
   m_Layer: 12
   m_Name: BarrelLightGreen
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: -0.2125969, y: -0.38503838}
       - {x: 0.20283508, y: -0.38475418}
   m_UseDelaunayMesh: 0
+--- !u!114 &-3678739207957217336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5894358099808213354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

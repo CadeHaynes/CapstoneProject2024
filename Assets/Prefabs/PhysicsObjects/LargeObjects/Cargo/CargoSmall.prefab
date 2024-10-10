@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4382126431257866230}
   - component: {fileID: 1199660828156136444}
   - component: {fileID: 4285863424606864660}
+  - component: {fileID: -7469249007556689460}
   m_Layer: 12
   m_Name: CargoSmall
   m_TagString: Untagged
@@ -153,7 +154,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.71875, y: 0.4375}
+    oldSize: {x: 0.8125, y: 0.53125}
     newSize: {x: 0.71875, y: 0.4375}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.71875, y: 0.4375}
   m_EdgeRadius: 0
+--- !u!114 &-7469249007556689460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4842809532227324539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

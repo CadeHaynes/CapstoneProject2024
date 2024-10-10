@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 802364393649539863}
   - component: {fileID: 7795948418196404228}
   - component: {fileID: -4370579924582996374}
+  - component: {fileID: 6645570852641562271}
   m_Layer: 12
   m_Name: DeskDrawers
   m_TagString: Untagged
@@ -232,3 +233,16 @@ MonoBehaviour:
     - rid: 1580208383240175801
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &6645570852641562271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5125528337097816545}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

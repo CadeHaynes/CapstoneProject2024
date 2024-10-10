@@ -87,7 +87,7 @@ namespace Player
         /*
          * Enables and disables the spring joint and tentacle drawers
          */
-        private void ToggleJoint(bool val)
+        public void ToggleJoint(bool val)
         {
             _springJoint.enabled = val;
             _springJoint.connectedAnchor = transform.position;

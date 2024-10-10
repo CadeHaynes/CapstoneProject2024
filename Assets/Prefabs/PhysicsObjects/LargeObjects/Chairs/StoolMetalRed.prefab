@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6632504077016361886}
   - component: {fileID: 6649394567215780737}
   - component: {fileID: 6718054567589489653}
+  - component: {fileID: -1861726399534645773}
   m_Layer: 12
   m_Name: StoolMetalRed
   m_TagString: Untagged
@@ -153,7 +154,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.4375, y: 0.46875}
+    oldSize: {x: 0.53125, y: 0.5625}
     newSize: {x: 0.34375, y: 0.359375}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -172,3 +173,16 @@ PolygonCollider2D:
       - {x: 0.18483976, y: 0.15300167}
       - {x: 0.18795675, y: 0.20889272}
   m_UseDelaunayMesh: 0
+--- !u!114 &-1861726399534645773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578346634503843488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

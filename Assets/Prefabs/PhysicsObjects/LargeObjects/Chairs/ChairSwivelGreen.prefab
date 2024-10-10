@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1519949021247901370}
   - component: {fileID: 1868422103902377777}
   - component: {fileID: 4298439305475755222}
+  - component: {fileID: 827842993374928349}
   m_Layer: 12
   m_Name: ChairSwivelGreen
   m_TagString: Untagged
@@ -176,3 +177,16 @@ PolygonCollider2D:
       - {x: -0.20615387, y: 0.45194435}
       - {x: -0.17620468, y: 0.45404172}
   m_UseDelaunayMesh: 0
+--- !u!114 &827842993374928349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7464324389959909548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

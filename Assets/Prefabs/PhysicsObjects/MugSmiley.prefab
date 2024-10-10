@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1759338779463655669}
   - component: {fileID: 947727434431137304}
   - component: {fileID: 6548824829423328605}
+  - component: {fileID: -4238022868605631157}
   m_Layer: 12
   m_Name: MugSmiley
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: 0.054763794, y: -0.08562231}
       - {x: 0.05413437, y: 0.0859375}
   m_UseDelaunayMesh: 0
+--- !u!114 &-4238022868605631157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8898153305483569653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

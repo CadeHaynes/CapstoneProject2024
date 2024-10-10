@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3676993804315461822}
   - component: {fileID: -5801423246905530247}
   - component: {fileID: 5946241242183672640}
+  - component: {fileID: 2043102986460934810}
   m_Layer: 12
   m_Name: StoolPumpGreen
   m_TagString: Untagged
@@ -174,3 +175,16 @@ PolygonCollider2D:
       - {x: 0.17124271, y: 0.15523134}
       - {x: 0.1453397, y: 0.22139122}
   m_UseDelaunayMesh: 0
+--- !u!114 &2043102986460934810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4723432383928698474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8825042998193426169}
   - component: {fileID: 5449453615672726179}
   - component: {fileID: 6498317881980079573}
+  - component: {fileID: 6173373699382396509}
   m_Layer: 12
   m_Name: CanniserBroken1
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: -0.1896553, y: -0.16884613}
       - {x: 0.13241196, y: -0.16211224}
   m_UseDelaunayMesh: 0
+--- !u!114 &6173373699382396509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8984813593075746529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

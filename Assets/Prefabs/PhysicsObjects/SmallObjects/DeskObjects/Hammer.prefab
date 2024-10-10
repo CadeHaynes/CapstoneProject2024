@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1420712051542489532}
   - component: {fileID: 1478160518763592786}
   - component: {fileID: 2272795679078152481}
+  - component: {fileID: 4278237682175077767}
   m_Layer: 12
   m_Name: Hammer
   m_TagString: Untagged
@@ -171,3 +172,16 @@ PolygonCollider2D:
       - {x: -0.12567478, y: -0.0012946539}
       - {x: -0.124234416, y: 0.064049736}
   m_UseDelaunayMesh: 0
+--- !u!114 &4278237682175077767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8502191604496907076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5163770007109714493}
   - component: {fileID: 5430622395843067686}
   - component: {fileID: 5471990091298262459}
+  - component: {fileID: -4488949876067674454}
   m_Layer: 12
   m_Name: ShlefWideTall
   m_TagString: Untagged
@@ -401,3 +402,16 @@ PolygonCollider2D:
       - {x: -0.73735046, y: -0.8274398}
       - {x: -0.8285599, y: -1.0449872}
   m_UseDelaunayMesh: 0
+--- !u!114 &-4488949876067674454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1316424066512067798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4867221212215119545}
   - component: {fileID: 2909539051169188972}
   - component: {fileID: 1781410900672783278}
+  - component: {fileID: 4121683288588263438}
   m_Layer: 12
   m_Name: DisposableCup
   m_TagString: Untagged
@@ -173,3 +174,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.11065817, y: 0.17094421}
   m_EdgeRadius: 0
+--- !u!114 &4121683288588263438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3429457039594125427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

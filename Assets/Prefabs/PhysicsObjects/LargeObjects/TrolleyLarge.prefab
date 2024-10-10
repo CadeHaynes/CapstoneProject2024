@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5654556335357033445}
   - component: {fileID: -3542340408198373028}
   - component: {fileID: 1585677441412976454}
+  - component: {fileID: -1900830850754916469}
   m_Layer: 12
   m_Name: TrolleyLarge
   m_TagString: Untagged
@@ -178,3 +179,16 @@ PolygonCollider2D:
       - {x: 0.55972725, y: 0.22866288}
       - {x: 0.688928, y: 0.4073669}
   m_UseDelaunayMesh: 0
+--- !u!114 &-1900830850754916469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7878470978692638893}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

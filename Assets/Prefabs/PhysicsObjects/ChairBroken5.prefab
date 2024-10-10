@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6731623887878405412}
   - component: {fileID: 5554639053528613243}
   - component: {fileID: 1746679239312245309}
+  - component: {fileID: -6037861837524242541}
   m_Layer: 12
   m_Name: ChairBroken5
   m_TagString: Untagged
@@ -172,3 +173,16 @@ PolygonCollider2D:
       - {x: -0.1302414, y: 0.005507469}
       - {x: -0.15225983, y: 0.3509693}
   m_UseDelaunayMesh: 0
+--- !u!114 &-6037861837524242541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8630128422591475939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2693708043809577548}
   - component: {fileID: 1234531255631452697}
   - component: {fileID: 8540329959005081599}
+  - component: {fileID: 292764184088559569}
   m_Layer: 12
   m_Name: BoilingFlask
   m_TagString: Untagged
@@ -181,3 +182,16 @@ PolygonCollider2D:
       - {x: 0.04080963, y: -0.21875}
       - {x: 0.07013893, y: -0.21875}
   m_UseDelaunayMesh: 0
+--- !u!114 &292764184088559569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1202603259331446260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

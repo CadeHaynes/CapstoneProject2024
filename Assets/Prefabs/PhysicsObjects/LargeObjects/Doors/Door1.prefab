@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 500230347321059402}
   - component: {fileID: 1443593295710995847}
   - component: {fileID: 897618327166807395}
+  - component: {fileID: -3901893651018149917}
   m_Layer: 12
   m_Name: Door1
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.12144497, y: 1.75}
   m_EdgeRadius: 0
+--- !u!114 &-3901893651018149917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6925281596530765810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

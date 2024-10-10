@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 849487741948896491}
   - component: {fileID: 1175491405663849600}
   - component: {fileID: 7846975020049203031}
+  - component: {fileID: 5550001223210651562}
   m_Layer: 12
   m_Name: ChairDeskRed
   m_TagString: Untagged
@@ -153,7 +154,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.4375, y: 0.875}
+    oldSize: {x: 0.53125, y: 0.96875}
     newSize: {x: 0.3125, y: 0.765625}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -188,3 +189,16 @@ PolygonCollider2D:
       - {x: 0.18636923, y: -0.064864956}
       - {x: 0.20347017, y: -0.046037406}
   m_UseDelaunayMesh: 0
+--- !u!114 &5550001223210651562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8301240128632707522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

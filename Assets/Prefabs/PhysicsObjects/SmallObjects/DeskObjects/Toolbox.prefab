@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1815785430065321445}
   - component: {fileID: -1929531138913260224}
   - component: {fileID: 3536522278822113102}
+  - component: {fileID: -5771293632848435168}
   m_Layer: 12
   m_Name: Toolbox
   m_TagString: Untagged
@@ -166,3 +167,16 @@ PolygonCollider2D:
       - {x: 0.1875, y: -0.109375}
       - {x: 0.17239617, y: 0.09427115}
   m_UseDelaunayMesh: 0
+--- !u!114 &-5771293632848435168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3732344896249353751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

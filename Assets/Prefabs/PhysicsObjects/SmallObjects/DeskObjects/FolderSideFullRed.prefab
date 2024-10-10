@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1997245467065842702}
   - component: {fileID: 4230291516154672772}
   - component: {fileID: 2722721340263776527}
+  - component: {fileID: -954228240928670594}
   m_Layer: 12
   m_Name: FolderSideFullRed
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.061584473, y: 0.3587678}
   m_EdgeRadius: 0
+--- !u!114 &-954228240928670594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3927613879679672610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

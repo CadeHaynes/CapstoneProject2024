@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8070910465666184352}
   - component: {fileID: 3312587564629702413}
   - component: {fileID: 3232051624642381007}
+  - component: {fileID: -8697439496970201028}
   m_Layer: 12
   m_Name: StoolWoodGreen
   m_TagString: Untagged
@@ -153,7 +154,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.4375, y: 0.46875}
+    oldSize: {x: 0.53125, y: 0.5625}
     newSize: {x: 0.34375, y: 0.359375}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -170,3 +171,16 @@ PolygonCollider2D:
       - {x: 0.1688972, y: -0.23339748}
       - {x: 0.18649232, y: 0.2035476}
   m_UseDelaunayMesh: 0
+--- !u!114 &-8697439496970201028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758785280122049116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

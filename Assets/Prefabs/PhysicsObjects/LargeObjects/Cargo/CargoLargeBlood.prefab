@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2370504849852333747}
   - component: {fileID: 7094441231246592831}
   - component: {fileID: 675677017209670404}
+  - component: {fileID: -8639775158965017747}
   m_Layer: 12
   m_Name: CargoLargeBlood
   m_TagString: Untagged
@@ -215,3 +216,16 @@ MonoBehaviour:
     - rid: 143168691653836885
       type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-8639775158965017747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6755861681648805370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

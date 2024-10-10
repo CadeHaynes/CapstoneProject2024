@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 200505898309853831}
   - component: {fileID: 5187415992408906096}
   - component: {fileID: 2992320295792472537}
+  - component: {fileID: -8075183663858223198}
   m_Layer: 12
   m_Name: GasCanYellow
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.26574707, y: 0.43593168}
   m_EdgeRadius: 0
+--- !u!114 &-8075183663858223198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3047601158759074321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

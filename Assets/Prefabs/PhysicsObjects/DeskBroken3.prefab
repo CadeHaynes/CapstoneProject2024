@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3982761015556106198}
   - component: {fileID: 3603201877750459099}
   - component: {fileID: 8279953914134681579}
+  - component: {fileID: -2582496536870985752}
   m_Layer: 12
   m_Name: DeskBroken3
   m_TagString: Untagged
@@ -170,3 +171,16 @@ PolygonCollider2D:
       - {x: -0.4929161, y: 0.34088802}
       - {x: -0.514761, y: -0.32835102}
   m_UseDelaunayMesh: 0
+--- !u!114 &-2582496536870985752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7423521914891383936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

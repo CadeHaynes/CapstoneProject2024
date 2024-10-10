@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 208275127372800250}
   - component: {fileID: -1380656952875951567}
   - component: {fileID: 5975486344179696058}
+  - component: {fileID: -7034246693362595871}
   m_Layer: 12
   m_Name: BoxFullRed
   m_TagString: Untagged
@@ -172,3 +173,16 @@ PolygonCollider2D:
       - {x: 0.1571117, y: 0.06383651}
       - {x: 0.07717537, y: 0.046611175}
   m_UseDelaunayMesh: 0
+--- !u!114 &-7034246693362595871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427714313834247205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

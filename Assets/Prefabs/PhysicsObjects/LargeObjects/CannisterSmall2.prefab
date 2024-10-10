@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5635535034607905970}
   - component: {fileID: 7419855499832563519}
   - component: {fileID: 4460052371341710898}
+  - component: {fileID: 4245841790395202298}
   m_Layer: 12
   m_Name: CannisterSmall2
   m_TagString: Untagged
@@ -178,3 +179,16 @@ PolygonCollider2D:
       - {x: 0.12698413, y: -0.49206352}
       - {x: 0.12698413, y: 0.49206352}
   m_UseDelaunayMesh: 0
+--- !u!114 &4245841790395202298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4980827675253716981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1004424219286797176}
   - component: {fileID: 3107549976772892329}
   - component: {fileID: 2883606094888380746}
+  - component: {fileID: 7120616298284039067}
   m_Layer: 12
   m_Name: ChairDeskGreen
   m_TagString: Untagged
@@ -188,3 +189,16 @@ PolygonCollider2D:
       - {x: 0.18636923, y: -0.064864956}
       - {x: 0.20347017, y: -0.046037406}
   m_UseDelaunayMesh: 0
+--- !u!114 &7120616298284039067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2165808317054666935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

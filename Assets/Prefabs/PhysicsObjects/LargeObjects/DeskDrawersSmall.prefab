@@ -14,7 +14,8 @@ GameObject:
   - component: {fileID: 4332032300814293195}
   - component: {fileID: 2833939594368125308}
   - component: {fileID: -8865607540971168696}
-  m_Layer: 0
+  - component: {fileID: -2205414193102315398}
+  m_Layer: 12
   m_Name: DeskDrawersSmall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -232,3 +233,16 @@ MonoBehaviour:
     - rid: 2277412365919846609
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!114 &-2205414193102315398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7148792366627472882}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

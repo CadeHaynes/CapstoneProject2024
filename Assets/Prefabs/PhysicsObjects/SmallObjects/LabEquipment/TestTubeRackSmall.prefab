@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4687196967605837572}
   - component: {fileID: 7244478559145811305}
   - component: {fileID: 5930392692915266703}
+  - component: {fileID: 7839319051986810427}
   m_Layer: 12
   m_Name: TestTubeRackSmall
   m_TagString: Untagged
@@ -161,3 +162,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.6235008, y: 0.26464248}
   m_EdgeRadius: 0
+--- !u!114 &7839319051986810427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7939617414511814636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12

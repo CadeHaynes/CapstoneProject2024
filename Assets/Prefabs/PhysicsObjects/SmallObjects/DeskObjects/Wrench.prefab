@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8534137898181399228}
   - component: {fileID: 3501202510554922376}
   - component: {fileID: 5395027462775030879}
+  - component: {fileID: -5448947132064849361}
   m_Layer: 12
   m_Name: Wrench
   m_TagString: Untagged
@@ -170,3 +171,16 @@ PolygonCollider2D:
       - {x: 0.17194775, y: -0.04640262}
       - {x: 0.17242011, y: 0.04734738}
   m_UseDelaunayMesh: 0
+--- !u!114 &-5448947132064849361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2982368796060789790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b474f25947bcab54c90fca228bd7d9b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _layer: 12
