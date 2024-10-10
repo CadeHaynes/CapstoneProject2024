@@ -30,12 +30,14 @@ namespace Player
          * _tentacle is a reference to the script that will draw the swinging tentacle
          * _movementReticle is a reference to the reticle which indicates where the player is aiming their movement tenticle towards
          * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow in the direction the player is applying forces on themself
+         * _controlPrompt is used to disable the swing controls (left stick and left trigger) when the player first successfully swings
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
         [SerializeField] private TentacleDrawer _tentacle;
         [SerializeField] private PlayerUI.MovementReticle _movementReticle;
         [SerializeField] private GameObject _forceIndicatorPrefab;
+        [SerializeField] private ControlPrompt _controlPrompt;
 
         /*
          * _inputReader is a reference to the script that determines the player inputs
@@ -158,6 +160,7 @@ namespace Player
 
                     if (connected)
                     {
+                        _controlPrompt.RemoveLeftControls();
                         CreateForceIndicator();
                         //Play Sound
                         AudioManager.instance.PlayOneShot(_tentGrabSound, this.transform.position);

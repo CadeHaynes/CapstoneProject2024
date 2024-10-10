@@ -23,6 +23,7 @@ namespace Player
          * _objectReticle is a reference to the reticle which indicates where the player is aiming their object tenticle towards
          * _forceIndicatorPrefab is instantiated when an object is grabbed, to point an arrow from a grabbed object in the direction the player is aiming
          * _highlightMaterial is the material to use on highlighted objects when pointing the object reticle
+         * _controlPrompt is used to disable the swing controls (left stick and left trigger) when the player first successfully swings
          */
         [SerializeField] private StatManager _statManager;
         [SerializeField] private Transform _connectionPoint;
@@ -30,6 +31,7 @@ namespace Player
         [SerializeField] private PlayerUI.ObjectReticle _objectReticle;
         [SerializeField] private GameObject _forceIndicatorPrefab;
         [SerializeField] private Material _highlightMaterial;
+        [SerializeField] private ControlPrompt _controlPrompt;
 
         /*
          * _inputReader is a reference to the player's inputs
@@ -195,6 +197,7 @@ namespace Player
 
                     if (connected)
                     {
+                        _controlPrompt.RemoveRightControls();
                         _playerState.GrabTentacleState = TentacleState.Connected;
                         CreateForceIndicator();
                         //Play Sound
