@@ -38,6 +38,8 @@ namespace Player
         [SerializeField] private float _lockedInStrength;
         [SerializeField] private float _slowDownRate;
         [SerializeField] private float _distanceBeforeBreak;
+        [SerializeField] private float _grabConeAngleRange;
+        [SerializeField] private int _grabConeRayCount;
 
         [Header("Lock Settings")]
         [SerializeField] private LayerMask _stabiliserConnectionLayers;
@@ -80,6 +82,8 @@ namespace Player
         public float MaximumGrabReach { get { return _maximumGrabReach; } }
         public float MaximumGrabForce { get { return _maximumGrabForce; } }
         public float MaximumThrowForce { get { return _maximumThrowForce; } }
+        public float GrabConeAngleRange { get { return _grabConeAngleRange; } }
+        public int GrabConeRayCount { get { return _grabConeRayCount; } }
         public float LockedInStrength { get { return _lockedInStrength; } }
         public float SlowDownRate { get { return _slowDownRate; } }
         public float BreakDistance {  get { return _distanceBeforeBreak; } }
