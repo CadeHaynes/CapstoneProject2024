@@ -63,12 +63,18 @@ namespace Player
 
         private Transform _connectionPointCopy;
 
+        //private Vector2 _grabAimMinDirection;
+        //private Vector2 _grabAimMaxDirection;
+        private Vector2[] _grabAimDirections;
+
         private void Awake()
         {
             _playerState = GetComponent<PlayerState>();
 
             _rb = GetComponent<Rigidbody2D>();
             _connectionPointCopy = Instantiate(_connectionPoint);
+
+            //CalculateGrabAimBoundRotations();
         }
 
         private void Start()
@@ -79,6 +85,8 @@ namespace Player
             {
                 Debug.LogError("There is not inputReader in the scene");
             }
+
+            CalculateGrabAimRayRotations();
         }
 
         private void ClearHighlightedObject()
@@ -217,12 +225,161 @@ namespace Player
             _connectionPoint.position = position;
         }
 
+        // Precalculates the rotation matrix values for the grab aiming raycast directions
+        private void CalculateGrabAimRayRotations()
+        {
+            int n = _statManager.GrabConeRayCount;
+            _grabAimDirections = new Vector2[n*2];
+
+            for (int i = -n; i < n; i++)
+            {
+                _grabAimDirections[i+n] = new Vector2(
+                    Mathf.Cos((float)i * _statManager.GrabConeAngleRange * Mathf.Deg2Rad),
+                    Mathf.Sin((float)i * _statManager.GrabConeAngleRange * Mathf.Deg2Rad)
+                );
+            }
+        }
+
+        // Precalculates the rotation matrix values for the grab aiming bounding cone
+        /*private void CalculateGrabAimBoundRotations()
+        {
+            _grabAimMaxDirection = new Vector2(
+                Mathf.Cos(_statManager.GrabConeAngleRange * Mathf.Deg2Rad),
+                Mathf.Sin(_statManager.GrabConeAngleRange * Mathf.Deg2Rad)
+            );
+            _grabAimMinDirection = new Vector2(
+                Mathf.Cos(-1.0f * _statManager.GrabConeAngleRange * Mathf.Deg2Rad),
+                Mathf.Sin(-1.0f * _statManager.GrabConeAngleRange * Mathf.Deg2Rad)
+            );
+        }*/
+
+        /*private bool DirectionWithinRange(Vector2 angle, Vector2 a, Vector2 c)
+        {
+            // https://stackoverflow.com/questions/13640931/how-to-determine-if-a-vector-is-between-two-other-vectors
+            // if (AxB * AxC >= 0 && CxB * CxA >= 0)
+            // AxB = Ay*Bx-Ax*By
+
+            return (
+                (a.y * angle.x - a.x * angle.y) * (a.y * c.x - a.x * c.y) >= 0 &&
+                (c.y * angle.x - c.x * angle.y) * (c.y * a.x - c.x * a.y) >= 0
+            );
+        }*/
+
+        private Vector2 RotateVector2(Vector2 dir, Vector2 rotation)
+        {
+            // Rotated vector = x(cos(theta), sin(theta)) + y(-sin(theta), cos(theta))
+
+            Vector2 a = dir.x * new Vector2(rotation.x, rotation.y);
+            Vector2 b = dir.y * new Vector2(-rotation.y, rotation.x);
+            return a + b;
+        }
+
+        /*
+         * Sends multiple raycasts to find a grabbable object
+         * Returns true if a valid object was found
+         * Returns RaycastHit2D through hit ref argument
+         */
+        private bool FindObjectToGrab(ref RaycastHit2D hit)
+        {
+            bool foundValidObject = false;
+            RaycastHit2D[] hits = new RaycastHit2D[_grabAimDirections.Length];
+
+            for (int i = 0; i < hits.Length; i++)
+            {
+                Vector2 direction = RotateVector2(_inputReader.GrabAimDirection, _grabAimDirections[i]);
+                hits[i] = Physics2D.Raycast(
+                    transform.position,
+                    direction,
+                    _statManager.MaximumGrabReach,
+                    _statManager.DetectableGrabLayers
+                );
+
+                //Debug.DrawLine(transform.position, (Vector2)transform.position + direction, Color.red);
+
+                if (hits[i].collider == null)
+                    continue;
+
+                if (!UnityExtensions.IsInLayerMask(_statManager.ValidGrabConnectionLayers, hits[i].collider.gameObject.layer))
+                    continue;
+
+                //Debug.DrawLine(transform.position, hits[i].point, Color.green);
+
+                if (hit.collider == null || hits[i].distance < hit.distance)
+                    hit = hits[i];
+
+                foundValidObject = true;
+            }
+
+            return foundValidObject;
+        }
+
+        /*
+         * Uses a circlecast to find an object
+         * Returns true if a valid object was found
+         * Returns RaycastHit2D through hit ref argument
+         */
+        /*private bool FindObjectToGrabWithCirclecast(ref RaycastHit2D hit)
+        {
+            Vector2 origin = transform.position;
+            ContactFilter2D filter = new ContactFilter2D();
+            filter.layerMask = _statManager.ValidGrabConnectionLayers;
+            
+            List<RaycastHit2D> hits = new List<RaycastHit2D>();
+            int hitCount = Physics2D.CircleCast(
+                origin,
+                _statManager.MaximumGrabReach,
+                new Vector2(0.0f, 0.0f),
+                filter,
+                hits,
+                0.0f
+            );
+
+            if (hitCount <= 0)
+                return false;
+
+            // Calculate directions to bound the cone
+            Vector2 minDirection = RotateVector2(_inputReader.GrabAimDirection, _grabAimMinDirection);
+            Vector2 maxDirection = RotateVector2(_inputReader.GrabAimDirection, _grabAimMaxDirection);
+
+            Debug.DrawLine(origin, origin + minDirection);
+            Debug.DrawLine(origin, origin + maxDirection);
+
+            bool foundValidObject = false;
+            for (int i = 0; i < hitCount; i++)
+            {
+                // Filter out ones not within angle bounds
+                Vector2 direction = hits[i].point - origin;
+                if (DirectionWithinRange(direction, minDirection, maxDirection))
+                {
+                    // Check that nothing is blocking it by testing with a raycast
+                    RaycastHit2D rayHit = Physics2D.Raycast(
+                        origin,
+                        direction,
+                        _statManager.MaximumGrabReach,
+                        _statManager.DetectableGrabLayers
+                    );
+                    if (rayHit.collider != null && rayHit.transform.position == hits[i].transform.position)
+                    {
+                        Debug.Log("Found point in direction: " + direction + ", " + hits[i].transform.gameObject.name);
+                        Debug.DrawLine(origin, rayHit.transform.position);
+                        if (!foundValidObject || rayHit.distance < hit.distance)
+                        {
+                            hit = rayHit;
+                            foundValidObject = true;
+                        }
+                    }
+                }
+            }
+
+            return foundValidObject;
+        }*/
+
         /*
          * Sends a raycast to find a grabbable object
          * Returns true if a valid object was found
          * Returns RaycastHit2D through hit ref argument
          */
-        private bool FindObjectToGrab(ref RaycastHit2D hit)
+        /*private bool FindObjectToGrabWithRaycast(ref RaycastHit2D hit)
         {
             hit = Physics2D.Raycast(
                 transform.position,
@@ -238,7 +395,7 @@ namespace Player
                 return false;
 
             return true;
-        }
+        }*/
 
         /*
          * Shoots a raycast and returns a valid object
