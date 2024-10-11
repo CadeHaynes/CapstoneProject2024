@@ -7973,6 +7973,7 @@ MonoBehaviour:
   _tentacle: {fileID: 8510549617791077284}
   _movementReticle: {fileID: 2832646871369028582}
   _forceIndicatorPrefab: {fileID: 7710141866628579556, guid: f8929b05d287e4a8da47e9284790d13a, type: 3}
+  _controlPrompt: {fileID: 0}
   _tentGrabSound:
     Guid:
       Data1: -1304982225
@@ -8005,6 +8006,7 @@ MonoBehaviour:
   _objectReticle: {fileID: 4593787894276630721}
   _forceIndicatorPrefab: {fileID: 7710141866628579556, guid: f8929b05d287e4a8da47e9284790d13a, type: 3}
   _highlightMaterial: {fileID: 2100000, guid: 15cb3cc46bd2b2649b754f35424cb87e, type: 2}
+  _controlPrompt: {fileID: 0}
   _tentGrabSound:
     Guid:
       Data1: -1304982225
@@ -8245,7 +8247,7 @@ MonoBehaviour:
   MAX_BLOOD_TRICKLE: 30
   _bodyInjuries: {fileID: 1324856757405558327}
   PrintDamageInformation: 0
-  SLOWMO_THRESHOLD: 50
+  SLOWMO_THRESHOLD: 80
   INJURY_SCORE: 0
   _camera: {fileID: 0}
   _healthBar: {fileID: 0}

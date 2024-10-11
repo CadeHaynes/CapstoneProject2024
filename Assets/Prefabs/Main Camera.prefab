@@ -109,9 +109,9 @@ MonoBehaviour:
   _camSizeChangeRate: 0.5
   SIZE: 5
   ZOOM_SCALE: 3
-  ZOOM_PERIOD: 2.5
+  ZOOM_PERIOD: 1.5
   TIME_SLOW_SCALE: 0.1
-  TIME_SLOW_PERIOD: 2.5
+  TIME_SLOW_PERIOD: 1.5
 --- !u!114 &2691163357293326751
 MonoBehaviour:
   m_ObjectHideFlags: 0
