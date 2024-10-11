@@ -7,6 +7,8 @@ namespace Giantist
     public class GiantistMovement : MonoBehaviour
     {
         [SerializeField] private float _moveSpeed;
+        [SerializeField] private Transform _player;
+        [SerializeField] private Collider2D _collider;
 
         private Rigidbody2D _rb;
 
@@ -26,6 +28,11 @@ namespace Giantist
             else
             {
                 _rb.velocity = Vector3.right * _moveSpeed;
+            }
+
+            if (_player.position.x < _collider.bounds.center.x)
+            {
+                _player.position = _collider.bounds.center + new Vector3(3.0f, 0.0f, 0.0f);
             }
         }
 

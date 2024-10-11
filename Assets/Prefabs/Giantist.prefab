@@ -1164,6 +1164,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _moveSpeed: 5
+  _player: {fileID: 0}
+  _collider: {fileID: 2977260780531571825}
 --- !u!114 &7240278350391080506
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1257,6 +1259,8 @@ MonoBehaviour:
   _numberOfParticles: 25
   _bodyParts: {fileID: 70941391160028130}
   _spawnPoint: {fileID: 1097325911152599924}
+  _player: {fileID: 0}
+  Emitter: {fileID: 0}
 --- !u!1 &8458509944239042238
 GameObject:
   m_ObjectHideFlags: 0
