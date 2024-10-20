@@ -211,8 +211,9 @@ namespace Player
         /*
          * This script resets the distance joint and releases the player, disabling the distanceJoint
          */
-        private void DeactivateDistanceJoint()
+        public void DeactivateDistanceJoint()
         {
+            Debug.Log("called");
             Release();
 
             _playerState.Swinging = false;
@@ -221,6 +222,8 @@ namespace Player
 
             _distanceJoint.enabled = false;
             _tentacle.ToggleRenderer(false);
+
+            _constantForce.force = Vector2.zero;
 
             ClearForceIndicator();
         }

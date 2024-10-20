@@ -35,6 +35,10 @@ namespace Giantist
             {
                 LockController lockController = collision.gameObject.GetComponent<LockController>();
                 if (lockController != null) lockController.ToggleJoint(false);
+                GrabController grabController = collision.gameObject.GetComponent<GrabController>();
+                if (grabController != null) grabController.DeactivateHook();
+                SwingController swingController = collision.gameObject.GetComponent<SwingController>();
+                if (swingController != null) swingController.DeactivateDistanceJoint();
             }
 
             Vector2 dir = new Vector2(1, Mathf.Clamp((collision.otherCollider.bounds.center.y - collision.transform.position.y), -1, 1));
