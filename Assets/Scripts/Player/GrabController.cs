@@ -445,20 +445,23 @@ namespace Player
          * Handles the release of the object
          * Launches the object and resets the player state and tentacle renderer
          */
-        private void DeactivateHook()
+        public void DeactivateHook()
         {
-            _connectedCF.force = Vector2.zero;
-
-            ResetLayer reset = _connectedObject.GetComponent<ResetLayer>();
-            if (reset == null)
+            if (_connectedObject != null)
             {
-                reset = _connectedObject.AddComponent<ResetLayer>();
-            }
-            reset.ResetDefaultLayer(); 
+                _connectedCF.force = Vector2.zero;
 
-            if (_playerState.GrabTentacleState == TentacleState.Connected)
-            {
-                LaunchObject();
+                ResetLayer reset = _connectedObject.GetComponent<ResetLayer>();
+                if (reset == null)
+                {
+                    reset = _connectedObject.AddComponent<ResetLayer>();
+                }
+                reset.ResetDefaultLayer();
+
+                if (_playerState.GrabTentacleState == TentacleState.Connected)
+                {
+                    LaunchObject();
+                }
             }
 
             _playerState.Grabbing = false;
