@@ -183,7 +183,7 @@ namespace Player
                         _environmentalPhysicsAffector.Detach();
                     }
 
-                    _forceIndicator.UpdatePosition(_appliedForce);
+                    _forceIndicator.UpdatePosition(_inputReader.SwingAimDirection);
                 }
 
                 _constantForce.force = _appliedForce;
