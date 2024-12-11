@@ -31,7 +31,7 @@ namespace Giantist
                 particle.transform.localScale = Vector3.one;
             }
 
-            Camera.main.GetComponent<PlayerCamera>().ChangeTarget(_player, 5, 1, 1);
+            Camera.main.GetComponent<PlayerCamera>().ChangeTarget(_player, 5, 0.1f, 1);
 
             float volume;
             Emitter.EventInstance.getVolume(out volume);
